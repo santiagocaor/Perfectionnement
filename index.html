@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Plateforme d'étude interactive de la Grammaire Progressive du Français - Niveau Perfectionnement (B2, C1, C2). Index complet des sujets, règles et exercices.">
+  <meta name="author" content="Étude Français B2/C1/C2">
+  <title>Grammaire Progressive du Français | Perfectionnement (B2 · C1 · C2)</title>
+
+  <!-- Google Fonts & Font Awesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Feuille de styles principale -->
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+  <!-- Éléments d'arrière-plan avec dégradés fluides -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-blob ambient-blob-1"></div>
+    <div class="ambient-blob ambient-blob-2"></div>
+    <div class="ambient-blob ambient-blob-3"></div>
+  </div>
+
+  <!-- Barre de navigation supérieure -->
+  <header class="site-header">
+    <div class="container nav-content">
+      <a href="./index.html" class="brand" aria-label="Accueil Grammaire Progressive">
+        <div class="brand-icon-wrapper">
+          <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+        <div class="brand-text-group">
+          <div class="brand-title">
+            Grammaire Progressive
+            <div class="brand-flag" title="France">
+              <span class="flag-blue"></span>
+              <span class="flag-white"></span>
+              <span class="flag-red"></span>
+            </div>
+          </div>
+          <span class="brand-badge">Niveau Perfectionnement · B2 / C1 / C2</span>
+        </div>
+      </a>
+
+      <div class="nav-actions">
+        <button id="themeToggleBtn" class="theme-toggle-btn" aria-label="Changer le mode clair / sombre"
+          title="Basculer le thème">
+          <i class="fa-solid fa-sun"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Section Héro -->
+  <main>
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-pill">
+          <i class="fa-solid fa-award"></i> Répertoire officiel d'apprentissage
+        </div>
+
+        <h1 class="hero-title">
+          Maîtrisez les nuances du français <br>
+          <span class="accent">Niveau Supérieur & Avancé</span>
+        </h1>
+
+        <p class="hero-description">
+          Consultez l'ensemble du corpus grammatical de référence. Chaque fiche thématique aborde les subtilités, pièges
+          fréquents, locutions authentiques et exercices de perfectionnement.
+        </p>
+
+        <!-- Statistiques rapides -->
+        <div class="quick-stats-bar">
+          <div class="stat-item">
+            <div class="stat-icon blue">
+              <i class="fa-solid fa-book-open"></i>
+            </div>
+            <div class="stat-info">
+              <span class="stat-value" id="totalTopicsCount">85+</span>
+              <span class="stat-label">Fiches thématiques</span>
+            </div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-icon gold">
+              <i class="fa-solid fa-layer-group"></i>
+            </div>
+            <div class="stat-info">
+              <span class="stat-value" id="totalSectionsCount">8</span>
+              <span class="stat-label">Grands Domaines</span>
+            </div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-icon green">
+              <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <div class="stat-info">
+              <span class="stat-value">B2 - C2</span>
+              <span class="stat-label">Cadre Européen (CECR)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Barre d'outils (Recherche & Filtres) -->
+    <div class="controls-wrapper">
+      <div class="container controls-inner">
+        <!-- Recherche instantanée -->
+        <div class="search-box-container">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" id="searchInput" class="search-input"
+            placeholder="Rechercher une notion (ex: subjonctif, chez, cause, négation, p. 10)..."
+            aria-label="Rechercher une leçon ou une préposition" autocomplete="off">
+          <button id="searchClearBtn" class="search-clear-btn" aria-label="Effacer la recherche" title="Effacer">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <!-- Filtres par catégorie -->
+        <div class="section-filter-scroll" id="sectionFilters" role="tablist" aria-label="Filtres par chapitre">
+          <!-- Injecté dynamiquement par JavaScript -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Conteneur des modules et leçons -->
+    <div class="container">
+      <div id="modulesContainer" class="modules-container" aria-live="polite">
+        <!-- Contenu injecté dynamiquement par js/app.js -->
+      </div>
+
+      <!-- État vide si aucune correspondance trouvée -->
+      <div id="noResultsBox" class="no-results-box" role="status">
+        <div class="no-results-icon">
+          <i class="fa-regular fa-folder-open"></i>
+        </div>
+        <h3 class="no-results-title">Aucun sujet correspondant trouvé</h3>
+        <p class="no-results-text">
+          Essayez avec un autre mot-clé ou réinitialisez les filtres pour afficher l'ensemble des modules.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-credits">
+        <strong>Grammaire Progressive du Français</strong> — Répertoire d'autoformation personnelle & académique.
+      </div>
+      <div class="footer-tags">
+        <span><i class="fa-brands fa-github"></i> Prêt pour GitHub Pages</span>
+        <span>•</span>
+        <span>Édition Perfectionnement</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Données et Script -->
+  <script src="./js/temas-data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+
+</html>
