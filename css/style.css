@@ -1291,3 +1291,361 @@ body {
   }
 }
 
+/* ==========================================================================
+   MÉTODO HÍBRIDO PEDAGÓGICO : COMPONENTES DE LECCIÓN AVANZADOS
+   ========================================================================== */
+
+/* Fases pedagógicas */
+.phase-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+.phase-1-badge {
+  background: rgba(37, 99, 235, 0.18);
+  color: #60a5fa;
+  border: 1px solid rgba(37, 99, 235, 0.35);
+}
+
+.phase-2-badge {
+  background: rgba(168, 85, 247, 0.18);
+  color: #c084fc;
+  border: 1px solid rgba(168, 85, 247, 0.35);
+}
+
+.phase-3-badge {
+  background: rgba(16, 185, 129, 0.18);
+  color: #34d399;
+  border: 1px solid rgba(16, 185, 129, 0.35);
+}
+
+/* Tabla de Decisión Binaria */
+.table-responsive-wrapper {
+  overflow-x: auto;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  margin: 20px 0;
+  background: var(--bg-surface-elevated);
+}
+
+.binary-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.94rem;
+}
+
+.binary-table th {
+  background: rgba(37, 99, 235, 0.12);
+  color: var(--text-primary);
+  font-weight: 700;
+  padding: 14px 18px;
+  border-bottom: 2px solid var(--border-subtle);
+  white-space: nowrap;
+}
+
+.binary-table td {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  vertical-align: top;
+}
+
+.binary-table tr:last-child td {
+  border-bottom: none;
+}
+
+.binary-table tr:hover td {
+  background: var(--bg-surface-hover);
+}
+
+.binary-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  font-weight: 800;
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  border-radius: var(--radius-sm);
+  background: var(--french-blue-glow);
+  color: #93c5fd;
+  border: 1px solid rgba(59, 130, 246, 0.4);
+}
+
+/* Alertas Pedagógicas */
+.pedagogy-alert {
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  border-left: 4px solid var(--french-red);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  padding: 18px 20px;
+  margin: 20px 0;
+}
+
+.pedagogy-alert-title {
+  color: #f87171;
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pedagogy-alert ul {
+  list-style: none;
+  padding: 0;
+}
+
+.pedagogy-alert li {
+  position: relative;
+  padding-left: 24px;
+  margin-bottom: 10px;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+}
+
+.pedagogy-alert li::before {
+  content: '⚠️';
+  position: absolute;
+  left: 0;
+  font-size: 0.85rem;
+}
+
+.pedagogy-alert li strong {
+  color: #fca5a5;
+}
+
+/* Fonética y Mecánica Articulatoria */
+.phonetics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.phonetic-card {
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 18px 20px;
+  transition: transform var(--transition-fast), border-color var(--transition-fast);
+}
+
+.phonetic-card:hover {
+  border-color: var(--accent-purple);
+  transform: translateY(-2px);
+}
+
+.phonetic-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.phonetic-ipa {
+  font-family: var(--font-mono);
+  background: rgba(168, 85, 247, 0.15);
+  color: #d8b4fe;
+  padding: 3px 8px;
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.mouth-mechanic-box {
+  background: rgba(212, 175, 55, 0.08);
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  margin: 16px 0;
+}
+
+.mouth-mechanic-box h4 {
+  color: var(--french-gold);
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Ejercicios y Soluciones Dinámicas */
+.exercise-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  padding: 28px;
+  margin-bottom: 24px;
+}
+
+.exercise-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.exercise-number {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--french-blue);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.exercise-instruction {
+  font-size: 0.96rem;
+  color: var(--text-secondary);
+  background: var(--bg-surface-elevated);
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  margin-bottom: 18px;
+}
+
+.exercise-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.exercise-item {
+  padding: 12px 16px;
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.exercise-item-q {
+  font-size: 0.98rem;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.exercise-input {
+  background: var(--bg-main);
+  border: 1px solid var(--border-focus);
+  color: #38bdf8;
+  font-weight: 600;
+  font-family: inherit;
+  font-size: 0.95rem;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  min-width: 140px;
+  outline: none;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.exercise-input:focus {
+  border-color: var(--french-blue);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+}
+
+.exercise-item-gloss {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+/* Acordeón de Soluciones Paso 4 */
+.solution-details {
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  background: rgba(16, 185, 129, 0.04);
+  border-radius: var(--radius-lg);
+  margin-top: 18px;
+  overflow: hidden;
+  transition: all var(--transition-fast);
+}
+
+.solution-details[open] {
+  border-color: rgba(16, 185, 129, 0.45);
+}
+
+.solution-summary {
+  cursor: pointer;
+  user-select: none;
+  padding: 12px 18px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--accent-emerald);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(16, 185, 129, 0.08);
+  transition: background-color var(--transition-fast);
+}
+
+.solution-summary:hover {
+  background: rgba(16, 185, 129, 0.15);
+}
+
+.solution-content {
+  padding: 16px 20px;
+  border-top: 1px solid rgba(16, 185, 129, 0.18);
+  font-size: 0.92rem;
+}
+
+.solution-item-reason {
+  background: var(--bg-surface-elevated);
+  border-left: 3px solid var(--accent-emerald);
+  padding: 8px 14px;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  margin-bottom: 10px;
+  color: var(--text-secondary);
+}
+
+.solution-item-reason strong {
+  color: #34d399;
+}
+
+.why-tag {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  background: rgba(16, 185, 129, 0.2);
+  color: #34d399;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-right: 6px;
+}
+
+/* Pronunciación TTS Button */
+.tts-btn {
+  background: transparent;
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  font-size: 0.8rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  transition: all var(--transition-fast);
+}
+
+.tts-btn:hover {
+  color: #38bdf8;
+  border-color: #38bdf8;
+  background: rgba(56, 189, 248, 0.1);
+}
+

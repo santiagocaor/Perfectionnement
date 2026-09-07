@@ -23,7 +23,7 @@ const COURS_DATA = {
           subtitle: "Prépositions de lieu",
           page: "10",
           status: "ready", // listo con página creada
-          url: "Clases/01-dans-sur-a-chez.html",
+          url: "Clases/A. Le lieu/01-dans-sur-a-chez.html",
           tags: ["prépositions", "lieu", "dans", "sur", "à", "chez"]
         },
         {
