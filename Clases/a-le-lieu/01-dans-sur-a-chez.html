@@ -880,6 +880,157 @@
       color: var(--md-sys-color-primary);
     }
 
+    /* --- PANELES DESPLEGABLES DE RECURSOS (INFOGRAFÍA & BLUEPRINT PDF) --- */
+    .resource-collapsible-details {
+      margin-top: 14px;
+      border: 1px solid var(--md-sys-color-surface-variant);
+      border-radius: 18px;
+      background: #FFFFFF;
+      overflow: hidden;
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .resource-collapsible-details[open] {
+      border-color: var(--md-sys-color-primary);
+      box-shadow: 0 4px 18px rgba(101, 85, 143, 0.12);
+    }
+
+    .resource-summary {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 20px;
+      cursor: pointer;
+      background: var(--md-sys-color-surface-container-low);
+      transition: background 0.2s ease;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .resource-summary:hover {
+      background: var(--md-sys-color-surface-container);
+    }
+
+    .resource-collapsible-details[open] .resource-summary {
+      background: var(--md-sys-color-primary-container);
+      color: var(--md-sys-color-on-primary-container);
+      border-bottom: 1px solid var(--md-sys-color-outline-variant);
+    }
+
+    .resource-summary-title {
+      display: block;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .resource-collapsible-details[open] .resource-summary-title {
+      color: var(--md-sys-color-on-primary-container);
+    }
+
+    .resource-summary-desc {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 400;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .resource-collapsible-details[open] .resource-summary-desc {
+      color: var(--md-sys-color-on-primary-container);
+      opacity: 0.85;
+    }
+
+    .resource-badge {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--md-sys-color-secondary-container);
+      color: var(--md-sys-color-on-secondary-container);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      white-space: nowrap;
+    }
+
+    .resource-badge.pdf-badge {
+      background: #FFD8E4;
+      color: #7D5260;
+    }
+
+    .resource-content {
+      padding: 20px;
+      background: #FFFFFF;
+      animation: detailsSlideDown 0.3s cubic-bezier(0.2, 0, 0, 1);
+    }
+
+    .resource-preview-container {
+      width: 100%;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--md-sys-color-surface-variant);
+      background: #FAF8FD;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-subtle);
+    }
+
+    .resource-img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 12px;
+    }
+
+    .resource-pdf-iframe {
+      width: 100%;
+      height: 640px;
+      border: none;
+      border-radius: 12px;
+      background-color: #FAFAFA;
+    }
+
+    .resource-actions-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .resource-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 18px;
+      background-color: #FFFFFF;
+      color: var(--text-primary);
+      text-decoration: none;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--md-sys-color-outline-variant);
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+      box-shadow: var(--shadow-subtle);
+    }
+
+    .resource-btn:hover {
+      background-color: var(--md-sys-color-surface-container-high);
+      color: var(--md-sys-color-primary);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    @media (max-width: 768px) {
+      .resource-pdf-iframe {
+        height: 460px;
+      }
+      .resource-summary {
+        padding: 12px 14px;
+      }
+    }
+
     /* ==========================================================================
        NOVEDADES M3: REPRODUCTOR FLOTANTE, MINI-SOMMAIRE, PROGRESO Y NAVEGACIÓN
        ========================================================================== */
@@ -2022,6 +2173,79 @@
     </main>
 
     <!-- ================================================================= -->
+    <!-- RECURSOS COMPLEMENTARIOS (INFOGRAFÍA Y BLUEPRINT PDF)             -->
+    <!-- ================================================================= -->
+    <section class="m3-card" id="sec-ressources" style="margin-bottom: 24px;">
+      <div class="card-header">
+        <span class="material-symbols-outlined card-header-icon">folder_special</span>
+        <h2 class="card-title">Ressources & Guides Visuels</h2>
+      </div>
+      <hr class="card-divider">
+
+      <p style="font-size: 0.95rem; color: var(--text-secondary); margin-bottom: 16px;">
+        Consultez ces supports visuels et fiches synthétiques pour consolider les repères spatiaux avant de réaliser les exercices pratiques. Cliquez sur chaque volet pour l'afficher ou le masquer.
+      </p>
+
+      <!-- PANEL DESPLEGABLE 1 : INFOGRAFÍA -->
+      <details class="profrance-details resource-collapsible-details" id="details-infographie">
+        <summary class="profrance-summary resource-summary">
+          <div style="display: flex; align-items: center; gap: 12px; flex: 1;">
+            <span class="material-symbols-outlined" style="color: var(--md-sys-color-primary); font-size: 26px;">image</span>
+            <div>
+              <span class="resource-summary-title">Infographie Visuelle : Guía de preposiciones en francés</span>
+              <span class="resource-summary-desc">Schéma spatial comparatif HD (DANS, SUR, À, CHEZ)</span>
+            </div>
+          </div>
+          <span class="resource-badge">Infographie PNG</span>
+        </summary>
+        <div class="profrance-details-content resource-content">
+          <div class="resource-preview-container">
+            <img src="Guía_de_preposiciones_en_francés.png" alt="Guía de preposiciones en francés (DANS, SUR, À, CHEZ)" class="resource-img" loading="lazy">
+          </div>
+          <div class="resource-actions-bar">
+            <a href="Guía_de_preposiciones_en_francés.png" target="_blank" rel="noopener noreferrer" class="resource-btn">
+              <span class="material-symbols-outlined">open_in_new</span>
+              <span>Ouvrir en plein écran</span>
+            </a>
+            <a href="Guía_de_preposiciones_en_francés.png" download="Guia_de_preposiciones_en_frances.png" class="resource-btn">
+              <span class="material-symbols-outlined">download</span>
+              <span>Télécharger l'image</span>
+            </a>
+          </div>
+        </div>
+      </details>
+
+      <!-- PANEL DESPLEGABLE 2 : PDF BLUEPRINT -->
+      <details class="profrance-details resource-collapsible-details" id="details-blueprint" style="margin-top: 14px;">
+        <summary class="profrance-summary resource-summary">
+          <div style="display: flex; align-items: center; gap: 12px; flex: 1;">
+            <span class="material-symbols-outlined" style="color: #B3261E; font-size: 26px;">picture_as_pdf</span>
+            <div>
+              <span class="resource-summary-title">Fiche Synthèse & Blueprint Spatial (PDF)</span>
+              <span class="resource-summary-desc">Document d'étude complet et imprimable pour révision approfondie</span>
+            </div>
+          </div>
+          <span class="resource-badge pdf-badge">Document PDF</span>
+        </summary>
+        <div class="profrance-details-content resource-content">
+          <div class="resource-preview-container">
+            <iframe src="French_Spatial_Blueprint.pdf" class="resource-pdf-iframe" title="French Spatial Blueprint PDF" loading="lazy"></iframe>
+          </div>
+          <div class="resource-actions-bar">
+            <a href="French_Spatial_Blueprint.pdf" target="_blank" rel="noopener noreferrer" class="resource-btn">
+              <span class="material-symbols-outlined">open_in_new</span>
+              <span>Ouvrir le PDF dans un nouvel onglet</span>
+            </a>
+            <a href="French_Spatial_Blueprint.pdf" download="French_Spatial_Blueprint.pdf" class="resource-btn">
+              <span class="material-symbols-outlined">download</span>
+              <span>Télécharger le Blueprint (PDF)</span>
+            </a>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- ================================================================= -->
     <!-- PASO 2 : HOJA COMPLETA DE EXERCICES                               -->
     <!-- ================================================================= -->
     <section class="m3-card" id="sec-exercices">
@@ -2613,9 +2837,13 @@
           <span class="material-symbols-outlined">forum</span>
           <span>5. Formes composées</span>
         </a>
+        <a href="#sec-ressources" class="mini-sommaire-item" onclick="closeMiniSommaire()">
+          <span class="material-symbols-outlined">folder_special</span>
+          <span>6. Ressources & Guides (PNG/PDF)</span>
+        </a>
         <a href="#sec-exercices" class="mini-sommaire-item" onclick="closeMiniSommaire()">
           <span class="material-symbols-outlined">edit_note</span>
-          <span>6. Exercices pratiques (1-5)</span>
+          <span>7. Exercices pratiques (1-5)</span>
         </a>
       </div>
     </div>
