@@ -23,7 +23,7 @@ const COURS_DATA = {
           subtitle: "Prépositions de lieu",
           page: "10",
           status: "ready", // listo con página creada
-          url: "Clases/a-le-lieu/01-dans-sur-a-chez.html",
+          url: "Clases/a-le-lieu/01-dans-sur-a-chez/01-dans-sur-a-chez.html",
           tags: ["prépositions", "lieu", "dans", "sur", "à", "chez"]
         },
         {
@@ -32,8 +32,8 @@ const COURS_DATA = {
           title: "DESSUS, DESSOUS, DEDANS, DEHORS",
           subtitle: "Prépositions et adverbes de lieu (1)",
           page: "12",
-          status: "planned",
-          url: "Clases/02-dessus-dessous-dedans-dehors.html",
+          status: "ready",
+          url: "Clases/a-le-lieu/02-dessus-dessous-dedans-dehors/02-dessus-dessous-dedans-dehors.html",
           tags: ["prépositions", "adverbes", "lieu", "dessus", "dessous"]
         },
         {
