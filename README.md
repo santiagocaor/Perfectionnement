@@ -1,53 +1,96 @@
-# Grammaire Progressive du Français — Perfectionnement (B2 / C1 / C2)
+# 🇫🇷 Grammaire Progressive du Français — Perfectionnement (B2 / C1 / C2)
 
-Plateforme interactive d'étude et de perfectionnement grammatical en français, basée sur le manuel de référence *Grammaire progressive du français (Niveau Perfectionnement B2/C1/C2)*.
+Plateforme interactive et référentiel structuré d'étude et de perfectionnement grammatical en français, basé sur le manuel de référence *Grammaire progressive du français (Niveau Perfectionnement B2/C1/C2)*.
 
-Déployé sur **GitHub Pages** : [https://santiagocaor.github.io/Perfectionnement/](https://santiagocaor.github.io/Perfectionnement/)
-
----
-
-## 📚 Caractéristiques
-
-- **Répertoire complet des chapitres** :
-  - **A. Le lieu** : Prépositions, adverbes et verbes de déplacement.
-  - **B. Le moment** : Durée, simultanéité, fréquence et chronologie.
-  - **C. Le nom** : Articles, nominalisations, quantification et place des adjectifs.
-  - **D. Le pronom** : Pronoms personnels, compléments (COD/COI), indéfinis et relatifs.
-  - **E. Le verbe : les temps** : Indicatif, passé composé vs imparfait, passé simple, concordance.
-  - **F. Le verbe : les modes** : Subjonctif, conditionnel, gérondif, passif et discours indirect.
-  - **G. Le discours : les articulations logiques** : Cause, conséquence, but, opposition, concession et connecteurs.
-  - **Évaluations et Index** : Bilan de niveau, corrigés et index lexical.
-
-- **Fonctionnalités interactives** :
-  - Recherche en temps réel par mot-clé, notion ou numéro de page du livre.
-  - Filtres instantanés par grand domaine d'étude.
-  - Thème Clair / Thème Sombre (*Light / Dark Mode*) avec persistance locale.
-  - Conception 100% responsive adaptée aux téléphones, tablettes et ordinateurs.
-  - Fiches individuelles d'apprentissage par sujet (dossier `Clases/`).
+🚀 **Déploiement en ligne (GitHub Pages)** : [https://santiagocaor.github.io/Perfectionnement/](https://santiagocaor.github.io/Perfectionnement/)
 
 ---
 
-## 🛠️ Structure du Projet
+## 📚 Organisation et Structure des Documents
+
+Le projet suit une architecture modulaire et standardisée divisée en trois piliers : l'application web interactive, les documents sources pédagogiques (Markdown & PDF) et les gabarits / documentation de référence.
 
 ```text
-├── index.html                  # Page d'accueil et répertoire interactif
+Perfectionnement/
+├── index.html                           # Tableau de bord principal interactif
 ├── css/
-│   └── style.css               # Système de design responsive
+│   └── style.css                        # Système de design responsive & thèmes (Clair/Sombre)
 ├── js/
-│   ├── temas-data.js           # Base de données structurée des 95 sujets
-│   └── app.js                  # Logique de recherche, filtres et interactions
-├── Clases/
-│   └── 01-dans-sur-a-chez.html # Fiche de la première leçon
-├── temas.md                    # Sommaire brut de référence
-└── README.md
+│   ├── temas-data.js                    # Base de données structurée des 95 sujets du cours
+│   └── app.js                           # Moteur de recherche temps réel, filtres et interactions
+│
+├── Clases/                              # 🌐 Fiches de cours interactives Web (HTML)
+│   ├── a-le-lieu/                       # Chapitre A · Le lieu
+│   │   ├── 01-dans-sur-a-chez.html      # Leçon 1 interactive avec audio, synthèses et quiz
+│   │   ├── French_Spatial_Blueprint.pdf # Schéma synthétique des repères spatiaux (PDF)
+│   │   ├── Guía_de_preposiciones_en_francés.png # Infographie visuelle HD
+│   │   └── README.md
+│   ├── b-le-moment/                     # Chapitre B · Le moment
+│   ├── c-le-nom/                        # Chapitre C · Le nom
+│   ├── d-le-pronom/                     # Chapitre D · Le pronom
+│   ├── e-le-verbe-les-temps/            # Chapitre E · Le verbe : les temps
+│   ├── f-le-verbe-les-modes/            # Chapitre F · Le verbe : les modes
+│   └── g-le-discours/                   # Chapitre G · Le discours et connecteurs logiques
+│
+├── Materiales/                          # 📄 Documents sources de cours (Markdown & PDF)
+│   ├── 1. Le lieu/
+│   │   ├── 1. DANS, SUR, À, CHEZ.md     # Fiche pédagogique en 4 phases
+│   │   └── 1. DANS, SUR, À, CHEZ.pdf    # Version imprimable / exportée
+│   ├── 2. Le moment/
+│   ├── 3. Le nom/
+│   ├── 4. Le pronom/
+│   ├── 5. Le verbe - Les temps/
+│   ├── 6. Le verbe - Les modes/
+│   └── 7. Le discours - Les articulations logiques/
+│
+├── docs/                                # 📖 Documentation et Syllabus
+│   └── temas.md                         # Sommaire exhaustif des 95 sujets et pagination
+│
+└── templates/                           # 🤖 Modèles et Prompts de génération
+    └── prompt-tutor.md                  # Prompt du Système Hybride en 4 Phases
 ```
 
 ---
 
-## 🌐 Déploiement local
+## 🎯 Méthodologie Pédagogique (Système Hybride en 4 Phases)
 
-Pour tester localement :
+Toutes les leçons créées dans `Materiales/` et `Clases/` respectent la structure méthodique définie dans [`templates/prompt-tutor.md`](templates/prompt-tutor.md) :
+
+1. **Paso 1 : Comprensión Lógica Rápida (Atajo Técnico)**
+   - Explication comparative Français ↔ Espagnol.
+   - Table de décision binaire synthétique.
+   - Exemples contrastés et alertes sur les pièges fréquents.
+2. **Paso 2 : Fonética y Palabras Compuestas**
+   - Paires minimales et prononciation critique.
+   - Mécanique d'articulation buccale.
+   - Formes composées et expressions idiomatiques.
+3. **Paso 3 : Hoja Completa de Exercices**
+   - Exercices transcrits avec gloses d'aide au vocabulaire pour travail autonome.
+4. **Paso 4 : Sección de Exercices Resuelta y Explicada**
+   - Solutions détaillées avec justifications grammaticales explicites.
+
+---
+
+## 💻 Fonctionnalités de l'Application Web
+
+- **Recherche instantanée** : Filtrez par mot-clé, terme grammatical ou numéro de page du livre.
+- **Filtres par chapitre** : Navigation fluide entre les 7 grands domaines grammaticaux.
+- **Thème Clair / Thème Sombre** : Mode jour/nuit avec persistance dans le `localStorage`.
+- **Lecteur Audio & Synthèse Vocale (Web Speech API)** : Écoute de la prononciation authentique en français.
+- **Conception Responsive** : Interface soignée pour smartphones, tablettes et grands écrans.
+
+---
+
+## 🛠️ Lancement en Local
+
+Pour exécuter l'application localement sur votre machine :
+
 ```bash
+# Avec Python 3 :
 python -m http.server 8080
+
+# Ou avec Node.js (npx serve) :
+npx serve .
 ```
-Puis ouvrez `http://localhost:8080` dans votre navigateur.
+
+Puis accédez à [`http://localhost:8080`](http://localhost:8080) dans votre navigateur.
