@@ -27,10 +27,13 @@ Fallos reales que conviene vigilar: pleonasmos (*reculer en arrière*), un hueco
 | Marca | Efecto |
 | :--- | :--- |
 | `**texto**` | Negrita. En las frases en francés resalta la palabra que se estudia |
-| `*texto*` | Cursiva, para citar francés dentro de una explicación |
+| `*texto*` | Cursiva, **solo para francés** citado en una explicación. Suena al tocarlo |
+| `__texto__` | Lo mismo, en negrita |
 | `~~texto~~` | Tachado, solo para formas incorrectas |
 | `[[derrière]]` | Hueco |
 | `[[devant un\|en face d'un]]` | Hueco con varias respuestas; la primera es la que se muestra y se escucha |
+
+**Todo el francés debe poder oírse**, porque así lo quiere el usuario: marca cada palabra francesa de las explicaciones, notas y títulos con `*…*` o `__…__`. El español citado va entre «» (con voz francesa sonaría mal). Las formas incorrectas van con `~~…~~` y no suenan, para no enseñar el error al oído.
 
 No juntes negrita y cursiva (`***`). Mayúsculas, tildes que falten y tipo de apóstrofo no cuentan al corregir: no hace falta añadir variantes por eso.
 
@@ -47,11 +50,11 @@ No juntes negrita y cursiva (`***`). Mayúsculas, tildes que falten y tipo de ap
 | `intro` | Lista de párrafos: el error raíz |
 | `regla` | `titulo` y `puntos`: las preguntas o pasos que resuelven la duda |
 | `contraste_raiz` | Opcional. `texto` y `pares` de `es` y `fr` |
-| `tabla` | Una fila por **cada** caso del libro: `caso`, `estructura`, `color` (1 o 2, para distinguir dos categorías), `criterio`, `fr`, `es`. `audio` es opcional, si `estructura` no se puede leer en voz alta |
+| `tabla` | Una fila por **cada** caso del libro: `caso`, `estructura` (breve: una etiqueta larga se ve mal), `color` (1 o 2, para distinguir dos categorías), `criterio`, `fr`, `es`. `audio` es opcional, si `estructura` no se puede leer en voz alta |
 | `modulos` | Contrastes de dos en dos: `titulo` y `grupos`; cada grupo tiene `idea` y `ejemplos` (`fr`, `es`, `nota`). El número de módulo se añade solo |
 | `pares` | Pares mínimos: `titulo`, `a` y `b` (`fr`, `es`, `nota`) |
 | `extra` | Opcional. Ejemplos de la vida diaria y profesional |
-| `alertas` | `titulo`, `mal` (lista), `bien`, `es`, `por_que` |
+| `alertas` | `titulo`, `mal` (lista), `bien`, `es`, `por_que`. Primero los tachados del libro; puedes añadir otros errores típicos |
 | `fonetica` | Opcional. `titulo`, `intro` e `items` (`texto`, `ipa`, `es`, `nota`). Inclúyela si el libro trae una nota de pronunciación o hay una confusión real |
 | `formulas` | Opcional. Casos particulares y expresiones fijas: `emoji`, `titulo`, `items` (`fr`, `es`, `nota`) |
 
@@ -92,7 +95,15 @@ Una entrada por cada forma tachada del libro. El script comprueba que ninguna fr
 
 Recorre todos los ejercicios del manual, en orden. Los textos largos se tratan como `frases`: una pista por hueco. La pista contiene lo justo para reconocer el hueco («retourner [[…]]»), no el enunciado. Si el libro pide continuar una historia o responder libremente, añade una `redaccion`; ponle «(suite)» en el título si es la continuación de otro ejercicio.
 
-El PDF no suele traer soluciones. Dedúcelas de la teoría y la consigna, y acepta todo lo que la consigna permita. En `por_que`, explica el criterio y menciona las alternativas.
+Casos frecuentes:
+
+- **Ejemplo ya resuelto en el libro:** no lleva hueco. Dilo en la consigna («El número 1 está resuelto en el libro»).
+- **Ejercicio de solo lectura («Lisez, observez»):** conviértelo en unos pocos huecos con las palabras destacadas, para que el alumno las recupere tras leer.
+- **Página:** `pagina` es la de los ejercicios, que suele ser la siguiente a la de la teoría que muestra `--ruta`.
+
+El PDF no suele traer soluciones. Dedúcelas de la teoría y la consigna. En `por_que`, explica el criterio y menciona las alternativas.
+
+**Qué aceptar cuando hay varias respuestas posibles.** Acepta todas las que permiten a la vez la consigna y la regla de la lección. Si una forma se oye en la lengua corriente pero contradice la regla que se practica (*plusieurs parmi eux* cuando se enseña *plusieurs d'entre eux*), no la aceptes: menciónala en `por_que`. Aceptarla dejaría aprobar el ejercicio sin aprender la regla.
 
 ### Los graduados
 
@@ -104,7 +115,7 @@ Cinco ejercicios nuevos, de menor a mayor dificultad:
 4. Relato más largo y exigente (`texto`).
 5. Expresión escrita (`redaccion`), con un modelo que use de verdad lo estudiado.
 
-Si la consigna da una lista de palabras, comprueba que cada una se usa y que el contexto descarta las demás. Reparte las reglas de la lección entre los cinco; no evalúes solo las fáciles.
+Si la consigna da una lista de palabras, cada una se usa una sola vez y el contexto descarta las demás. Si un hueco admite dos, cambia la frase: es mejor que aceptar ambas. Reparte las reglas de la lección entre los cinco; no evalúes solo las fáciles.
 
 ## Recursos
 

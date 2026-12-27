@@ -74,7 +74,7 @@
     }
   ],
   "intro": [
-    "En español, *atrás* y *adelante* sirven para casi todo: «da un paso atrás», «siéntate atrás», «la puerta de atrás». Además, unimos *detrás* y *delante* al sustantivo con «de»: «detrás **de** la casa». El francés reparte esos usos entre varias expresiones y, con *devant* y *derrière*, **elimina el «de»**."
+    "En español, «atrás» y «adelante» sirven para casi todo: «da un paso atrás», «siéntate atrás», «la puerta de atrás». Además, unimos «detrás» y «delante» al sustantivo con «de»: «detrás **de** la casa». El francés reparte esos usos entre varias expresiones y, con *devant* y *derrière*, **elimina el «de»**."
   ],
   "regla": {
     "titulo": "Las 3 preguntas que resuelven la duda",
@@ -142,7 +142,7 @@
       "caso": "Precisar de qué objeto se habla",
       "estructura": "de devant / de derrière",
       "color": 2,
-      "criterio": "Sustantivo + **de** + devant/derrière",
+      "criterio": "Sustantivo + __de__ + *devant / derrière*",
       "fr": "La roue **de devant** est crevée.",
       "es": "La rueda delantera está pinchada."
     },
@@ -230,7 +230,7 @@
       "caso": "Piso de un edificio",
       "estructura": "au rez-de-chaussée / au 2e étage",
       "color": 1,
-      "criterio": "Siempre **au**, nunca *dans le*",
+      "criterio": "Siempre __au__, nunca *dans le*",
       "fr": "J'habite **au** troisième étage.",
       "es": "Vivo en el tercer piso."
     },
@@ -256,7 +256,7 @@
       "titulo": "Espacio (*devant / derrière*) vs. Tiempo (*avant / après*)",
       "grupos": [
         {
-          "idea": "**Devant / derrière**: responden a *¿dónde?*",
+          "idea": "__Devant / derrière__: responden a «¿dónde?»",
           "ejemplos": [
             {
               "fr": "Il y a un arbre **devant** ma fenêtre.",
@@ -271,7 +271,7 @@
           ]
         },
         {
-          "idea": "**Avant / après**: responden a *¿cuándo?*",
+          "idea": "__Avant / après__: responden a «¿cuándo?»",
           "ejemplos": [
             {
               "fr": "Je prends toujours un café **avant** la réunion.",
@@ -291,7 +291,7 @@
       "titulo": "Movimiento (*en avant*) vs. Vehículo (*à l'avant*)",
       "grupos": [
         {
-          "idea": "**En avant / en arrière**: algo o alguien se mueve en esa dirección.",
+          "idea": "__En avant / en arrière__: algo o alguien se mueve en esa dirección.",
           "ejemplos": [
             {
               "fr": "La foule a fait un bond **en avant**.",
@@ -306,7 +306,7 @@
           ]
         },
         {
-          "idea": "**À l'avant / à l'arrière**: posición en el interior de un vehículo.",
+          "idea": "__À l'avant / à l'arrière__: posición en el interior de un vehículo.",
           "ejemplos": [
             {
               "fr": "Il reste deux places **à l'arrière du** bus.",
@@ -326,7 +326,7 @@
       "titulo": "Cara, espalda y reverso (*en face de, dos à, face à, au dos de*)",
       "grupos": [
         {
-          "idea": "**En face de** y **dos à**: hacia dónde mira tu cuerpo o un lugar.",
+          "idea": "__En face de__ y __dos à__: hacia dónde mira tu cuerpo o un lugar.",
           "ejemplos": [
             {
               "fr": "Mon bureau est **en face du** tien.",
@@ -341,7 +341,7 @@
           ]
         },
         {
-          "idea": "**Face à**: ante un problema, una crisis, una responsabilidad.",
+          "idea": "__Face à__: ante un problema, una crisis, una responsabilidad.",
           "ejemplos": [
             {
               "fr": "**Face à** ce problème, nous devons agir vite.",
@@ -351,7 +351,7 @@
           ]
         },
         {
-          "idea": "**Au dos de**: el reverso de algo escrito o plano.",
+          "idea": "__Au dos de__: el reverso de algo escrito o plano.",
           "ejemplos": [
             {
               "fr": "La date limite est indiquée **au dos du** billet.",
@@ -366,7 +366,7 @@
       "titulo": "Arriba, abajo y al fondo (*en haut, au sommet, au fond, par terre*)",
       "grupos": [
         {
-          "idea": "**En haut de / en bas de**: escaleras, edificios, muebles, páginas.",
+          "idea": "__En haut de / en bas de__: escaleras, edificios, muebles, páginas.",
           "ejemplos": [
             {
               "fr": "Range ces verres **en haut du** placard.",
@@ -381,7 +381,7 @@
           ]
         },
         {
-          "idea": "**Au sommet de / au pied de**: lugares geográficos.",
+          "idea": "__Au sommet de / au pied de__: lugares geográficos.",
           "ejemplos": [
             {
               "fr": "Nous avons pique-niqué **au sommet de** la colline.",
@@ -391,7 +391,7 @@
           ]
         },
         {
-          "idea": "**Au fond de** (lo más hondo o lejano) y **par terre** (en el suelo).",
+          "idea": "__Au fond de__ (lo más hondo o lejano) y __par terre__ (en el suelo).",
           "ejemplos": [
             {
               "fr": "Mes clés sont **au fond de** mon sac.",
@@ -564,7 +564,7 @@
   ],
   "fonetica": {
     "titulo": "Alerta fonética: ¿con liaison o sin liaison?",
-    "intro": "La *h* de **haut** es «aspirada»: no suena, pero impide unir la palabra anterior.",
+    "intro": "La *h* de __haut__ es «aspirada»: no suena, pero impide unir la palabra anterior.",
     "items": [
       {
         "texto": "En haut",

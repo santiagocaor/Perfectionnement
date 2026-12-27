@@ -79,14 +79,29 @@ HUECO = re.compile(r'\[\[(.*?)\]\]')
 huecos = HUECO.findall
 
 
+def voz(s):
+    """Texto que lee la voz: sin marcas ni símbolos que se leerían mal."""
+    s = re.sub(r'[()«»]|//|(?<!\w)-(?=\w)', ' ', plano(s))
+    s = re.sub(r'\s*(?:[/→…]|\.\.\.)\s*', ', ', s)
+    return re.sub(r'\s+', ' ', s).strip(' ,')
+
+
+def oible(texto, tag='span'):
+    """Francés que suena al tocarlo (js/lecon.js). `texto` llega ya escapado."""
+    limpio = html.unescape(re.sub(r'<[^>]+>', '', texto))
+    dato = '' if voz(limpio) == limpio else f' data-speak="{html.escape(voz(limpio))}"'
+    return f'<{tag} class="fr" lang="fr"{dato}>{texto}</{tag}>'
+
+
 def fmt(s):
     s = esc(s)
+    s = re.sub(r'__(.+?)__', lambda m: oible(m[1], 'strong'), s)
     s = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', s)
-    s = re.sub(r'\*(.+?)\*', r'<em>\1</em>', s)
+    s = re.sub(r'\*(.+?)\*', lambda m: oible(m[1], 'em'), s)
     return re.sub(r'~~(.+?)~~', r'<del>\1</del>', s)
 
 
-plano = lambda s: re.sub(r'\*+|~~', '', s)
+plano = lambda s: re.sub(r'\*+|~~|__', '', s)
 resuelto = lambda s, k=0: HUECO.sub(lambda m: (m[1].split('|') + [m[1].split('|')[0]] * 9)[k], s)
 resuelto_negrita = lambda s: HUECO.sub(lambda m: f"**{m[1].split('|')[0]}**", s)
 
@@ -100,6 +115,9 @@ def contiene(patron, texto):
 
 
 # ------------------------------------------------------------------ validación
+ESPANOL = re.compile(r'[¿¡ñáíóú]|\b(el|los|las|una|con|para|del|donde|entre los|entre las)\b', re.I)
+
+
 class Validador:
     def __init__(self, d):
         self.d, self.err, self.avisos = d, [], []
@@ -123,8 +141,11 @@ class Validador:
             if '***' in o:
                 self.err.append(f'{lugar}: «***» se dibuja mal; separa la negrita de la cursiva')
             resto = o.replace('**', '')
-            if o.count('**') % 2 or resto.count('*') % 2 or o.count('~~') % 2 or o.count('[[') != o.count(']]'):
+            if o.count('**') % 2 or resto.count('*') % 2 or o.count('~~') % 2 or o.count('__') % 2 or o.count('[[') != o.count(']]'):
                 self.err.append(f'{lugar}: marca sin cerrar → {o[:70]}')
+            for x in re.findall(r'\*(.+?)\*|__(.+?)__', o.replace('**', '')):
+                if ESPANOL.search(''.join(x)):
+                    self.err.append(f'{lugar}: «{"".join(x)}» parece español y sonaría con voz francesa; usa «…» o negrita')
 
     def ejemplo(self, e, lugar):
         if self.campos(e, lugar, 'fr', 'es'):
@@ -224,13 +245,27 @@ ic = lambda n, st='': f'<span class="material-symbols-outlined"{st}>{n}</span>'
 
 
 def js_texto(s):
-    s = plano(s).replace('\\', '\\\\').replace("'", "\\'")
+    s = re.sub(r'\s+', ' ', plano(s)).replace('\\', '\\\\').replace("'", "\\'")
     return html.escape(s, quote=True).replace('&#x27;', "'")
 
 
 def oir(s):
     return (f'<button class="audio-icon-btn" onclick="speakText(\'{js_texto(s)}\')" '
             f'title="Écouter" aria-label="Écouter">{ic("volume_up")}</button>')
+
+
+def frases_oibles(h):
+    """Texto francés largo: cada frase suena por separado al tocarla."""
+    partes = re.split(r'(?<=[.!?…»])\s+(?=(?:<strong>)?[«A-ZÀÂÇÉÈÊÎÔŒ])', h.strip())
+    return ' '.join(oible(p).replace('class="fr"', 'class="fr fr-phrase"', 1) for p in partes)
+
+
+def consigna(e):
+    """Con consigna_es, la consigna está en francés: lleva altavoz y cada palabra propuesta suena."""
+    if not e.get('consigna_es'):
+        return fmt(e['consigna'])
+    lista = lambda m: ', '.join(f'__{x}__' for x in m[1].split(', '))
+    return f"{fmt(re.sub(r'[*]{2}(.+?)[*]{2}', lista, e['consigna']))} {oir(e['consigna'])}"
 
 
 def oir_todo(s, etiqueta):
@@ -332,11 +367,11 @@ def pagina(d, t, temas, dir_pagina):
           </thead>
           <tbody>''')
     for f in d['tabla']:
-        voz = f.get('audio') or re.sub(r'[()]', '', f['estructura']).replace(' / ', ', ').replace('…', ',')
+        dicho = f.get('audio') or voz(f['estructura'])
         clase = 'adv' if f.get('color') == 2 else 'prep'
         w(f'''            <tr>
               <td><strong>{fmt(f["caso"])}</strong></td>
-              <td><span class="table-pill-{clase}" onclick="speakText('{js_texto(voz)}')">{esc(f["estructura"])}</span></td>
+              <td><span class="table-pill-{clase}" onclick="speakText('{js_texto(dicho)}')">{esc(f["estructura"])}</span></td>
               <td>{fmt(f["criterio"])}</td>
               <td>
                 <em>{fmt(f["fr"])}</em>
@@ -378,7 +413,7 @@ def pagina(d, t, temas, dir_pagina):
         f = d['fonetica']
         w(f'      <div class="profrance-box box-phonetics">\n        <div class="box-title">{ic("record_voice_over")}<span>{fmt(f["titulo"])}</span></div>\n        <p style="font-size: 0.95rem; margin-bottom: 8px;">{fmt(f["intro"])}</p>\n        <ul style="padding-left: 20px;">')
         for x in f['items']:
-            w(f'          <li><strong>{esc(x["texto"])} {x["ipa"]}</strong> ({fmt(x["es"])}): {fmt(x["nota"])} {oir(x["texto"])}</li>')
+            w(f'          <li><strong>{oible(esc(x["texto"]))} {x["ipa"]}</strong> ({fmt(x["es"])}): {fmt(x["nota"])} {oir(x["texto"])}</li>')
         w('        </ul>\n      </div>\n')
     if d.get('formulas'):
         indice.append(('sec-particuliers', 'forum', 'Fórmulas fijas'))
@@ -453,14 +488,14 @@ def pagina(d, t, temas, dir_pagina):
       <div class="exercise-block" id="{id}">
         <div class="exercise-title-bar">
           <div class="exercise-main-title">
-            {ic(e.get("icono", "edit_note"))} {fmt(e["titulo"])}
+            {ic(e.get("icono", "edit_note"))} {oible(esc(plano(e["titulo"])))}
           </div>{audio}
         </div>
 ''')
         if e['tipo'] == 'redaccion':
             return redaccion(e, id)
         ces = f'\n          <span style="font-size: 0.85rem; color: var(--text-muted);">{fmt(e["consigna_es"])}</span>' if e.get('consigna_es') else ''
-        w(f'        <div class="exercise-consigna">\n          <span>{fmt(e["consigna"])}</span>{ces}\n        </div>\n')
+        w(f'        <div class="exercise-consigna">\n          <span>{consigna(e)}</span>{ces}\n        </div>\n')
         soluciones = []
         if e['tipo'] == 'frases':
             w('        <div class="exercise-items-list">')
@@ -472,8 +507,8 @@ def pagina(d, t, temas, dir_pagina):
                         h += f'\n              {campo(x, "(" + it["opciones"] + ")" if it.get("opciones") else "...", n)}'
                     elif x.strip():
                         h += f'\n              <span>{fmt(x.strip())}</span>'
-                voz = it.get('audio') or resuelto(it['fr']).split(' → ')[-1]
-                w(f'          <div class="exercise-row-item">\n            <div class="exercise-row-q">\n              <span class="item-num">{n}.</span>{h}\n              {oir(voz)}\n            </div>\n            <div class="translation-text">({fmt(it["es"])})</div>\n          </div>')
+                dicho = it.get('audio') or resuelto(it['fr']).split(' → ')[-1]
+                w(f'          <div class="exercise-row-item">\n            <div class="exercise-row-q">\n              <span class="item-num">{n}.</span>{h}\n              {oir(dicho)}\n            </div>\n            <div class="translation-text">({fmt(it["es"])})</div>\n          </div>')
                 soluciones.append((n, trozos[1], it['por_que']))
             w('        </div>')
         else:
@@ -482,7 +517,7 @@ def pagina(d, t, temas, dir_pagina):
             def poner(m):
                 cuenta[0] += 1
                 return f'\n          {campo(html.unescape(m[1]), f"{cuenta[0]}...", cuenta[0])}\n          '
-            cuerpo = re.sub(r'>\s+(?=[,.])', '>', HUECO.sub(poner, esc(e['fr']))).replace('\n\n', '<br><br>\n          ')
+            cuerpo = re.sub(r'>\s+(?=[,.])', '>', HUECO.sub(poner, re.sub(r' ([?!:;»])', '\u00a0\\1', esc(e['fr'])).replace('« ', '«\u00a0'))).replace('\n\n', '<br><br>\n          ')
             w(f'''        <div style="background-color: var(--md-sys-color-surface-container-low); padding: 20px; border-radius: 14px; line-height: 2.2; font-size: 1rem; border: 1px solid var(--md-sys-color-surface-variant); margin-bottom: 18px;">
           {cuerpo}
         </div>
@@ -491,7 +526,7 @@ def pagina(d, t, temas, dir_pagina):
           <div class="profrance-details-content"><p style="line-height: 1.7;">{fmt(e["es"])}</p></div>
         </details>''')
             soluciones = list(zip(range(1, 99), huecos(e['fr']), e['por_que']))
-        filas = '\n'.join(f'            <div class="solution-item-row"><strong>{n}. {esc(" / ".join(a.split("|")))} :</strong> {fmt(y)}</div>' for n, a, y in soluciones)
+        filas = '\n'.join(f'            <div class="solution-item-row"><strong>{n}. {oible(esc(" / ".join(a.split("|"))))} :</strong> {fmt(y)}</div>' for n, a, y in soluciones)
         w(f'''
         <div class="exercise-actions">
           <button class="btn-verify-m3" onclick="checkExercise('{id}')">
@@ -538,7 +573,7 @@ def pagina(d, t, temas, dir_pagina):
               <strong>Modèle de réponse :</strong>
               {oir_todo(e["modelo_fr"], "Écouter")}
             </div>
-            <p style="line-height: 1.8; color: var(--text-primary);">{fmt(e["modelo_fr"])}</p>
+            <p style="line-height: 1.8; color: var(--text-primary);">{frases_oibles(fmt(e["modelo_fr"]))}</p>
             <div style="font-size: 0.9rem; color: var(--text-secondary); border-top: 1px dashed var(--md-sys-color-outline-variant); padding-top: 10px; line-height: 1.7;">
               <strong>Traducción del modelo :</strong><br>
               {fmt(e["modelo_es"])}
@@ -550,21 +585,21 @@ def pagina(d, t, temas, dir_pagina):
     pag = d['libro']['pagina']
     indice += [('sec-exercices-livre', 'auto_stories', 'Exercices du Livre'), ('sec-exercices-gradues', 'fitness_center', 'Exercices Gradués')]
     w(comentario('EJERCICIOS DEL LIBRO (PISTAS Y CORRECCIÓN)'))
-    w(tarjeta('section', 'sec-exercices-livre', 'auto_stories', f'Exercices du Livre (Manuel de Référence, p. {pag})'))
+    w(tarjeta('section', 'sec-exercices-livre', 'auto_stories', oible(f'Exercices du Livre (Manuel de Référence, p. {pag})')))
     donde = f'las **páginas {pag}**' if '-' in str(pag) else f'la **página {pag}**'
     w(f'      <div class="profrance-box box-info" style="margin-bottom: 20px;">\n        <div class="box-title">{ic("menu_book")}<span>Cómo usar esta sección</span></div>\n        <p style="font-size: 0.96rem;">{fmt(f"Abre tu manual en {donde}. Aquí tienes el número de cada hueco y una pista breve; escribe tu respuesta y compruébala. Los enunciados completos están en el libro.")}</p>\n      </div>')
     for i, e in enumerate(d['libro']['ejercicios'], 1):
         bloque(e, f'ex-livre-{i}')
     w('    </section>')
     w(comentario('EJERCICIOS GRADUADOS ADICIONALES'))
-    w(tarjeta('section', 'sec-exercices-gradues', 'fitness_center', "Paso 3: Exercices d'Entraînement Gradués"))
+    w(tarjeta('section', 'sec-exercices-gradues', 'fitness_center', 'Paso 3: ' + oible("Exercices d'Entraînement Gradués")))
     for i, e in enumerate(d['graduados']['ejercicios'], 1):
         bloque(e, f'ex-grad-{i}')
     w('    </section>')
 
     n_ej = sum('(suite)' not in e['titulo'] for e in todos)
     valores = dict(
-        ID=d['id'], TITULO=esc(t['title']), SUBTITULO_FR=esc(t['subtitle']), SUBTITULO_ES=fmt(d['subtitulo_es']),
+        ID=d['id'], TITULO=esc(t['title']), OIR_TITULO=oir(t['title'].replace(' et ', ', ')), SUBTITULO_FR=esc(t['subtitle']), SUBTITULO_OIBLE=oible(esc(t['subtitle'])), SUBTITULO_ES=fmt(d['subtitulo_es']),
         DESCRIPCION=html.escape(f"{t['title']} - {t['subtitle']}. Explicación en español, ejemplos con audio y ejercicios interactivos B2/C1/C2."),
         MINUTOS=str(d.get('minutos', 35)), UNIDAD=esc(f"Unité {t['n_cap']} : {t['capitulo']}"), EJERCICIOS=str(n_ej),
         CUERPO='\n'.join(O), NAV=navegacion(t, temas, dir_pagina),

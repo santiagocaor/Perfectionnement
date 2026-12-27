@@ -4,10 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="{{DESCRIPCION}}">
-  <script>
-    // Même thème que le portail (sombre par défaut), appliqué avant le premier affichage
-    document.documentElement.setAttribute('data-theme', localStorage.getItem('french_grammar_theme') || 'dark');
-  </script>
+  <script src="../../../js/lecon-theme.js"></script>
   <title>{{TITULO}} - {{SUBTITULO_FR}} | Grammaire Progressive</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -32,17 +29,22 @@
         <span>Sommaire</span>
       </a>
 
-      <div class="voice-control-pill">
-        <span class="material-symbols-outlined" style="color: var(--md-sys-color-primary);">graphic_eq</span>
-        <span id="voiceNameDisplay">Voix : Naturelle</span>
-        <button id="speedToggleBtn" class="speed-btn" onclick="toggleAudioSpeed()">1.0x</button>
+      <div class="top-nav-actions">
+        <div class="voice-control-pill">
+          <span class="material-symbols-outlined" style="color: var(--md-sys-color-primary);">graphic_eq</span>
+          <span id="voiceNameDisplay">Voix : Naturelle</span>
+          <button id="speedToggleBtn" class="speed-btn" onclick="toggleAudioSpeed()">1.0x</button>
+        </div>
+        <button id="themeToggleBtn" class="theme-toggle-btn" type="button" title="Passer en mode sombre" aria-label="Passer en mode sombre">
+          <span class="material-symbols-outlined">dark_mode</span>
+        </button>
       </div>
     </div>
 
     <!-- ENCABEZADO DE LA LECCIÓN -->
     <header class="lesson-header">
-      <h1 class="header-title">{{TITULO}}</h1>
-      <p class="header-subtitle"><em>{{SUBTITULO_FR}} — {{SUBTITULO_ES}}</em></p>
+      <h1 class="header-title">{{TITULO}} {{OIR_TITULO}}</h1>
+      <p class="header-subtitle"><em>{{SUBTITULO_OIBLE}} — {{SUBTITULO_ES}}</em></p>
       <div class="header-chips-row">
         <span class="header-chip chip-level">
           <span class="material-symbols-outlined" style="font-size: 16px;">school</span>
@@ -61,6 +63,7 @@
           {{EJERCICIOS}} Exercices
         </span>
       </div>
+      <p class="audio-hint"><span class="material-symbols-outlined">touch_app</span> Toca el francés para oírlo: las palabras subrayadas con puntos, las pastillas y los altavoces.</p>
     </header>
 {{CUERPO}}
 

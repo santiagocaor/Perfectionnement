@@ -71,6 +71,7 @@ node .claude/skills/nueva-leccion/scripts/probar.js 4 "<carpeta temporal>/captur
 
 - `generar.py` valida el contenido y escribe la página, el Markdown, la tarjeta del portal, el README del capítulo y los enlaces de las lecciones vecinas. Un `ERROR` detiene todo; un `AVISO` pide que lo compruebes tú.
 - `probar.js` abre la lección en un navegador. **Mira las capturas**: ninguna prueba automática ve si algo queda feo.
+- Las lecciones se abren en modo claro; el oscuro se activa con el botón de arriba. Así lo quiere el usuario.
 - Corrige siempre en `leccion.json` y vuelve a generar. No edites a mano el HTML ni el Markdown: el siguiente cambio los sobrescribe.
 - Si el fallo está en un script, en la plantilla (`assets/plantilla.html`), en `css/lecon.css` o en `js/lecon.js`, arréglalo allí y vuelve a probar también una lección anterior, porque todas lo comparten. Las lecciones 1 y 2 llevan sus estilos dentro y no se generan así.
 
@@ -81,9 +82,9 @@ node .claude/skills/nueva-leccion/scripts/probar.js 4 "<carpeta temporal>/captur
 3. Sube la rama de trabajo. Si ya tiene un pull request abierto, la lección se suma a él: actualiza su descripción. Si no, abre uno.
 4. Resume al usuario, en pocas líneas: qué incluye, qué soluciones del libro son deducidas (normalmente el PDF no trae solucionario), qué dudas quedan y qué debe revisar. El audio solo se puede confirmar con una voz real, en su navegador.
 
-## Añadir la infografía o el Blueprint
+## Añadir una infografía o un Blueprint
 
-El usuario los crea aparte con Gemini, a partir del Markdown. Cuando los entregue:
+Las lecciones no los llevan por defecto: el usuario retiró los de la 1 y la 2. Solo si te entrega uno para publicarlo:
 
 1. Ábrelos y revísalos contra la lección: suelen traer erratas en francés o dar por buena una forma tachada. Si hay errores, enumerarlos es más útil que publicarlos.
 2. Cópialos en la carpeta de la página, con un nombre sin espacios ni tildes.

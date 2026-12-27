@@ -4,10 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="DANS, SUR, À, CHEZ - Prépositions de lieu (Preposiciones de lugar: en, sobre, a, en casa de/donde). Reglas gramaticales, ejemplos con audio y ejercicios interactivos.">
-  <script>
-    // Même thème que le portail (sombre par défaut), appliqué avant le premier affichage
-    document.documentElement.setAttribute('data-theme', localStorage.getItem('french_grammar_theme') || 'dark');
-  </script>
+  <script src="../../../js/lecon-theme.js"></script>
   <title>DANS, SUR, À, CHEZ - Prépositions de lieu | Grammaire Progressive</title>
 
   <!-- Google Fonts: Outfit -->
@@ -1479,17 +1476,22 @@
         <span>Sommaire</span>
       </a>
 
-      <div class="voice-control-pill">
-        <span class="material-symbols-outlined" style="color: var(--md-sys-color-primary);">graphic_eq</span>
-        <span id="voiceNameDisplay">Voix : Naturelle</span>
-        <button id="speedToggleBtn" class="speed-btn" onclick="toggleAudioSpeed()">1.0x</button>
+      <div class="top-nav-actions">
+        <div class="voice-control-pill">
+          <span class="material-symbols-outlined" style="color: var(--md-sys-color-primary);">graphic_eq</span>
+          <span id="voiceNameDisplay">Voix : Naturelle</span>
+          <button id="speedToggleBtn" class="speed-btn" onclick="toggleAudioSpeed()">1.0x</button>
+        </div>
+        <button id="themeToggleBtn" class="theme-toggle-btn" type="button" title="Passer en mode sombre" aria-label="Passer en mode sombre">
+          <span class="material-symbols-outlined">dark_mode</span>
+        </button>
       </div>
     </div>
 
     <!-- ENCABEZADO DE LA LECCIÓN -->
     <header class="lesson-header">
-      <h1 class="header-title">DANS, SUR, À, CHEZ</h1>
-      <p class="header-subtitle"><em>Prépositions de lieu (Preposiciones de lugar: en, sobre, a, en casa de/donde)</em></p>
+      <h1 class="header-title">DANS, SUR, À, CHEZ <button class="audio-icon-btn" onclick="speakText('DANS, SUR, À, CHEZ')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></h1>
+      <p class="header-subtitle"><em><span class="fr" lang="fr">Prépositions de lieu</span> (Preposiciones de lugar: en, sobre, a, en casa de/donde)</em></p>
       
       <!-- Fila de Chips de Metadatos (Hero Chips) -->
       <div class="header-chips-row">
@@ -1510,6 +1512,7 @@
           5 Exercices pratiques
         </span>
       </div>
+      <p class="audio-hint"><span class="material-symbols-outlined">touch_app</span> Toca el francés para oírlo: las palabras subrayadas con puntos, las pastillas y los altavoces.</p>
     </header>
 
     <!-- ================================================================= -->
@@ -1523,7 +1526,7 @@
       <hr class="card-divider">
 
       <p style="font-size: 1.02rem; margin-bottom: 20px; color: var(--text-primary);">
-        En español solemos usar la palabra <em>"en"</em> para casi todo: <em>"estoy en la panadería"</em>, <em>"voy en metro"</em>, <em>"estoy en la calle"</em>, <em>"estoy en casa del médico"</em> o <em>"lo compré en Ikea"</em>. En francés, ese único comodín se divide en cuatro preposiciones muy específicas según la naturaleza del espacio físico o si se trata de un establecimiento o de una persona.
+        En español solemos usar la palabra <em lang="es">"en"</em> para casi todo: <em lang="es">"estoy en la panadería"</em>, <em lang="es">"voy en metro"</em>, <em lang="es">"estoy en la calle"</em>, <em lang="es">"estoy en casa del médico"</em> o <em lang="es">"lo compré en Ikea"</em>. En francés, ese único comodín se divide en cuatro preposiciones muy específicas según la naturaleza del espacio físico o si se trata de un establecimiento o de una persona.
       </p>
 
       <!-- 1. DANS -->
@@ -1692,7 +1695,7 @@
           <span class="bullet-circle"></span> <strong>Significado principal:</strong> "A", "en". Se utiliza para destinos y lugares institucionales, comerciales o genéricos vistos como una función o punto de referencia en el mapa.
         </li>
         <li class="bullet-item">
-          <span class="bullet-circle"></span> <strong>Uso institucional, comercial y puntos icónicos:</strong> Establecimientos con artículo determinado (<em>à la boulangerie, au supermarché</em>), lugares célebres (<em>à la Bastille, aux Champs-Élysées</em>) o situaciones globales de estado (<em>au bureau, à l'école</em>).
+          <span class="bullet-circle"></span> <strong>Uso institucional, comercial y puntos icónicos:</strong> Establecimientos con artículo determinado (<em class="fr" lang="fr">à la boulangerie, au supermarché</em>), lugares célebres (<em class="fr" lang="fr">à la Bastille, aux Champs-Élysées</em>) o situaciones globales de estado (<em class="fr" lang="fr">au bureau, à l'école</em>).
 
           <ul class="bullet-sublist">
             <!-- Ejemplo 1 -->
@@ -1703,8 +1706,7 @@
                 <span class="word-pill">vas</span>
                 <span class="word-pill target-word">à</span>
                 <span class="word-pill target-word">la</span>
-                <span class="word-pill">boulangerie</span>
-                <span class="word-pill">?</span>
+                <span class="word-pill">boulangerie ?</span>
               </div>
               <button class="audio-icon-btn" onclick="speakText('Tu vas à la boulangerie ?')" title="Écouter">
                 <span class="material-symbols-outlined">volume_up</span>
@@ -2032,12 +2034,12 @@
         </div>
         <ul>
           <li>
-            <strong>¡Cuidado con "en" para personas!</strong> Con personas y profesionales siempre se utiliza <strong>chez</strong>:
+            <strong>¡Cuidado con "en" para personas!</strong> Con personas y profesionales siempre se utiliza <strong class="fr" lang="fr">chez</strong>:
             <span class="word-pill" onclick="speakText('chez le médecin')">chez le médecin</span>
             <button class="audio-icon-btn" onclick="speakText('chez le médecin')" title="Écouter"><span class="material-symbols-outlined">volume_up</span></button>,
             <span class="word-pill" onclick="speakText('chez le dentiste')">chez le dentiste</span>
             <button class="audio-icon-btn" onclick="speakText('chez le dentiste')" title="Écouter"><span class="material-symbols-outlined">volume_up</span></button>.
-            <span style="color: var(--text-secondary); font-size: 0.9rem;">(Nunca decir <em>*Je vais à le médecin</em> ni <em>*en le dentiste</em>)</span>.
+            <span style="color: var(--text-secondary); font-size: 0.9rem;">(Nunca decir <del lang="fr">Je vais à le médecin</del> ni <del lang="fr">en le dentiste</del>)</span>.
           </li>
           <li>
             <strong>¡Cuidado al indicar direcciones!</strong> Para decir la dirección exacta no se usa preposición ni artículo delante de "rue":
@@ -2045,19 +2047,19 @@
             <button class="audio-icon-btn" onclick="speakText('Rue Monge')" title="Écouter"><span class="material-symbols-outlined">volume_up</span></button> o
             <span class="word-pill" onclick="speakText('Au 12, rue Monge')">Au 12, rue Monge</span>
             <button class="audio-icon-btn" onclick="speakText('Au 12, rue Monge')" title="Écouter"><span class="material-symbols-outlined">volume_up</span></button>.
-            <span style="color: var(--text-secondary); font-size: 0.9rem;">(Jamás <em>*à la rue Monge</em>)</span>.
+            <span style="color: var(--text-secondary); font-size: 0.9rem;">(Jamás <del lang="fr">à la rue Monge</del>)</span>.
           </li>
           <li>
             <strong>¡Cuidado con los retornos desde una persona!</strong> Se dice:
             <span class="word-pill" onclick="speakText('Revenir de chez son professeur')">Revenir de chez son professeur</span>
             <button class="audio-icon-btn" onclick="speakText('Revenir de chez son professeur')" title="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
-            <span style="color: var(--text-secondary); font-size: 0.9rem;">(Volver de la casa o despacho del profesor — nunca <em>*revenir de son professeur</em>)</span>.
+            <span style="color: var(--text-secondary); font-size: 0.9rem;">(Volver de la casa o despacho del profesor — nunca <del lang="fr">revenir de son professeur</del>)</span>.
           </li>
           <li>
             <strong>¡Cuidado con los medios concretos de transporte!</strong> Si el transporte lleva un número o detalle identificador:
             <span class="word-pill" onclick="speakText('dans le bus 47')">dans le bus 47</span>
             <button class="audio-icon-btn" onclick="speakText('dans le bus 47')" title="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
-            <span style="color: var(--text-secondary); font-size: 0.9rem;">(No se usa <em>en</em>, sino <strong>dans</strong>)</span>.
+            <span style="color: var(--text-secondary); font-size: 0.9rem;">(No se usa <em class="fr" lang="fr">en</em>, sino <strong class="fr" lang="fr">dans</strong>)</span>.
           </li>
         </ul>
       </div>
@@ -2069,7 +2071,7 @@
         </div>
         <ul>
           <li>
-            <strong>Lugares conocidos / Puntos de referencia:</strong> Se usa <strong>à</strong> ante hitos célebres:
+            <strong>Lugares conocidos / Puntos de referencia:</strong> Se usa <strong class="fr" lang="fr">à</strong> ante hitos célebres:
             <span class="word-pill" onclick="speakText('à Broadway')">à Broadway</span>
             <button class="audio-icon-btn" onclick="speakText('à Broadway')" title="Écouter"><span class="material-symbols-outlined">volume_up</span></button>,
             <span class="word-pill" onclick="speakText('aux Champs-Élysées')">aux Champs-Élysées</span>
@@ -2080,7 +2082,7 @@
             <button class="audio-icon-btn" onclick="speakText('à la Maison-Blanche')" title="Écouter"><span class="material-symbols-outlined">volume_up</span></button>.
           </li>
           <li>
-            <strong>Chez para grupos o colectivos:</strong> Puede designar un colectivo, etapa o especie:
+            <strong><span class="fr" lang="fr">Chez</span> para grupos o colectivos:</strong> Puede designar un colectivo, etapa o especie:
             <span class="word-pill" onclick="speakText('Le jeu est important chez l\'enfant')">Le jeu est important chez l'enfant</span>
             <button class="audio-icon-btn" onclick="speakText('Le jeu est important chez l\'enfant')" title="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
             <span style="color: var(--text-secondary); font-size: 0.9rem;">(El juego es importante en el niño)</span>.
@@ -2207,7 +2209,7 @@
       <div class="exercise-block" id="ex1-block">
         <div class="exercise-title-bar">
           <div class="exercise-main-title">
-            <span class="material-symbols-outlined">check_circle</span> Exercice 1 : Dans ou sur. Complétez
+            <span class="material-symbols-outlined">check_circle</span> <span class="fr" lang="fr">Exercice 1 : Dans ou sur. Complétez</span>
           </div>
           <button class="btn-audio-full" onclick="speakText('À Marseille, promenez-vous: dans la rue de la République, sur le boulevard Vincent-Auriol, dans le quartier du Panier, sur la place du Marché, sur la route de la Corniche, dans l\'allée des Mimosas, sur le Vieux Port.')">
             <span class="material-symbols-outlined">play_circle</span> Écouter tout
@@ -2215,7 +2217,7 @@
         </div>
 
         <div class="exercise-consigna">
-          <span>À Marseille, promenez-vous... <em>(En Marsella, pasee por... :)</em></span>
+          <span>À Marseille, promenez-vous... <em lang="es">(En Marsella, pasee por... :)</em></span>
           <button class="audio-icon-btn" onclick="speakText('À Marseille, promenez-vous')"><span class="material-symbols-outlined">volume_up</span></button>
         </div>
 
@@ -2230,7 +2232,7 @@
 
           <div class="exercise-row-item">
             <div class="exercise-row-q">
-              2. <input type="text" class="input-profrance" data-answers="sur" placeholder="dans / sur ?"> <span class="word-pill">le boulevard Vincent-Auriol</span>
+              2. <input type="text" class="input-profrance" data-answers="sur" placeholder="(dans / sur)"> <span class="word-pill">le boulevard Vincent-Auriol</span>
               <button class="audio-icon-btn" onclick="speakText('le boulevard Vincent-Auriol')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
             <span class="translation-text">(el bulevar Vincent-Auriol)</span>
@@ -2238,7 +2240,7 @@
 
           <div class="exercise-row-item">
             <div class="exercise-row-q">
-              3. <input type="text" class="input-profrance" data-answers="dans" placeholder="dans / sur ?"> <span class="word-pill">le quartier du Panier</span>
+              3. <input type="text" class="input-profrance" data-answers="dans" placeholder="(dans / sur)"> <span class="word-pill">le quartier du Panier</span>
               <button class="audio-icon-btn" onclick="speakText('le quartier du Panier')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
             <span class="translation-text">(el barrio del Panier)</span>
@@ -2246,7 +2248,7 @@
 
           <div class="exercise-row-item">
             <div class="exercise-row-q">
-              4. <input type="text" class="input-profrance" data-answers="sur" placeholder="dans / sur ?"> <span class="word-pill">la place du Marché</span>
+              4. <input type="text" class="input-profrance" data-answers="sur" placeholder="(dans / sur)"> <span class="word-pill">la place du Marché</span>
               <button class="audio-icon-btn" onclick="speakText('la place du Marché')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
             <span class="translation-text">(la plaza del Mercado)</span>
@@ -2254,7 +2256,7 @@
 
           <div class="exercise-row-item">
             <div class="exercise-row-q">
-              5. <input type="text" class="input-profrance" data-answers="sur" placeholder="dans / sur ?"> <span class="word-pill">la route de la Corniche</span>
+              5. <input type="text" class="input-profrance" data-answers="sur" placeholder="(dans / sur)"> <span class="word-pill">la route de la Corniche</span>
               <button class="audio-icon-btn" onclick="speakText('la route de la Corniche')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
             <span class="translation-text">(la carretera de la Corniche)</span>
@@ -2262,7 +2264,7 @@
 
           <div class="exercise-row-item">
             <div class="exercise-row-q">
-              6. <input type="text" class="input-profrance" data-answers="dans" placeholder="dans / sur ?"> <span class="word-pill">l'allée des Mimosas</span>
+              6. <input type="text" class="input-profrance" data-answers="dans" placeholder="(dans / sur)"> <span class="word-pill">l'allée des Mimosas</span>
               <button class="audio-icon-btn" onclick="speakText('l\'allée des Mimosas')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
             <span class="translation-text">(el sendero de las Mimosas)</span>
@@ -2270,7 +2272,7 @@
 
           <div class="exercise-row-item">
             <div class="exercise-row-q">
-              7. <input type="text" class="input-profrance" data-answers="sur" placeholder="dans / sur ?"> <span class="word-pill">le Vieux Port</span>
+              7. <input type="text" class="input-profrance" data-answers="sur" placeholder="(dans / sur)"> <span class="word-pill">le Vieux Port</span>
               <button class="audio-icon-btn" onclick="speakText('le Vieux Port')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
             <span class="translation-text">(el Puerto Viejo)</span>
@@ -2293,13 +2295,13 @@
             <span class="material-symbols-outlined">lightbulb</span> PASO 3 : Ver soluciones explicadas — Exercice 1
           </summary>
           <div class="profrance-details-content">
-            <div class="solution-item-row"><strong>1. dans la rue de la République:</strong> Con <em>rue</em> se utiliza <em>dans</em> porque se concibe como un espacio cerrado o flanqueado por edificios.</div>
-            <div class="solution-item-row"><strong>2. sur le boulevard Vincent-Auriol:</strong> Con <em>boulevard</em> se usa <em>sur</em> porque representa una vía ancha y abierta de gran circulación.</div>
-            <div class="solution-item-row"><strong>3. dans le quartier du Panier:</strong> Con <em>quartier</em> se usa <em>dans</em> al ser un perímetro urbano delimitado.</div>
-            <div class="solution-item-row"><strong>4. sur la place du Marché:</strong> Con <em>place</em> se emplea <em>sur</em> por tratarse de una superficie abierta y despejada.</div>
-            <div class="solution-item-row"><strong>5. sur la route de la Corniche:</strong> Con <em>route</em> se usa <em>sur</em>, ya que designa una vía extendida o carretera.</div>
-            <div class="solution-item-row"><strong>6. dans l'allée des Mimosas:</strong> Con <em>allée</em> la norma prescribe <em>dans</em>, concibiéndose como un sendero delimitado.</div>
-            <div class="solution-item-row"><strong>7. sur le Vieux Port:</strong> Al asimilarse a un muelle (<em>quai</em>) o gran explanada abierta, se utiliza <em>sur</em>.</div>
+            <div class="solution-item-row"><strong>1. <span class="fr" lang="fr">dans la rue de la République</span>:</strong> Con <em class="fr" lang="fr">rue</em> se utiliza <em class="fr" lang="fr">dans</em> porque se concibe como un espacio cerrado o flanqueado por edificios.</div>
+            <div class="solution-item-row"><strong>2. <span class="fr" lang="fr">sur le boulevard Vincent-Auriol</span>:</strong> Con <em class="fr" lang="fr">boulevard</em> se usa <em class="fr" lang="fr">sur</em> porque representa una vía ancha y abierta de gran circulación.</div>
+            <div class="solution-item-row"><strong>3. <span class="fr" lang="fr">dans le quartier du Panier</span>:</strong> Con <em class="fr" lang="fr">quartier</em> se usa <em class="fr" lang="fr">dans</em> al ser un perímetro urbano delimitado.</div>
+            <div class="solution-item-row"><strong>4. <span class="fr" lang="fr">sur la place du Marché</span>:</strong> Con <em class="fr" lang="fr">place</em> se emplea <em class="fr" lang="fr">sur</em> por tratarse de una superficie abierta y despejada.</div>
+            <div class="solution-item-row"><strong>5. <span class="fr" lang="fr">sur la route de la Corniche</span>:</strong> Con <em class="fr" lang="fr">route</em> se usa <em class="fr" lang="fr">sur</em>, ya que designa una vía extendida o carretera.</div>
+            <div class="solution-item-row"><strong>6. <span class="fr" lang="fr">dans l'allée des Mimosas</span>:</strong> Con <em class="fr" lang="fr">allée</em> la norma prescribe <em class="fr" lang="fr">dans</em>, concibiéndose como un sendero delimitado.</div>
+            <div class="solution-item-row"><strong>7. <span class="fr" lang="fr">sur le Vieux Port</span>:</strong> Al asimilarse a un muelle (<em class="fr" lang="fr">quai</em>) o gran explanada abierta, se utiliza <em class="fr" lang="fr">sur</em>.</div>
           </div>
         </details>
       </div>
@@ -2308,7 +2310,7 @@
       <div class="exercise-block" id="ex2-block">
         <div class="exercise-title-bar">
           <div class="exercise-main-title">
-            <span class="material-symbols-outlined">check_circle</span> Exercice 2 : À, au, en, chez, dans + articles. Complétez
+            <span class="material-symbols-outlined">check_circle</span> <span class="fr" lang="fr">Exercice 2 : À, au, en, chez, dans + articles. Complétez</span>
           </div>
           <span style="font-size: 0.85rem; color: var(--text-secondary);">16 preguntas completas</span>
         </div>
@@ -2463,22 +2465,22 @@
             <span class="material-symbols-outlined">lightbulb</span> PASO 3 : Ver soluciones explicadas — Exercice 2
           </summary>
           <div class="profrance-details-content">
-            <div class="solution-item-row"><strong>1. Chez le coiffeur:</strong> Persona / oficio comercial (<em>chez</em> + persona).</div>
-            <div class="solution-item-row"><strong>2. À l'épicerie:</strong> Comercio común con artículo femenino que empieza por vocal (<em>à l'épicerie</em>).</div>
-            <div class="solution-item-row"><strong>3. Chez le dentiste:</strong> Profesional de la salud (<em>chez</em> + sustantivo de persona).</div>
-            <div class="solution-item-row"><strong>4. Chez Ikea:</strong> Nombre propio de marca comercial sin artículo (<em>chez</em> + marca).</div>
-            <div class="solution-item-row"><strong>5. Au BHV:</strong> Gran almacén con sigla masculina y artículo contracto (<em>à + le = au</em>).</div>
-            <div class="solution-item-row"><strong>6. À l'école:</strong> Locución institucional fija (<em>à l'école</em>).</div>
-            <div class="solution-item-row"><strong>7. Dans une école spécialisée:</strong> Al estar calificada por <em>spécialisée</em>, pasa a ser un lugar particularizado (<em>dans une</em>).</div>
-            <div class="solution-item-row"><strong>8. À l'Élysée:</strong> Monumento y sede institucional de renombre (<em>à</em> + artículo).</div>
-            <div class="solution-item-row"><strong>9. À la campagne:</strong> Entorno geográfico genérico (<em>aller / vivre à la campagne</em>).</div>
-            <div class="solution-item-row"><strong>10. En prison:</strong> Régimen de reclusión fijo sin artículo (<em>en prison</em>).</div>
-            <div class="solution-item-row"><strong>11. Au cimetière:</strong> Lugar institucional fijo (<em>au cimetière</em>).</div>
-            <div class="solution-item-row"><strong>12. En enfer:</strong> Expresión fija de destino/estado (<em>en enfer</em>).</div>
-            <div class="solution-item-row"><strong>13. À l'hôpital:</strong> Institución fija de salud con elisión (<em>à l'hôpital</em>).</div>
-            <div class="solution-item-row"><strong>14. En bus:</strong> Modo o medio general de locomoción (<em>en</em> + transporte cerrado común).</div>
-            <div class="solution-item-row"><strong>15. Dans le bus 47:</strong> Espacio físico delimitado especificado con número de línea (<em>dans le</em>).</div>
-            <div class="solution-item-row"><strong>16. Dans mon lit:</strong> Lugar concreto determinado por el posesivo <em>mon</em>, frente al genérico <em>au lit</em>.</div>
+            <div class="solution-item-row"><strong>1. <span class="fr" lang="fr">Chez le coiffeur</span>:</strong> Persona / oficio comercial (<em class="fr" lang="fr">chez</em> + persona).</div>
+            <div class="solution-item-row"><strong>2. <span class="fr" lang="fr">À l'épicerie</span>:</strong> Comercio común con artículo femenino que empieza por vocal (<em class="fr" lang="fr">à l'épicerie</em>).</div>
+            <div class="solution-item-row"><strong>3. <span class="fr" lang="fr">Chez le dentiste</span>:</strong> Profesional de la salud (<em class="fr" lang="fr">chez</em> + sustantivo de persona).</div>
+            <div class="solution-item-row"><strong>4. <span class="fr" lang="fr">Chez Ikea</span>:</strong> Nombre propio de marca comercial sin artículo (<em class="fr" lang="fr">chez</em> + marca).</div>
+            <div class="solution-item-row"><strong>5. <span class="fr" lang="fr">Au BHV</span>:</strong> Gran almacén con sigla masculina y artículo contracto (<em class="fr" lang="fr">à + le = au</em>).</div>
+            <div class="solution-item-row"><strong>6. <span class="fr" lang="fr">À l'école</span>:</strong> Locución institucional fija (<em class="fr" lang="fr">à l'école</em>).</div>
+            <div class="solution-item-row"><strong>7. <span class="fr" lang="fr">Dans une école spécialisée</span>:</strong> Al estar calificada por <em class="fr" lang="fr">spécialisée</em>, pasa a ser un lugar particularizado (<em class="fr" lang="fr">dans une</em>).</div>
+            <div class="solution-item-row"><strong>8. <span class="fr" lang="fr">À l'Élysée</span>:</strong> Monumento y sede institucional de renombre (<em class="fr" lang="fr">à</em> + artículo).</div>
+            <div class="solution-item-row"><strong>9. <span class="fr" lang="fr">À la campagne</span>:</strong> Entorno geográfico genérico (<em class="fr" lang="fr" data-speak="aller, vivre à la campagne">aller / vivre à la campagne</em>).</div>
+            <div class="solution-item-row"><strong>10. <span class="fr" lang="fr">En prison</span>:</strong> Régimen de reclusión fijo sin artículo (<em class="fr" lang="fr">en prison</em>).</div>
+            <div class="solution-item-row"><strong>11. <span class="fr" lang="fr">Au cimetière</span>:</strong> Lugar institucional fijo (<em class="fr" lang="fr">au cimetière</em>).</div>
+            <div class="solution-item-row"><strong>12. <span class="fr" lang="fr">En enfer</span>:</strong> Expresión fija de destino/estado (<em class="fr" lang="fr">en enfer</em>).</div>
+            <div class="solution-item-row"><strong>13. <span class="fr" lang="fr">À l'hôpital</span>:</strong> Institución fija de salud con elisión (<em class="fr" lang="fr">à l'hôpital</em>).</div>
+            <div class="solution-item-row"><strong>14. <span class="fr" lang="fr">En bus</span>:</strong> Modo o medio general de locomoción (<em class="fr" lang="fr">en</em> + transporte cerrado común).</div>
+            <div class="solution-item-row"><strong>15. <span class="fr" lang="fr">Dans le bus 47</span>:</strong> Espacio físico delimitado especificado con número de línea (<em class="fr" lang="fr">dans le</em>).</div>
+            <div class="solution-item-row"><strong>16. <span class="fr" lang="fr">Dans mon lit</span>:</strong> Lugar concreto determinado por el posesivo <em class="fr" lang="fr">mon</em>, frente al genérico <em class="fr" lang="fr">au lit</em>.</div>
           </div>
         </details>
       </div>
@@ -2487,7 +2489,7 @@
       <div class="exercise-block" id="ex3-block">
         <div class="exercise-title-bar">
           <div class="exercise-main-title">
-            <span class="material-symbols-outlined">check_circle</span> Exercice 3 : À la, en, chez, dans, sur + articles. Complétez
+            <span class="material-symbols-outlined">check_circle</span> <span class="fr" lang="fr">Exercice 3 : À la, en, chez, dans, sur + articles. Complétez</span>
           </div>
           <button class="btn-audio-full" onclick="speakText('Vacances à la carte. Venez passer vos vacances avec nous: à la mer, à la montagne, à la campagne ou en ville ! Choisissez votre logement: une maisonnette blanche dans une île grecque, un hôtel de luxe sur la Côte d\'Azur, un chalet dans les Alpes, une maison d\'hôtes à Rome, un bungalow en bois sur la plage, un emplacement dans un camping ombragé ou à la belle étoile... Vivez une expérience unique en habitant chez des pêcheurs malgaches ou dans une tribu indienne. Voyagez seul ou en groupe. Nous pensons à tout.')">
             <span class="material-symbols-outlined">play_circle</span> Écouter tout
@@ -2495,7 +2497,7 @@
         </div>
 
         <div class="exercise-consigna">
-          <strong>Vacances à la carte</strong> <em>(Vacaciones a la carta)</em>
+          <strong class="fr" lang="fr">Vacances à la carte</strong> <em lang="es">(Vacaciones a la carta)</em>
         </div>
 
         <div style="background-color: var(--md-sys-color-surface-container-low); padding: 22px; border-radius: 16px; line-height: 2.3; font-size: 1.02rem; margin-bottom: 16px; border: 1px solid var(--md-sys-color-surface-variant);">
@@ -2526,7 +2528,7 @@
         </div>
 
         <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 14px;">
-          <strong>Glosario de apoyo:</strong> <em>logement</em> (alojamiento), <em>emplacement</em> (parcela, sitio de acampar), <em>ombragé</em> (sombreado), <em>à la belle étoile</em> (a la intemperie / al aire libre).
+          <strong>Glosario de apoyo:</strong> <em class="fr" lang="fr">logement</em> (alojamiento), <em class="fr" lang="fr">emplacement</em> (parcela, sitio de acampar), <em class="fr" lang="fr">ombragé</em> (sombreado), <em class="fr" lang="fr">à la belle étoile</em> (a la intemperie / al aire libre).
         </p>
 
         <div class="exercise-actions">
@@ -2545,18 +2547,18 @@
             <span class="material-symbols-outlined">lightbulb</span> PASO 3 : Ver soluciones explicadas — Exercice 3
           </summary>
           <div class="profrance-details-content">
-            <div class="solution-item-row"><strong>1, 2, 3. à la (mer / montagne / campagne):</strong> Espacio natural en sentido general (fórmula fija).</div>
-            <div class="solution-item-row"><strong>4. en (ville):</strong> Locución fija de contraste genérico (<em>en ville</em>).</div>
-            <div class="solution-item-row"><strong>5. dans une / sur une (île grecque):</strong> Ambas preposiciones son admitidas explícitamente por el autor para islas.</div>
-            <div class="solution-item-row"><strong>6. sur la (Côte d'Azur):</strong> La costa se concibe como una franja abierta: <em>sur</em>. El libro marca <em>à la Côte d'Azur</em> como incorrecto.</div>
-            <div class="solution-item-row"><strong>7. dans les (Alpes):</strong> Una cordillera se concibe como un espacio que rodea: <em>dans les</em>. El libro marca <em>aux Alpes</em> como incorrecto.</div>
-            <div class="solution-item-row"><strong>8. à (Rome):</strong> Las ciudades siempre llevan la preposición <em>à</em>.</div>
-            <div class="solution-item-row"><strong>9. sur la (plage):</strong> Superficie abierta y plana de arena.</div>
-            <div class="solution-item-row"><strong>10. dans un (camping ombragé):</strong> Espacio delimitado y calificado con adjetivo.</div>
-            <div class="solution-item-row"><strong>11. à la (belle étoile):</strong> Expresión idiomática fija (dormir al aire libre).</div>
-            <div class="solution-item-row"><strong>12. chez des (pêcheurs malgaches):</strong> Personas / colectivo humano (<em>chez</em> + personas).</div>
-            <div class="solution-item-row"><strong>13. dans une (tribu indienne):</strong> Comunidad concebida como grupo social en el que se habita.</div>
-            <div class="solution-item-row"><strong>14. en (groupe):</strong> Modo de viajar genérico (<em>en groupe</em>).</div>
+            <div class="solution-item-row"><strong>1, 2, 3. <span class="fr" lang="fr" data-speak="à la mer, montagne, campagne">à la (mer / montagne / campagne)</span>:</strong> Espacio natural en sentido general (fórmula fija).</div>
+            <div class="solution-item-row"><strong>4. <span class="fr" lang="fr" data-speak="en ville">en (ville)</span>:</strong> Locución fija de contraste genérico (<em class="fr" lang="fr">en ville</em>).</div>
+            <div class="solution-item-row"><strong>5. <span class="fr" lang="fr" data-speak="dans une, sur une île grecque">dans une / sur une (île grecque)</span>:</strong> Ambas preposiciones son admitidas explícitamente por el autor para islas.</div>
+            <div class="solution-item-row"><strong>6. <span class="fr" lang="fr" data-speak="sur la Côte d&#x27;Azur">sur la (Côte d'Azur)</span>:</strong> La costa se concibe como una franja abierta: <em class="fr" lang="fr">sur</em>. El libro marca <em class="fr" lang="fr">à la Côte d'Azur</em> como incorrecto.</div>
+            <div class="solution-item-row"><strong>7. <span class="fr" lang="fr" data-speak="dans les Alpes">dans les (Alpes)</span>:</strong> Una cordillera se concibe como un espacio que rodea: <em class="fr" lang="fr">dans les</em>. El libro marca <em class="fr" lang="fr">aux Alpes</em> como incorrecto.</div>
+            <div class="solution-item-row"><strong>8. <span class="fr" lang="fr" data-speak="à Rome">à (Rome)</span>:</strong> Las ciudades siempre llevan la preposición <em class="fr" lang="fr">à</em>.</div>
+            <div class="solution-item-row"><strong>9. <span class="fr" lang="fr" data-speak="sur la plage">sur la (plage)</span>:</strong> Superficie abierta y plana de arena.</div>
+            <div class="solution-item-row"><strong>10. <span class="fr" lang="fr" data-speak="dans un camping ombragé">dans un (camping ombragé)</span>:</strong> Espacio delimitado y calificado con adjetivo.</div>
+            <div class="solution-item-row"><strong>11. <span class="fr" lang="fr" data-speak="à la belle étoile">à la (belle étoile)</span>:</strong> Expresión idiomática fija (dormir al aire libre).</div>
+            <div class="solution-item-row"><strong>12. <span class="fr" lang="fr" data-speak="chez des pêcheurs malgaches">chez des (pêcheurs malgaches)</span>:</strong> Personas / colectivo humano (<em class="fr" lang="fr">chez</em> + personas).</div>
+            <div class="solution-item-row"><strong>13. <span class="fr" lang="fr" data-speak="dans une tribu indienne">dans une (tribu indienne)</span>:</strong> Comunidad concebida como grupo social en el que se habita.</div>
+            <div class="solution-item-row"><strong>14. <span class="fr" lang="fr" data-speak="en groupe">en (groupe)</span>:</strong> Modo de viajar genérico (<em class="fr" lang="fr">en groupe</em>).</div>
           </div>
         </details>
       </div>
@@ -2565,7 +2567,7 @@
       <div class="exercise-block" id="ex4-block">
         <div class="exercise-title-bar">
           <div class="exercise-main-title">
-            <span class="material-symbols-outlined">check_circle</span> Exercice 4 : À, en, sur, chez, dans + articles. Complétez
+            <span class="material-symbols-outlined">check_circle</span> <span class="fr" lang="fr">Exercice 4 : À, en, sur, chez, dans + articles. Complétez</span>
           </div>
           <button class="btn-audio-full" onclick="speakText('Entre amis. Tous les vendredis, en fin d\'après-midi, je retrouve mes amis au café. On va dans un petit café, chez Marco, où il n\'y a ni télévision ni musique. Le bistrot, tenu par un grand garçon aux cheveux longs, moqueur mais tendre, est situé dans un quartier piéton très commerçant. On boit un café, pendant que nos enfants sont encore en classe ou jouent sur la place Saint-Médard. Pascale est directrice chez Esso, en banlieue, Anne est employée dans une banque, Jean-Pierre dans la banlieue nord. De temps en temps, on va tous dîner dans un restaurant chinois minuscule, chez Li Li.')">
             <span class="material-symbols-outlined">play_circle</span> Écouter tout
@@ -2573,7 +2575,7 @@
         </div>
 
         <div class="exercise-consigna">
-          <strong>Entre amis</strong> <em>(Entre amigos)</em>
+          <strong class="fr" lang="fr">Entre amis</strong> <em lang="es">(Entre amigos)</em>
         </div>
 
         <div style="background-color: var(--md-sys-color-surface-container-low); padding: 22px; border-radius: 16px; line-height: 2.3; font-size: 1.02rem; margin-bottom: 16px; border: 1px solid var(--md-sys-color-surface-variant);">
@@ -2619,17 +2621,17 @@
             <span class="material-symbols-outlined">lightbulb</span> PASO 3 : Ver soluciones explicadas — Exercice 4
           </summary>
           <div class="profrance-details-content">
-            <div class="solution-item-row"><strong>1. dans un (petit café):</strong> Lugar calificado con adjetivo (<em>petit</em>), exigiendo <em>dans</em>.</div>
-            <div class="solution-item-row"><strong>2. chez (Marco):</strong> Nombre propio de persona / dueño del bistró (<em>chez</em>).</div>
-            <div class="solution-item-row"><strong>3. dans un (quartier piéton):</strong> Barrio delimitado calificado por un adjetivo.</div>
-            <div class="solution-item-row"><strong>4. en (classe):</strong> Locución institucional fija (<em>être en classe</em>).</div>
-            <div class="solution-item-row"><strong>5. sur la (place St-Médard):</strong> Superficie urbana abierta (<em>place</em>).</div>
-            <div class="solution-item-row"><strong>6. chez (Esso):</strong> Nombre de empresa / marca sin artículo.</div>
-            <div class="solution-item-row"><strong>7. en (banlieue):</strong> Expresión genérica geográfica.</div>
-            <div class="solution-item-row"><strong>8. dans (une banque):</strong> Local concreto individualizado por el indefinido <em>une</em>.</div>
-            <div class="solution-item-row"><strong>9. dans la (banlieue nord de Paris):</strong> Espacio geográfico específico y determinado por complementos.</div>
-            <div class="solution-item-row"><strong>10. dans un (restaurant chinois minuscule):</strong> Establecimiento particularizado por dos adjetivos.</div>
-            <div class="solution-item-row"><strong>11. chez (Li Li):</strong> Nombre propio de persona sin artículo.</div>
+            <div class="solution-item-row"><strong>1. <span class="fr" lang="fr" data-speak="dans un petit café">dans un (petit café)</span>:</strong> Lugar calificado con adjetivo (<em class="fr" lang="fr">petit</em>), exigiendo <em class="fr" lang="fr">dans</em>.</div>
+            <div class="solution-item-row"><strong>2. <span class="fr" lang="fr" data-speak="chez Marco">chez (Marco)</span>:</strong> Nombre propio de persona / dueño del bistró (<em class="fr" lang="fr">chez</em>).</div>
+            <div class="solution-item-row"><strong>3. <span class="fr" lang="fr" data-speak="dans un quartier piéton">dans un (quartier piéton)</span>:</strong> Barrio delimitado calificado por un adjetivo.</div>
+            <div class="solution-item-row"><strong>4. <span class="fr" lang="fr" data-speak="en classe">en (classe)</span>:</strong> Locución institucional fija (<em class="fr" lang="fr">être en classe</em>).</div>
+            <div class="solution-item-row"><strong>5. <span class="fr" lang="fr" data-speak="sur la place St-Médard">sur la (place St-Médard)</span>:</strong> Superficie urbana abierta (<em class="fr" lang="fr">place</em>).</div>
+            <div class="solution-item-row"><strong>6. <span class="fr" lang="fr" data-speak="chez Esso">chez (Esso)</span>:</strong> Nombre de empresa / marca sin artículo.</div>
+            <div class="solution-item-row"><strong>7. <span class="fr" lang="fr" data-speak="en banlieue">en (banlieue)</span>:</strong> Expresión genérica geográfica.</div>
+            <div class="solution-item-row"><strong>8. <span class="fr" lang="fr" data-speak="dans une banque">dans (une banque)</span>:</strong> Local concreto individualizado por el indefinido <em class="fr" lang="fr">une</em>.</div>
+            <div class="solution-item-row"><strong>9. <span class="fr" lang="fr" data-speak="dans la banlieue nord de Paris">dans la (banlieue nord de Paris)</span>:</strong> Espacio geográfico específico y determinado por complementos.</div>
+            <div class="solution-item-row"><strong>10. <span class="fr" lang="fr" data-speak="dans un restaurant chinois minuscule">dans un (restaurant chinois minuscule)</span>:</strong> Establecimiento particularizado por dos adjetivos.</div>
+            <div class="solution-item-row"><strong>11. <span class="fr" lang="fr" data-speak="chez Li Li">chez (Li Li)</span>:</strong> Nombre propio de persona sin artículo.</div>
           </div>
         </details>
       </div>
@@ -2638,13 +2640,13 @@
       <div class="exercise-block">
         <div class="exercise-title-bar">
           <div class="exercise-main-title">
-            <span class="material-symbols-outlined">history_edu</span> Exercice 5 : Écrit
+            <span class="material-symbols-outlined">history_edu</span> <span class="fr" lang="fr">Exercice 5 : Écrit</span>
           </div>
           <span style="font-size: 0.85rem; color: var(--text-secondary);">Producción libre</span>
         </div>
 
         <div class="exercise-consigna">
-          <span><strong>Que pensez-vous de la musique ou des images omniprésentes dans les lieux publics ?</strong></span>
+          <span><strong class="fr" lang="fr">Que pensez-vous de la musique ou des images omniprésentes dans les lieux publics ?</strong></span>
           <button class="audio-icon-btn" onclick="speakText('Que pensez-vous de la musique ou des images omniprésentes dans les lieux publics ?')"><span class="material-symbols-outlined">volume_up</span></button>
         </div>
         <p style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 12px;">
@@ -2673,7 +2675,7 @@
               </button>
             </div>
             <p style="line-height: 1.8; color: var(--text-primary);">
-              « À mon avis, la présence continue de musique et d'écrans <strong>dans</strong> les lieux publics pose problème. Quand on entre <strong>dans un</strong> café pour lire ou pour discuter avec des amis, on cherche souvent un espace calme. Pourtant, que ce soit <strong>sur une</strong> place animée, <strong>dans</strong> la rue, <strong>à</strong> l'hôpital ou <strong>dans</strong> les magasins, ces stimuli sonores et visuels imposent un bruit de fond permanent. <strong>Chez</strong> certaines personnes, cette abondance d'images provoque un sentiment de saturation et fatigue l'esprit. Les espaces partagés devraient préserver des zones de silence pour permettre à chacun de se reposer et de réfléchir en paix. »
+              <span class="fr fr-phrase" lang="fr" data-speak="À mon avis, la présence continue de musique et d&#x27;écrans dans les lieux publics pose problème.">« À mon avis, la présence continue de musique et d'écrans <strong>dans</strong> les lieux publics pose problème.</span> <span class="fr fr-phrase" lang="fr">Quand on entre <strong>dans un</strong> café pour lire ou pour discuter avec des amis, on cherche souvent un espace calme.</span> <span class="fr fr-phrase" lang="fr">Pourtant, que ce soit <strong>sur une</strong> place animée, <strong>dans</strong> la rue, <strong>à</strong> l'hôpital ou <strong>dans</strong> les magasins, ces stimuli sonores et visuels imposent un bruit de fond permanent.</span> <span class="fr fr-phrase" lang="fr"><strong>Chez</strong> certaines personnes, cette abondance d'images provoque un sentiment de saturation et fatigue l'esprit.</span> <span class="fr fr-phrase" lang="fr" data-speak="Les espaces partagés devraient préserver des zones de silence pour permettre à chacun de se reposer et de réfléchir en paix.">Les espaces partagés devraient préserver des zones de silence pour permettre à chacun de se reposer et de réfléchir en paix. »</span>
             </p>
             <div style="font-size: 0.9rem; color: var(--text-secondary); border-top: 1px dashed var(--md-sys-color-outline-variant); padding-top: 10px; line-height: 1.7;">
               <strong>Traducción de la respuesta modelo :</strong><br>
@@ -2927,9 +2929,9 @@
       if (floatingBar) floatingBar.style.display = 'none';
     }
 
-    // Permitir reproducir cualquier pastilla francesa con un simple clic
+    // Todo el francés suena al tocarlo: citas (.fr) y pastillas
     document.addEventListener('click', (e) => {
-      const pill = e.target.closest('.word-pill, .table-pill-prep');
+      const pill = e.target.closest('.fr, .word-pill, .table-pill-prep');
       if (pill && !e.target.closest('button')) {
         const text = pill.getAttribute('data-speak') || pill.textContent.trim();
         if (text) {

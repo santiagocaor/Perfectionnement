@@ -52,9 +52,9 @@ const COURS_DATA = {
           title: "ENTRE et PARMI, PRÈS et PROCHE",
           subtitle: "Prépositions et adverbes de lieu (3)",
           page: "16",
-          status: "planned",
-          url: "Clases/04-entre-parmi-pres-proche.html",
-          tags: ["lieu", "entre", "parmi", "près"]
+          status: "ready",
+          url: "Clases/a-le-lieu/04-entre-et-parmi-pres-et-proche/04-entre-et-parmi-pres-et-proche.html",
+          tags: ["lieu", "entre", "parmi", "près", "prépositions", "adverbes", "distance", "d'entre", "proche", "auprès"]
         },
         {
           id: "a-05",

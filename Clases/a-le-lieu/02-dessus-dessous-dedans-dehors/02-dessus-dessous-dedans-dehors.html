@@ -4,10 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="DESSUS, DESSOUS, DEDANS, DEHORS - Prépositions et adverbes de lieu en français. Cours interactif avancé B2/C1/C2, règles de grammaire, synthèse audio et exercices corrigés.">
-  <script>
-    // Même thème que le portail (sombre par défaut), appliqué avant le premier affichage
-    document.documentElement.setAttribute('data-theme', localStorage.getItem('french_grammar_theme') || 'dark');
-  </script>
+  <script src="../../../js/lecon-theme.js"></script>
   <title>DESSUS, DESSOUS, DEDANS, DEHORS - Prépositions et adverbes de lieu | Grammaire Progressive</title>
 
   <!-- Google Fonts: Outfit -->
@@ -230,31 +227,36 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 6px 14px;
+      padding: 5px 12px;
       border-radius: var(--radius-pill);
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       font-weight: 600;
-      letter-spacing: 0.2px;
+      border: 1px solid transparent;
+      box-shadow: var(--shadow-subtle);
     }
 
     .chip-level {
       background-color: var(--md-sys-color-primary-container);
       color: var(--md-sys-color-on-primary-container);
+      border-color: #D0BCFF;
     }
 
     .chip-time {
-      background-color: var(--md-sys-color-secondary-container);
-      color: var(--md-sys-color-on-secondary-container);
+      background-color: var(--md-sys-color-surface-container-high);
+      color: var(--text-secondary);
+      border-color: var(--md-sys-color-outline-variant);
     }
 
     .chip-topic {
-      background-color: var(--md-sys-color-tertiary-container);
-      color: var(--md-sys-color-on-tertiary-container);
+      background-color: var(--md-sys-color-secondary-container);
+      color: var(--md-sys-color-on-secondary-container);
+      border-color: #CCC2DC;
     }
 
     .chip-exercises {
-      background-color: var(--md-sys-color-surface-container-highest);
-      color: var(--text-primary);
+      background-color: #E8F5E9;
+      color: #1B5E20;
+      border-color: #A5D6A7;
     }
 
     /* --- TARJETAS M3 BASE --- */
@@ -280,8 +282,9 @@
     }
 
     .card-header-icon {
-      color: var(--md-sys-color-primary);
-      font-size: 28px;
+      font-size: 26px;
+      color: var(--text-primary);
+      font-variation-settings: 'FILL' 1;
     }
 
     .card-title {
@@ -1436,17 +1439,22 @@
         <span>Sommaire</span>
       </a>
 
-      <div class="voice-control-pill">
-        <span class="material-symbols-outlined" style="color: var(--md-sys-color-primary);">graphic_eq</span>
-        <span id="voiceNameDisplay">Voix : Naturelle</span>
-        <button id="speedToggleBtn" class="speed-btn" onclick="toggleAudioSpeed()">1.0x</button>
+      <div class="top-nav-actions">
+        <div class="voice-control-pill">
+          <span class="material-symbols-outlined" style="color: var(--md-sys-color-primary);">graphic_eq</span>
+          <span id="voiceNameDisplay">Voix : Naturelle</span>
+          <button id="speedToggleBtn" class="speed-btn" onclick="toggleAudioSpeed()">1.0x</button>
+        </div>
+        <button id="themeToggleBtn" class="theme-toggle-btn" type="button" title="Passer en mode sombre" aria-label="Passer en mode sombre">
+          <span class="material-symbols-outlined">dark_mode</span>
+        </button>
       </div>
     </div>
 
     <!-- ENCABEZADO DE LA LECCIÓN -->
     <header class="lesson-header">
-      <h1 class="header-title">DESSUS, DESSOUS, DEDANS, DEHORS</h1>
-      <p class="header-subtitle"><em>Prépositions et adverbes de lieu (1) — Preposiciones y adverbios de lugar: dentro/adentro, sobre/encima, debajo/abajo, fuera/afuera</em></p>
+      <h1 class="header-title">DESSUS, DESSOUS, DEDANS, DEHORS <button class="audio-icon-btn" onclick="speakText('DESSUS, DESSOUS, DEDANS, DEHORS')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></h1>
+      <p class="header-subtitle"><em><span class="fr" lang="fr">Prépositions et adverbes de lieu</span> (1) — Preposiciones y adverbios de lugar: dentro/adentro, sobre/encima, debajo/abajo, fuera/afuera</em></p>
       
       <!-- Fila de Chips de Metadatos (Hero Chips) -->
       <div class="header-chips-row">
@@ -1467,6 +1475,7 @@
           11 Exercices complets
         </span>
       </div>
+      <p class="audio-hint"><span class="material-symbols-outlined">touch_app</span> Toca el francés para oírlo: las palabras subrayadas con puntos, las pastillas y los altavoces.</p>
     </header>
 
     <!-- ================================================================= -->
@@ -1482,7 +1491,7 @@
       <!-- 1. Deconstrucción del error raíz -->
       <h3 class="section-topic-title">1. Deconstrucción del error raíz</h3>
       <p style="font-size: 1.02rem; margin-bottom: 14px; color: var(--text-primary);">
-        En español utilizamos muy a menudo las mismas palabras tanto si mencionamos el objeto como si no lo mencionamos: decimos <em>«Pon el libro sobre la mesa»</em> y también <em>«Pon el libro encima»</em> o <em>«Ponlo sobre»</em>; decimos <em>«Está dentro de la casa»</em> y <em>«Está dentro»</em>.
+        En español utilizamos muy a menudo las mismas palabras tanto si mencionamos el objeto como si no lo mencionamos: decimos <em lang="fr" class="fr-wrong">«Pon el libro sobre la mesa»</em> y también <em lang="fr" class="fr-wrong">«Pon el libro encima»</em> o <em lang="fr" class="fr-wrong">«Ponlo sobre»</em>; decimos <em lang="fr" class="fr-wrong">«Está dentro de la casa»</em> y <em lang="fr" class="fr-wrong">«Está dentro»</em>.
       </p>
 
       <div class="profrance-box box-info" style="margin-bottom: 20px;">
@@ -1495,16 +1504,16 @@
         </p>
         <ul style="padding-left: 20px; display: flex; flex-direction: column; gap: 8px;">
           <li>
-            <strong>Préposition (Preposición):</strong> Exige <em>obligatoriamente</em> un objeto/complemento inmediatamente después. Nunca puede quedar flotando al final de la frase (<em>dans la boîte</em>, <em>sur la table</em>, <em>sous le lit</em>).
+            <strong><span class="fr" lang="fr">Préposition</span> (Preposición):</strong> Exige <em lang="es">obligatoriamente</em> un objeto/complemento inmediatamente después. Nunca puede quedar flotando al final de la frase (<em class="fr" lang="fr">dans la boîte</em>, <em class="fr" lang="fr">sur la table</em>, <em class="fr" lang="fr">sous le lit</em>).
           </li>
           <li>
-            <strong>Adverbe (Adverbio):</strong> Es <em>autosuficiente</em>. Reemplaza la idea de lugar y nunca lleva un sustantivo pegado detrás (<em>dedans</em>, <em>dessus</em>, <em>dessous</em>, <em>dehors</em>).
+            <strong><span class="fr" lang="fr">Adverbe</span> (Adverbio):</strong> Es <em lang="es">autosuficiente</em>. Reemplaza la idea de lugar y nunca lleva un sustantivo pegado detrás (<em class="fr" lang="fr">dedans</em>, <em class="fr" lang="fr">dessus</em>, <em class="fr" lang="fr">dessous</em>, <em class="fr" lang="fr">dehors</em>).
           </li>
         </ul>
       </div>
 
       <p style="font-size: 0.98rem; margin-bottom: 16px; color: var(--text-primary);">
-        El vicio más común del hispanohablante es cometer calcos literales como <em>«Il habite dehors de la ville»</em> (error por calco de <em>«fuera de»</em>) o decir <em>«Mets-le sur»</em> (error al omitir el objeto con una preposición). En francés, si quitas el objeto, la palabra se transforma:
+        El vicio más común del hispanohablante es cometer calcos literales como <em lang="fr" class="fr-wrong">«Il habite dehors de la ville»</em> (error por calco de <em lang="fr" class="fr-wrong">«fuera de»</em>) o decir <em lang="fr" class="fr-wrong">«Mets-le sur»</em> (error al omitir el objeto con una preposición). En francés, si quitas el objeto, la palabra se transforma:
       </p>
 
       <ul class="bullet-sublist" style="margin-bottom: 22px;">
@@ -1689,7 +1698,7 @@
       <h3 class="section-topic-title" style="margin-top: 28px;">Módulo 1: El binomio «Con sustantivo» vs. «Sin sustantivo»</h3>
       <ul class="explanation-list">
         <li class="bullet-item">
-          <span class="bullet-circle"></span> <strong>Dans vs. Dedans :</strong>
+          <span class="bullet-circle"></span> <strong><span class="fr" lang="fr">Dans</span> vs. <span class="fr" lang="fr">Dedans</span> :</strong>
           <ul class="bullet-sublist">
             <li class="example-sentence-row">
               <span class="bullet-square">▪</span>
@@ -1701,7 +1710,7 @@
                 <span class="word-pill">maison.</span>
               </div>
               <button class="audio-icon-btn" onclick="speakText('Je suis dans la maison.')"><span class="material-symbols-outlined">volume_up</span></button>
-              <span class="translation-text">(Estoy en la casa. → <em>Dans</em> necesita que menciones el contenedor).</span>
+              <span class="translation-text">(Estoy en la casa. → <em class="fr" lang="fr">Dans</em> necesita que menciones el contenedor).</span>
             </li>
             <li class="example-sentence-row">
               <span class="bullet-square">▪</span>
@@ -1714,13 +1723,13 @@
                 <span class="word-pill target-word">dedans.</span>
               </div>
               <button class="audio-icon-btn" onclick="speakText('Ouvre la boîte et regarde dedans.')"><span class="material-symbols-outlined">volume_up</span></button>
-              <span class="translation-text">(Abre la caja y mira dentro. → <em>Dedans</em> absorbe el contenedor ya mencionado).</span>
+              <span class="translation-text">(Abre la caja y mira dentro. → <em class="fr" lang="fr">Dedans</em> absorbe el contenedor ya mencionado).</span>
             </li>
           </ul>
         </li>
 
         <li class="bullet-item">
-          <span class="bullet-circle"></span> <strong>Sur vs. Dessus :</strong>
+          <span class="bullet-circle"></span> <strong><span class="fr" lang="fr">Sur</span> vs. <span class="fr" lang="fr">Dessus</span> :</strong>
           <ul class="bullet-sublist">
             <li class="example-sentence-row">
               <span class="bullet-square">▪</span>
@@ -1733,7 +1742,7 @@
                 <span class="word-pill">bureau.</span>
               </div>
               <button class="audio-icon-btn" onclick="speakText('Le stylo est sur le bureau.')"><span class="material-symbols-outlined">volume_up</span></button>
-              <span class="translation-text">(El bolígrafo está sobre el escritorio. → <em>Sur</em> se apoya en un sustantivo).</span>
+              <span class="translation-text">(El bolígrafo está sobre el escritorio. → <em class="fr" lang="fr">Sur</em> se apoya en un sustantivo).</span>
             </li>
             <li class="example-sentence-row">
               <span class="bullet-square">▪</span>
@@ -1747,13 +1756,13 @@
                 <span class="word-pill target-word">dessus.</span>
               </div>
               <button class="audio-icon-btn" onclick="speakText('Prends le bureau et pose l\'ordinateur dessus.')"><span class="material-symbols-outlined">volume_up</span></button>
-              <span class="translation-text">(Toma el escritorio y coloca el ordenador encima. → <em>Dessus</em> no admite sustantivo).</span>
+              <span class="translation-text">(Toma el escritorio y coloca el ordenador encima. → <em class="fr" lang="fr">Dessus</em> no admite sustantivo).</span>
             </li>
           </ul>
         </li>
 
         <li class="bullet-item">
-          <span class="bullet-circle"></span> <strong>Sous vs. Dessous :</strong>
+          <span class="bullet-circle"></span> <strong><span class="fr" lang="fr">Sous</span> vs. <span class="fr" lang="fr">Dessous</span> :</strong>
           <ul class="bullet-sublist">
             <li class="example-sentence-row">
               <span class="bullet-square">▪</span>
@@ -1766,7 +1775,7 @@
                 <span class="word-pill">pile.</span>
               </div>
               <button class="audio-icon-btn" onclick="speakText('Le dossier est sous la pile.')"><span class="material-symbols-outlined">volume_up</span></button>
-              <span class="translation-text">(El expediente está debajo de la pila. → <em>Sous</em> va seguido del objeto).</span>
+              <span class="translation-text">(El expediente está debajo de la pila. → <em class="fr" lang="fr">Sous</em> va seguido del objeto).</span>
             </li>
             <li class="example-sentence-row">
               <span class="bullet-square">▪</span>
@@ -1783,16 +1792,16 @@
                 <span class="word-pill target-word">dessous.</span>
               </div>
               <button class="audio-icon-btn" onclick="speakText('Ne touche pas à la pile, le dossier est dessous.')"><span class="material-symbols-outlined">volume_up</span></button>
-              <span class="translation-text">(No toques la pila, el expediente está debajo. → <em>Dessous</em> cierra la idea).</span>
+              <span class="translation-text">(No toques la pila, el expediente está debajo. → <em class="fr" lang="fr">Dessous</em> cierra la idea).</span>
             </li>
           </ul>
         </li>
       </ul>
 
-      <h3 class="section-topic-title" style="margin-top: 24px;">Módulo 2: Altura y Contacto (Sur vs. Au-dessus de / Sous vs. Au-dessous de)</h3>
+      <h3 class="section-topic-title" style="margin-top: 24px;">Módulo 2: Altura y Contacto (<span class="fr" lang="fr">Sur</span> vs. <span class="fr" lang="fr">Au-dessus de</span> / <span class="fr" lang="fr">Sous</span> vs. <span class="fr" lang="fr">Au-dessous de</span>)</h3>
       <ul class="explanation-list">
         <li class="bullet-item">
-          <span class="bullet-circle"></span> <strong>Sur :</strong> Implica contacto físico directo con la superficie.
+          <span class="bullet-circle"></span> <strong><span class="fr" lang="fr">Sur</span> :</strong> Implica contacto físico directo con la superficie.
           <ul class="bullet-sublist">
             <li class="example-sentence-row">
               <span class="bullet-square">▪</span>
@@ -1809,7 +1818,7 @@
           </ul>
         </li>
         <li class="bullet-item">
-          <span class="bullet-circle"></span> <strong>Au-dessus de :</strong> Implica elevación o distancia vertical suspendida sin contacto directo.
+          <span class="bullet-circle"></span> <strong><span class="fr" lang="fr">Au-dessus de</span> :</strong> Implica elevación o distancia vertical suspendida sin contacto directo.
           <ul class="bullet-sublist">
             <li class="example-sentence-row">
               <span class="bullet-square">▪</span>
@@ -1827,7 +1836,7 @@
           </ul>
         </li>
         <li class="bullet-item">
-          <span class="bullet-circle"></span> <strong>Sous vs. Au-dessous de / En dessous de :</strong>
+          <span class="bullet-circle"></span> <strong><span class="fr" lang="fr">Sous</span> vs. <span class="fr" lang="fr" data-speak="Au-dessous de, En dessous de">Au-dessous de / En dessous de</span> :</strong>
           <ul class="bullet-sublist">
             <li class="example-sentence-row">
               <span class="bullet-square">▪</span>
@@ -1883,7 +1892,7 @@
                 <span class="word-pill">moi.</span>
               </div>
               <button class="audio-icon-btn" onclick="speakText('Mon voisin vit au-dessous de chez moi.')"><span class="material-symbols-outlined">volume_up</span></button>
-              <span class="translation-text">(Mi vecino vive en el piso de abajo / debajo de mi casa. → En un edificio se añade <em>chez</em>: ✗ <del>au-dessous de moi</del>).</span>
+              <span class="translation-text">(Mi vecino vive en el piso de abajo / debajo de mi casa. → En un edificio se añade <em class="fr" lang="fr">chez</em>: ✗ <del>au-dessous de moi</del>).</span>
             </li>
           </ul>
         </li>
@@ -1939,7 +1948,7 @@
               <span class="word-pill">pelouse.</span>
             </div>
             <button class="audio-icon-btn" onclick="speakText('Ne marchez pas sur la pelouse.')"><span class="material-symbols-outlined">volume_up</span></button>
-            <span class="translation-text">(No caminen sobre el césped — <em>sur</em> rige <em>la pelouse</em>).</span>
+            <span class="translation-text">(No caminen sobre el césped — <em class="fr" lang="fr">sur</em> rige <em class="fr" lang="fr">la pelouse</em>).</span>
           </div>
           <div class="example-sentence-row">
             <strong>Phrase B :</strong>
@@ -1954,12 +1963,12 @@
               <span class="word-pill target-word">dessus.</span>
             </div>
             <button class="audio-icon-btn" onclick="speakText('La pelouse est fragile, ne marchez pas dessus.')"><span class="material-symbols-outlined">volume_up</span></button>
-            <span class="translation-text">(El césped es frágil, no caminen encima — <em>dessus</em> sustituye al césped).</span>
+            <span class="translation-text">(El césped es frágil, no caminen encima — <em class="fr" lang="fr">dessus</em> sustituye al césped).</span>
           </div>
         </div>
 
         <div class="exercise-row-item">
-          <div style="font-weight: 700; color: var(--md-sys-color-primary);">Par Mínimo 3 : Cruzar un obstáculo (par-dessus) vs. Posición estática (sur)</div>
+          <div style="font-weight: 700; color: var(--md-sys-color-primary);">Par Mínimo 3 : Cruzar un obstáculo (<span class="fr" lang="fr">par-dessus</span>) vs. Posición estática (<span class="fr" lang="fr">sur</span>)</div>
           <div class="example-sentence-row">
             <strong>Phrase A :</strong>
             <div class="word-pills-group">
@@ -1990,14 +1999,13 @@
         </div>
 
         <div class="exercise-row-item">
-          <div style="font-weight: 700; color: var(--md-sys-color-primary);">Par Mínimo 4 : Au-dessus (sin contacto) vs. Dessus (con contacto)</div>
+          <div style="font-weight: 700; color: var(--md-sys-color-primary);">Par Mínimo 4 : <span class="fr" lang="fr">Au-dessus</span> (sin contacto) vs. <span class="fr" lang="fr">Dessus</span> (con contacto)</div>
           <div class="example-sentence-row">
             <strong>Phrase A :</strong>
             <div class="word-pills-group">
               <span class="word-pill">Voici</span>
               <span class="word-pill">ma</span>
-              <span class="word-pill">porte</span>
-              <span class="word-pill">:</span>
+              <span class="word-pill">porte :</span>
               <span class="word-pill">il</span>
               <span class="word-pill">y</span>
               <span class="word-pill">a</span>
@@ -2013,8 +2021,7 @@
             <div class="word-pills-group">
               <span class="word-pill">Voici</span>
               <span class="word-pill">ma</span>
-              <span class="word-pill">porte</span>
-              <span class="word-pill">:</span>
+              <span class="word-pill">porte :</span>
               <span class="word-pill">mon</span>
               <span class="word-pill">nom</span>
               <span class="word-pill">est</span>
@@ -2036,19 +2043,19 @@
         </div>
         <ul>
           <li>
-            <strong>1. Calco falso con <em>dehors</em> :</strong><br>
+            <strong>1. Calco falso con <em class="fr" lang="fr">dehors</em> :</strong><br>
             ✗ <del>Il habite dehors de Paris.</del><br>
-            ✓ <strong>Il habite hors de Paris.</strong> / <strong>Il habite en dehors de Paris.</strong> (<em>Dehors</em> es exclusivamente adverbio y jamás lleva «de + sustantivo»).
+            ✓ <strong class="fr" lang="fr">Il habite hors de Paris.</strong> / <strong class="fr" lang="fr">Il habite en dehors de Paris.</strong> (<em class="fr" lang="fr">Dehors</em> es exclusivamente adverbio y jamás lleva «de + sustantivo»).
           </li>
           <li>
             <strong>2. Dejar preposiciones flotantes al final de la frase :</strong><br>
             ✗ <del>Prends la chaise et assieds-toi sur.</del><br>
-            ✓ <strong>Prends la chaise et assieds-toi dessus.</strong> (En francés, las preposiciones como <em>sur</em> o <em>dans</em> nunca pueden terminar una frase sin objeto).
+            ✓ <strong class="fr" lang="fr">Prends la chaise et assieds-toi dessus.</strong> (En francés, las preposiciones como <em class="fr" lang="fr">sur</em> o <em class="fr" lang="fr">dans</em> nunca pueden terminar una frase sin objeto).
           </li>
           <li>
-            <strong>3. Añadir la partícula <em>de</em> a <em>par-dessus</em> y <em>par-dessous</em> :</strong><br>
+            <strong>3. Añadir la partícula <em class="fr" lang="fr">de</em> a <em class="fr" lang="fr">par-dessus</em> y <em class="fr" lang="fr">par-dessous</em> :</strong><br>
             ✗ <del>Le voleur a sauté par-dessus de la barrière.</del><br>
-            ✓ <strong>Le voleur a sauté par-dessus la barrière.</strong> (Actúan directamente sobre el sustantivo sin «de»).
+            ✓ <strong class="fr" lang="fr">Le voleur a sauté par-dessus la barrière.</strong> (Actúan directamente sobre el sustantivo sin «de»).
           </li>
         </ul>
       </div>
@@ -2059,15 +2066,15 @@
           <span>Alerta Fonética de Supervivencia: [y] vs. [u]</span>
         </div>
         <p style="font-size: 0.95rem; margin-bottom: 8px;">
-          Confundir la pronunciación de <strong>dessus</strong> y <strong>dessous</strong> invierte el significado entre «arriba» y «abajo»:
+          Confundir la pronunciación de <strong class="fr" lang="fr">dessus</strong> y <strong class="fr" lang="fr">dessous</strong> invierte el significado entre «arriba» y «abajo»:
         </p>
         <ul style="padding-left: 20px;">
           <li>
-            <strong>Dessus [dəsy] :</strong> Se pronuncia con la <strong>«u» francesa</strong> (boca en posición de «u» pronunciando «i»).
+            <strong><span class="fr" lang="fr">Dessus</span> [dəsy] :</strong> Se pronuncia con la <strong>«u» francesa</strong> (boca en posición de «u» pronunciando «i»).
             <button class="audio-icon-btn" onclick="speakText('dessus')"><span class="material-symbols-outlined">volume_up</span></button>
           </li>
           <li>
-            <strong>Dessous [dəsu] :</strong> Se pronuncia con el sonido <strong>«ou»</strong> (exactamente igual a la «u» española).
+            <strong><span class="fr" lang="fr">Dessous</span> [dəsu] :</strong> Se pronuncia con el sonido <strong>«ou»</strong> (exactamente igual a la «u» española).
             <button class="audio-icon-btn" onclick="speakText('dessous')"><span class="material-symbols-outlined">volume_up</span></button>
           </li>
         </ul>
@@ -2077,25 +2084,25 @@
       <h3 class="section-topic-title" style="margin-top: 24px;">Casos Particulares y Fórmulas Fijas</h3>
       <div class="exercise-items-list">
         <div class="exercise-row-item">
-          <strong>🪑 Asientos : ¿Sur o Dans ?</strong>
-          <div>• <em>S'asseoir sur une chaise</em> / <em>sur un banc</em> / <em>sur un canapé</em> (Superficies abiertas o planas).</div>
-          <div>• <strong>Pero :</strong> <em>S'asseoir <strong>dans un fauteuil</strong></em> (Estructura envolvente con apoyabrazos donde uno queda encajado dentro).</div>
+          <strong>🪑 Asientos : ¿<span class="fr" lang="fr">Sur</span> o <span class="fr" lang="fr">Dans</span>?</strong>
+          <div>• <em class="fr" lang="fr">S'asseoir sur une chaise</em> / <em class="fr" lang="fr">sur un banc</em> / <em class="fr" lang="fr">sur un canapé</em> (Superficies abiertas o planas).</div>
+          <div>• <strong>Pero :</strong> <em class="fr" lang="fr">S'asseoir <strong>dans un fauteuil</strong></em> (Estructura envolvente con apoyabrazos donde uno queda encajado dentro).</div>
         </div>
         <div class="exercise-row-item">
           <strong>🌧️ Elementos climáticos y exposición :</strong>
-          <div>• <em>Marcher dans le vent</em> / <em>Marcher <strong>sous la pluie</strong></em> (Bajo el aguacero).</div>
-          <div>• <strong>Pero :</strong> <em>Être <strong>à l'ombre</strong></em> (A la sombra) / <em>S'exposer <strong>au soleil</strong></em> (Al sol).</div>
+          <div>• <em class="fr" lang="fr">Marcher dans le vent</em> / <em class="fr" lang="fr">Marcher <strong>sous la pluie</strong></em> (Bajo el aguacero).</div>
+          <div>• <strong>Pero :</strong> <em class="fr" lang="fr">Être <strong>à l'ombre</strong></em> (A la sombra) / <em class="fr" lang="fr">S'exposer <strong>au soleil</strong></em> (Al sol).</div>
         </div>
         <div class="exercise-row-item">
           <strong>📱 Medios de comunicación y soportes :</strong>
-          <div>• <em>Lire <strong>dans</strong> un journal</em> (Publicación física encuadernada).</div>
-          <div>• <em>Lire <strong>sur</strong> une affiche</em> / <em>Chercher <strong>sur Internet</strong></em> (Pantallas y planos bidimensionales).</div>
-          <div>• <strong>Pero :</strong> <em>Passer <strong>à la télé</strong></em> / <em>Écouter <strong>à la radio</strong></em> (Canales de transmisión).</div>
+          <div>• <em class="fr" lang="fr">Lire <strong>dans</strong> un journal</em> (Publicación física encuadernada).</div>
+          <div>• <em class="fr" lang="fr">Lire <strong>sur</strong> une affiche</em> / <em class="fr" lang="fr">Chercher <strong>sur Internet</strong></em> (Pantallas y planos bidimensionales).</div>
+          <div>• <strong>Pero :</strong> <em class="fr" lang="fr">Passer <strong>à la télé</strong></em> / <em class="fr" lang="fr">Écouter <strong>à la radio</strong></em> (Canales de transmisión).</div>
         </div>
         <div class="exercise-row-item">
           <strong>📄 Adverbios compuestos y administrativos :</strong>
-          <div>• <em>Montez <strong>là-dessus</strong></em> (Suban ahí encima) / <em>Entrez <strong>là-dedans</strong></em> (Entren ahí dentro).</div>
-          <div>• <em>Veuillez signer <strong>ci-dessous</strong></em> (Firme aquí abajo) / <em>Les conditions <strong>ci-dessus</strong></em> (Las condiciones citadas arriba).</div>
+          <div>• <em class="fr" lang="fr">Montez <strong>là-dessus</strong></em> (Suban ahí encima) / <em class="fr" lang="fr">Entrez <strong>là-dedans</strong></em> (Entren ahí dentro).</div>
+          <div>• <em class="fr" lang="fr">Veuillez signer <strong>ci-dessous</strong></em> (Firme aquí abajo) / <em class="fr" lang="fr">Les conditions <strong>ci-dessus</strong></em> (Las condiciones citadas arriba).</div>
         </div>
       </div>
 
@@ -2120,7 +2127,7 @@
     <section class="m3-card" id="sec-exercices-livre">
       <div class="card-header">
         <span class="material-symbols-outlined card-header-icon">auto_stories</span>
-        <h2 class="card-title">Exercices du Livre (Manuel de Référence)</h2>
+        <h2 class="card-title"><span class="fr" lang="fr" data-speak="Exercices du Livre Manuel de Référence">Exercices du Livre (Manuel de Référence)</span></h2>
       </div>
       <hr class="card-divider">
 
@@ -2128,7 +2135,7 @@
       <div class="exercise-block" id="ex-livre-1">
         <div class="exercise-title-bar">
           <div class="exercise-main-title">
-            <span class="material-symbols-outlined">quiz</span> Exercice 1 : Au-dessus de, au-dessous de, en dessous de, par-dessus, par-dessous + articles
+            <span class="material-symbols-outlined">quiz</span> <span class="fr" lang="fr">Exercice 1 : Au-dessus de, au-dessous de, en dessous de, par-dessus, par-dessous + articles</span>
           </div>
           <button class="btn-audio-full" onclick="speakText('1,92 m est une taille au-dessus de la moyenne. 9/20 est une note au-dessous de la moyenne. L\'Eurostar passe sous la Manche. Les enfants au-dessus de 12 ans payent plein tarif. Un grand miroir est accroché au-dessus du lit. L\'eau gèle au-dessous de zéro. Le cheval a eu peur de sauter par-dessus l\'obstacle. Pour entrer, le chat s\'est glissé par-dessous la grille.')">
             <span class="material-symbols-outlined">volume_up</span> Écouter l'exercice
@@ -2136,15 +2143,15 @@
         </div>
 
         <div class="exercise-consigna">
-          <span>Complétez avec la structure spatiale adéquate et l'article contracté si nécessaire.</span>
-          <span style="font-size: 0.85rem; color: var(--text-muted);">(moyenne = promedio, la Manche = canal de la Mancha, plein tarif = tarifa completa, accroché = colgado, gèle = se congela)</span>
+          <span>Complétez avec la structure spatiale adéquate et l'article contracté si nécessaire. <button class="audio-icon-btn" onclick="speakText('Complétez avec la structure spatiale adéquate et l\'article contracté si nécessaire.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></span>
+          <span style="font-size: 0.85rem; color: var(--text-muted);">(<span class="fr" lang="fr">moyenne</span> = promedio, <span class="fr" lang="fr">la Manche</span> = canal de la Mancha, <span class="fr" lang="fr">plein tarif</span> = tarifa completa, <span class="fr" lang="fr">accroché</span> = colgado, <span class="fr" lang="fr">gèle</span> = se congela)</span>
         </div>
 
         <div class="exercise-items-list">
           <div class="exercise-row-item">
             <div class="exercise-row-q">
               <span class="item-num">1.</span>
-              <span>1,92 m est une taille <strong>au-dessus de la</strong> moyenne.</span>
+              <span>1,92 m est une taille <strong class="fr" lang="fr">au-dessus de la</strong> moyenne.</span>
               <button class="audio-icon-btn" onclick="speakText('1,92 m est une taille au-dessus de la moyenne.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
             <div class="translation-text">(1,92 m es una estatura por encima de la media — ejemplo resuelto en el manual).</div>
@@ -2244,14 +2251,14 @@
             <span class="material-symbols-outlined">lightbulb</span> Voir les solutions détaillées & explications
           </summary>
           <div class="profrance-details-content">
-            <div class="solution-item-row"><strong>1. au-dessus de la (moyenne) :</strong> Estatura superior a un promedio (modelo resuelto).</div>
-            <div class="solution-item-row"><strong>2. au-dessous de la / en dessous de la (moyenne) :</strong> Expresa valor inferior en una escala numérica de notas.</div>
-            <div class="solution-item-row"><strong>3. sous la / par-dessous la / au-dessous de la / en dessous de la (Manche) :</strong> El túnel cruza por debajo del canal. <em>Sous</em> y <em>par-dessous</em> van sin «de»; <em>au-dessous</em> y <em>en dessous</em> lo exigen.</div>
-            <div class="solution-item-row"><strong>4. au-dessus de (12 ans) :</strong> Límite o umbral numérico de edad: la tarifa completa se aplica por encima de él.</div>
-            <div class="solution-item-row"><strong>5. au-dessus du (lit) :</strong> Suspendido en la pared sin contacto con la cama; contracción <em>de + le = du</em>.</div>
-            <div class="solution-item-row"><strong>6. au-dessous de / en dessous de (zéro) :</strong> Escala de temperatura inferior al punto de congelación.</div>
-            <div class="solution-item-row"><strong>7. par-dessus l' (obstacle) :</strong> Superación dinámica en salto de una barrera vertical; rechaza «de».</div>
-            <div class="solution-item-row"><strong>8. par-dessous la (grille) :</strong> Deslizamiento o paso por la parte inferior de la reja.</div>
+            <div class="solution-item-row"><strong>1. <span class="fr" lang="fr" data-speak="au-dessus de la moyenne">au-dessus de la (moyenne)</span> :</strong> Estatura superior a un promedio (modelo resuelto).</div>
+            <div class="solution-item-row"><strong>2. <span class="fr" lang="fr" data-speak="au-dessous de la, en dessous de la moyenne">au-dessous de la / en dessous de la (moyenne)</span> :</strong> Expresa valor inferior en una escala numérica de notas.</div>
+            <div class="solution-item-row"><strong>3. <span class="fr" lang="fr" data-speak="sous la, par-dessous la, au-dessous de la, en dessous de la Manche">sous la / par-dessous la / au-dessous de la / en dessous de la (Manche)</span> :</strong> El túnel cruza por debajo del canal. <em class="fr" lang="fr">Sous</em> y <em class="fr" lang="fr">par-dessous</em> van sin «de»; <em class="fr" lang="fr">au-dessous</em> y <em class="fr" lang="fr">en dessous</em> lo exigen.</div>
+            <div class="solution-item-row"><strong>4. <span class="fr" lang="fr" data-speak="au-dessus de 12 ans">au-dessus de (12 ans)</span> :</strong> Límite o umbral numérico de edad: la tarifa completa se aplica por encima de él.</div>
+            <div class="solution-item-row"><strong>5. <span class="fr" lang="fr" data-speak="au-dessus du lit">au-dessus du (lit)</span> :</strong> Suspendido en la pared sin contacto con la cama; contracción <em class="fr" lang="fr">de + le = du</em>.</div>
+            <div class="solution-item-row"><strong>6. <span class="fr" lang="fr" data-speak="au-dessous de, en dessous de zéro">au-dessous de / en dessous de (zéro)</span> :</strong> Escala de temperatura inferior al punto de congelación.</div>
+            <div class="solution-item-row"><strong>7. <span class="fr" lang="fr" data-speak="par-dessus l&#x27; obstacle">par-dessus l' (obstacle)</span> :</strong> Superación dinámica en salto de una barrera vertical; rechaza «de».</div>
+            <div class="solution-item-row"><strong>8. <span class="fr" lang="fr" data-speak="par-dessous la grille">par-dessous la (grille)</span> :</strong> Deslizamiento o paso por la parte inferior de la reja.</div>
           </div>
         </details>
       </div>
@@ -2260,7 +2267,7 @@
       <div class="exercise-block" id="ex-livre-2">
         <div class="exercise-title-bar">
           <div class="exercise-main-title">
-            <span class="material-symbols-outlined">swap_horiz</span> Exercice 2 : Donnez les contraires
+            <span class="material-symbols-outlined">swap_horiz</span> <span class="fr" lang="fr">Exercice 2 : Donnez les contraires</span>
           </div>
           <button class="btn-audio-full" onclick="speakText('Le chien dort sous le lit. Il fait très chaud : déjeunons dehors. Restez à l\'extérieur du terrain. Vous trouverez mon adresse ci-dessus. Il y a un médecin au-dessous de chez moi. Le marathon aura lieu hors de la ville.')">
             <span class="material-symbols-outlined">volume_up</span> Écouter les solutions
@@ -2268,17 +2275,17 @@
         </div>
 
         <div class="exercise-consigna">
-          <span>Transformez chaque phrase en remplaçant la structure de lieu par son antonyme exact.</span>
+          <span>Transformez chaque phrase en remplaçant la structure de lieu par son antonyme exact. <button class="audio-icon-btn" onclick="speakText('Transformez chaque phrase en remplaçant la structure de lieu par son antonyme exact.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></span>
         </div>
 
         <div class="exercise-items-list">
           <div class="exercise-row-item">
             <div class="exercise-row-q">
               <span class="item-num">1.</span>
-              <span>Le chien dort sur le lit. → Le chien dort <strong>sous le lit</strong>.</span>
+              <span>Le chien dort sur le lit. → Le chien dort <strong class="fr" lang="fr">sous le lit</strong>.</span>
               <button class="audio-icon-btn" onclick="speakText('Le chien dort sous le lit.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
-            <div class="translation-text">(El perro duerme debajo de la cama — opuesto de <em>sur</em>).</div>
+            <div class="translation-text">(El perro duerme debajo de la cama — opuesto de <em class="fr" lang="fr">sur</em>).</div>
           </div>
 
           <div class="exercise-row-item">
@@ -2352,12 +2359,12 @@
             <span class="material-symbols-outlined">lightbulb</span> Voir les solutions détaillées & explications
           </summary>
           <div class="profrance-details-content">
-            <div class="solution-item-row"><strong>1. sous le lit :</strong> Antónimo directo de <em>sur</em>.</div>
-            <div class="solution-item-row"><strong>2. dehors :</strong> Opuesto del adverbio de interior <em>dedans</em>.</div>
-            <div class="solution-item-row"><strong>3. à l'extérieur du / hors du :</strong> Opuesto de <em>à l'intérieur du</em> (con contracción <em>de + le = du</em>).</div>
-            <div class="solution-item-row"><strong>4. ci-dessus :</strong> Prefijo espacial opuesto a <em>ci-dessous</em>.</div>
-            <div class="solution-item-row"><strong>5. au-dessous de / en dessous de :</strong> En edificios e inmuebles, opuesto de <em>au-dessus de</em>.</div>
-            <div class="solution-item-row"><strong>6. hors de la / à l'extérieur de la :</strong> Opuesto de <em>dans la ville</em> (nunca <em>dehors de</em>).</div>
+            <div class="solution-item-row"><strong>1. <span class="fr" lang="fr">sous le lit</span> :</strong> Antónimo directo de <em class="fr" lang="fr">sur</em>.</div>
+            <div class="solution-item-row"><strong>2. <span class="fr" lang="fr">dehors</span> :</strong> Opuesto del adverbio de interior <em class="fr" lang="fr">dedans</em>.</div>
+            <div class="solution-item-row"><strong>3. <span class="fr" lang="fr" data-speak="à l&#x27;extérieur du, hors du">à l'extérieur du / hors du</span> :</strong> Opuesto de <em class="fr" lang="fr">à l'intérieur du</em> (con contracción <em class="fr" lang="fr">de + le = du</em>).</div>
+            <div class="solution-item-row"><strong>4. <span class="fr" lang="fr">ci-dessus</span> :</strong> Prefijo espacial opuesto a <em class="fr" lang="fr">ci-dessous</em>.</div>
+            <div class="solution-item-row"><strong>5. <span class="fr" lang="fr" data-speak="au-dessous de, en dessous de">au-dessous de / en dessous de</span> :</strong> En edificios e inmuebles, opuesto de <em class="fr" lang="fr">au-dessus de</em>.</div>
+            <div class="solution-item-row"><strong>6. <span class="fr" lang="fr" data-speak="hors de la, à l&#x27;extérieur de la">hors de la / à l'extérieur de la</span> :</strong> Opuesto de <em class="fr" lang="fr">dans la ville</em> (nunca <em lang="fr" class="fr-wrong">dehors de</em>).</div>
           </div>
         </details>
       </div>
@@ -2366,7 +2373,7 @@
       <div class="exercise-block" id="ex-livre-3">
         <div class="exercise-title-bar">
           <div class="exercise-main-title">
-            <span class="material-symbols-outlined">format_list_bulleted</span> Exercice 3 : Complétez avec les expressions de lieu adaptées
+            <span class="material-symbols-outlined">format_list_bulleted</span> <span class="fr" lang="fr">Exercice 3 : Complétez avec les expressions de lieu adaptées</span>
           </div>
           <button class="btn-audio-full" onclick="speakText('Il y a un bon film ce soir à la télévision. Sur la plage, je reste à l\'ombre. J\'adore lire bien installé dans un fauteuil. Allonge-toi sur le canapé, tu seras mieux. Le matin, j\'écoute les nouvelles à la radio. Comme on est bien au soleil ! Moi, j\'adore marcher sous la pluie. Je regarde les infos sur Internet.')">
             <span class="material-symbols-outlined">volume_up</span> Écouter
@@ -2374,7 +2381,7 @@
         </div>
 
         <div class="exercise-consigna">
-          <span>Complétez avec : <strong>à la</strong>, <strong>à l'</strong>, <strong>dans un</strong>, <strong>sur le</strong>, <strong>au</strong>, <strong>sous la</strong>, <strong>sur</strong>.</span>
+          <span>Complétez avec : <strong class="fr" lang="fr">à la</strong>, <strong class="fr" lang="fr">à l'</strong>, <strong class="fr" lang="fr">dans un</strong>, <strong class="fr" lang="fr">sur le</strong>, <strong class="fr" lang="fr">au</strong>, <strong class="fr" lang="fr">sous la</strong>, <strong class="fr" lang="fr">sur</strong>. <button class="audio-icon-btn" onclick="speakText('Complétez avec : à la, à l\', dans un, sur le, au, sous la, sur.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></span>
         </div>
 
         <div class="exercise-items-list">
@@ -2482,14 +2489,14 @@
             <span class="material-symbols-outlined">lightbulb</span> Voir les solutions détaillées & explications
           </summary>
           <div class="profrance-details-content">
-            <div class="solution-item-row"><strong>1. à la (télévision) :</strong> Fórmulas fijas de difusión audiovisual: <em>à la télévision</em>.</div>
-            <div class="solution-item-row"><strong>2. à l' (ombre) :</strong> Expresión fija de protección solar: <em>à l'ombre</em>.</div>
-            <div class="solution-item-row"><strong>3. dans un (fauteuil) :</strong> Asiento envolvente con apoyabrazos: exige <em>dans</em>.</div>
-            <div class="solution-item-row"><strong>4. sur le (canapé) :</strong> Superficie plana de asiento: <em>sur le canapé</em>.</div>
-            <div class="solution-item-row"><strong>5. à la (radio) :</strong> Fórmulas fijas de difusión sonora: <em>à la radio</em>.</div>
-            <div class="solution-item-row"><strong>6. au (soleil) :</strong> Expresión fija de exposición directa: <em>au soleil</em>.</div>
-            <div class="solution-item-row"><strong>7. sous la (pluie) :</strong> Elemento meteorológico que cae verticalmente: <em>sous la pluie</em>.</div>
-            <div class="solution-item-row"><strong>8. sur (Internet) :</strong> Plataformas digitales y redes adoptan <em>sur</em>.</div>
+            <div class="solution-item-row"><strong>1. <span class="fr" lang="fr" data-speak="à la télévision">à la (télévision)</span> :</strong> Fórmulas fijas de difusión audiovisual: <em class="fr" lang="fr">à la télévision</em>.</div>
+            <div class="solution-item-row"><strong>2. <span class="fr" lang="fr" data-speak="à l&#x27; ombre">à l' (ombre)</span> :</strong> Expresión fija de protección solar: <em class="fr" lang="fr">à l'ombre</em>.</div>
+            <div class="solution-item-row"><strong>3. <span class="fr" lang="fr" data-speak="dans un fauteuil">dans un (fauteuil)</span> :</strong> Asiento envolvente con apoyabrazos: exige <em class="fr" lang="fr">dans</em>.</div>
+            <div class="solution-item-row"><strong>4. <span class="fr" lang="fr" data-speak="sur le canapé">sur le (canapé)</span> :</strong> Superficie plana de asiento: <em class="fr" lang="fr">sur le canapé</em>.</div>
+            <div class="solution-item-row"><strong>5. <span class="fr" lang="fr" data-speak="à la radio">à la (radio)</span> :</strong> Fórmulas fijas de difusión sonora: <em class="fr" lang="fr">à la radio</em>.</div>
+            <div class="solution-item-row"><strong>6. <span class="fr" lang="fr" data-speak="au soleil">au (soleil)</span> :</strong> Expresión fija de exposición directa: <em class="fr" lang="fr">au soleil</em>.</div>
+            <div class="solution-item-row"><strong>7. <span class="fr" lang="fr" data-speak="sous la pluie">sous la (pluie)</span> :</strong> Elemento meteorológico que cae verticalmente: <em class="fr" lang="fr">sous la pluie</em>.</div>
+            <div class="solution-item-row"><strong>8. <span class="fr" lang="fr" data-speak="sur Internet">sur (Internet)</span> :</strong> Plataformas digitales y redes adoptan <em class="fr" lang="fr">sur</em>.</div>
           </div>
         </details>
       </div>
@@ -2498,7 +2505,7 @@
       <div class="exercise-block" id="ex-livre-4">
         <div class="exercise-title-bar">
           <div class="exercise-main-title">
-            <span class="material-symbols-outlined">cleaning_services</span> Exercice 4 : Petite leçon d'ordre
+            <span class="material-symbols-outlined">cleaning_services</span> <span class="fr" lang="fr">Exercice 4 : Petite leçon d'ordre</span>
           </div>
           <button class="btn-audio-full" onclick="speakText('Quel bazar ! Allez, les enfants : rangez vos affaires : mettez vos chaussettes dans le panier à linge sale. Mettez-les dedans et pas à côté. Rangez vos pantoufles sous le lit, poussez-les bien dessous pour qu\'elles n\'encombrent pas. Rangez vos CD dans leurs boîtes, sinon ils vont s\'abîmer. Mettez vos vêtements sur les chaises, ne les laissez pas traîner par terre. Mettez vos chaussures sur le balcon, mais ne les laissez pas dehors toute la nuit, il pourrait pleuvoir et elles seraient trempées.')">
             <span class="material-symbols-outlined">volume_up</span> Écouter le texte
@@ -2506,7 +2513,7 @@
         </div>
 
         <div class="exercise-consigna">
-          <span>Complétez avec : <strong>dans</strong>, <strong>sur</strong>, <strong>sous</strong>, <strong>à l'extérieur</strong>, <strong>dedans</strong>, <strong>dessous</strong>, <strong>dehors</strong>.</span>
+          <span>Complétez avec : <strong class="fr" lang="fr">dans</strong>, <strong class="fr" lang="fr">sur</strong>, <strong class="fr" lang="fr">sous</strong>, <strong class="fr" lang="fr">à l'extérieur</strong>, <strong class="fr" lang="fr">dedans</strong>, <strong class="fr" lang="fr">dessous</strong>, <strong class="fr" lang="fr">dehors</strong>. <button class="audio-icon-btn" onclick="speakText('Complétez avec : dans, sur, sous, à l\'extérieur, dedans, dessous, dehors.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></span>
         </div>
 
         <div style="background-color: var(--md-sys-color-surface-container-low); padding: 20px; border-radius: 14px; line-height: 2; font-size: 1rem; border: 1px solid var(--md-sys-color-surface-variant); margin-bottom: 18px;">
@@ -2542,13 +2549,13 @@
             <span class="material-symbols-outlined">lightbulb</span> Voir les solutions détaillées & explications
           </summary>
           <div class="profrance-details-content">
-            <div class="solution-item-row"><strong>1. dedans :</strong> El cesto ya fue nombrado (<em>dans le panier</em>); el verbo va solo sin sustantivo posterior.</div>
-            <div class="solution-item-row"><strong>2. sous :</strong> Introduce el sustantivo <em>le lit</em> para indicar ubicación inferior.</div>
-            <div class="solution-item-row"><strong>3. dessous :</strong> Acción verbal sin sustantivo posterior (<em>poussez-les bien dessous</em> = empújenlas bien abajo).</div>
-            <div class="solution-item-row"><strong>4. dans :</strong> Introduce el sustantivo contenedor (<em>leurs boîtes</em>).</div>
-            <div class="solution-item-row"><strong>5. sur :</strong> Introduce la superficie de apoyo (<em>les chaises</em>).</div>
-            <div class="solution-item-row"><strong>6. sur :</strong> Introduce la superficie del balcón (<em>le balcon</em>).</div>
-            <div class="solution-item-row"><strong>7. dehors / à l'extérieur :</strong> Adverbio que significa «en el exterior / a la intemperie», sin sustantivo acompañante.</div>
+            <div class="solution-item-row"><strong>1. <span class="fr" lang="fr">dedans</span> :</strong> El cesto ya fue nombrado (<em class="fr" lang="fr">dans le panier</em>); el verbo va solo sin sustantivo posterior.</div>
+            <div class="solution-item-row"><strong>2. <span class="fr" lang="fr">sous</span> :</strong> Introduce el sustantivo <em class="fr" lang="fr">le lit</em> para indicar ubicación inferior.</div>
+            <div class="solution-item-row"><strong>3. <span class="fr" lang="fr">dessous</span> :</strong> Acción verbal sin sustantivo posterior (<em class="fr" lang="fr">poussez-les bien dessous</em> = empújenlas bien abajo).</div>
+            <div class="solution-item-row"><strong>4. <span class="fr" lang="fr">dans</span> :</strong> Introduce el sustantivo contenedor (<em class="fr" lang="fr">leurs boîtes</em>).</div>
+            <div class="solution-item-row"><strong>5. <span class="fr" lang="fr">sur</span> :</strong> Introduce la superficie de apoyo (<em class="fr" lang="fr">les chaises</em>).</div>
+            <div class="solution-item-row"><strong>6. <span class="fr" lang="fr">sur</span> :</strong> Introduce la superficie del balcón (<em class="fr" lang="fr">le balcon</em>).</div>
+            <div class="solution-item-row"><strong>7. <span class="fr" lang="fr" data-speak="dehors, à l&#x27;extérieur">dehors / à l'extérieur</span> :</strong> Adverbio que significa «en el exterior / a la intemperie», sin sustantivo acompañante.</div>
           </div>
         </details>
       </div>
@@ -2557,7 +2564,7 @@
       <div class="exercise-block" id="ex-livre-5">
         <div class="exercise-title-bar">
           <div class="exercise-main-title">
-            <span class="material-symbols-outlined">view_stream</span> Exercice 5 : Continuez selon le modèle
+            <span class="material-symbols-outlined">view_stream</span> <span class="fr" lang="fr">Exercice 5 : Continuez selon le modèle</span>
           </div>
           <button class="btn-audio-full" onclick="speakText('Les SDF dorment dans le métro, dans les entrées d\'immeubles, sous les ponts, sur les bancs publics, sur les bouches d\'aération de métro, dans les squares, dans les tentes, sous les arbres, sur les places, dans des cartons, sur les trottoirs.')">
             <span class="material-symbols-outlined">volume_up</span> Écouter
@@ -2565,14 +2572,14 @@
         </div>
 
         <div class="exercise-consigna">
-          <span>Modèle : <em>Les SDF dorment dans le métro, ...</em> Complétez la suite des lieux avec la préposition appropriée.</span>
+          <span>Modèle : <em class="fr" lang="fr" data-speak="Les SDF dorment dans le métro">Les SDF dorment dans le métro, ...</em> Complétez la suite des lieux avec la préposition appropriée. <button class="audio-icon-btn" onclick="speakText('Modèle : Les SDF dorment dans le métro. Complétez la suite des lieux avec la préposition appropriée.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></span>
         </div>
 
         <div class="exercise-items-list">
           <div class="exercise-row-item">
             <div class="exercise-row-q">
               <span class="item-num">1.</span>
-              <span>- dans le métro,</span>
+              <span>- <span class="fr" lang="fr">dans le métro</span>,</span>
             </div>
           </div>
 
@@ -2702,16 +2709,16 @@
             <span class="material-symbols-outlined">lightbulb</span> Voir les solutions détaillées & explications
           </summary>
           <div class="profrance-details-content">
-            <div class="solution-item-row"><strong>dans les entrées d'immeubles :</strong> Espacio interior protegido.</div>
-            <div class="solution-item-row"><strong>sous les ponts :</strong> Espacio cubierto bajo la estructura superior del puente.</div>
-            <div class="solution-item-row"><strong>sur les bancs publics :</strong> Superficie abierta para sentarse o acostarse.</div>
-            <div class="solution-item-row"><strong>sur les bouches d'aération :</strong> Superficie de contacto que emite aire caliente.</div>
-            <div class="solution-item-row"><strong>dans les squares :</strong> Recinto perimetrado verde de la ciudad.</div>
-            <div class="solution-item-row"><strong>sous des tentes / dans des tentes :</strong> Abrigo interior o bajo lona.</div>
-            <div class="solution-item-row"><strong>sous les arbres :</strong> Resguardo bajo el follaje.</div>
-            <div class="solution-item-row"><strong>sur les places :</strong> Superficie urbana abierta.</div>
-            <div class="solution-item-row"><strong>dans des cartons :</strong> Contenedor que sirve de refugio.</div>
-            <div class="solution-item-row"><strong>sur les trottoirs :</strong> Superficie de contacto del suelo urbano.</div>
+            <div class="solution-item-row"><strong><span class="fr" lang="fr">dans les entrées d'immeubles</span> :</strong> Espacio interior protegido.</div>
+            <div class="solution-item-row"><strong><span class="fr" lang="fr">sous les ponts</span> :</strong> Espacio cubierto bajo la estructura superior del puente.</div>
+            <div class="solution-item-row"><strong><span class="fr" lang="fr">sur les bancs publics</span> :</strong> Superficie abierta para sentarse o acostarse.</div>
+            <div class="solution-item-row"><strong><span class="fr" lang="fr">sur les bouches d'aération</span> :</strong> Superficie de contacto que emite aire caliente.</div>
+            <div class="solution-item-row"><strong><span class="fr" lang="fr">dans les squares</span> :</strong> Recinto perimetrado verde de la ciudad.</div>
+            <div class="solution-item-row"><strong><span class="fr" lang="fr" data-speak="sous des tentes, dans des tentes">sous des tentes / dans des tentes</span> :</strong> Abrigo interior o bajo lona.</div>
+            <div class="solution-item-row"><strong><span class="fr" lang="fr">sous les arbres</span> :</strong> Resguardo bajo el follaje.</div>
+            <div class="solution-item-row"><strong><span class="fr" lang="fr">sur les places</span> :</strong> Superficie urbana abierta.</div>
+            <div class="solution-item-row"><strong><span class="fr" lang="fr">dans des cartons</span> :</strong> Contenedor que sirve de refugio.</div>
+            <div class="solution-item-row"><strong><span class="fr" lang="fr">sur les trottoirs</span> :</strong> Superficie de contacto del suelo urbano.</div>
           </div>
         </details>
       </div>
@@ -2720,13 +2727,13 @@
       <div class="exercise-block">
         <div class="exercise-title-bar">
           <div class="exercise-main-title">
-            <span class="material-symbols-outlined">history_edu</span> Exercice 6 : Production écrite du manuel
+            <span class="material-symbols-outlined">history_edu</span> <span class="fr" lang="fr">Exercice 6 : Production écrite du manuel</span>
           </div>
           <span style="font-size: 0.85rem; color: var(--text-secondary);">Production libre</span>
         </div>
 
         <div class="exercise-consigna">
-          <span><strong>Suivez-vous les actualités sur Internet, à la télévision ou dans le journal ? Lisez-vous la météo, l'horoscope, les nouvelles sportives ? Quelles rubriques ne lisez-vous jamais ?</strong></span>
+          <span><strong class="fr" lang="fr">Suivez-vous les actualités sur Internet, à la télévision ou dans le journal ? Lisez-vous la météo, l'horoscope, les nouvelles sportives ? Quelles rubriques ne lisez-vous jamais ?</strong></span>
           <button class="audio-icon-btn" onclick="speakText('Suivez-vous les actualités sur Internet, à la télévision ou dans le journal ? Lisez-vous la météo, l\'horoscope, les nouvelles sportives ? Quelles rubriques ne lisez-vous jamais ?')"><span class="material-symbols-outlined">volume_up</span></button>
         </div>
         <p style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 12px;">
@@ -2754,7 +2761,7 @@
               </button>
             </div>
             <p style="line-height: 1.8; color: var(--text-primary);">
-              « Pour ma part, je consulte quotidiennement les actualités <strong>sur Internet</strong>, en particulier <strong>sur</strong> les sites de presse et <strong>sur</strong> les réseaux sociaux. Le matin, j'écoute également les informations <strong>à la radio</strong> pendant mon petit-déjeuner. En revanche, je ne regarde presque jamais les informations <strong>à la télévision</strong>, car je trouve les reportages trop sensationnalistes. Quand j'achète un journal papier le week-end, je lis attentivement les rubriques internationales et économiques <strong>dans</strong> les premières pages. Je jette aussi un coup d'œil à la météo, mais je ne lis jamais l'horoscope ni les nouvelles sportives. »
+              <span class="fr fr-phrase" lang="fr" data-speak="Pour ma part, je consulte quotidiennement les actualités sur Internet, en particulier sur les sites de presse et sur les réseaux sociaux.">« Pour ma part, je consulte quotidiennement les actualités <strong>sur Internet</strong>, en particulier <strong>sur</strong> les sites de presse et <strong>sur</strong> les réseaux sociaux.</span> <span class="fr fr-phrase" lang="fr">Le matin, j'écoute également les informations <strong>à la radio</strong> pendant mon petit-déjeuner.</span> <span class="fr fr-phrase" lang="fr">En revanche, je ne regarde presque jamais les informations <strong>à la télévision</strong>, car je trouve les reportages trop sensationnalistes.</span> <span class="fr fr-phrase" lang="fr">Quand j'achète un journal papier le week-end, je lis attentivement les rubriques internationales et économiques <strong>dans</strong> les premières pages.</span> <span class="fr fr-phrase" lang="fr" data-speak="Je jette aussi un coup d&#x27;œil à la météo, mais je ne lis jamais l&#x27;horoscope ni les nouvelles sportives.">Je jette aussi un coup d'œil à la météo, mais je ne lis jamais l'horoscope ni les nouvelles sportives. »</span>
             </p>
             <div style="font-size: 0.9rem; color: var(--text-secondary); border-top: 1px dashed var(--md-sys-color-outline-variant); padding-top: 10px; line-height: 1.7;">
               <strong>Traducción del modelo :</strong><br>
@@ -2772,7 +2779,7 @@
     <section class="m3-card" id="sec-exercices-gradues">
       <div class="card-header">
         <span class="material-symbols-outlined card-header-icon">fitness_center</span>
-        <h2 class="card-title">Exercices d'Entraînement Gradués & Progressifs</h2>
+        <h2 class="card-title"><span class="fr" lang="fr">Exercices d'Entraînement Gradués & Progressifs</span></h2>
       </div>
       <hr class="card-divider">
 
@@ -2780,7 +2787,7 @@
       <div class="exercise-block" id="ex-grad-1">
         <div class="exercise-title-bar">
           <div class="exercise-main-title">
-            <span class="material-symbols-outlined">checklist</span> Exercice 1 : Discrimination binaire simple
+            <span class="material-symbols-outlined">checklist</span> <span class="fr" lang="fr">Exercice 1 : Discrimination binaire simple</span>
           </div>
           <button class="btn-audio-full" onclick="speakText('Range ce passeport dans le tiroir ; mets-le vite dedans ! L\'oiseau s\'est posé directement sur le toit du garage. Il fait trop froid dans le jardin, restons dedans. Voici ton nouveau carnet, écris ton numéro dessus. Ne laisse pas traîner ce sac par terre, il y a de la place sous la table. Le thermomètre indique deux degrés au-dessous de zéro.')">
             <span class="material-symbols-outlined">volume_up</span> Écouter
@@ -2788,7 +2795,7 @@
         </div>
 
         <div class="exercise-consigna">
-          <span>Choisissez l'option grammaticale correcte selon la présence ou l'absence de complément nominal.</span>
+          <span>Choisissez l'option grammaticale correcte selon la présence ou l'absence de complément nominal. <button class="audio-icon-btn" onclick="speakText('Choisissez l\'option grammaticale correcte selon la présence ou l\'absence de complément nominal.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></span>
         </div>
 
         <div class="exercise-items-list">
@@ -2874,12 +2881,12 @@
             <span class="material-symbols-outlined">lightbulb</span> Voir les solutions détaillées & explications
           </summary>
           <div class="profrance-details-content">
-            <div class="solution-item-row"><strong>1. dedans :</strong> El verbo <em>mettre</em> termina la cláusula sin sustantivo; el adverbio <em>dedans</em> reemplaza al cajón ya nombrado.</div>
-            <div class="solution-item-row"><strong>2. sur :</strong> Existe contacto directo y el sustantivo complementario está explícito (<em>le toit</em>).</div>
-            <div class="solution-item-row"><strong>3. dedans :</strong> El verbo <em>rester</em> va sin sustantivo detrás; <em>dedans</em> indica el interior.</div>
-            <div class="solution-item-row"><strong>4. dessus :</strong> No se repite <em>carnet</em>; <em>dessus</em> indica contacto con la superficie del objeto precedente.</div>
-            <div class="solution-item-row"><strong>5. sous :</strong> La posición inferior va continuada de su sustantivo explícito (<em>la table</em>).</div>
-            <div class="solution-item-row"><strong>6. au-dessous de :</strong> Expresa un nivel inferior en una escala térmica graduada respecto a un punto de referencia (<em>zéro</em>).</div>
+            <div class="solution-item-row"><strong>1. <span class="fr" lang="fr">dedans</span> :</strong> El verbo <em class="fr" lang="fr">mettre</em> termina la cláusula sin sustantivo; el adverbio <em class="fr" lang="fr">dedans</em> reemplaza al cajón ya nombrado.</div>
+            <div class="solution-item-row"><strong>2. <span class="fr" lang="fr">sur</span> :</strong> Existe contacto directo y el sustantivo complementario está explícito (<em class="fr" lang="fr">le toit</em>).</div>
+            <div class="solution-item-row"><strong>3. <span class="fr" lang="fr">dedans</span> :</strong> El verbo <em class="fr" lang="fr">rester</em> va sin sustantivo detrás; <em class="fr" lang="fr">dedans</em> indica el interior.</div>
+            <div class="solution-item-row"><strong>4. <span class="fr" lang="fr">dessus</span> :</strong> No se repite <em class="fr" lang="fr">carnet</em>; <em class="fr" lang="fr">dessus</em> indica contacto con la superficie del objeto precedente.</div>
+            <div class="solution-item-row"><strong>5. <span class="fr" lang="fr">sous</span> :</strong> La posición inferior va continuada de su sustantivo explícito (<em class="fr" lang="fr">la table</em>).</div>
+            <div class="solution-item-row"><strong>6. <span class="fr" lang="fr">au-dessous de</span> :</strong> Expresa un nivel inferior en una escala térmica graduada respecto a un punto de referencia (<em class="fr" lang="fr">zéro</em>).</div>
           </div>
         </details>
       </div>
@@ -2888,7 +2895,7 @@
       <div class="exercise-block" id="ex-grad-2">
         <div class="exercise-title-bar">
           <div class="exercise-main-title">
-            <span class="material-symbols-outlined">tune</span> Exercice 2 : Complétation de formules et structures fixes
+            <span class="material-symbols-outlined">tune</span> <span class="fr" lang="fr">Exercice 2 : Complétation de formules et structures fixes</span>
           </div>
           <button class="btn-audio-full" onclick="speakText('Pour lire confortablement, mon grand-père s\'assoit toujours dans un bon vieux fauteuil. Nous avons discuté pendant deux heures, assis sur un banc en bois du parc. Quand nous sommes sortis du musée, nous avons marché une demi-heure sous une pluie battante. Tous les soirs à vingt heures, mes parents regardent le journal à la télévision. J\'ai commandé ces chaussures directement sur Internet. Veuillez trouver la confirmation de votre commande en cliquant sur le lien ci-dessous.')">
             <span class="material-symbols-outlined">volume_up</span> Écouter
@@ -2896,7 +2903,7 @@
         </div>
 
         <div class="exercise-consigna">
-          <span>Complétez avec : <strong>dans</strong>, <strong>sur</strong>, <strong>sous</strong>, <strong>à la</strong>, <strong>au</strong>, <strong>ci-dessous</strong>.</span>
+          <span>Complétez avec : <strong class="fr" lang="fr">dans</strong>, <strong class="fr" lang="fr">sur</strong>, <strong class="fr" lang="fr">sous</strong>, <strong class="fr" lang="fr">à la</strong>, <strong class="fr" lang="fr">au</strong>, <strong class="fr" lang="fr">ci-dessous</strong>. <button class="audio-icon-btn" onclick="speakText('Complétez avec : dans, sur, sous, à la, au, ci-dessous.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></span>
         </div>
 
         <div class="exercise-items-list">
@@ -2982,12 +2989,12 @@
             <span class="material-symbols-outlined">lightbulb</span> Voir les solutions détaillées & explications
           </summary>
           <div class="profrance-details-content">
-            <div class="solution-item-row"><strong>1. dans (un fauteuil) :</strong> Un <em>fauteuil</em> tiene apoyabrazos envolventes; exige <em>dans</em>.</div>
-            <div class="solution-item-row"><strong>2. sur (un banc) :</strong> Superficie plana abierta sin apoyabrazos; rige <em>sur</em>.</div>
-            <div class="solution-item-row"><strong>3. sous (une pluie) :</strong> Fórmula meteorológica para precipitaciones que caen verticalmente.</div>
-            <div class="solution-item-row"><strong>4. à la (télévision) :</strong> Giro fijado institucional para difusiones en pantalla televisiva.</div>
-            <div class="solution-item-row"><strong>5. sur (Internet) :</strong> Plataformas y entornos digitales se introducen con <em>sur</em>.</div>
-            <div class="solution-item-row"><strong>6. ci-dessous :</strong> Giro formal que designa un elemento situado inmediatamente más abajo en el documento.</div>
+            <div class="solution-item-row"><strong>1. <span class="fr" lang="fr" data-speak="dans un fauteuil">dans (un fauteuil)</span> :</strong> Un <em class="fr" lang="fr">fauteuil</em> tiene apoyabrazos envolventes; exige <em class="fr" lang="fr">dans</em>.</div>
+            <div class="solution-item-row"><strong>2. <span class="fr" lang="fr" data-speak="sur un banc">sur (un banc)</span> :</strong> Superficie plana abierta sin apoyabrazos; rige <em class="fr" lang="fr">sur</em>.</div>
+            <div class="solution-item-row"><strong>3. <span class="fr" lang="fr" data-speak="sous une pluie">sous (une pluie)</span> :</strong> Fórmula meteorológica para precipitaciones que caen verticalmente.</div>
+            <div class="solution-item-row"><strong>4. <span class="fr" lang="fr" data-speak="à la télévision">à la (télévision)</span> :</strong> Giro fijado institucional para difusiones en pantalla televisiva.</div>
+            <div class="solution-item-row"><strong>5. <span class="fr" lang="fr" data-speak="sur Internet">sur (Internet)</span> :</strong> Plataformas y entornos digitales se introducen con <em class="fr" lang="fr">sur</em>.</div>
+            <div class="solution-item-row"><strong>6. <span class="fr" lang="fr">ci-dessous</span> :</strong> Giro formal que designa un elemento situado inmediatamente más abajo en el documento.</div>
           </div>
         </details>
       </div>
@@ -2996,7 +3003,7 @@
       <div class="exercise-block" id="ex-grad-3">
         <div class="exercise-title-bar">
           <div class="exercise-main-title">
-            <span class="material-symbols-outlined">desk</span> Exercice 3 : Organisation de l'espace de travail
+            <span class="material-symbols-outlined">desk</span> <span class="fr" lang="fr">Exercice 3 : Organisation de l'espace de travail</span>
           </div>
           <button class="btn-audio-full" onclick="speakText('Mon nouvel espace de travail est presque prêt. J\'ai installé mon ordinateur portable sur mon grand bureau en bois. À côté de l\'écran, j\'ai posé une lampe articulée et j\'ai collé une note adhésive dessus. Pour mes dossiers urgents, j\'ai une boîte de rangement : je glisse tous mes classeurs dedans. Juste au-dessus de mon écran, accrochée au mur à un mètre de hauteur, j\'ai fixé une étagère pour mes dictionnaires. Enfin, j\'ai placé la corbeille à papier sous le bureau, tout au fond, et j\'ai poussé mon repose-pieds juste dessous pour gagner de la place.')">
             <span class="material-symbols-outlined">volume_up</span> Écouter le texte
@@ -3004,7 +3011,7 @@
         </div>
 
         <div class="exercise-consigna">
-          <span>Complétez le texte d'un employé qui organise son bureau avec : <strong>dans</strong>, <strong>dedans</strong>, <strong>sur</strong>, <strong>dessus</strong>, <strong>sous</strong>, <strong>dessous</strong>, <strong>au-dessus de</strong>.</span>
+          <span>Complétez le texte d'un employé qui organise son bureau avec : <strong class="fr" lang="fr">dans</strong>, <strong class="fr" lang="fr">dedans</strong>, <strong class="fr" lang="fr">sur</strong>, <strong class="fr" lang="fr">dessus</strong>, <strong class="fr" lang="fr">sous</strong>, <strong class="fr" lang="fr">dessous</strong>, <strong class="fr" lang="fr">au-dessus de</strong>. <button class="audio-icon-btn" onclick="speakText('Complétez le texte d\'un employé qui organise son bureau avec : dans, dedans, sur, dessus, sous, dessous, au-dessus de.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></span>
         </div>
 
         <div style="background-color: var(--md-sys-color-surface-container-low); padding: 20px; border-radius: 14px; line-height: 2.1; font-size: 1rem; border: 1px solid var(--md-sys-color-surface-variant); margin-bottom: 18px;">
@@ -3038,12 +3045,12 @@
             <span class="material-symbols-outlined">lightbulb</span> Voir les solutions détaillées & explications
           </summary>
           <div class="profrance-details-content">
-            <div class="solution-item-row"><strong>1. sur :</strong> Contacto físico directo con la superficie del mueble (<em>mon grand bureau</em>).</div>
-            <div class="solution-item-row"><strong>2. dessus :</strong> Adverbio sin sustantivo; indica que la nota se pegó en la superficie de la lámpara.</div>
-            <div class="solution-item-row"><strong>3. dedans :</strong> Adverbio que evita repetir la palabra <em>boîte</em> como contenedor.</div>
-            <div class="solution-item-row"><strong>4. au-dessus de :</strong> Distancia vertical suspendida sin contacto físico entre la pantalla y la estantería.</div>
-            <div class="solution-item-row"><strong>5. sous :</strong> Preposición que rige el sustantivo <em>le bureau</em> para señalar la parte inferior.</div>
-            <div class="solution-item-row"><strong>6. dessous :</strong> Adverbio final sin complemento nominal para la ubicación inferior del reposapiés.</div>
+            <div class="solution-item-row"><strong>1. <span class="fr" lang="fr">sur</span> :</strong> Contacto físico directo con la superficie del mueble (<em class="fr" lang="fr">mon grand bureau</em>).</div>
+            <div class="solution-item-row"><strong>2. <span class="fr" lang="fr">dessus</span> :</strong> Adverbio sin sustantivo; indica que la nota se pegó en la superficie de la lámpara.</div>
+            <div class="solution-item-row"><strong>3. <span class="fr" lang="fr">dedans</span> :</strong> Adverbio que evita repetir la palabra <em class="fr" lang="fr">boîte</em> como contenedor.</div>
+            <div class="solution-item-row"><strong>4. <span class="fr" lang="fr">au-dessus de</span> :</strong> Distancia vertical suspendida sin contacto físico entre la pantalla y la estantería.</div>
+            <div class="solution-item-row"><strong>5. <span class="fr" lang="fr">sous</span> :</strong> Preposición que rige el sustantivo <em class="fr" lang="fr">le bureau</em> para señalar la parte inferior.</div>
+            <div class="solution-item-row"><strong>6. <span class="fr" lang="fr">dessous</span> :</strong> Adverbio final sin complemento nominal para la ubicación inferior del reposapiés.</div>
           </div>
         </details>
       </div>
@@ -3052,7 +3059,7 @@
       <div class="exercise-block" id="ex-grad-4">
         <div class="exercise-title-bar">
           <div class="exercise-main-title">
-            <span class="material-symbols-outlined">thunderstorm</span> Exercice 4 : Récit d'un déménagement sous l'orage
+            <span class="material-symbols-outlined">thunderstorm</span> <span class="fr" lang="fr">Exercice 4 : Récit d'un déménagement sous l'orage</span>
           </div>
           <button class="btn-audio-full" onclick="speakText('Le jour de notre emménagement, le ciel était menaçant. Notre nouvelle maison se trouve complètement hors de la zone urbaine, en pleine campagne. Pendant que nous déchargions les cartons de la camionnette, un terrible orage a éclaté. Il était impossible de rester dehors, car la pluie tombait avec violence. Nous avons transporté tous les meubles fragiles dans la maison pour les mettre à l\'abri. Le canapé était tellement lourd que nous avons dû le poser provisoirement sur la terrasse couverte avant de poser une bâche de protection dessus pour éviter l\'humidité. Tout à coup, le chien du voisin s\'est échappé, a couru vers notre jardin et a sauté d\'un bond agile par-dessus la petite clôture en bois pour venir s\'abriter sous notre porche.')">
             <span class="material-symbols-outlined">volume_up</span> Écouter le récit
@@ -3060,7 +3067,7 @@
         </div>
 
         <div class="exercise-consigna">
-          <span>Complétez avec : <strong>dehors</strong>, <strong>hors de</strong>, <strong>sur</strong>, <strong>dessus</strong>, <strong>dans</strong>, <strong>dedans</strong>, <strong>sous</strong>, <strong>par-dessus</strong>.</span>
+          <span>Complétez avec : <strong class="fr" lang="fr">dehors</strong>, <strong class="fr" lang="fr">hors de</strong>, <strong class="fr" lang="fr">sur</strong>, <strong class="fr" lang="fr">dessus</strong>, <strong class="fr" lang="fr">dans</strong>, <strong class="fr" lang="fr">dedans</strong>, <strong class="fr" lang="fr">sous</strong>, <strong class="fr" lang="fr">par-dessus</strong>. <button class="audio-icon-btn" onclick="speakText('Complétez avec : dehors, hors de, sur, dessus, dans, dedans, sous, par-dessus.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></span>
         </div>
 
         <div style="background-color: var(--md-sys-color-surface-container-low); padding: 20px; border-radius: 14px; line-height: 2.1; font-size: 1rem; border: 1px solid var(--md-sys-color-surface-variant); margin-bottom: 18px;">
@@ -3096,13 +3103,13 @@
             <span class="material-symbols-outlined">lightbulb</span> Voir les solutions détaillées & explications
           </summary>
           <div class="profrance-details-content">
-            <div class="solution-item-row"><strong>1. hors de :</strong> Preposición requerida delante de sustantivo (<em>la zone urbaine</em>); <em>dehors de</em> es incorrecto.</div>
-            <div class="solution-item-row"><strong>2. dehors :</strong> Adverbio autónomo de exterior («quedarse afuera»).</div>
-            <div class="solution-item-row"><strong>3. dans :</strong> Preposición que introduce el sustantivo contenedor o espacio cerrado (<em>la maison</em>).</div>
-            <div class="solution-item-row"><strong>4. sur :</strong> Introduce la superficie plana de apoyo (<em>la terrasse couverte</em>).</div>
-            <div class="solution-item-row"><strong>5. dessus :</strong> Adverbio que sustituye al sofá; la lona se coloca encima de él sin repetir el nombre.</div>
-            <div class="solution-item-row"><strong>6. par-dessus :</strong> Indica salvar dinámicamente un obstáculo vertical en salto (<em>la clôture</em>) y rechaza «de».</div>
-            <div class="solution-item-row"><strong>7. sous :</strong> Preposición que antecede al sustantivo protector (<em>notre porche</em>).</div>
+            <div class="solution-item-row"><strong>1. <span class="fr" lang="fr">hors de</span> :</strong> Preposición requerida delante de sustantivo (<em class="fr" lang="fr">la zone urbaine</em>); <em lang="fr" class="fr-wrong">dehors de</em> es incorrecto.</div>
+            <div class="solution-item-row"><strong>2. <span class="fr" lang="fr">dehors</span> :</strong> Adverbio autónomo de exterior («quedarse afuera»).</div>
+            <div class="solution-item-row"><strong>3. <span class="fr" lang="fr">dans</span> :</strong> Preposición que introduce el sustantivo contenedor o espacio cerrado (<em class="fr" lang="fr">la maison</em>).</div>
+            <div class="solution-item-row"><strong>4. <span class="fr" lang="fr">sur</span> :</strong> Introduce la superficie plana de apoyo (<em class="fr" lang="fr">la terrasse couverte</em>).</div>
+            <div class="solution-item-row"><strong>5. <span class="fr" lang="fr">dessus</span> :</strong> Adverbio que sustituye al sofá; la lona se coloca encima de él sin repetir el nombre.</div>
+            <div class="solution-item-row"><strong>6. <span class="fr" lang="fr">par-dessus</span> :</strong> Indica salvar dinámicamente un obstáculo vertical en salto (<em class="fr" lang="fr">la clôture</em>) y rechaza «de».</div>
+            <div class="solution-item-row"><strong>7. <span class="fr" lang="fr">sous</span> :</strong> Preposición que antecede al sustantivo protector (<em class="fr" lang="fr">notre porche</em>).</div>
           </div>
         </details>
       </div>
@@ -3111,13 +3118,13 @@
       <div class="exercise-block">
         <div class="exercise-title-bar">
           <div class="exercise-main-title">
-            <span class="material-symbols-outlined">draw</span> Exercice 5 : Description de votre pièce idéale
+            <span class="material-symbols-outlined">draw</span> <span class="fr" lang="fr">Exercice 5 : Description de votre pièce idéale</span>
           </div>
           <span style="font-size: 0.85rem; color: var(--text-secondary);">Production libre</span>
         </div>
 
         <div class="exercise-consigna">
-          <span><strong>Décrivez votre salon ou votre chambre idéale en utilisant au moins 5 structures de lieu étudiées (dans, sur, sous, au-dessus de, dedans, dessus, dehors, à l'ombre).</strong></span>
+          <span><strong class="fr" lang="fr" data-speak="Décrivez votre salon ou votre chambre idéale en utilisant au moins 5 structures de lieu étudiées dans, sur, sous, au-dessus de, dedans, dessus, dehors, à l&#x27;ombre .">Décrivez votre salon ou votre chambre idéale en utilisant au moins 5 structures de lieu étudiées (dans, sur, sous, au-dessus de, dedans, dessus, dehors, à l'ombre).</strong></span>
           <button class="audio-icon-btn" onclick="speakText('Décrivez votre salon ou votre chambre idéale en utilisant au moins 5 structures de lieu étudiées.')"><span class="material-symbols-outlined">volume_up</span></button>
         </div>
         <p style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 12px;">
@@ -3145,7 +3152,7 @@
               </button>
             </div>
             <p style="line-height: 1.8; color: var(--text-primary);">
-              « <strong>Dans</strong> mon salon idéal, il y a un grand canapé confortable avec plusieurs coussins moelleux posés <strong>dessus</strong>. Au centre de la pièce, j'installe une table basse en verre et je glisse un tapis doux <strong>dessous</strong>. Juste <strong>au-dessus de</strong> la table, une belle lampe moderne est suspendue au plafond. Près de la fenêtre, je place un fauteuil de lecture et j'entrepose mes romans préférés <strong>dans</strong> une bibliothèque en chêne. Quand il fait beau, j'aime regarder le jardin : les oiseaux chantent <strong>dehors</strong> pendant que je reste bien au chaud à l'intérieur. »
+              <span class="fr fr-phrase" lang="fr" data-speak="Dans mon salon idéal, il y a un grand canapé confortable avec plusieurs coussins moelleux posés dessus.">« <strong>Dans</strong> mon salon idéal, il y a un grand canapé confortable avec plusieurs coussins moelleux posés <strong>dessus</strong>.</span> <span class="fr fr-phrase" lang="fr">Au centre de la pièce, j'installe une table basse en verre et je glisse un tapis doux <strong>dessous</strong>.</span> <span class="fr fr-phrase" lang="fr">Juste <strong>au-dessus de</strong> la table, une belle lampe moderne est suspendue au plafond.</span> <span class="fr fr-phrase" lang="fr">Près de la fenêtre, je place un fauteuil de lecture et j'entrepose mes romans préférés <strong>dans</strong> une bibliothèque en chêne.</span> <span class="fr fr-phrase" lang="fr" data-speak="Quand il fait beau, j&#x27;aime regarder le jardin : les oiseaux chantent dehors pendant que je reste bien au chaud à l&#x27;intérieur.">Quand il fait beau, j'aime regarder le jardin : les oiseaux chantent <strong>dehors</strong> pendant que je reste bien au chaud à l'intérieur. »</span>
             </p>
             <div style="font-size: 0.9rem; color: var(--text-secondary); border-top: 1px dashed var(--md-sys-color-outline-variant); padding-top: 10px; line-height: 1.7;">
               <strong>Traducción del modelo :</strong><br>
@@ -3382,9 +3389,9 @@
       if (floatingBar) floatingBar.style.display = 'none';
     }
 
-    // Permitir reproducir cualquier pastilla francesa con un simple clic
+    // Todo el francés suena al tocarlo: citas (.fr) y pastillas
     document.addEventListener('click', (e) => {
-      const pill = e.target.closest('.word-pill, .table-pill-prep, .table-pill-adv');
+      const pill = e.target.closest('.fr, .word-pill, .table-pill-prep, .table-pill-adv');
       if (pill && !e.target.closest('button')) {
         const text = pill.getAttribute('data-speak') || pill.textContent.trim();
         if (text) {
