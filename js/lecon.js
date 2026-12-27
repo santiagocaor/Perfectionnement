@@ -275,14 +275,6 @@ document.addEventListener('input', (e) => {
 });
 
 // 4. VÉRIFICATION INTERACTIVE DES EXERCICES
-function cleanStr(str) {
-  return str
-    .toLowerCase()
-    .trim()
-    .replace(/[’']/g, "'")
-    .replace(/\s+/g, ' ');
-}
-
 function checkExercise(blockId) {
   const block = document.getElementById(blockId);
   if (!block) return;
@@ -292,10 +284,10 @@ function checkExercise(blockId) {
   const total = inputs.length;
 
   inputs.forEach(input => {
-    const userVal = cleanStr(input.value);
-    const validAnswers = input.getAttribute('data-answers').split('|').map(a => cleanStr(a));
+    const correction = corrigerReponse(input.value, input.getAttribute('data-answers').split('|'));
+    noterAccent(input, correction);
 
-    if (userVal && validAnswers.includes(userVal)) {
+    if (correction.ok) {
       input.classList.remove('is-incorrect');
       input.classList.add('is-correct');
       correctCount++;
@@ -327,6 +319,7 @@ function resetExercise(blockId) {
   const inputs = block.querySelectorAll('.input-profrance[data-answers]');
   inputs.forEach(input => {
     input.value = '';
+    noterAccent(input);
     input.classList.remove('is-correct', 'is-incorrect');
   });
 

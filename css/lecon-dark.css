@@ -188,3 +188,37 @@
   font-size: 18px;
   color: var(--md-sys-color-primary);
 }
+
+/* Remarque sur les accents, à côté d'une réponse corrigée */
+.accent-note {
+  display: inline-block;
+  margin: 2px 6px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #1B5E20;
+}
+
+.accent-note-erreur {
+  color: #B71C1C;
+}
+
+[data-theme="dark"] .accent-note {
+  color: #A8DAB0;
+}
+
+[data-theme="dark"] .accent-note-erreur {
+  color: #F2B8B5;
+}
+
+/* Bouton flottant : masqué tant qu'il recouvrirait un bouton ou un champ */
+.mini-sommaire-fab {
+  transition: opacity 0.2s ease, transform 0.2s ease !important;
+}
+
+.mini-sommaire-wrapper.efface:not(:focus-within):not(:has(.mini-sommaire-menu.active)) {
+  pointer-events: none;
+}
+
+.mini-sommaire-wrapper.efface:not(:focus-within):not(:has(.mini-sommaire-menu.active)) .mini-sommaire-fab {
+  opacity: 0;
+}

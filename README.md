@@ -20,6 +20,7 @@ Perfectionnement/
 ├── js/
 │   ├── temas-data.js                    # Base de données structurée des 95 sujets du cours
 │   ├── app.js                           # Moteur de recherche temps réel, filtres et interactions
+│   ├── lecon-commun.js                  # Accents et bouton flottant (toutes les leçons)
 │   └── lecon.js                         # Audio, exercices et rédactions (à partir de la leçon 3)
 │
 ├── Clases/                              # 🌐 Fiches de cours interactives Web (HTML)

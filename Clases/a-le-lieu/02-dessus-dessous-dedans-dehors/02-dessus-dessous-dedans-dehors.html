@@ -2216,7 +2216,7 @@
             <div class="exercise-row-q">
               <span class="item-num">7.</span>
               <span>Le cheval a eu peur de sauter</span>
-              <input type="text" class="input-profrance" data-answers="par-dessus l'|par-dessus l’" placeholder="..." style="min-width: 160px;">
+              <input type="text" class="input-profrance" data-answers="par-dessus l'" placeholder="..." style="min-width: 160px;">
               <span>obstacle.</span>
               <button class="audio-icon-btn" onclick="speakText('Le cheval a eu peur de sauter par-dessus l\'obstacle.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2303,7 +2303,7 @@
             <div class="exercise-row-q">
               <span class="item-num">3.</span>
               <span>Restez à l'intérieur du terrain. → Restez</span>
-              <input type="text" class="input-profrance" data-answers="à l'extérieur du|a l'exterieur du|hors du" placeholder="..." style="min-width: 160px;">
+              <input type="text" class="input-profrance" data-answers="à l'extérieur du|hors du" placeholder="..." style="min-width: 160px;">
               <span>terrain.</span>
               <button class="audio-icon-btn" onclick="speakText('Restez à l\'extérieur du terrain.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2336,7 +2336,7 @@
             <div class="exercise-row-q">
               <span class="item-num">6.</span>
               <span>Le marathon aura lieu dans la ville. → Le marathon aura lieu</span>
-              <input type="text" class="input-profrance" data-answers="à l'extérieur de la|a l'exterieur de la|hors de la|en dehors de la" placeholder="..." style="min-width: 160px;">
+              <input type="text" class="input-profrance" data-answers="à l'extérieur de la|hors de la|en dehors de la" placeholder="..." style="min-width: 160px;">
               <span>ville.</span>
               <button class="audio-icon-btn" onclick="speakText('Le marathon aura lieu à l\'extérieur de la ville.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2389,7 +2389,7 @@
             <div class="exercise-row-q">
               <span class="item-num">1.</span>
               <span>Il y a un bon film ce soir</span>
-              <input type="text" class="input-profrance" data-answers="à la|a la" placeholder="..." style="min-width: 100px;">
+              <input type="text" class="input-profrance" data-answers="à la" placeholder="..." style="min-width: 100px;">
               <span>télévision.</span>
               <button class="audio-icon-btn" onclick="speakText('Il y a un bon film ce soir à la télévision.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2400,7 +2400,7 @@
             <div class="exercise-row-q">
               <span class="item-num">2.</span>
               <span>Sur la plage, je reste</span>
-              <input type="text" class="input-profrance" data-answers="à l'|a l'|à l’|a l’" placeholder="..." style="min-width: 100px;">
+              <input type="text" class="input-profrance" data-answers="à l'" placeholder="..." style="min-width: 100px;">
               <span>ombre.</span>
               <button class="audio-icon-btn" onclick="speakText('Sur la plage, je reste à l\'ombre.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2433,7 +2433,7 @@
             <div class="exercise-row-q">
               <span class="item-num">5.</span>
               <span>Le matin, j'écoute les nouvelles</span>
-              <input type="text" class="input-profrance" data-answers="à la|a la" placeholder="..." style="min-width: 100px;">
+              <input type="text" class="input-profrance" data-answers="à la" placeholder="..." style="min-width: 100px;">
               <span>radio.</span>
               <button class="audio-icon-btn" onclick="speakText('Le matin, j\'écoute les nouvelles à la radio.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2530,7 +2530,7 @@
           les chaises, ne les laissez pas traîner par terre. Mettez vos chaussures 
           <input type="text" class="input-profrance" data-answers="sur" placeholder="6..." style="min-width: 90px;"> 
           le balcon, mais ne les laissez pas 
-          <input type="text" class="input-profrance" data-answers="dehors|à l'extérieur|a l'exterieur" placeholder="7..." style="min-width: 100px;"> 
+          <input type="text" class="input-profrance" data-answers="dehors|à l'extérieur" placeholder="7..." style="min-width: 100px;"> 
           toute la nuit, il pourrait pleuvoir et elles seraient trempées.
         </div>
 
@@ -2944,7 +2944,7 @@
             <div class="exercise-row-q">
               <span class="item-num">4.</span>
               <span>Tous les soirs à vingt heures, mes parents regardent le journal</span>
-              <input type="text" class="input-profrance" data-answers="à la|a la" placeholder="..." style="min-width: 90px;">
+              <input type="text" class="input-profrance" data-answers="à la" placeholder="..." style="min-width: 90px;">
               <span>télévision.</span>
               <button class="audio-icon-btn" onclick="speakText('Tous les soirs à vingt heures, mes parents regardent le journal à la télévision.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -3241,6 +3241,7 @@
   </div>
 
   <!-- SCRIPT D'INTERACTIVITÉ & AUDIO NATIF -->
+  <script src="../../../js/lecon-commun.js"></script>
   <script>
     // 1. MOTEUR AUDIO VOCAL NATUREL (WEB SPEECH API)
     let currentSpeed = 1.0;
@@ -3516,14 +3517,6 @@
     });
 
     // 4. VÉRIFICATION INTERACTIVE DES EXERCICES
-    function cleanStr(str) {
-      return str
-        .toLowerCase()
-        .trim()
-        .replace(/[’']/g, "'")
-        .replace(/\s+/g, ' ');
-    }
-
     function checkExercise(blockId) {
       const block = document.getElementById(blockId);
       if (!block) return;
@@ -3533,10 +3526,10 @@
       const total = inputs.length;
 
       inputs.forEach(input => {
-        const userVal = cleanStr(input.value);
-        const validAnswers = input.getAttribute('data-answers').split('|').map(a => cleanStr(a));
+        const correction = corrigerReponse(input.value, input.getAttribute('data-answers').split('|'));
+        noterAccent(input, correction);
 
-        if (userVal && validAnswers.includes(userVal)) {
+        if (correction.ok) {
           input.classList.remove('is-incorrect');
           input.classList.add('is-correct');
           correctCount++;
@@ -3568,6 +3561,7 @@
       const inputs = block.querySelectorAll('.input-profrance[data-answers]');
       inputs.forEach(input => {
         input.value = '';
+        noterAccent(input);
         input.classList.remove('is-correct', 'is-incorrect');
       });
 

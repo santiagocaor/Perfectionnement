@@ -298,12 +298,7 @@ def ejemplo(e, ind):
 
 
 def respuestas(a):
-    r = []
-    for x in a.split('|'):
-        for y in (x.lower(), sin_tildes(x.lower())):
-            if y not in r:
-                r.append(y)
-    return '|'.join(r)
+    return '|'.join(dict.fromkeys(x.lower() for x in a.split('|')))
 
 
 def campo(a, pista, n):
