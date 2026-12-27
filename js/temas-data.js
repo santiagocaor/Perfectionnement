@@ -62,9 +62,9 @@ const COURS_DATA = {
           title: "ICI, LÀ, LÀ-BAS",
           subtitle: "Adverbes de lieu",
           page: "18",
-          status: "planned",
-          url: "Clases/05-ici-la-la-bas.html",
-          tags: ["adverbes", "lieu", "ici", "là"]
+          status: "ready",
+          url: "Clases/a-le-lieu/05-ici-la-la-bas/05-ici-la-la-bas.html",
+          tags: ["adverbes", "lieu", "ici", "là", "là-bas", "y", "mise en relief", "d'ici là", "jusqu'ici"]
         },
         {
           id: "a-06",

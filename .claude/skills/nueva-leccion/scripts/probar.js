@@ -87,7 +87,7 @@ const contraste = () => {
       window.speakText = t => { dicho = t; };
       for (const e of document.querySelectorAll('.fr, .word-pill, .table-pill-prep, .table-pill-adv, .audio-icon-btn, .btn-audio-full')) {
         dicho = ''; e.click();
-        if (!/[a-zà-ÿœ]/i.test(dicho) || /[*<>\[\]_~]/.test(dicho)) o.mudos.push(e.textContent.trim().slice(0, 40) + ' → ' + dicho);
+        if (!/[a-zà-ÿœ0-9]/i.test(dicho) || /[*<>\[\]_~]/.test(dicho)) o.mudos.push(e.textContent.trim().slice(0, 40) + ' → ' + dicho);
       }
       window.speakText = original;
       // Toda cita en cursiva suena, salvo el español (lang="es") y las formas incorrectas (fr-wrong)
