@@ -82,9 +82,9 @@ const COURS_DATA = {
           title: "JOINDRE, REJOINDRE, PARTIR, QUITTER",
           subtitle: "Verbes du voyage (2)",
           page: "22",
-          status: "planned",
-          url: "Clases/07-joindre-rejoindre-partir-quitter.html",
-          tags: ["verbes", "quitter", "partir", "rejoindre"]
+          status: "ready",
+          url: "Clases/a-le-lieu/07-joindre-rejoindre-partir-quitter/07-joindre-rejoindre-partir-quitter.html",
+          tags: ["verbes", "quitter", "partir", "rejoindre", "mouvement", "voyage", "joindre", "rencontrer", "retrouver", "s'en aller", "se rendre", "regagner", "descendre", "bouger", "se déplacer", "marcher", "conduire", "voyager"]
         },
         {
           id: "a-08",

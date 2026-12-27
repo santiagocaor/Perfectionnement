@@ -1,0 +1,1091 @@
+{
+  "id": "a-07",
+  "subtitulo_es": "Encontrarse, salir y desplazarse: *joindre, rejoindre, rencontrer, retrouver, partir, s'en aller, quitter*",
+  "minutos": 45,
+  "tags": [
+    "verbes",
+    "mouvement",
+    "voyage",
+    "joindre",
+    "rejoindre",
+    "rencontrer",
+    "retrouver",
+    "partir",
+    "s'en aller",
+    "quitter",
+    "se rendre",
+    "regagner",
+    "descendre",
+    "bouger",
+    "se déplacer",
+    "marcher",
+    "conduire",
+    "voyager"
+  ],
+  "tachados": [
+    {
+      "libro": "On est partis à Londres de Paris.",
+      "patrones": [
+        "à Londres de Paris",
+        "partis à Londres de",
+        "à Rome de Paris"
+      ]
+    },
+    {
+      "libro": "j'ai voyagé à Oslo",
+      "patrones": [
+        "ai voyagé à",
+        "avons voyagé à"
+      ]
+    },
+    {
+      "libro": "J'ai volé à Oslo",
+      "patrones": [
+        "ai volé à",
+        "avons volé à"
+      ]
+    },
+    {
+      "libro": "j'ai conduit à Aix",
+      "patrones": [
+        "ai conduit à",
+        "avons conduit à"
+      ]
+    },
+    {
+      "libro": "je marche à l'école",
+      "patrones": [
+        "marche à l'école",
+        "marche au bureau",
+        "marche au travail"
+      ]
+    },
+    {
+      "libro": "On a bougé dans le pays",
+      "patrones": [
+        "bougé dans le",
+        "bougé dans toute"
+      ]
+    }
+  ],
+  "intro": [
+    "En español, «encontrar» sirve para casi todo: encuentras las llaves, te encuentras con un amigo, encuentras al amor de tu vida. El francés cambia de verbo: *rencontrer* a alguien por primera vez o por casualidad, *retrouver* a alguien a quien ya conoces. Y si solo quieres hablar con esa persona por teléfono, *joindre*.",
+    "Con los viajes ocurre algo parecido. Decimos «conduje hasta Sevilla» o «volé a Lima». En francés, *conduire, marcher* y *voyager* son actividades: no dicen adónde vas. Si nombras el destino, el verbo es *aller*, y el medio de transporte se añade después: *Je suis allé à Séville en voiture*."
+  ],
+  "regla": {
+    "titulo": "Las 4 preguntas que resuelven la duda",
+    "puntos": [
+      "**¿Hablas con la persona o vas hasta ella?** Por teléfono o correo, *joindre*. En persona, *rejoindre*.",
+      "**¿Ya la conocías?** Primera vez o casualidad, *rencontrer*. Persona conocida, *retrouver*.",
+      "**¿Nombras el lugar que dejas?** Con complemento directo, *quitter*: *quitter le bureau*. Sin él, *partir* o *s'en aller*.",
+      "**¿Nombras el destino?** Entonces *aller à*, no *conduire*, *marcher* ni *voyager*."
+    ]
+  },
+  "contraste_raiz": {
+    "texto": "Fíjate en lo que cambia de un idioma a otro:",
+    "pares": [
+      {
+        "es": "**Conocí** a Luis en un tren.",
+        "fr": "J'**ai rencontré** Luis dans un train."
+      },
+      {
+        "es": "**Me encuentro** con Luis a las ocho.",
+        "fr": "Je **retrouve** Luis à huit heures."
+      },
+      {
+        "es": "No consigo **localizar** a Luis.",
+        "fr": "Je n'arrive pas à **joindre** Luis."
+      },
+      {
+        "es": "**Conduje** hasta Burdeos.",
+        "fr": "Je **suis allé** à Bordeaux **en voiture**."
+      }
+    ]
+  },
+  "tabla": [
+    {
+      "caso": "Contactar por teléfono o correo",
+      "estructura": "joindre",
+      "color": 1,
+      "criterio": "Hablar, sin moverse",
+      "fr": "Vous pouvez me **joindre** entre neuf heures et midi.",
+      "es": "Puede localizarme entre las nueve y las doce."
+    },
+    {
+      "caso": "Ir hasta donde está alguien",
+      "estructura": "rejoindre",
+      "color": 2,
+      "criterio": "Moverse hasta la persona o el lugar",
+      "fr": "Partez devant, je vous **rejoins** au café.",
+      "es": "Vayan ustedes delante, me reúno con ustedes en el café."
+    },
+    {
+      "caso": "Ver a alguien por primera vez",
+      "estructura": "rencontrer",
+      "color": 1,
+      "criterio": "También un encuentro casual",
+      "fr": "Il **a rencontré** sa femme à un concert.",
+      "es": "Conoció a su mujer en un concierto."
+    },
+    {
+      "caso": "Reunirse con alguien conocido",
+      "estructura": "retrouver",
+      "color": 2,
+      "criterio": "Hay una cita, o vuelves a ver a alguien",
+      "fr": "Je **retrouve** mes collègues à la cantine.",
+      "es": "Me reúno con mis compañeros en el comedor."
+    },
+    {
+      "caso": "Irse del lugar donde se está",
+      "estructura": "partir / s'en aller",
+      "color": 1,
+      "criterio": "Sin complemento directo",
+      "fr": "Il est tard, je **m'en vais**.",
+      "es": "Es tarde, me voy."
+    },
+    {
+      "caso": "Indicar de dónde se sale",
+      "estructura": "partir de",
+      "color": 1,
+      "criterio": "Procedencia",
+      "fr": "Le car **part de** la place du marché.",
+      "es": "El autocar sale de la plaza del mercado."
+    },
+    {
+      "caso": "Indicar adónde se va",
+      "estructura": "partir à / partir pour",
+      "color": 1,
+      "criterio": "Destino: las dos valen",
+      "fr": "Ma fille **part pour** Dublin en septembre.",
+      "es": "Mi hija se va a Dublín en septiembre."
+    },
+    {
+      "caso": "Indicar origen y destino a la vez",
+      "estructura": "partir pour… de…",
+      "color": 1,
+      "criterio": "Si aparece el origen, *pour* y no *à*",
+      "fr": "Nous sommes partis **pour** Rome **de** Nice.",
+      "es": "Salimos de Niza hacia Roma.",
+      "audio": "partir pour, de"
+    },
+    {
+      "caso": "Dirigirse a un lugar (formal)",
+      "estructura": "se rendre à",
+      "color": 2,
+      "criterio": "Carteles, instrucciones, trámites",
+      "fr": "Les candidats doivent **se rendre à** l'accueil.",
+      "es": "Los candidatos deben dirigirse a la recepción."
+    },
+    {
+      "caso": "Emprender el camino",
+      "estructura": "se mettre en route pour",
+      "color": 2,
+      "criterio": "El momento de salir",
+      "fr": "Ils **se sont mis en route pour** la frontière.",
+      "es": "Se pusieron en camino hacia la frontera."
+    },
+    {
+      "caso": "Dejar un lugar que se nombra",
+      "estructura": "quitter + lieu",
+      "color": 1,
+      "criterio": "Siempre con complemento",
+      "fr": "Elle **a quitté** la réunion avant la fin.",
+      "es": "Se fue de la reunión antes del final.",
+      "audio": "quitter"
+    },
+    {
+      "caso": "Llegar a un lugar o volver a su sitio",
+      "estructura": "gagner / regagner",
+      "color": 2,
+      "criterio": "Registro formal: *la sortie, sa place*",
+      "fr": "Merci de **regagner** vos sièges.",
+      "es": "Por favor, vuelvan a sus asientos."
+    },
+    {
+      "caso": "Alojarse en un hotel",
+      "estructura": "descendre dans / à",
+      "color": 2,
+      "criterio": "*Dans un* hôtel, *à l'*hôtel + nombre",
+      "fr": "Nous **sommes descendus à** l'hôtel des Alpes.",
+      "es": "Nos alojamos en el hotel des Alpes."
+    },
+    {
+      "caso": "Irse deprisa (familiar)",
+      "estructura": "filer / se sauver",
+      "color": 1,
+      "criterio": "*Se sauver* es corriente",
+      "fr": "Déjà dix heures ? Je **file** !",
+      "es": "¿Ya son las diez? ¡Me voy volando!"
+    },
+    {
+      "caso": "Irse sin que nadie lo note",
+      "estructura": "filer en douce",
+      "color": 1,
+      "criterio": "= *filer à l'anglaise*",
+      "fr": "Il **a filé en douce** pendant les discours.",
+      "es": "Se escabulló durante los discursos."
+    },
+    {
+      "caso": "Hablar de una actividad, sin destino",
+      "estructura": "voyager, conduire, marcher",
+      "color": 2,
+      "criterio": "Se acompañan de *beaucoup, la nuit, vite*…",
+      "fr": "Elle **conduit** bien, mais elle préfère **marcher**.",
+      "es": "Conduce bien, pero prefiere caminar."
+    },
+    {
+      "caso": "Decir el destino y el medio de transporte",
+      "estructura": "aller à… en / à",
+      "color": 2,
+      "criterio": "El medio va al final",
+      "fr": "Je **suis allé à** Porto **en** avion.",
+      "es": "Fui a Oporto en avión.",
+      "audio": "aller à, en avion"
+    },
+    {
+      "caso": "Mover el cuerpo",
+      "estructura": "bouger",
+      "color": 1,
+      "criterio": "Sin cambiar de lugar",
+      "fr": "Le bébé **bouge** beaucoup la nuit.",
+      "es": "El bebé se mueve mucho por la noche."
+    },
+    {
+      "caso": "Ir de un sitio a otro",
+      "estructura": "se déplacer",
+      "color": 2,
+      "criterio": "Moverse avanzando",
+      "fr": "Je **me déplace** surtout à vélo.",
+      "es": "Me desplazo sobre todo en bicicleta."
+    }
+  ],
+  "modulos": [
+    {
+      "titulo": "*Joindre* vs. *rejoindre*",
+      "grupos": [
+        {
+          "idea": "__Joindre__: conseguir hablar con alguien.",
+          "ejemplos": [
+            {
+              "fr": "J'ai essayé de te **joindre** toute la matinée.",
+              "es": "Intenté localizarte toda la mañana.",
+              "nota": "Por teléfono: nadie se mueve."
+            }
+          ]
+        },
+        {
+          "idea": "__Rejoindre__: ir hasta alguien o hasta un lugar.",
+          "ejemplos": [
+            {
+              "fr": "Mon mari nous **rejoindra** dimanche à la montagne.",
+              "es": "Mi marido se reunirá con nosotros el domingo en la montaña.",
+              "nota": "Viaja hasta allí."
+            },
+            {
+              "fr": "Ce sentier **rejoint** la rivière.",
+              "es": "Este sendero llega hasta el río.",
+              "nota": "También con caminos y carreteras."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Rencontrer* vs. *retrouver*",
+      "grupos": [
+        {
+          "idea": "__Rencontrer__: primera vez o casualidad.",
+          "ejemplos": [
+            {
+              "fr": "Nous **nous sommes rencontrés** à un mariage.",
+              "es": "Nos conocimos en una boda.",
+              "nota": "Primera vez."
+            },
+            {
+              "fr": "Devine qui j'**ai rencontré** au supermarché !",
+              "es": "¡Adivina a quién me encontré en el supermercado!",
+              "nota": "Por casualidad."
+            }
+          ]
+        },
+        {
+          "idea": "__Retrouver__: alguien o algo que ya conocías.",
+          "ejemplos": [
+            {
+              "fr": "On **se retrouve** devant la gare ?",
+              "es": "¿Quedamos delante de la estación?",
+              "nota": "Cita entre conocidos: es el «quedar» del español."
+            },
+            {
+              "fr": "J'**ai retrouvé** mes lunettes sous le lit.",
+              "es": "Encontré mis gafas debajo de la cama.",
+              "nota": "Algo perdido que recuperas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Partir* y *s'en aller* vs. *quitter*",
+      "grupos": [
+        {
+          "idea": "__Partir / s'en aller__: sin complemento directo.",
+          "ejemplos": [
+            {
+              "fr": "Ils **sont partis** sans dire au revoir.",
+              "es": "Se fueron sin despedirse.",
+              "nota": "No se dice de dónde."
+            },
+            {
+              "fr": "**Allez-vous-en** !",
+              "es": "¡Váyanse!",
+              "nota": "Imperativo de *s'en aller*, con dos guiones."
+            }
+          ]
+        },
+        {
+          "idea": "__Quitter__: siempre con el lugar o la persona que dejas.",
+          "ejemplos": [
+            {
+              "fr": "Je **quitte** Bruxelles demain.",
+              "es": "Me voy de Bruselas mañana.",
+              "nota": "Sin preposición."
+            },
+            {
+              "fr": "Ne **quittez** pas, je vous passe le directeur.",
+              "es": "No cuelgue, le paso con el director.",
+              "nota": "Única excepción corriente: al teléfono, sin complemento."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Actividad (*conduire, marcher, voyager*) vs. Destino (*aller*)",
+      "grupos": [
+        {
+          "idea": "**Actividad**: cómo, cuánto o cuándo, pero no adónde.",
+          "ejemplos": [
+            {
+              "fr": "Hier, j'**ai marché** pendant deux heures.",
+              "es": "Ayer caminé durante dos horas.",
+              "nota": "Duración."
+            },
+            {
+              "fr": "Elle **a voyagé** seule en Asie.",
+              "es": "Viajó sola por Asia.",
+              "nota": "*En Asie* es el escenario del viaje, no el destino."
+            }
+          ]
+        },
+        {
+          "idea": "**Destino**: *aller à*, y después el medio.",
+          "ejemplos": [
+            {
+              "fr": "Hier, je **suis allé** au stade **à pied**.",
+              "es": "Ayer fui al estadio caminando.",
+              "nota": "No se traduce «caminé hasta»."
+            },
+            {
+              "fr": "Nous **sommes allés** à Tokyo **en avion**.",
+              "es": "Volamos a Tokio.",
+              "nota": "*Voler* se usa para los pájaros y los aviones, no para el pasajero."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Bouger* vs. *se déplacer*",
+      "grupos": [
+        {
+          "idea": "__Bouger__: moverse, sin avanzar.",
+          "ejemplos": [
+            {
+              "fr": "Ne **bougez** plus : je prends la photo.",
+              "es": "No se muevan: voy a hacer la foto.",
+              "nota": "El cuerpo."
+            }
+          ]
+        },
+        {
+          "idea": "__Se déplacer__: ir de un lugar a otro.",
+          "ejemplos": [
+            {
+              "fr": "Pour ce poste, il faut **se déplacer** dans toute l'Europe.",
+              "es": "Para este puesto hay que viajar por toda Europa.",
+              "nota": "Muy usual en el trabajo."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pares": [
+    {
+      "titulo": "Llamar vs. Ir",
+      "a": {
+        "fr": "Je n'ai pas pu le **joindre**.",
+        "es": "No pude localizarlo.",
+        "nota": "no contestó al teléfono"
+      },
+      "b": {
+        "fr": "Je n'ai pas pu le **rejoindre**.",
+        "es": "No pude reunirme con él.",
+        "nota": "no llegué hasta donde estaba"
+      }
+    },
+    {
+      "titulo": "Primera vez vs. Otra vez",
+      "a": {
+        "fr": "J'**ai rencontré** Anna à Berlin.",
+        "es": "Conocí a Anna en Berlín.",
+        "nota": "no la conocía, o fue casualidad"
+      },
+      "b": {
+        "fr": "J'**ai retrouvé** Anna à Berlin.",
+        "es": "Me reuní con Anna en Berlín.",
+        "nota": "ya la conocía"
+      }
+    },
+    {
+      "titulo": "Sin lugar vs. Con lugar",
+      "a": {
+        "fr": "Elle **est partie** à midi.",
+        "es": "Se fue a mediodía.",
+        "nota": "con *être*, sin complemento directo"
+      },
+      "b": {
+        "fr": "Elle **a quitté** l'hôtel à midi.",
+        "es": "Se fue del hotel a mediodía.",
+        "nota": "con *avoir* y complemento directo"
+      }
+    },
+    {
+      "titulo": "Destino vs. Origen",
+      "a": {
+        "fr": "Nous partons **pour** Lyon.",
+        "es": "Salimos hacia Lyon.",
+        "nota": "adónde vamos"
+      },
+      "b": {
+        "fr": "Nous partons **de** Lyon.",
+        "es": "Salimos de Lyon.",
+        "nota": "de dónde salimos"
+      }
+    },
+    {
+      "titulo": "Actividad vs. Trayecto",
+      "a": {
+        "fr": "Je **marche** une heure par jour.",
+        "es": "Camino una hora al día.",
+        "nota": "ejercicio"
+      },
+      "b": {
+        "fr": "Je **vais** au bureau **à pied**.",
+        "es": "Voy caminando a la oficina.",
+        "nota": "trayecto con destino"
+      }
+    }
+  ],
+  "extra": [
+    {
+      "fr": "Vous **avez rejoint** l'équipe en quelle année ?",
+      "es": "¿En qué año se incorporó al equipo?",
+      "nota": "en el trabajo: *rejoindre une équipe*"
+    },
+    {
+      "fr": "Laissez-moi un numéro où je peux vous **joindre**.",
+      "es": "Déjeme un número donde pueda localizarlo.",
+      "nota": "por teléfono"
+    },
+    {
+      "fr": "Notre directrice est **en déplacement** jusqu'à jeudi.",
+      "es": "Nuestra directora está de viaje de trabajo hasta el jueves.",
+      "nota": "de *se déplacer*"
+    },
+    {
+      "fr": "Bon, je **me sauve**, mon train est dans dix minutes !",
+      "es": "Bueno, me voy corriendo, ¡mi tren sale en diez minutos!",
+      "nota": "entre amigos"
+    }
+  ],
+  "alertas": [
+    {
+      "titulo": "Usar *à* cuando se dice de dónde sales",
+      "mal": [
+        "On est partis à Londres de Paris."
+      ],
+      "bien": "On est partis pour Londres de Paris.",
+      "es": "Salimos de París hacia Londres.",
+      "por_que": "Si aparece el lugar de salida, el destino lleva *pour*."
+    },
+    {
+      "titulo": "Dar un destino a *conduire*, *voler* o *voyager*",
+      "mal": [
+        "J'ai conduit à Aix.",
+        "J'ai volé à Oslo.",
+        "J'ai voyagé à Oslo."
+      ],
+      "bien": "Je suis allé à Oslo en avion.",
+      "es": "Volé a Oslo.",
+      "por_que": "Destino = *aller*. El medio se añade: *en avion, en voiture, en train*."
+    },
+    {
+      "titulo": "Traducir «camino hasta la escuela» con *marcher*",
+      "mal": [
+        "Je marche à l'école."
+      ],
+      "bien": "Je vais à l'école à pied.",
+      "es": "Voy caminando a la escuela.",
+      "por_que": "*Marcher* es la actividad. Con un destino, *aller… à pied*."
+    },
+    {
+      "titulo": "Usar *bouger* para «moverse por un país»",
+      "mal": [
+        "On a bougé dans le pays."
+      ],
+      "bien": "On s'est déplacés dans le pays.",
+      "es": "Nos movimos por el país.",
+      "por_que": "*Bouger* es mover el cuerpo. En la lengua familiar oirás *bouger* con el sentido de salir, pero no en un texto cuidado."
+    },
+    {
+      "titulo": "Usar *quitter* sin complemento",
+      "mal": [
+        "Je suis fatigué, je quitte."
+      ],
+      "bien": "Je suis fatigué, je m'en vais.",
+      "es": "Estoy cansado, me voy.",
+      "por_que": "*Quitter* necesita un lugar o una persona: *je quitte la fête*."
+    },
+    {
+      "titulo": "Usar *partir* con complemento directo",
+      "mal": [
+        "Je pars le bureau à six heures."
+      ],
+      "bien": "Je quitte le bureau à six heures.",
+      "es": "Salgo de la oficina a las seis.",
+      "por_que": "*Partir* pide *de*: *je pars du bureau*. *Quitter* va directo."
+    },
+    {
+      "titulo": "Usar *rencontrer* para un objeto perdido",
+      "mal": [
+        "J'ai rencontré mes clés."
+      ],
+      "bien": "J'ai retrouvé mes clés.",
+      "es": "Encontré mis llaves.",
+      "por_que": "*Rencontrer* es para personas, o para problemas: *rencontrer une difficulté*."
+    }
+  ],
+  "fonetica": {
+    "titulo": "Alerta fonética: *joindre, rejoindre, s'en aller*",
+    "intro": "La vocal nasal de *joindre* no existe en español, y desaparece en algunas formas del verbo.",
+    "items": [
+      {
+        "texto": "Joindre",
+        "ipa": "[ʒwɛ̃dʁ]",
+        "es": "localizar",
+        "nota": "La *n* no se pronuncia: solo vuelve nasal la vocal."
+      },
+      {
+        "texto": "Je rejoins",
+        "ipa": "[ʒə ʁəʒwɛ̃]",
+        "es": "me reúno",
+        "nota": "La *s* final no suena."
+      },
+      {
+        "texto": "Ils rejoignent",
+        "ipa": "[il ʁəʒwaɲ]",
+        "es": "se reúnen",
+        "nota": "Aquí sí suena *gn*, como la «ñ», y la vocal deja de ser nasal."
+      },
+      {
+        "texto": "S'en aller",
+        "ipa": "[sɑ̃n‿ale]",
+        "es": "irse",
+        "nota": "La *n* se une a la vocal siguiente."
+      },
+      {
+        "texto": "Quitter",
+        "ipa": "[kite]",
+        "es": "dejar",
+        "nota": "La *u* no suena, como en «quitar»."
+      }
+    ]
+  },
+  "formulas": [
+    {
+      "emoji": "🏃",
+      "titulo": "Irse deprisa o sin ruido",
+      "items": [
+        {
+          "fr": "prendre la poudre d'escampette",
+          "es": "salir corriendo, poner pies en polvorosa",
+          "nota": "familiar y con humor"
+        },
+        {
+          "fr": "filer à l'anglaise",
+          "es": "irse sin despedirse",
+          "nota": "= «despedirse a la francesa»: cada idioma culpa al vecino"
+        },
+        {
+          "fr": "ficher le camp",
+          "es": "largarse",
+          "nota": "familiar; dicho a alguien, es brusco"
+        },
+        {
+          "fr": "se faire la belle",
+          "es": "fugarse de la cárcel",
+          "nota": "argot"
+        }
+      ]
+    },
+    {
+      "emoji": "📞",
+      "titulo": "Al teléfono",
+      "items": [
+        {
+          "fr": "Ne quittez pas",
+          "es": "no cuelgue",
+          "nota": "formal"
+        },
+        {
+          "fr": "Il est injoignable",
+          "es": "está ilocalizable",
+          "nota": "de *joindre*"
+        }
+      ]
+    },
+    {
+      "emoji": "🛣️",
+      "titulo": "En camino",
+      "items": [
+        {
+          "fr": "prendre la route",
+          "es": "salir de viaje por carretera",
+          "nota": "en coche, moto o autocar"
+        },
+        {
+          "fr": "En route !",
+          "es": "¡en marcha!",
+          "nota": "para animar a salir"
+        },
+        {
+          "fr": "faire bon voyage",
+          "es": "tener un buen viaje",
+          "nota": "al llegar: *Tu as fait bon voyage ?*"
+        }
+      ]
+    },
+    {
+      "emoji": "🤝",
+      "titulo": "Para quedar",
+      "items": [
+        {
+          "fr": "On se retrouve où ?",
+          "es": "¿dónde quedamos?",
+          "nota": "entre amigos"
+        },
+        {
+          "fr": "prendre rendez-vous",
+          "es": "pedir cita",
+          "nota": "médico, banco, administración"
+        }
+      ]
+    }
+  ],
+  "libro": {
+    "pagina": "23",
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "menu_book",
+        "titulo": "Exercice 1 : Lisez, observez",
+        "consigna": "Este ejercicio solo pide leer. Lee el texto *Partir* en el libro y luego, sin mirarlo, recupera cuatro de los verbos en negrita.",
+        "items": [
+          {
+            "n": "1a",
+            "fr": "[[prendre]] la route",
+            "es": "ponerse en camino",
+            "por_que": "Expresión fija: *prendre la route*."
+          },
+          {
+            "n": "1b",
+            "fr": "[[quitter]] le cocon familial",
+            "es": "dejar el nido familiar",
+            "por_que": "Con el lugar como complemento directo: *quitter*."
+          },
+          {
+            "n": "1c",
+            "fr": "[[partir|s'en aller|voyager]] n'importe comment, en stop",
+            "es": "irse de cualquier manera, a dedo",
+            "por_que": "Sin complemento directo: *partir*. *S'en aller* y *voyager* también son correctos."
+          },
+          {
+            "n": "1d",
+            "fr": "les belles étrangères que nous aurions [[rencontrées]]",
+            "es": "las bellas extranjeras que habríamos conocido",
+            "por_que": "Personas a las que se ve por primera vez: *rencontrer*. El complemento va delante: femenino plural."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "call",
+        "titulo": "Exercice 2 : Joindre ou rejoindre",
+        "consigna": "Completa con *joindre* o *rejoindre*. El número 1 (*joindre*) está resuelto en el libro.",
+        "items": [
+          {
+            "n": "2",
+            "fr": "Comment [[rejoindre]] la route nationale",
+            "es": "cómo llegar a la carretera nacional",
+            "por_que": "Hay que ir hasta un lugar: *rejoindre*."
+          },
+          {
+            "n": "3",
+            "fr": "Je cherche à [[joindre]] Joseph",
+            "es": "intento localizar a Joseph",
+            "por_que": "Se pide su correo: contactar, *joindre*."
+          },
+          {
+            "n": "4",
+            "fr": "Vous pouvez me [[joindre]] à ce numéro",
+            "es": "puede localizarme en este número",
+            "por_que": "Por teléfono: *joindre*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "groups",
+        "titulo": "Exercice 3 : Rencontrer ou retrouver",
+        "consigna": "Completa con *rencontrer* o *retrouver* en la forma adecuada. El número 1 (*avions rencontrés*) está resuelto en el libro.",
+        "items": [
+          {
+            "n": "2",
+            "fr": "Comment [[retrouver]] nos amis parmi la foule",
+            "es": "cómo encontrar a nuestros amigos entre la multitud",
+            "por_que": "Ya los conocemos: *retrouver*."
+          },
+          {
+            "n": "3",
+            "fr": "On [[rencontre]] souvent des gens bizarres",
+            "es": "uno conoce a menudo a gente rara",
+            "por_que": "Desconocidos, por primera vez: *rencontrer*. Con *on*, tercera persona del singular."
+          },
+          {
+            "n": "4",
+            "fr": "Toute la famille se [[retrouve]] pour les fêtes",
+            "es": "toda la familia se reúne para las fiestas",
+            "por_que": "Se conocen y vuelven a verse: *se retrouver*. *La famille* es singular."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "commute",
+        "titulo": "Exercice 4 : Les verbes manquants",
+        "consigna": "Verbos del libro: *conduire, partir, marcher, se déplacer, s'en aller, emporter, regagner, déposer, descendre, quitter, filer en douce*. *Aller* ya está usado en el modelo.",
+        "items": [
+          {
+            "n": "1",
+            "fr": "je [[marche]] au moins 40 minutes",
+            "es": "camino al menos 40 minutos",
+            "por_que": "Actividad, sin destino: *marcher*."
+          },
+          {
+            "n": "2a",
+            "fr": "Si vous [[partez]] en randonnée",
+            "es": "si salen de excursión",
+            "por_que": "*Partir en* + actividad: *en randonnée, en vacances*."
+          },
+          {
+            "n": "2b",
+            "fr": "pensez à [[emporter]] quelque chose de léger",
+            "es": "acuérdense de llevar algo ligero",
+            "por_que": "Irse con una cosa: *emporter* (lección 6)."
+          },
+          {
+            "n": "3",
+            "fr": "Si vous [[quittez]] le bureau avant moi",
+            "es": "si sale de la oficina antes que yo",
+            "por_que": "Se nombra el lugar, sin preposición: *quitter*."
+          },
+          {
+            "n": "4a",
+            "fr": "Je déteste [[conduire]] en ville",
+            "es": "detesto conducir en la ciudad",
+            "por_que": "Actividad: *conduire*."
+          },
+          {
+            "n": "4b",
+            "fr": "Je préfère [[me déplacer]] en bus",
+            "es": "prefiero moverme en autobús",
+            "por_que": "Ir de un sitio a otro: *se déplacer*, con el pronombre *me*."
+          },
+          {
+            "n": "5",
+            "fr": "veux-tu que je te [[dépose]] quelque part",
+            "es": "¿quieres que te deje en algún sitio?",
+            "por_que": "Llevar a alguien en coche: *déposer*. Tras *vouloir que*, subjuntivo."
+          },
+          {
+            "n": "6",
+            "fr": "il faut que je [[m'en aille|parte]]",
+            "es": "tengo que irme",
+            "por_que": "*S'en aller* en subjuntivo. *Parte* también es correcto."
+          },
+          {
+            "n": "7",
+            "fr": "priés de [[regagner]] leur place",
+            "es": "se ruega que vuelvan a su sitio",
+            "por_que": "Volver a su asiento, registro formal: *regagner*."
+          },
+          {
+            "n": "8a",
+            "fr": "Dans quel hôtel [[êtes-vous descendus|êtes-vous descendues|êtes-vous allés|êtes-vous allées|vous êtes descendus|vous êtes descendues]] ?",
+            "es": "¿en qué hotel se alojaron?",
+            "por_que": "Alojarse: *descendre dans un hôtel*, con *être*. *Êtes-vous allés* también es posible."
+          },
+          {
+            "n": "8b",
+            "fr": "Nous [[sommes descendus au|sommes descendues au|sommes allés au|sommes allées au]] relais",
+            "es": "nos alojamos en el hostal",
+            "por_que": "*Descendre à* + nombre del hotel: *à + le = au*."
+          },
+          {
+            "n": "9",
+            "fr": "Stella Star [[a filé en douce]] par la porte de service",
+            "es": "Stella Star se escabulló por la puerta de servicio",
+            "por_que": "Irse sin que nadie lo note: *filer en douce*, con *avoir*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "celebration",
+        "titulo": "Exercice 5 : Les fêtes d'Hamid",
+        "consigna": "Participios del libro: *rencontré, amené, apporté, rapporté, retrouvé, raccompagné*. Algunos se usan más de una vez. Cuida la concordancia.",
+        "items": [
+          {
+            "n": "5a",
+            "fr": "j'ai [[rencontré]] Frank pour la première fois",
+            "es": "vi a Frank por primera vez",
+            "por_que": "Primera vez: *rencontrer*."
+          },
+          {
+            "n": "5b",
+            "fr": "avait [[apporté]] un plat ou une boisson",
+            "es": "había traído un plato o una bebida",
+            "por_que": "Venir con una cosa: *apporter*. Al hablar también se oye *amené*."
+          },
+          {
+            "n": "5c",
+            "fr": "avait [[amené]] un ami inconnu des autres",
+            "es": "había traído a un amigo que los demás no conocían",
+            "por_que": "Venir con una persona: *amener*."
+          },
+          {
+            "n": "5d",
+            "fr": "Marco avait [[apporté]] des lasagnes",
+            "es": "Marco había traído lasaña",
+            "por_que": "Una cosa: *apporter*."
+          },
+          {
+            "n": "5e",
+            "fr": "il avait [[amené]] Frank",
+            "es": "había traído a Frank",
+            "por_que": "Una persona: *amener*."
+          },
+          {
+            "n": "5f",
+            "fr": "Frank m'avait [[raccompagnée|raccompagné]] chez moi",
+            "es": "Frank me había acompañado a casa",
+            "por_que": "Llevar a alguien de vuelta a su casa: *raccompagner*. El solucionario pone el femenino: habla una mujer."
+          },
+          {
+            "n": "5g",
+            "fr": "mon sac : Frank me l'avait [[rapporté]]",
+            "es": "mi bolso: Frank me lo había devuelto",
+            "por_que": "Volver con una cosa: *rapporter*."
+          },
+          {
+            "n": "5h",
+            "fr": "on s'est [[retrouvés|retrouvé|revus]] un mois plus tard",
+            "es": "volvimos a vernos un mes después",
+            "por_que": "Ya se conocían: *se retrouver*. *On* = nosotros: lo normal es el plural. *Revus* también es correcto."
+          }
+        ]
+      }
+    ]
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "checklist",
+        "titulo": "Exercice 1 : Discrimination binaire simple",
+        "consigna": "Choisissez l'option correcte entre les deux propositions.",
+        "consigna_es": "Elige la opción correcta entre las dos propuestas.",
+        "items": [
+          {
+            "fr": "Mon téléphone est déchargé : tu ne pourras pas me [[joindre]].",
+            "es": "Mi teléfono está sin batería: no podrás localizarme.",
+            "por_que": "Contacto por teléfono: *joindre*.",
+            "opciones": "joindre / rejoindre"
+          },
+          {
+            "fr": "Commencez à dîner, je vous [[rejoins]] dans une heure.",
+            "es": "Empiecen a cenar, me reúno con ustedes en una hora.",
+            "por_que": "Voy hasta donde están: *rejoindre*.",
+            "opciones": "joins / rejoins"
+          },
+          {
+            "fr": "C'est le jour de la rentrée que j'ai [[rencontré]] ma meilleure amie.",
+            "es": "Conocí a mi mejor amiga el primer día de clase.",
+            "por_que": "Primera vez: *rencontrer*.",
+            "opciones": "rencontré / retrouvé"
+          },
+          {
+            "fr": "Nous sommes partis de Paris [[pour]] Madrid.",
+            "es": "Salimos de París hacia Madrid.",
+            "por_que": "Se menciona el lugar de salida: *pour*.",
+            "opciones": "à / pour"
+          },
+          {
+            "fr": "L'été dernier, nous [[sommes allés]] à Naples en voiture.",
+            "es": "El verano pasado fuimos en coche a Nápoles.",
+            "por_que": "Hay un destino: *aller*. *Conduire* es solo la actividad.",
+            "opciones": "avons conduit / sommes allés"
+          },
+          {
+            "fr": "Furieuse, elle [[a quitté]] la salle sans un mot.",
+            "es": "Furiosa, salió de la sala sin decir palabra.",
+            "por_que": "Complemento directo (*la salle*): *quitter*.",
+            "opciones": "est partie / a quitté"
+          },
+          {
+            "fr": "Tous les matins, mon fils [[va]] à l'école à pied.",
+            "es": "Todas las mañanas mi hijo va a la escuela caminando.",
+            "por_que": "Hay un destino: *aller… à pied*.",
+            "opciones": "marche / va"
+          },
+          {
+            "fr": "Le ministre [[s'est déplacé]] dans toute la région.",
+            "es": "El ministro se desplazó por toda la región.",
+            "por_que": "Va de un lugar a otro: *se déplacer*.",
+            "opciones": "a bougé / s'est déplacé"
+          },
+          {
+            "fr": "Je suis épuisé : je [[m'en vais]].",
+            "es": "Estoy agotado: me voy.",
+            "por_que": "Sin complemento: *s'en aller*. *Quitter* pide un lugar.",
+            "opciones": "quitte / m'en vais"
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "forum",
+        "titulo": "Exercice 2 : Questions et réponses",
+        "consigna": "Complétez avec le verbe à la forme correcte : **descendre, partir, quitter, regagner, rejoindre, se mettre en route, se rendre, voyager**.",
+        "consigna_es": "Completa con el verbo en la forma adecuada. Cada uno se usa una sola vez.",
+        "items": [
+          {
+            "fr": "À quelle heure est-ce que tu [[quittes]] le bureau, ce soir ? – À six heures.",
+            "es": "¿A qué hora sales de la oficina esta tarde? – A las seis.",
+            "por_que": "Lugar como complemento directo: *quitter*."
+          },
+          {
+            "fr": "Dans quel hôtel allez-vous [[descendre]] à Nice ? – À l'hôtel Beau Rivage.",
+            "es": "¿En qué hotel van a alojarse en Niza? – En el hotel Beau Rivage.",
+            "por_que": "Alojarse: *descendre dans un hôtel*."
+          },
+          {
+            "fr": "Tu viens avec nous ? – Pas tout de suite. Je vous [[rejoins|rejoindrai]] à la plage.",
+            "es": "¿Vienes con nosotros? – Ahora mismo no. Me reúno con ustedes en la playa.",
+            "por_que": "Ir hasta donde están: *rejoindre*. El futuro *rejoindrai* también es correcto."
+          },
+          {
+            "fr": "Le service des visas, s'il vous plaît ? – Pour [[vous rendre]] au service des visas, prenez l'ascenseur B.",
+            "es": "¿El servicio de visados, por favor? – Para ir al servicio de visados, tome el ascensor B.",
+            "por_que": "Indicación formal: *se rendre à*, con el pronombre *vous*."
+          },
+          {
+            "fr": "Vous aimez [[voyager]] ? – Oui, j'ai déjà visité vingt pays.",
+            "es": "¿Le gusta viajar? – Sí, ya he visitado veinte países.",
+            "por_que": "Actividad, sin destino: *voyager*."
+          },
+          {
+            "fr": "L'entracte est terminé ? – Oui, il faut [[regagner]] nos places.",
+            "es": "¿Ha terminado el descanso? – Sí, hay que volver a nuestros asientos.",
+            "por_que": "Volver a su sitio: *regagner*."
+          },
+          {
+            "fr": "Julie est encore là ? – Non, elle [[est partie]] il y a dix minutes.",
+            "es": "¿Julie sigue aquí? – No, se fue hace diez minutos.",
+            "por_que": "Sin complemento directo: *partir*, con *être*."
+          },
+          {
+            "fr": "Brest, c'est loin ? – Très loin : nous devrons [[nous mettre en route]] avant l'aube.",
+            "es": "¿Brest está lejos? – Muy lejos: tendremos que ponernos en camino antes del amanecer.",
+            "por_que": "Emprender el viaje: *se mettre en route*, con el pronombre *nous*."
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "work",
+        "titulo": "Exercice 3 : Un voyage d'affaires",
+        "consigna": "Complétez avec : **descendons, joindre, me rends, partons, pour, quitter, regagner, rejoindra, rencontrer, retrouver**.",
+        "consigna_es": "Completa el correo con las expresiones propuestas. Cada una se usa una sola vez.",
+        "fr": "Bonjour à tous, voici le programme de notre voyage à Genève. Mardi, nous [[partons]] très tôt : le train [[pour]] Genève est à 6 h 42. Je vous propose de nous [[retrouver]] à 6 h 15 devant le quai numéro 9. En cas de retard, vous pouvez me [[joindre]] sur mon portable. Pauline, qui sera à Lyon ce jour-là, nous [[rejoindra]] directement sur place. Nous [[descendons]] à l'hôtel Cornavin, à deux minutes de la gare. Après la visite de l'usine, chacun pourra [[regagner]] sa chambre pour se reposer un peu. Attention : le lendemain, il faudra [[quitter]] l'hôtel avant dix heures. Pour ma part, je [[me rends]] ensuite à Zurich, où je dois [[rencontrer]] un nouveau client. À mardi ! Sophie",
+        "es": "Buenos días a todos: este es el programa de nuestro viaje a Ginebra. El martes salimos muy temprano: el tren a Ginebra es a las 6:42. Les propongo que nos encontremos a las 6:15 delante del andén número 9. Si se retrasan, pueden localizarme en el móvil. Pauline, que estará en Lyon ese día, se reunirá con nosotros directamente allí. Nos alojamos en el hotel Cornavin, a dos minutos de la estación. Después de la visita a la fábrica, cada uno podrá volver a su habitación para descansar un poco. Atención: al día siguiente habrá que dejar el hotel antes de las diez. Yo iré después a Zúrich, donde tengo que conocer a un nuevo cliente. ¡Hasta el martes! Sophie",
+        "por_que": [
+          "Salir, sin complemento directo: *partir*.",
+          "Destino: *le train pour* + ciudad.",
+          "Compañeros que ya se conocen: *se retrouver*.",
+          "Por teléfono: *joindre*.",
+          "Viaja hasta donde está el grupo: *rejoindre*.",
+          "Alojarse: *descendre à l'hôtel*.",
+          "Volver a su habitación: *regagner*.",
+          "Con el lugar que se deja: *quitter*.",
+          "Ir a un lugar, registro profesional: *se rendre à*.",
+          "Un cliente nuevo, por primera vez: *rencontrer*."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "sailing",
+        "titulo": "Exercice 4 : L'oncle Baptiste",
+        "consigna": "Complétez avec : **bougé, conduit, filé en douce, marché, mis en route, pour, quitter, rencontré, retrouvé, t'en aller, voyagé**.",
+        "consigna_es": "Completa el relato con las expresiones propuestas. Cada una se usa una sola vez.",
+        "fr": "Mon oncle Baptiste n'a jamais aimé rester au même endroit. À seize ans, il a [[filé en douce]] par la fenêtre, une nuit, avec vingt francs en poche. Il voulait [[quitter]] son village et voir la mer. Il s'est [[mis en route]] sans carte et a [[marché]] trois jours, jusqu'à en avoir mal aux pieds. Un routier, qui partait de Dijon [[pour]] Marseille, l'a pris dans son camion. Cet homme avait [[conduit]] toute la nuit et tombait de sommeil ; Baptiste l'a fait parler jusqu'au matin. Sur le port, il a [[rencontré]] un capitaine inconnu qui cherchait un cuisinier. « Tu sais cuisiner ? – Bien sûr », a-t-il menti. Pendant trente ans, il a [[voyagé]] sur toutes les mers du monde. Puis, dans un café de Lisbonne, il a [[retrouvé]] une amie d'enfance, qu'il n'avait pas vue depuis l'école. Au bout d'une heure, elle lui a demandé : « Et maintenant, tu vas encore [[t'en aller]] ? » Il n'a pas [[bougé]] de sa chaise. Ils sont mariés depuis vingt ans.",
+        "es": "A mi tío Baptiste nunca le gustó quedarse en el mismo sitio. A los dieciséis años se escabulló una noche por la ventana, con veinte francos en el bolsillo. Quería dejar su pueblo y ver el mar. Se puso en camino sin mapa y caminó tres días, hasta que le dolieron los pies. Un camionero que iba de Dijon a Marsella lo subió a su camión. Aquel hombre había conducido toda la noche y se caía de sueño; Baptiste lo hizo hablar hasta la mañana. En el puerto conoció a un capitán que buscaba un cocinero. «¿Sabes cocinar? – Claro», mintió. Durante treinta años viajó por todos los mares del mundo. Después, en un café de Lisboa, se reencontró con una amiga de la infancia a la que no había visto desde la escuela. Al cabo de una hora, ella le preguntó: «Y ahora, ¿vas a irte otra vez?». Él no se movió de la silla. Llevan veinte años casados.",
+        "por_que": [
+          "Irse sin que nadie lo note: *filer en douce*.",
+          "Con el lugar que se deja: *quitter*.",
+          "Emprender el camino: *se mettre en route*.",
+          "Actividad con duración, sin destino: *marcher*.",
+          "Se menciona el origen (*de Dijon*): *pour*.",
+          "Actividad al volante: *conduire*.",
+          "Un desconocido: *rencontrer*.",
+          "Actividad, sin destino: *voyager*.",
+          "Una persona conocida que vuelve a ver: *retrouver*.",
+          "Sin complemento: *s'en aller*, con el pronombre *te*.",
+          "Mover el cuerpo, sin cambiar de lugar: *bouger*."
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "draw",
+        "titulo": "Exercice 5 : Un départ",
+        "fr": "Racontez un départ important de votre vie : un voyage, un déménagement ou un nouveau travail. Qui avez-vous quitté, rencontré, retrouvé ? Utilisez au moins six verbes de la leçon.",
+        "es": "Cuente una partida importante de su vida: un viaje, una mudanza o un nuevo trabajo. ¿A quién dejó, conoció, volvió a ver? Utilice al menos seis verbos de la lección.",
+        "ayuda": "Rédigez ici votre texte (partir, quitter, rejoindre, rencontrer, retrouver, joindre, se déplacer)...",
+        "modelo_fr": "J'avais vingt-quatre ans quand j'**ai quitté** Bogota. Mon frère vivait déjà à Toulouse et je voulais le **rejoindre**. Je **suis partie** un soir de janvier, avec une seule valise. À mon arrivée, impossible de le **joindre** : son téléphone était éteint ! J'ai attendu deux heures sans **bouger**, puis je **suis allée** au centre-ville en bus. C'est là que j'**ai rencontré** Claire, qui m'a prêté son portable. Une heure plus tard, je **retrouvais** enfin mon frère devant la gare. Aujourd'hui, Claire est ma collègue, et nous **voyageons** ensemble chaque été.",
+        "modelo_es": "Tenía veinticuatro años cuando dejé Bogotá. Mi hermano ya vivía en Toulouse y quería reunirme con él. Me fui una noche de enero, con una sola maleta. Al llegar, fue imposible localizarlo: ¡tenía el teléfono apagado! Esperé dos horas sin moverme y luego fui al centro en autobús. Allí conocí a Claire, que me prestó su móvil. Una hora después, por fin me reunía con mi hermano delante de la estación. Hoy Claire es mi compañera de trabajo y viajamos juntas todos los veranos."
+      }
+    ]
+  }
+}

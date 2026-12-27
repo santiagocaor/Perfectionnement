@@ -154,6 +154,7 @@ const contraste = () => {
       return { malos, vistos, visible: !document.getElementById('miniSommaireWrapper').classList.contains('efface') };
     });
     ver(tapados.vistos && !tapados.malos.length, `el botón flotante no tapa controles en el móvil (${tapados.vistos} comprobados)`, tapados.malos.slice(0, 5).join(' | '));
+    await p.setViewportSize({ width: 1280, height: 900 });
     for (const modo of ['light', 'dark']) {
       if (modo === 'dark') await p.click('#themeToggleBtn');
       await p.reload({ waitUntil: 'load' });
