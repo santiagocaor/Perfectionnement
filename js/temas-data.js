@@ -42,9 +42,9 @@ const COURS_DATA = {
           title: "DEVANT, DERRIÈRE, EN HAUT, EN BAS",
           subtitle: "Prépositions et adverbes de lieu (2)",
           page: "14",
-          status: "planned",
-          url: "Clases/03-devant-derriere-en-haut-en-bas.html",
-          tags: ["lieu", "position", "devant", "derrière"]
+          status: "ready",
+          url: "Clases/a-le-lieu/03-devant-derriere-en-haut-en-bas/03-devant-derriere-en-haut-en-bas.html",
+          tags: ["prépositions", "adverbes", "lieu", "position", "devant", "derrière"]
         },
         {
           id: "a-04",
