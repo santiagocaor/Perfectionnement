@@ -25,13 +25,9 @@ Perfectionnement/
 ├── Clases/                              # 🌐 Fiches de cours interactives Web (HTML)
 │   ├── a-le-lieu/                       # Chapitre A · Le lieu
 │   │   ├── 01-dans-sur-a-chez/          # Dossier de la Leçon 1
-│   │   │   ├── 01-dans-sur-a-chez.html  # Leçon 1 interactive avec audio, synthèses et quiz
-│   │   │   ├── French_Spatial_Blueprint.pdf # Schéma synthétique des repères spatiaux (PDF)
-│   │   │   └── Guía_de_preposiciones_en_francés.png # Infographie visuelle HD
+│   │   │   └── 01-dans-sur-a-chez.html  # Leçon 1 interactive avec audio, synthèses et quiz
 │   │   ├── 02-dessus-dessous-dedans-dehors/ # Dossier de la Leçon 2
-│   │   │   ├── 02-dessus-dessous-dedans-dehors.html # Leçon 2 interactive
-│   │   │   ├── Código_Espacial_Francés.pdf # Fiche Synthèse Blueprint (PDF)
-│   │   │   └── Preposición_o_Adverbio_en_Francés.png # Infographie HD
+│   │   │   └── 02-dessus-dessous-dedans-dehors.html # Leçon 2 interactive
 │   │   ├── 03-devant-derriere-en-haut-en-bas/ # Dossier de la Leçon 3
 │   │   │   └── 03-devant-derriere-en-haut-en-bas.html # Leçon 3 interactive
 │   │   └── README.md
