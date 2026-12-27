@@ -72,9 +72,9 @@ const COURS_DATA = {
           title: "VENIR, ALLER, APPORTER, EMPORTER",
           subtitle: "Verbes du voyage (1)",
           page: "20",
-          status: "planned",
-          url: "Clases/06-venir-aller-apporter-emporter.html",
-          tags: ["verbes", "déplacement", "voyage", "apporter"]
+          status: "ready",
+          url: "Clases/a-le-lieu/06-venir-aller-apporter-emporter/06-venir-aller-apporter-emporter.html",
+          tags: ["verbes", "déplacement", "voyage", "apporter", "mouvement", "transport", "venir", "aller", "revenir", "retourner", "rentrer", "emporter", "amener", "emmener", "déposer"]
         },
         {
           id: "a-07",

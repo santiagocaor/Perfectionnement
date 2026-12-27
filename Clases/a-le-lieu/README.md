@@ -13,7 +13,7 @@ Ce dossier regroupe les fiches de cours interactives et les ressources pédagogi
 | **03** | **DEVANT, DERRIÈRE, EN HAUT, EN BAS** | [`03-devant-derriere-en-haut-en-bas.html`](03-devant-derriere-en-haut-en-bas/03-devant-derriere-en-haut-en-bas.html) | — | ✅ Prêt |
 | **04** | **ENTRE et PARMI, PRÈS et PROCHE** | [`04-entre-et-parmi-pres-et-proche.html`](04-entre-et-parmi-pres-et-proche/04-entre-et-parmi-pres-et-proche.html) | — | ✅ Prêt |
 | **05** | **ICI, LÀ, LÀ-BAS** | [`05-ici-la-la-bas.html`](05-ici-la-la-bas/05-ici-la-la-bas.html) | — | ✅ Prêt |
-| **06** | VENIR, ALLER, APPORTER, EMPORTER | *À venir* | — | ⏳ Planifié |
+| **06** | **VENIR, ALLER, APPORTER, EMPORTER** | [`06-venir-aller-apporter-emporter.html`](06-venir-aller-apporter-emporter/06-venir-aller-apporter-emporter.html) | — | ✅ Prêt |
 | **07** | JOINDRE, REJOINDRE, PARTIR, QUITTER | *À venir* | — | ⏳ Planifié |
 | **08** | EN CHINE, AU CHILI, À CUBA | *À venir* | — | ⏳ Planifié |
 | **09** | EN Provence, DANS le Var, AU Québec | *À venir* | — | ⏳ Planifié |
