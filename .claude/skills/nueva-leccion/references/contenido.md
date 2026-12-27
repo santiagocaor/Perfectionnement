@@ -101,9 +101,9 @@ Casos frecuentes:
 - **Ejercicio de solo lectura («Lisez, observez»):** conviértelo en unos pocos huecos con las palabras destacadas, para que el alumno las recupere tras leer.
 - **Página:** `pagina` es la de los ejercicios, que suele ser la siguiente a la de la teoría que muestra `--ruta`.
 
-El PDF no suele traer soluciones. Dedúcelas de la teoría y la consigna. En `por_que`, explica el criterio y menciona las alternativas.
+Deduce las soluciones de la teoría y la consigna, y compruébalas después con el solucionario oficial (paso 4 de la skill). En `por_que`, explica el criterio y menciona las alternativas.
 
-**Qué aceptar cuando hay varias respuestas posibles.** Acepta todas las que permiten a la vez la consigna y la regla de la lección. Si una forma se oye en la lengua corriente pero contradice la regla que se practica (*plusieurs parmi eux* cuando se enseña *plusieurs d'entre eux*), no la aceptes: menciónala en `por_que`. Aceptarla dejaría aprobar el ejercicio sin aprender la regla.
+**Qué aceptar cuando hay varias respuestas posibles.** Acepta todas las que permiten a la vez la consigna y la regla de la lección. Si una forma se oye en la lengua corriente pero contradice la regla que se practica (*plusieurs parmi eux* cuando se enseña *plusieurs d'entre eux*), no la aceptes: menciónala en `por_que`. Aceptarla dejaría aprobar el ejercicio sin aprender la regla. Las variantes que da el solucionario se aceptan siempre que respondan a la misma pregunta.
 
 ### Los graduados
 

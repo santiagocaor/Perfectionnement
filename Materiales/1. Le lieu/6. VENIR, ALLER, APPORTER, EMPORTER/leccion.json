@@ -313,7 +313,7 @@
         "items": [
           { "n": "5h", "fr": "j'ai [[emmené|déposé]] le chat chez le vétérinaire", "es": "llevé al gato al veterinario", "por_que": "Ir con un animal: *emmener*. *Déposé* es posible si lo dejas allí." },
           { "n": "5i", "fr": "je lui ai [[apporté]] un gâteau", "es": "le llevé un pastel", "por_que": "Es un regalo: siempre *apporter*." },
-          { "n": "5j", "fr": "j'ai [[déposé|emmené|amené]] la voiture au garage", "es": "dejé el coche en el taller", "por_que": "*Déposer* = llevar y dejar. *Emmené* también vale para un vehículo, y *amené* es el verbo del ejemplo de la página 20." },
+          { "n": "5j", "fr": "j'ai [[amené|déposé|emmené]] la voiture au garage", "es": "llevé el coche al taller", "por_que": "*Amener* = conducir, como en el ejemplo de la página 20. También son correctos *déposé* (llevar y dejar) y *emmené*." },
           { "n": "5k", "fr": "j'ai [[rapporté|déposé|ramené]] les livres à la bibliothèque", "es": "devolví los libros a la biblioteca", "por_que": "Los libros vuelven a su sitio: *rapporter*. *Déposé* y, al hablar, *ramené* también son posibles." },
           { "n": "5l", "fr": "j'ai [[ramené]] les enfants à la maison", "es": "llevé a los niños de vuelta a casa", "por_que": "Personas que vuelven al punto de partida: *ramener*." },
           { "n": "5m", "fr": "je n'avais pas [[emporté]] de parapluie", "es": "no me había llevado el paraguas", "por_que": "Salir de casa con un objeto: *emporter*." },
