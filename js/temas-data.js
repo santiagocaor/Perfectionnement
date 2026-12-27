@@ -128,7 +128,7 @@ const COURS_DATA = {
       topics: [
         {
           id: "b-01",
-          num: "1",
+          num: "10",
           title: "AU XXe siècle, EN été, FIN août",
           subtitle: "La date, la saison, le mois",
           page: "32",
@@ -138,7 +138,7 @@ const COURS_DATA = {
         },
         {
           id: "b-02",
-          num: "2",
+          num: "11",
           title: "À midi, LE matin, DU lundi AU jeudi",
           subtitle: "L'heure, le moment, l'intervalle",
           page: "34",
@@ -148,7 +148,7 @@ const COURS_DATA = {
         },
         {
           id: "b-03",
-          num: "3",
+          num: "12",
           title: "CHAQUE jour, TOUS les trois jours",
           subtitle: "La fréquence",
           page: "36",
@@ -158,7 +158,7 @@ const COURS_DATA = {
         },
         {
           id: "b-04",
-          num: "4",
+          num: "13",
           title: "AN / ANNÉE, JOUR / JOURNÉE",
           subtitle: "Unités de temps et nuances sémantiques",
           page: "38",
@@ -168,7 +168,7 @@ const COURS_DATA = {
         },
         {
           id: "b-05",
-          num: "5",
+          num: "14",
           title: "Ce JOUR-LÀ, la VEILLE, le LENDEMAIN",
           subtitle: "La chronologie",
           page: "40",
@@ -178,7 +178,7 @@ const COURS_DATA = {
         },
         {
           id: "b-06",
-          num: "6",
+          num: "15",
           title: "PENDANT, EN, DANS, POUR",
           subtitle: "Le moment et la durée",
           page: "42",
@@ -188,7 +188,7 @@ const COURS_DATA = {
         },
         {
           id: "b-07",
-          num: "7",
+          num: "16",
           title: "IL Y A, DEPUIS, ÇA FAIT que",
           subtitle: "L'origine et la durée",
           page: "44",
@@ -198,7 +198,7 @@ const COURS_DATA = {
         },
         {
           id: "b-08",
-          num: "8",
+          num: "17",
           title: "DÈS, DEPUIS, AUSSITÔT, À PEINE",
           subtitle: "La simultanéité et la durée (+ Tableau)",
           page: "46-48",
@@ -228,7 +228,7 @@ const COURS_DATA = {
       topics: [
         {
           id: "c-01",
-          num: "1",
+          num: "18",
           title: "UNE femme, LA femme",
           subtitle: "L'article défini et l'article indéfini",
           page: "54",
@@ -238,7 +238,7 @@ const COURS_DATA = {
         },
         {
           id: "c-02",
-          num: "2",
+          num: "19",
           title: "LES enfants, DES enfants, DE beaux enfants",
           subtitle: "L'article pluriel",
           page: "56",
@@ -248,7 +248,7 @@ const COURS_DATA = {
         },
         {
           id: "c-03",
-          num: "3",
+          num: "20",
           title: "LE directeur DE LA banque / UN directeur DE banque",
           subtitle: "Le complément du nom",
           page: "58",
@@ -258,7 +258,7 @@ const COURS_DATA = {
         },
         {
           id: "c-04",
-          num: "4",
+          num: "21",
           title: "Le nord DE LA France, l'histoire DE France",
           subtitle: "Le complément du nom : difficultés",
           page: "60",
@@ -268,7 +268,7 @@ const COURS_DATA = {
         },
         {
           id: "c-05",
-          num: "5",
+          num: "22",
           title: "DU soleil, DE LA musique, DES vacances",
           subtitle: "L'article partitif",
           page: "62",
@@ -278,7 +278,7 @@ const COURS_DATA = {
         },
         {
           id: "c-06",
-          num: "6",
+          num: "23",
           title: "Un kilo DE sucre, 200 g de sucre, PAS DE sucre...",
           subtitle: "La quantification",
           page: "64",
@@ -288,7 +288,7 @@ const COURS_DATA = {
         },
         {
           id: "c-07",
-          num: "7",
+          num: "24",
           title: "Faire DU judo, avoir LA grippe, être fou DE joie...",
           subtitle: "Articles : difficultés et locutions",
           page: "66",
@@ -298,7 +298,7 @@ const COURS_DATA = {
         },
         {
           id: "c-08",
-          num: "8",
+          num: "25",
           title: "LE ciel, LE soleil, LA mer",
           subtitle: "Le genre du nom (masculin / féminin)",
           page: "68",
@@ -308,7 +308,7 @@ const COURS_DATA = {
         },
         {
           id: "c-09",
-          num: "9",
+          num: "26",
           title: "HAUSSE de la température, BAISSE des prix...",
           subtitle: "Nominalisations de verbes et adjectifs",
           page: "70",
@@ -318,7 +318,7 @@ const COURS_DATA = {
         },
         {
           id: "c-10",
-          num: "10",
+          num: "27",
           title: "LES YEUX NOIRS, DES YEUX MAGNIFIQUES...",
           subtitle: "L'article et les parties du corps",
           page: "74",
@@ -328,7 +328,7 @@ const COURS_DATA = {
         },
         {
           id: "c-11",
-          num: "11",
+          num: "28",
           title: "UN PETIT commerçant, un commerçant PETIT...",
           subtitle: "La place des adjectifs et particularités",
           page: "76-77",
@@ -358,47 +358,47 @@ const COURS_DATA = {
       topics: [
         {
           id: "d-01",
-          num: "1",
-          title: "JE, TU, IL... MOI, TOI, LUI...",
-          subtitle: "Les pronoms personnels sujets et toniques",
+          num: "29",
+          title: "ÇA ou IL ?",
+          subtitle: "Pronom sujet neutre ou impersonnel",
           page: "84",
           status: "planned",
-          url: "Clases/d01-pronoms-personnels.html",
-          tags: ["pronoms", "personnels", "toniques"]
+          url: "Clases/29-ca-ou-il.html",
+          tags: ["pronoms", "sujet", "neutre", "impersonnel", "ça", "il"]
         },
         {
           id: "d-02",
-          num: "2",
-          title: "ME, TE, SE, NOUS, VOUS",
-          subtitle: "Les verbes pronominaux",
-          page: "86",
+          num: "30",
+          title: "ÇA, C'EST, IL EST",
+          subtitle: "« Ça » ou « C'est », « C'est » ou « Il est »",
+          page: "86-88",
           status: "planned",
-          url: "Clases/d02-verbes-pronominaux.html",
-          tags: ["pronominaux", "réfléchis", "réciproques"]
+          url: "Clases/30-ca-c-est-il-est.html",
+          tags: ["pronoms", "ça", "c'est", "il est"]
         },
         {
           id: "d-03",
-          num: "3",
-          title: "Il lui donne, il leur donne, il s'achète...",
-          subtitle: "Pronoms compléments indirects : difficultés",
-          page: "88",
+          num: "31",
+          title: "MOI, je... TOI, tu... LUI, il",
+          subtitle: "Pronoms personnels sujets et toniques",
+          page: "90",
           status: "planned",
-          url: "Clases/d03-pronoms-indirects.html",
-          tags: ["pronoms", "indirects", "lui", "leur"]
+          url: "Clases/31-moi-je-toi-tu-lui-il.html",
+          tags: ["pronoms", "personnels", "sujets", "toniques"]
         },
         {
           id: "d-04",
-          num: "4",
-          title: "Tableau récapitulatif des pronoms",
+          num: "32",
+          title: "JE LE vois. JE LUI parle. Je LUI ressemble.",
           subtitle: "Pronoms compléments directs et indirects",
-          page: "90",
+          page: "92",
           status: "planned",
-          url: "Clases/d04-tableau-recapitulatif-pronoms.html",
-          tags: ["tableau", "COD", "COI"]
+          url: "Clases/32-je-le-vois-je-lui-parle-je-lui-ressemble.html",
+          tags: ["pronoms", "compléments", "COD", "COI"]
         },
         {
           id: "d-05",
-          num: "5",
+          num: "33",
           title: "Je L'interroge. Je LUI pose une question",
           subtitle: "Pronoms compléments directs et indirects : difficultés",
           page: "96",
@@ -408,7 +408,7 @@ const COURS_DATA = {
         },
         {
           id: "d-06",
-          num: "6",
+          num: "34",
           title: "EN, Y, LE -- de LUI, d'ELLE, d'EUX",
           subtitle: "Pronoms compléments neutres et postposés",
           page: "98",
@@ -418,7 +418,7 @@ const COURS_DATA = {
         },
         {
           id: "d-07",
-          num: "7",
+          num: "35",
           title: "TABLEAU RÉCAPITULATIF des pronoms",
           subtitle: "Verbes et pronoms compléments",
           page: "100",
@@ -428,7 +428,7 @@ const COURS_DATA = {
         },
         {
           id: "d-08",
-          num: "8",
+          num: "36",
           title: "Je LES invite, je LES ai invités...",
           subtitle: "Place des pronoms compléments (1 ou 2 pronoms, négation)",
           page: "102-106",
@@ -438,7 +438,7 @@ const COURS_DATA = {
         },
         {
           id: "d-09",
-          num: "9",
+          num: "37",
           title: "QUELQU'UN, N'IMPORTE QUI, QUICONQUE...",
           subtitle: "Pronoms et adjectifs indéfinis d'identité",
           page: "108",
@@ -448,7 +448,7 @@ const COURS_DATA = {
         },
         {
           id: "d-10",
-          num: "10",
+          num: "38",
           title: "QUELQUES-UNS, PLUSIEURS, CHACUN",
           subtitle: "Pronoms et adjectifs indéfinis de quantité",
           page: "110",
@@ -458,7 +458,7 @@ const COURS_DATA = {
         },
         {
           id: "d-11",
-          num: "11",
+          num: "39",
           title: "TOUT, TOUTE, TOUS, TOUTES",
           subtitle: "Adjectif, pronom et adverbe indéfinis",
           page: "112-114",
@@ -468,7 +468,7 @@ const COURS_DATA = {
         },
         {
           id: "d-12",
-          num: "12",
+          num: "40",
           title: "QUI, QUE, DONT, OÙ",
           subtitle: "Pronoms relatifs simples",
           page: "116",
@@ -478,7 +478,7 @@ const COURS_DATA = {
         },
         {
           id: "d-13",
-          num: "13",
+          num: "41",
           title: "LEQUEL, AUQUEL, DUQUEL...",
           subtitle: "Pronoms relatifs composés",
           page: "120",
@@ -488,7 +488,7 @@ const COURS_DATA = {
         },
         {
           id: "d-14",
-          num: "14",
+          num: "42",
           title: "CE QUI..., CE QUE..., CE DONT...",
           subtitle: "Pronom relatif neutre et mise en relief",
           page: "124",
@@ -498,7 +498,7 @@ const COURS_DATA = {
         },
         {
           id: "d-15",
-          num: "15",
+          num: "43",
           title: "QUI EST-CE QUI... ? QU'EST-CE QUI... ?",
           subtitle: "Pronoms interrogatifs et pronoms relatifs",
           page: "126",
@@ -528,7 +528,7 @@ const COURS_DATA = {
       topics: [
         {
           id: "e-01",
-          num: "1",
+          num: "44",
           title: "Je VAIS PARTIR. Je PARTIRAI.",
           subtitle: "Le futur proche et le futur simple",
           page: "132",
@@ -538,7 +538,7 @@ const COURS_DATA = {
         },
         {
           id: "e-02",
-          num: "2",
+          num: "45",
           title: "IL NEIGEAIT, J'AI GLISSÉ.",
           subtitle: "L'imparfait et le passé composé (1)",
           page: "134",
@@ -548,7 +548,7 @@ const COURS_DATA = {
         },
         {
           id: "e-03",
-          num: "3",
+          num: "46",
           title: "Avant, je FUMAIS, J'AI FUMÉ pendant 20 ans...",
           subtitle: "L'imparfait et le passé composé (2)",
           page: "138",
@@ -558,7 +558,7 @@ const COURS_DATA = {
         },
         {
           id: "e-04",
-          num: "4",
+          num: "47",
           title: "Elle le VIT. Elle l'APPELA. Elle COURUT vers lui...",
           subtitle: "Le passé simple",
           page: "142",
@@ -568,7 +568,7 @@ const COURS_DATA = {
         },
         {
           id: "e-05",
-          num: "5",
+          num: "48",
           title: "Dès que j'AVAIS FAIT / J'EUS FAIT / J'AURAI FAIT...",
           subtitle: "Plus-que-parfait, passé antérieur, futur antérieur",
           page: "144",
@@ -578,7 +578,7 @@ const COURS_DATA = {
         },
         {
           id: "e-06",
-          num: "6",
+          num: "49",
           title: "LES TEMPS du PASSÉ : difficultés",
           subtitle: "Passé composé, imparfait et plus-que-parfait",
           page: "148-150",
@@ -588,7 +588,7 @@ const COURS_DATA = {
         },
         {
           id: "e-07",
-          num: "7",
+          num: "50",
           title: "Les TEMPS de l'INDICATIF",
           subtitle: "Formation des temps simples et composés",
           page: "154-156",
@@ -598,7 +598,7 @@ const COURS_DATA = {
         },
         {
           id: "e-08",
-          num: "8",
+          num: "51",
           title: "ILS SE SONT VUS, ILS SE SONT PLU.",
           subtitle: "Accord du participe passé avec être, avoir et infinitif",
           page: "158-160",
@@ -608,7 +608,7 @@ const COURS_DATA = {
         },
         {
           id: "e-09",
-          num: "9",
+          num: "52",
           title: "NE ... PAS, NE ... RIEN, NE ... PERSONNE.",
           subtitle: "Formes et place de la négation",
           page: "164-168",
@@ -638,7 +638,7 @@ const COURS_DATA = {
       topics: [
         {
           id: "f-01",
-          num: "1",
+          num: "53",
           title: "Tu crois qu'IL VIENDRA ? J'aimerais qu'IL VIENNE.",
           subtitle: "Subjonctif : verbes introducteurs (1)",
           page: "174",
@@ -648,7 +648,7 @@ const COURS_DATA = {
         },
         {
           id: "f-02",
-          num: "2",
+          num: "54",
           title: "CROYEZ-VOUS qu'IL SOIT coupable ? SUPPOSONS qu'il le SOIT",
           subtitle: "Subjonctif : verbes introducteurs (2)",
           page: "178",
@@ -658,7 +658,7 @@ const COURS_DATA = {
         },
         {
           id: "f-03",
-          num: "3",
+          num: "55",
           title: "Il faut que JE PARTE. IL se peut qu'IL PLEUVE...",
           subtitle: "Subjonctif : formes impersonnelles",
           page: "180",
@@ -668,7 +668,7 @@ const COURS_DATA = {
         },
         {
           id: "f-04",
-          num: "4",
+          num: "56",
           title: "JE cherche un studio QUI SOIT bon marché.",
           subtitle: "Subjonctif : subordonnées relatives",
           page: "182",
@@ -678,7 +678,7 @@ const COURS_DATA = {
         },
         {
           id: "f-05",
-          num: "5",
+          num: "57",
           title: "AVANT QU'il ne PARTE / JUSQU'À CE QU'il PARTE",
           subtitle: "Expressions de temps suivies du subjonctif (+ Tableau)",
           page: "184-186",
@@ -688,7 +688,7 @@ const COURS_DATA = {
         },
         {
           id: "f-06",
-          num: "6",
+          num: "58",
           title: "FORMATION du SUBJONCTIF",
           subtitle: "Présent, passé, imparfait et plus-que-parfait",
           page: "188-190",
@@ -698,7 +698,7 @@ const COURS_DATA = {
         },
         {
           id: "f-07",
-          num: "7",
+          num: "59",
           title: "S'IL FAISAIT beau, ON IRAIT à la plage",
           subtitle: "La condition : les hypothèses avec « si » & conditionnel",
           page: "192",
@@ -708,7 +708,7 @@ const COURS_DATA = {
         },
         {
           id: "f-08",
-          num: "8",
+          num: "60",
           title: "IL FERAIT beau, ON IRAIT à la plage",
           subtitle: "La condition : les hypothèses sans « si »",
           page: "196",
@@ -718,7 +718,7 @@ const COURS_DATA = {
         },
         {
           id: "f-09",
-          num: "9",
+          num: "61",
           title: "LES SUBORDONNÉES de CONDITION",
           subtitle: "La condition : indicatif ou subjonctif",
           page: "198",
@@ -728,7 +728,7 @@ const COURS_DATA = {
         },
         {
           id: "f-10",
-          num: "10",
+          num: "62",
           title: "Ce pull A ÉTÉ FABRIQUÉ en Chine. IL SE LAVE à 30°",
           subtitle: "La forme passive et tournures passives",
           page: "200",
@@ -738,7 +738,7 @@ const COURS_DATA = {
         },
         {
           id: "f-11",
-          num: "11",
+          num: "63",
           title: "Maigrissez EN DORMANT ! Cherche vendeur AYANT voiture.",
           subtitle: "Le gérondif et le participe présent",
           page: "202",
@@ -748,7 +748,7 @@ const COURS_DATA = {
         },
         {
           id: "f-12",
-          num: "12",
+          num: "64",
           title: "Un homme PRÉVOYANT, Une femme PRÉVOYANTE.",
           subtitle: "L'adjectif verbal",
           page: "204",
@@ -758,7 +758,7 @@ const COURS_DATA = {
         },
         {
           id: "f-13",
-          num: "13",
+          num: "65",
           title: "Il m'a dit qu'il AVAIT vingt ans et qu'il ALLAIT se marier.",
           subtitle: "Le discours indirect et concordance des temps",
           page: "206",
@@ -788,7 +788,7 @@ const COURS_DATA = {
       topics: [
         {
           id: "g-01",
-          num: "1",
+          num: "66",
           title: "PARCE QUE, COMME, PUISQUE, CAR",
           subtitle: "La cause (1)",
           page: "214",
@@ -798,7 +798,7 @@ const COURS_DATA = {
         },
         {
           id: "g-02",
-          num: "2",
+          num: "67",
           title: "À CAUSE de, GRÂCE à, FAUTE de, POUR, PAR",
           subtitle: "La cause (2)",
           page: "218",
@@ -808,7 +808,7 @@ const COURS_DATA = {
         },
         {
           id: "g-03",
-          num: "3",
+          num: "68",
           title: "D'AUTANT PLUS que, NON que, SOIT que",
           subtitle: "La cause (3)",
           page: "220",
@@ -818,7 +818,7 @@ const COURS_DATA = {
         },
         {
           id: "g-04",
-          num: "4",
+          num: "69",
           title: "SACHANT que, AYANT COMPRIS que",
           subtitle: "La cause (4) : participes et gérondifs",
           page: "222",
@@ -828,7 +828,7 @@ const COURS_DATA = {
         },
         {
           id: "g-05",
-          num: "5",
+          num: "70",
           title: "DONC, ALORS, D'OÙ, PAR CONSÉQUENT",
           subtitle: "La conséquence (1)",
           page: "224",
@@ -838,7 +838,7 @@ const COURS_DATA = {
         },
         {
           id: "g-06",
-          num: "6",
+          num: "71",
           title: "SI, TELLEMENT, TANT, TEL",
           subtitle: "La conséquence (2)",
           page: "226",
@@ -848,7 +848,7 @@ const COURS_DATA = {
         },
         {
           id: "g-07",
-          num: "7",
+          num: "72",
           title: "TROP pour que, ASSEZ pour que, SANS que",
           subtitle: "La conséquence (3)",
           page: "228",
@@ -858,7 +858,7 @@ const COURS_DATA = {
         },
         {
           id: "g-08",
-          num: "8",
+          num: "73",
           title: "POUR que, AFIN que, DE SORTE que",
           subtitle: "Le but (la finalité)",
           page: "230",
@@ -868,7 +868,7 @@ const COURS_DATA = {
         },
         {
           id: "g-09",
-          num: "9",
+          num: "74",
           title: "PROVOQUER, ATTEINDRE, AVOIR un IMPACT",
           subtitle: "Verbes et noms de cause, conséquence et but",
           page: "232-236",
@@ -878,7 +878,7 @@ const COURS_DATA = {
         },
         {
           id: "g-10",
-          num: "10",
+          num: "75",
           title: "MAIS, CEPENDANT, TOUTEFOIS",
           subtitle: "L'opposition et la concession (1)",
           page: "238",
@@ -888,7 +888,7 @@ const COURS_DATA = {
         },
         {
           id: "g-11",
-          num: "11",
+          num: "76",
           title: "BIEN que, QUOIQUE, QUI que, QUOI que",
           subtitle: "L'opposition et la concession (2)",
           page: "240",
@@ -898,7 +898,7 @@ const COURS_DATA = {
         },
         {
           id: "g-12",
-          num: "12",
+          num: "77",
           title: "OR, AVOIR BEAU, QUITTE À",
           subtitle: "L'opposition et la concession (3)",
           page: "242",
@@ -908,7 +908,7 @@ const COURS_DATA = {
         },
         {
           id: "g-13",
-          num: "13",
+          num: "78",
           title: "EN EFFET, EN FAIT, D'AILLEURS, PAR AILLEURS",
           subtitle: "L'explication et la justification",
           page: "244",
@@ -918,7 +918,7 @@ const COURS_DATA = {
         },
         {
           id: "g-14",
-          num: "14",
+          num: "79",
           title: "PLUS, MOINS, AUTANT, BIEN, MIEUX, MEILLEUR",
           subtitle: "Comparatifs et superlatifs",
           page: "246",
@@ -928,7 +928,7 @@ const COURS_DATA = {
         },
         {
           id: "g-15",
-          num: "15",
+          num: "80",
           title: "COMME, AINSI QUE, LE MÊME, TEL",
           subtitle: "La comparaison (la similitude)",
           page: "248",
@@ -938,7 +938,7 @@ const COURS_DATA = {
         },
         {
           id: "g-16",
-          num: "16",
+          num: "81",
           title: "CONJONCTIONS et TEMPS des verbes",
           subtitle: "Tableau récapitulatif complet",
           page: "250/251",
@@ -948,7 +948,7 @@ const COURS_DATA = {
         },
         {
           id: "g-17",
-          num: "17",
+          num: "82",
           title: "LES PRÉPOSITIONS (1) : suivies d'un verbe",
           subtitle: "Verbes sans préposition, avec DE ou À",
           page: "252-256",
@@ -958,7 +958,7 @@ const COURS_DATA = {
         },
         {
           id: "g-18",
-          num: "18",
+          num: "83",
           title: "LES PRÉPOSITIONS (2) : suivies d'un nom",
           subtitle: "Régimes prépositionnels nominaux",
           page: "258",
@@ -968,7 +968,7 @@ const COURS_DATA = {
         },
         {
           id: "g-19",
-          num: "19",
+          num: "84",
           title: "L'ORGANISATION du DISCOURS (1)",
           subtitle: "Emploi des mots de liaison et connecteurs logiques",
           page: "260-264",
@@ -978,7 +978,7 @@ const COURS_DATA = {
         },
         {
           id: "g-20",
-          num: "20",
+          num: "85",
           title: "L'ORGANISATION du DISCOURS (2)",
           subtitle: "Difficultés, nuances et registres de langue",
           page: "272",

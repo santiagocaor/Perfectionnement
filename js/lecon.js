@@ -1,5 +1,5 @@
 // Interactivité commune aux leçons (à partir de la leçon 03) : audio, exercices, rédactions.
-// La page indique son identifiant avec <body data-lecon="leconN">.
+// La page indique l'identifiant du sujet (js/temas-data.js) avec <body data-lecon="a-03">.
 
 // 1. MOTEUR AUDIO VOCAL NATUREL (WEB SPEECH API)
 let currentSpeed = 1.0;
