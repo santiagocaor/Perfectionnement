@@ -5,7 +5,8 @@
 3. [Campos de teoría](#campos-de-teoría)
 4. [Tachados](#tachados)
 5. [Ejercicios](#ejercicios)
-6. [Recursos](#recursos)
+6. [Bilans](#bilans)
+7. [Recursos](#recursos)
 
 ## Criterios de calidad
 
@@ -116,6 +117,18 @@ Cinco ejercicios nuevos, de menor a mayor dificultad:
 5. Expresión escrita (`redaccion`), con un modelo que use de verdad lo estudiado.
 
 Si la consigna da una lista de palabras, cada una se usa una sola vez y el contexto descarta las demás. Si un hueco admite dos, cambia la frase: es mejor que aceptar ambas. Reparte las reglas de la lección entre los cinco; no evalúes solo las fáciles.
+
+## Bilans
+
+La récréation y el sondage-test de cada parte van juntos en una página (`id`: `a-rec-1`). Modelo: `Materiales/1. Le lieu/Récréation n° 1 & Sondage-test n° 1/leccion.json`.
+
+- No llevan `regla`, `tabla`, `modulos`, `pares`, `alertas` ni `tachados`. En su lugar:
+- **`repaso`**: una entrada por lección de la parte, con `leccion` (número), `clave` (la idea que hay que recordar), `fr`, `es` y `nota`. La página enlaza cada lección.
+- **`libro`**: los juegos de la récréation. Los textos con derechos de autor (humoristas, canciones) no se copian: unas pocas pistas breves, como en cualquier ejercicio del libro.
+- **`test`**: `pagina`, `puntos` y `ejercicio`, de tipo `frases`, con un ítem por punto. Cada ítem lleva `leccion`, la que hay que repasar si falla; al corregir, la página da la nota y enlaza esas lecciones. `grupo` pone un título encima del ítem («Question 1 (6 points)»).
+- **`graduados`**: repaso propio que mezcle todas las lecciones: elegir entre dos opciones, un relato y una redacción.
+
+**`lectura`** es un tipo de ejercicio sin huecos, para textos de dominio público (autor muerto hace más de 70 años): `fr` (`\n` entre versos, `\n\n` entre estrofas), `es`, `fuente` y `nota` (lista de observaciones que enlazan el texto con las lecciones).
 
 ## Recursos
 

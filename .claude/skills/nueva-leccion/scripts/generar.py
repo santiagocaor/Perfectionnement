@@ -42,7 +42,7 @@ def slugify(s):
 
 
 def temario():
-    """Lista ordenada de las lecciones numeradas (sin récréations ni tests)."""
+    """Lista ordenada de las lecciones y de los bilans (récréation + test), que cierran cada capítulo."""
     js = ('const fs=require("fs");console.log(JSON.stringify(new Function('
           'fs.readFileSync(process.argv[1],"utf8")+";return COURS_DATA")()))')
     datos = json.loads(subprocess.run(['node', '-e', js, os.path.join(RAIZ, 'js/temas-data.js')],
@@ -50,8 +50,9 @@ def temario():
     temas = []
     for i, sec in enumerate(datos['sections'], 1):
         for t in sec['topics']:
-            if t['num'].isdigit():
-                t.update(capitulo=sec['title'], n_cap=i, letra=t['id'][0], orden=len(temas) + 1)
+            bilan = re.fullmatch(r'[a-z]-rec-(\d+)', t['id'])
+            if t['num'].isdigit() or bilan:
+                t.update(capitulo=sec['title'], n_cap=i, letra=t['id'][0], orden=len(temas) + 1, bilan=bilan and int(bilan[1]))
                 temas.append(t)
     return temas
 
@@ -67,9 +68,9 @@ def rutas(t, slug=None):
     if t['status'] == 'ready' and t['url'].count('/') == 3:
         pagina = t['url']
     else:
-        s = f"{int(t['num']):02}-{slug or slugify(t['title'])}"
+        s = f"recreation-et-test-{t['bilan']}" if t['bilan'] else f"{int(t['num']):02}-{slug or slugify(t['title'])}"
         pagina = f"{carpeta('Clases', t['letra'] + '-')}/{s}/{s}.html"
-    nombre = re.sub(r'\s*[/\\:*?"<>|]+\s*', ' - ', f"{t['num']}. {t['title']}").strip(' -.')
+    nombre = re.sub(r'\s*[/\\:*?"<>|]+\s*', ' - ', t['title'] if t['bilan'] else f"{t['num']}. {t['title']}").strip(' -.')
     base = f"{carpeta('Materiales', str(t['n_cap']) + '. ')}/{nombre}"
     return dict(html=pagina, md=f'{base}/{nombre}.md', json=f'{base}/leccion.json')
 
@@ -116,6 +117,9 @@ def contiene(patron, texto):
 
 # ------------------------------------------------------------------ validación
 ESPANOL = re.compile(r'[¿¡ñáíóú]|\b(el|los|las|una|con|para|del|donde|entre los|entre las)\b', re.I)
+
+
+es_bilan = lambda d: '-rec-' in d.get('id', '')
 
 
 class Validador:
@@ -183,17 +187,33 @@ class Validador:
                     self.frances.append((lugar, resuelto(e['fr'], k)))
                 if del_libro:
                     self.err.append(f'{lugar}: no se transcriben textos del libro; usa «frases» con pistas breves')
+        elif tipo == 'lectura':
+            if self.campos(e, lugar, 'fr', 'es', 'fuente', 'nota'):
+                self.frances.append((lugar, e['fr']))
         elif tipo == 'redaccion':
             if self.campos(e, lugar, 'fr', 'es', 'modelo_fr', 'modelo_es'):
                 self.frances += [(lugar, e['fr']), (lugar, e['modelo_fr'])]
         else:
-            self.err.append(f'{lugar}: tipo desconocido «{tipo}» (frases, texto o redaccion)')
+            self.err.append(f'{lugar}: tipo desconocido «{tipo}» (frases, texto, lectura o redaccion)')
 
     def todo(self):
         d = self.d
-        self.campos(d, 'lección', 'id', 'subtitulo_es', 'intro', 'regla', 'tabla', 'modulos',
-                    'pares', 'alertas', 'libro', 'graduados')
-        if 'tachados' not in d:
+        bilan = es_bilan(d)
+        self.campos(d, 'lección', 'id', 'subtitulo_es', 'intro', 'libro', 'graduados',
+                    *(['repaso', 'test'] if bilan else ['regla', 'tabla', 'modulos', 'pares', 'alertas']))
+        for i, x in enumerate(d.get('repaso', []), 1):
+            self.campos(x, f'repaso[{i}]', 'leccion', 'clave')
+            self.ejemplo(x, f'repaso[{i}]')
+        if bilan and self.campos(d.get('test', {}), 'test', 'pagina', 'puntos', 'ejercicio'):
+            e = d['test']['ejercicio']
+            self.ejercicio(e, 'test', True)
+            repasadas = {x.get('leccion') for x in d.get('repaso', [])}
+            for i, it in enumerate(e.get('items', []), 1):
+                if it.get('leccion') not in repasadas:
+                    self.err.append(f'test ítem {i}: «leccion» debe ser una de las del repaso')
+            if len(e.get('items', [])) != d['test']['puntos']:
+                self.err.append(f"test: {len(e.get('items', []))} huecos y {d['test']['puntos']} puntos")
+        if 'tachados' not in d and not bilan:
             self.err.append('lección: falta «tachados» (usa [] solo si el libro no tacha nada)')
         self.marcas(d)
         for i, f in enumerate(d.get('tabla', []), 1):
@@ -324,9 +344,8 @@ def h3(t, id=None, top=28):
     return f'      <h3 class="section-topic-title"{i} style="margin-top: {top}px;">{fmt(t)}</h3>'
 
 
-def pagina(d, t, temas, dir_pagina):
-    O = []
-    w = O.append
+def teoria(d, w, O):
+    """Pasos 1 y 2 de una lección. Devuelve su índice."""
     indice = [('sec-theorie', 'psychology', 'Regla y error raíz'), ('sec-tableau', 'table_chart', 'Tabla de decisión'),
               ('sec-contrastes', 'compare_arrows', 'Pares mínimos'),
               ('sec-alertes', 'warning', 'Alertas y fonética' if d.get('fonetica') else 'Alertas')]
@@ -410,16 +429,46 @@ def pagina(d, t, temas, dir_pagina):
         for x in f['items']:
             w(f'          <li><strong>{oible(esc(x["texto"]))} {x["ipa"]}</strong> ({fmt(x["es"])}): {fmt(x["nota"])} {oir(x["texto"])}</li>')
         w('        </ul>\n      </div>\n')
+    return indice
+
+
+def formulas(d, w):
+    w(h3('Casos Particulares y Fórmulas Fijas', 'sec-particuliers') + '\n      <div class="exercise-items-list">')
+    for f in d['formulas']:
+        w(f'        <div class="exercise-row-item">\n          <strong>{f.get("emoji", "")} {fmt(f["titulo"])}</strong>')
+        for x in f['items']:
+            nota = f' → {fmt(x["nota"])}' if x.get('nota') else ''
+            w(f'          <div>• <em><strong>{fmt(x["fr"])}</strong></em> {oir(x["fr"])} ({fmt(x["es"])}){nota}.</div>')
+        w('        </div>')
+    w('      </div>')
+
+
+def enlace_leccion(n, temas, dir_pagina):
+    v = next(x for x in temas if x['num'] == str(n))
+    return f'<a href="{os.path.relpath(v["url"], dir_pagina)}" style="color: var(--md-sys-color-primary); font-weight: 700;">Lección {n}: {esc(v["title"])}</a>'
+
+
+def repaso(d, w, temas, dir_pagina):
+    """Teoría de un bilan: una idea por lección, con su enlace. Devuelve su índice."""
+    w(comentario('REPASO DE LAS LECCIONES'))
+    w(tarjeta('main', 'sec-repaso', 'psychology', 'Repaso rápido antes de empezar'))
+    for p in d['intro']:
+        w(f'      <p style="font-size: 1.02rem; margin-bottom: 14px;">{fmt(p)}</p>')
+    w('      <div class="exercise-items-list">')
+    for x in d['repaso']:
+        w(f'        <div class="exercise-row-item">\n          <div>{enlace_leccion(x["leccion"], temas, dir_pagina)}</div>\n          <div>{fmt(x["clave"])}</div>\n'
+          f'          <div class="example-sentence-row">\n            {ejemplo(x, " " * 12)}\n          </div>\n        </div>')
+    w('      </div>\n')
+    return [('sec-repaso', 'psychology', 'Repaso rápido')]
+
+
+def pagina(d, t, temas, dir_pagina):
+    O = []
+    w = O.append
+    indice = repaso(d, w, temas, dir_pagina) if t['bilan'] else teoria(d, w, O)
     if d.get('formulas'):
         indice.append(('sec-particuliers', 'forum', 'Fórmulas fijas'))
-        w(h3('Casos Particulares y Fórmulas Fijas', 'sec-particuliers') + '\n      <div class="exercise-items-list">')
-        for f in d['formulas']:
-            w(f'        <div class="exercise-row-item">\n          <strong>{f.get("emoji", "")} {fmt(f["titulo"])}</strong>')
-            for x in f['items']:
-                nota = f' → {fmt(x["nota"])}' if x.get('nota') else ''
-                w(f'          <div>• <em><strong>{fmt(x["fr"])}</strong></em> {oir(x["fr"])} ({fmt(x["es"])}){nota}.</div>')
-            w('        </div>')
-        w('      </div>')
+        formulas(d, w)
     w('    </main>')
 
     # Recursos (solo si existen)
@@ -460,7 +509,7 @@ def pagina(d, t, temas, dir_pagina):
         w('    </section>')
 
     # Ejercicios
-    todos = d['libro']['ejercicios'] + d['graduados']['ejercicios']
+    todos = d['libro']['ejercicios'] + ([d['test']['ejercicio']] if t['bilan'] else []) + d['graduados']['ejercicios']
     total = sum(len(huecos(e.get('fr', ''))) + sum(len(huecos(i['fr'])) for i in e.get('items', [])) for e in todos)
     w(comentario('PROGRESO DE LOS EJERCICIOS'))
     w(f'''    <div class="progress-tracker-card" id="sec-exercices">
@@ -477,7 +526,9 @@ def pagina(d, t, temas, dir_pagina):
         audio = ''
         if e['tipo'] == 'texto':
             audio = '\n          ' + oir_todo(resuelto(e['fr']), 'Écouter le texte')
-        elif e['tipo'] == 'frases' and not id.startswith('ex-livre'):
+        elif e['tipo'] == 'lectura':
+            audio = '\n          ' + oir_todo(e['fr'], 'Écouter le texte')
+        elif e['tipo'] == 'frases' and id.startswith('ex-grad'):
             audio = '\n          ' + oir_todo(' '.join(resuelto(i['fr']) for i in e['items']), 'Écouter les solutions')
         w(f'''
       <div class="exercise-block" id="{id}">
@@ -489,6 +540,8 @@ def pagina(d, t, temas, dir_pagina):
 ''')
         if e['tipo'] == 'redaccion':
             return redaccion(e, id)
+        if e['tipo'] == 'lectura':
+            return lectura(e)
         ces = f'\n          <span style="font-size: 0.85rem; color: var(--text-muted);">{fmt(e["consigna_es"])}</span>' if e.get('consigna_es') else ''
         w(f'        <div class="exercise-consigna">\n          <span>{consigna(e)}</span>{ces}\n        </div>\n')
         soluciones = []
@@ -503,6 +556,10 @@ def pagina(d, t, temas, dir_pagina):
                     elif x.strip():
                         h += f'\n              <span>{fmt(x.strip())}</span>'
                 dicho = it.get('audio') or resuelto(it['fr']).split(' → ')[-1]
+                if it.get('grupo'):
+                    w(f'          <div style="font-weight: 700; margin-top: 10px; color: var(--md-sys-color-primary);">{oible(esc(it["grupo"]))}</div>')
+                if it.get('leccion'):
+                    h = h.replace('data-answers=', f'data-lecon="{it["leccion"]}" data-answers=')
                 w(f'          <div class="exercise-row-item">\n            <div class="exercise-row-q">\n              <span class="item-num">{n}.</span>{h}\n              {oir(dicho)}\n            </div>\n            <div class="translation-text">({fmt(it["es"])})</div>\n          </div>')
                 soluciones.append((n, trozos[1], it['por_que']))
             w('        </div>')
@@ -531,7 +588,7 @@ def pagina(d, t, temas, dir_pagina):
             {ic("refresh")} Recommencer
           </button>
           <span class="feedback-badge" id="{id}-score" style="display: none;"></span>
-        </div>
+        </div>{diagnostico(e, id)}
 
         <details class="profrance-details">
           <summary class="profrance-summary">
@@ -541,6 +598,36 @@ def pagina(d, t, temas, dir_pagina):
 {filas}
           </div>
         </details>
+      </div>''')
+
+    def diagnostico(e, id):
+        """Nota del test y lecciones que conviene repasar (js/lecon.js la rellena al corregir)."""
+        lecciones = sorted({i['leccion'] for i in e.get('items', []) if i.get('leccion')})
+        if not lecciones:
+            return ''
+        filas = '\n'.join(f'            <li data-lecon="{n}">{enlace_leccion(n, temas, dir_pagina)} <span></span></li>' for n in lecciones)
+        return f'''
+        <div class="profrance-box box-info test-bilan" id="{id}-bilan" style="margin-top: 16px;" aria-live="polite" hidden>
+          <div class="box-title">{ic("school")}<span class="test-note"></span></div>
+          <p class="test-conseil" style="font-size: 0.96rem;"></p>
+          <ul style="padding-left: 20px; margin-top: 8px;">
+{filas}
+          </ul>
+        </div>'''
+
+    def lectura(e):
+        versos = '<br><br>\n          '.join('<br>\n          '.join(oible(esc(v)).replace('class="fr"', 'class="fr fr-phrase"', 1) for v in x.split('\n')) for x in e['fr'].split('\n\n'))
+        w(f'''        <div style="background-color: var(--md-sys-color-surface-container-low); padding: 20px; border-radius: 14px; line-height: 2; border: 1px solid var(--md-sys-color-surface-variant); margin-bottom: 18px;">
+          {versos}
+          <p style="margin-top: 12px; font-size: 0.88rem; color: var(--text-secondary);">{fmt(e["fuente"])}</p>
+        </div>
+        <details class="profrance-details" style="margin-bottom: 18px;">
+          <summary class="profrance-summary">{ic("translate")} Ver la traducción de apoyo</summary>
+          <div class="profrance-details-content"><p style="line-height: 1.7;">{fmt(e["es"]).replace(chr(10), "<br>")}</p></div>
+        </details>
+        <div style="display: flex; flex-direction: column; gap: 6px;">
+{chr(10).join("          <p>• " + fmt(x) + "</p>" for x in e["nota"])}
+        </div>
       </div>''')
 
     def redaccion(e, id):
@@ -578,21 +665,30 @@ def pagina(d, t, temas, dir_pagina):
       </div>''')
 
     pag = d['libro']['pagina']
-    indice += [('sec-exercices-livre', 'auto_stories', 'Exercices du Livre'), ('sec-exercices-gradues', 'fitness_center', 'Exercices Gradués')]
+    nombre = f"Récréation n° {t['bilan']}" if t['bilan'] else 'Exercices du Livre'
+    indice.append(('sec-exercices-livre', 'auto_stories', nombre))
     w(comentario('EJERCICIOS DEL LIBRO (PISTAS Y CORRECCIÓN)'))
-    w(tarjeta('section', 'sec-exercices-livre', 'auto_stories', oible(f'Exercices du Livre (Manuel de Référence, p. {pag})')))
+    w(tarjeta('section', 'sec-exercices-livre', 'auto_stories', oible(f'{nombre} (Manuel de Référence, p. {pag})')))
     donde = f'las **páginas {pag}**' if '-' in str(pag) else f'la **página {pag}**'
     w(f'      <div class="profrance-box box-info" style="margin-bottom: 20px;">\n        <div class="box-title">{ic("menu_book")}<span>Cómo usar esta sección</span></div>\n        <p style="font-size: 0.96rem;">{fmt(f"Abre tu manual en {donde}. Aquí tienes el número de cada hueco y una pista breve; escribe tu respuesta y compruébala. Los enunciados completos están en el libro.")}</p>\n      </div>')
     for i, e in enumerate(d['libro']['ejercicios'], 1):
         bloque(e, f'ex-livre-{i}')
     w('    </section>')
+    if t['bilan']:
+        x, nombre = d['test'], f"Sondage-test n° {t['bilan']}"
+        indice.append(('sec-test', 'quiz', nombre))
+        w(comentario('TEST DEL LIBRO (PISTAS, NOTA Y DIAGNÓSTICO)'))
+        w(tarjeta('section', 'sec-test', 'quiz', oible(f'{nombre} (Manuel de Référence, p. {x["pagina"]})')))
+        bloque(x['ejercicio'], 'ex-test-1')
+        w('    </section>')
+    indice.append(('sec-exercices-gradues', 'fitness_center', 'Entraînement' if t['bilan'] else 'Exercices Gradués'))
     w(comentario('EJERCICIOS GRADUADOS ADICIONALES'))
-    w(tarjeta('section', 'sec-exercices-gradues', 'fitness_center', 'Paso 3: ' + oible("Exercices d'Entraînement Gradués")))
+    w(tarjeta('section', 'sec-exercices-gradues', 'fitness_center', oible('Entraînement : toutes les leçons du chapitre') if t['bilan'] else 'Paso 3: ' + oible("Exercices d'Entraînement Gradués")))
     for i, e in enumerate(d['graduados']['ejercicios'], 1):
         bloque(e, f'ex-grad-{i}')
     w('    </section>')
 
-    n_ej = sum('(suite)' not in e['titulo'] for e in todos)
+    n_ej = sum('(suite)' not in e['titulo'] and e['tipo'] != 'lectura' for e in todos)
     valores = dict(
         ID=d['id'], TITULO=esc(t['title']), OIR_TITULO=oir(t['title'].replace(' et ', ', ')), SUBTITULO_FR=esc(t['subtitle']), SUBTITULO_OIBLE=oible(esc(t['subtitle'])), SUBTITULO_ES=fmt(d['subtitulo_es']),
         DESCRIPCION=html.escape(f"{t['title']} - {t['subtitle']}. Explicación en español, ejemplos con audio y ejercicios interactivos B2/C1/C2."),
@@ -608,14 +704,16 @@ def navegacion(t, temas, dir_pagina):
     def tarjeta_nav(v, sig):
         flecha = f'        <div class="bottom-nav-icon">\n          {ic("arrow_forward" if sig else "arrow_back")}\n        </div>\n'
         listo = v['status'] == 'ready'
-        etiqueta = ('Leçon suivante' if sig else 'Leçon précédente') + ('' if listo else ' · À venir')
+        que = 'Bilan' if v['bilan'] else 'Leçon'
+        nombre = esc(v['title']) if v['bilan'] else f"{int(v['num']):02}. {esc(v['title'])}"
+        etiqueta = (f"{que} {'suivant' if sig else 'précédent'}{'' if v['bilan'] else 'e'}") + ('' if listo else ' · À venir')
         texto = (f'        <div class="bottom-nav-text"{" style=" + chr(34) + "text-align: right;" + chr(34) if sig else ""}>\n'
                  f'          <span class="bottom-nav-tag">{etiqueta}</span>\n'
-                 f'          <span class="bottom-nav-title">{int(v["num"]):02}. {esc(v["title"])}</span>\n        </div>\n')
+                 f'          <span class="bottom-nav-title">{nombre}</span>\n        </div>\n')
         cuerpo = texto + flecha if sig else flecha + texto
         if not listo:
-            return f'      <div class="bottom-nav-card disabled" title="Leçon à venir">\n{cuerpo}      </div>\n'
-        titulo = 'Passer à la leçon suivante' if sig else 'Retourner à la leçon précédente'
+            return f'      <div class="bottom-nav-card disabled" title="{que} à venir">\n{cuerpo}      </div>\n'
+        titulo = ('Passer au bilan' if sig else 'Retourner au bilan') if v['bilan'] else 'Passer à la leçon suivante' if sig else 'Retourner à la leçon précédente'
         return f'      <a href="{os.path.relpath(v["url"], dir_pagina)}" class="bottom-nav-card" title="{titulo}">\n{cuerpo}      </a>\n'
     i = t['orden'] - 1
     antes = tarjeta_nav(temas[i - 1], False) if i else (
@@ -623,17 +721,16 @@ def navegacion(t, temas, dir_pagina):
         f'        <div class="bottom-nav-icon">\n          {ic("home")}\n        </div>\n        <div class="bottom-nav-text">\n'
         '          <span class="bottom-nav-tag">Sommaire</span>\n          <span class="bottom-nav-title">Toutes les leçons</span>\n        </div>\n      </a>\n')
     luego = tarjeta_nav(temas[i + 1], True) if i + 1 < len(temas) else ''
+    lecciones = sum(not x['bilan'] for x in temas)
+    donde = f"Bilan {t['bilan']}" if t['bilan'] else f"Leçon {int(t['num']):02} / {lecciones}"
     estilo = ' style="font-size: 18px; color: var(--md-sys-color-primary);"'
     return (f'    <nav class="bottom-lesson-nav" aria-label="Navigation entre leçons">\n{antes}\n'
             f'      <div class="bottom-nav-status">\n        {ic("school", estilo)}\n'
-            f'        <span>Leçon {t["orden"]:02} / {len(temas)}</span>\n      </div>\n\n{luego}    </nav>')
+            f'        <span>{donde}</span>\n      </div>\n\n{luego}    </nav>')
 
 
 # ------------------------------------------------------------------ Markdown
-def markdown(d, t):
-    M = []
-    m = M.append
-    ej = lambda e: f"{e['fr']} ({e['es']})" + (f" → {e['nota']}" if e.get('nota') else '')
+def markdown_teoria(d, t, M, m, ej):
     celda = lambda s: s.replace('|', '\\|')
     m(f"# {t['title']}\n\n*{t['subtitle']} — {d['subtitulo_es']}*\n\n## PASO 1: Comprensión Lógica Rápida y Deconstrucción del Español\n\n### 1. Deconstrucción del error raíz\n")
     for p in d['intro']:
@@ -668,6 +765,19 @@ def markdown(d, t):
         f = d['fonetica']
         m(f"\n### {f['titulo']}\n\n{f['intro']}\n")
         M.extend(f"- **{x['texto']}** {x['ipa']} ({x['es']}): {x['nota']}" for x in f['items'])
+
+
+def markdown(d, t):
+    M = []
+    m = M.append
+    ej = lambda e: f"{e['fr']} ({e['es']})" + (f" → {e['nota']}" if e.get('nota') else '')
+    if t['bilan']:
+        m(f"# {t['title']}\n\n*{t['subtitle']} — {d['subtitulo_es']}*\n\n## Repaso rápido\n")
+        for p in d['intro']:
+            m(p + '\n')
+        M.extend(f"- **Lección {x['leccion']}**: {x['clave']}\n  - {ej(x)}" for x in d['repaso'])
+    else:
+        markdown_teoria(d, t, M, m, ej)
     if d.get('formulas'):
         m('\n### Casos particulares y fórmulas fijas\n')
         for f in d['formulas']:
@@ -679,6 +789,9 @@ def markdown(d, t):
         m(f"### {e['titulo']}\n")
         if e['tipo'] == 'redaccion':
             return m(f"{e['fr']} ({e['es']})\n")
+        if e['tipo'] == 'lectura':
+            notas = '\n'.join(f'- {x}' for x in e['nota'])
+            return m('> ' + re.sub(r'\n(?!>|\n)', '\n> ', e['fr'].replace('\n\n', '\n>\n')).replace('\n', '  \n') + f"\n\n{e['fuente']}\n\n{e['es']}\n\n{notas}\n")
         m(e['consigna'] + (f"\n\n{e['consigna_es']}" if e.get('consigna_es') else '') + '\n')
         if e['tipo'] == 'frases':
             for i, it in enumerate(e['items'], 1):
@@ -694,6 +807,8 @@ def markdown(d, t):
         m('')
 
     def solucion(e):
+        if e['tipo'] == 'lectura':
+            return
         m(f"### {e['titulo']}\n")
         if e['tipo'] == 'redaccion':
             return m(f"**Modelo de respuesta:** {e['modelo_fr']}\n\n**Traducción:** {e['modelo_es']}\n")
@@ -712,6 +827,11 @@ def markdown(d, t):
     m('## SOLUCIONARIO DE LOS EJERCICIOS DEL LIBRO\n')
     for e in d['libro']['ejercicios']:
         solucion(e)
+    if t['bilan']:
+        m(f"## SONDAGE-TEST (p. {d['test']['pagina']}, {d['test']['puntos']} puntos)\n")
+        enunciado(d['test']['ejercicio'])
+        m('## SOLUCIONARIO DEL TEST\n')
+        solucion(d['test']['ejercicio'])
     m('## PASO 3: Hoja de Ejercicios Graduada Adicional (Sin resolver)\n')
     for e in d['graduados']['ejercicios']:
         enunciado(e)
@@ -736,10 +856,13 @@ def activar_en_portal(t, url, tags):
     t.update(status='ready', url=url)
 
 
+num_readme = lambda t: '✦' if t['bilan'] else f"{int(t['num']):02}"
+
+
 def fila_readme(t, d):
     a = os.path.basename(t['url'])
     rec = ' · '.join(f"[{'Blueprint PDF' if r['archivo'].lower().endswith('.pdf') else 'Infographie'}]({a[:-5]}/{r['archivo']})" for r in d.get('recursos', [])) or '—'
-    return f"| **{int(t['num']):02}** | **{t['title']}** | [`{a}`]({a[:-5]}/{a}) | {rec} | ✅ Prêt |"
+    return f"| **{num_readme(t)}** | **{t['title']}** | [`{a}`]({a[:-5]}/{a}) | {rec} | ✅ Prêt |"
 
 
 def actualizar_readme(t, d, temas):
@@ -747,10 +870,12 @@ def actualizar_readme(t, d, temas):
     s = leer(ruta)
     eol = '\r\n' if '\r\n' in s else '\n'
     fila = fila_readme(t, d)
-    s, n = re.subn(rf"(?m)^\| \*\*{int(t['num']):02}\*\* \|[^\r\n]*", lambda _: fila, s)
-    if not n:
+    s, n = re.subn(rf"(?m)^\| \*\*{num_readme(t)}\*\* \|[^\r\n]*", lambda _: fila, s)
+    if not n and t['bilan'] and '| N° |' in s:
+        s = s.rstrip() + eol + fila + eol
+    elif not n:
         filas = ['| N° | Sujet | Fichier interactif | Ressources complémentaires | Statut |', '| :--- | :--- | :--- | :--- | :---: |']
-        filas += [fila if x is t else f"| **{int(x['num']):02}** | {x['title']} | *À venir* | — | ⏳ Planifié |" for x in temas if x['n_cap'] == t['n_cap']]
+        filas += [fila if x is t else f"| **{num_readme(x)}** | {x['title']} | *À venir* | — | ⏳ Planifié |" for x in temas if x['n_cap'] == t['n_cap']]
         s = s.rstrip() + eol * 2 + eol.join(filas) + eol
     escribir(ruta, s)
 
@@ -816,18 +941,18 @@ def main():
         return print(__doc__)
     temas = temario()
     por_id = {t['id']: t for t in temas}
-    por_num = {t['num']: t for t in temas}
+    por_num = {t['num']: t for t in temas if not t['bilan']}
     if args[0] == '--ruta':
         t = por_id.get(args[-1]) or por_num.get(args[-1].lstrip('0'))
         if not t:
-            sys.exit('ERROR: usa el número del libro (1 a 85) o el id de js/temas-data.js (a-04, b-01…).')
+            sys.exit('ERROR: usa el número del libro (1 a 85) o el id de js/temas-data.js (a-04, a-rec-1…).')
         print(f"{t['id']} · {t['title']} · {t['subtitle']} · p. {t['page']} · {t['status']}")
         return print('\n'.join(f'{k:5} {v}' for k, v in rutas(t).items()))
     solo_validar = args[0] == '--validar'
     with open(args[-1], encoding='utf-8') as f:
         d = json.load(f)
     if d.get('id') not in por_id:
-        sys.exit(f"ERROR: el id «{d.get('id')}» no es una lección numerada de js/temas-data.js")
+        sys.exit(f"ERROR: el id «{d.get('id')}» no es una lección ni un bilan de js/temas-data.js")
     v = Validador(d).todo()
     for a in v.avisos:
         print('AVISO:', a)

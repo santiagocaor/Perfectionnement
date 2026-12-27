@@ -112,9 +112,9 @@ const COURS_DATA = {
           title: "Récréation n° 1 & Sondage-test n° 1",
           subtitle: "Exercices de consolidation et auto-évaluation",
           page: "28/30",
-          status: "review",
-          url: "Clases/rec-01-le-lieu.html",
-          tags: ["test", "récréation", "lieu"]
+          status: "ready",
+          url: "Clases/a-le-lieu/recreation-et-test-1/recreation-et-test-1.html",
+          tags: ["test", "récréation", "lieu", "bilan", "expressions", "poème", "surnoms de pays", "prépositions"]
         }
       ]
     },

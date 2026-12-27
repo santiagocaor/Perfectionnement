@@ -17,3 +17,4 @@ Ce dossier regroupe les fiches de cours interactives et les ressources pédagogi
 | **07** | **JOINDRE, REJOINDRE, PARTIR, QUITTER** | [`07-joindre-rejoindre-partir-quitter.html`](07-joindre-rejoindre-partir-quitter/07-joindre-rejoindre-partir-quitter.html) | — | ✅ Prêt |
 | **08** | **EN CHINE, AU CHILI, À CUBA** | [`08-en-chine-au-chili-a-cuba.html`](08-en-chine-au-chili-a-cuba/08-en-chine-au-chili-a-cuba.html) | — | ✅ Prêt |
 | **09** | **EN Provence, DANS le Var, AU Québec** | [`09-en-provence-dans-le-var-au-quebec.html`](09-en-provence-dans-le-var-au-quebec/09-en-provence-dans-le-var-au-quebec.html) | — | ✅ Prêt |
+| **✦** | **Récréation n° 1 & Sondage-test n° 1** | [`recreation-et-test-1.html`](recreation-et-test-1/recreation-et-test-1.html) | — | ✅ Prêt |

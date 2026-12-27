@@ -50,7 +50,7 @@ Si algo no se lee, dilo; no lo inventes.
 python3 .claude/skills/nueva-leccion/scripts/generar.py --ruta 4
 ```
 
-Acepta el número del libro (1 a 85) o el id (`a-04`). Compara el título y la página con el PDF. Si no coinciden, manda el libro: corrige `js/temas-data.js` y `docs/temas.md`, y cuéntaselo al usuario. Las récréations y los tests no tienen teoría y esta skill no los cubre: pregunta qué quiere hacer con ellos.
+Acepta el número del libro (1 a 85) o el id (`a-04`). Compara el título y la página con el PDF. Si no coinciden, manda el libro: corrige `js/temas-data.js` y `docs/temas.md`, y cuéntaselo al usuario. La récréation y el sondage-test que cierran cada parte forman una sola página, el «bilan» (`--ruta a-rec-1`, `b-rec-2`…). No tienen teoría: sigue el apartado [Bilans](references/contenido.md#bilans). Sus PDF están en la subcarpeta de extras del Drive.
 
 ### 3. Escribir el contenido
 
@@ -84,6 +84,8 @@ python3 .claude/skills/nueva-leccion/scripts/generar.py "<ruta de leccion.json>"
 ```bash
 node .claude/skills/nueva-leccion/scripts/probar.js 4 "<carpeta temporal>/capturas"
 ```
+
+Para un bilan, usa su id: `probar.js a-rec-1 …`.
 
 - `generar.py` valida el contenido y escribe la página, el Markdown, la tarjeta del portal, el README del capítulo y los enlaces de las lecciones vecinas. Un `ERROR` detiene todo; un `AVISO` pide que lo compruebes tú.
 - `probar.js` abre la lección en un navegador. **Mira las capturas**: ninguna prueba automática ve si algo queda feo.
