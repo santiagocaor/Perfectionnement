@@ -48,18 +48,15 @@ Perfectionnement/
 │   ├── 6. Le verbe - Les modes/
 │   └── 7. Le discours - Les articulations logiques/
 │
-├── docs/                                # 📖 Documentation et Syllabus
-│   └── temas.md                         # Sommaire exhaustif des 95 sujets et pagination
-│
-└── templates/                           # 🤖 Modèles et Prompts de génération
-    └── prompt-tutor.md                  # Prompt du Système Hybride en 4 Phases
+└── docs/                                # 📖 Documentation et Syllabus
+    └── temas.md                         # Sommaire exhaustif des sujets du cours
 ```
 
 ---
 
 ## 🎯 Méthodologie Pédagogique (Système Hybride en 4 Phases)
 
-Toutes les leçons créées dans `Materiales/` et `Clases/` respectent la structure méthodique définie dans [`templates/prompt-tutor.md`](templates/prompt-tutor.md) :
+Toutes les leçons créées dans `Materiales/` et `Clases/` respectent la structure méthodique suivante :
 
 1. **Paso 1 : Comprensión Lógica Rápida (Atajo Técnico)**
    - Explication comparative Français ↔ Espagnol.

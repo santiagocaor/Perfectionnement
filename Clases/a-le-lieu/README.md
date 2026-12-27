@@ -12,8 +12,8 @@ Ce dossier regroupe les fiches de cours interactives et les ressources pédagogi
 | **02** | **DESSUS, DESSOUS, DEDANS, DEHORS** | [`02-dessus-dessous-dedans-dehors.html`](02-dessus-dessous-dedans-dehors/02-dessus-dessous-dedans-dehors.html) | [Infographie PNG](02-dessus-dessous-dedans-dehors/Preposición_o_Adverbio_en_Francés.png) · [Blueprint PDF](02-dessus-dessous-dedans-dehors/Código_Espacial_Francés.pdf) | ✅ Prêt |
 | **03** | DEVANT, DERRIÈRE, EN HAUT, EN BAS | *À venir* | — | ⏳ Planifié |
 | **04** | ENTRE et PARMI, PRÈS et PROCHE | *À venir* | — | ⏳ Planifié |
-| **05** | AUTOUR, TOUT AUTOUR, LE LONG DE | *À venir* | — | ⏳ Planifié |
-| **06** | EN FACE DE, AU BOUT DE, DU CÔTÉ DE | *À venir* | — | ⏳ Planifié |
-| **07** | VERBES DE DÉPLACEMENT | *À venir* | — | ⏳ Planifié |
-| **08** | ALLER, VENIR, PARTIR, SORTIR | *À venir* | — | ⏳ Planifié |
-| **09** | EMPORTER, APPORTER, EMMENER, AMENER | *À venir* | — | ⏳ Planifié |
+| **05** | ICI, LÀ, LÀ-BAS | *À venir* | — | ⏳ Planifié |
+| **06** | VENIR, ALLER, APPORTER, EMPORTER | *À venir* | — | ⏳ Planifié |
+| **07** | JOINDRE, REJOINDRE, PARTIR, QUITTER | *À venir* | — | ⏳ Planifié |
+| **08** | EN CHINE, AU CHILI, À CUBA | *À venir* | — | ⏳ Planifié |
+| **09** | EN Provence, DANS le Var, AU Québec | *À venir* | — | ⏳ Planifié |

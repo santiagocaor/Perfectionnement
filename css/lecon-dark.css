@@ -1,0 +1,127 @@
+/* ==========================================================================
+   THÈME SOMBRE DES LEÇONS
+   Chargé après les styles de chaque leçon ; actif seulement si le portail est
+   en mode sombre (<html data-theme="dark">).
+   ========================================================================== */
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --md-sys-color-primary: #CFBCFF;
+  --md-sys-color-on-primary: #381E72;
+  --md-sys-color-primary-container: #4F378B;
+  --md-sys-color-on-primary-container: #EADDFF;
+
+  --md-sys-color-secondary: #CCC2DC;
+  --md-sys-color-on-secondary: #332D41;
+  --md-sys-color-secondary-container: #4A4458;
+  --md-sys-color-on-secondary-container: #E8DEF8;
+
+  --md-sys-color-tertiary: #EFB8C8;
+  --md-sys-color-on-tertiary: #492532;
+  --md-sys-color-tertiary-container: #633B48;
+  --md-sys-color-on-tertiary-container: #FFD8E4;
+
+  --md-sys-color-error: #F2B8B5;
+  --md-sys-color-on-error: #601410;
+  --md-sys-color-error-container: #8C1D18;
+  --md-sys-color-on-error-container: #F9DEDC;
+
+  --md-sys-color-background: #141218;
+  --md-sys-color-on-background: #E6E0E9;
+  --md-sys-color-surface: #1D1B20;
+  --md-sys-color-on-surface: #E6E0E9;
+  --md-sys-color-surface-variant: #49454F;
+  --md-sys-color-on-surface-variant: #CAC4D0;
+  --md-sys-color-outline: #938F99;
+  --md-sys-color-outline-variant: #49454F;
+
+  --md-sys-color-surface-container-low: #211F26;
+  --md-sys-color-surface-container: #26232B;
+  --md-sys-color-surface-container-high: #2B2930;
+  --md-sys-color-surface-container-highest: #36343B;
+
+  --text-primary: #E6E0E9;
+  --text-secondary: #CAC4D0;
+  --text-muted: #A39DAA;
+}
+
+/* Surfaces blanches codées en dur dans les leçons */
+[data-theme="dark"] :is(.nav-back-btn, .voice-control-pill, .top-pill-box, .table-container,
+  .exercise-block, .input-profrance, .solution-item-row, .resource-collapsible-details,
+  .resource-content, .resource-btn, .mini-sommaire-menu, .bottom-nav-card) {
+  background-color: var(--md-sys-color-surface);
+}
+
+[data-theme="dark"] :is(.nav-back-btn, .resource-btn, .bottom-nav-card):hover,
+[data-theme="dark"] .exercise-row-item:hover,
+[data-theme="dark"] .profrance-table tbody tr:nth-child(even),
+[data-theme="dark"] .resource-preview-container {
+  background-color: var(--md-sys-color-surface-container);
+}
+
+[data-theme="dark"] .profrance-table tbody tr:hover {
+  background-color: var(--md-sys-color-surface-container-high);
+}
+
+[data-theme="dark"] :is(.btn-verify-m3, .mini-sommaire-fab):hover {
+  background-color: #E0D3FF;
+}
+
+[data-theme="dark"] .audio-icon-btn.playing {
+  color: var(--md-sys-color-primary);
+}
+
+/* Vert : réussite et solutions */
+[data-theme="dark"] :is(.chip-exercises, .feedback-badge.success, .progress-score-badge.success),
+[data-theme="dark"] .profrance-details[open] .profrance-summary {
+  background: #1B3A22;
+  color: #A8DAB0;
+  border-color: #2F5C39;
+}
+
+[data-theme="dark"] .profrance-details[open] .profrance-summary .material-symbols-outlined {
+  color: #A8DAB0;
+}
+
+[data-theme="dark"] .box-phonetics {
+  background-color: #17281B;
+  border-color: #2F5C39;
+}
+
+[data-theme="dark"] .box-phonetics .box-title {
+  color: #A8DAB0;
+}
+
+[data-theme="dark"] .input-profrance.is-correct {
+  background-color: #1B3A22 !important;
+  color: #C4EED0 !important;
+  border-color: #6FBF82 !important;
+}
+
+/* Rouge : erreurs et alertes */
+[data-theme="dark"] .input-profrance.is-incorrect {
+  background-color: #3B1A1A !important;
+  color: #F9DEDC !important;
+  border-color: #E08A84 !important;
+}
+
+[data-theme="dark"] :is(.feedback-badge.partial, .resource-badge.pdf-badge) {
+  background-color: var(--md-sys-color-tertiary-container);
+  color: var(--md-sys-color-on-tertiary-container);
+  border-color: transparent;
+}
+
+[data-theme="dark"] .box-warning {
+  background-color: #2E1D1A;
+  border-color: #5F3A33;
+}
+
+[data-theme="dark"] .box-warning .box-title,
+[data-theme="dark"] .material-symbols-outlined[style*="#B3261E"] {
+  color: #FFB4AB !important;
+}
+
+[data-theme="dark"] .floating-audio-bar {
+  background-color: #36343B;
+}

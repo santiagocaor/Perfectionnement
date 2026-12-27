@@ -4,6 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="DANS, SUR, À, CHEZ - Prépositions de lieu (Preposiciones de lugar: en, sobre, a, en casa de/donde). Reglas gramaticales, ejemplos con audio y ejercicios interactivos.">
+  <script>
+    // Même thème que le portail (sombre par défaut), appliqué avant le premier affichage
+    document.documentElement.setAttribute('data-theme', localStorage.getItem('french_grammar_theme') || 'dark');
+  </script>
   <title>DANS, SUR, À, CHEZ - Prépositions de lieu | Grammaire Progressive</title>
 
   <!-- Google Fonts: Outfit -->
@@ -1459,6 +1463,7 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="../../../css/lecon-dark.css">
 </head>
 <body>
 
@@ -2668,7 +2673,7 @@
           (9) <input type="text" class="input-profrance" data-answers="dans la" style="min-width: 105px;" placeholder="..."> banlieue nord de Paris.
           <div style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 8px;">(Pascale en Esso, en los suburbios; Anne en un banco; Jean-Pierre en los suburbios del norte).</div>
 
-          Nous échangeons nos expériences et défendons nos opinions. On s'échauffe parfois, pero siempre de buen humor. De temps en temps, on va tous dîner 
+          Nous échangeons nos expériences et défendons nos opinions. On s'échauffe parfois, mais toujours dans la bonne humeur. De temps en temps, on va tous dîner
           (10) <input type="text" class="input-profrance" data-answers="dans un" style="min-width: 110px;" placeholder="..."> restaurant chinois minuscule, 
           (11) <input type="text" class="input-profrance" data-answers="chez" style="min-width: 90px;" placeholder="..."> Li Li. Notre ami Fred nous y rejoint parfois et là, on continue de refaire le monde.
         </div>
@@ -2769,7 +2774,7 @@
 
       <div class="bottom-nav-status">
         <span class="material-symbols-outlined" style="font-size: 18px; color: var(--md-sys-color-primary);">school</span>
-        <span>Leçon 01 / 25</span>
+        <span>Leçon 01 / 85</span>
       </div>
 
       <a href="../02-dessus-dessous-dedans-dehors/02-dessus-dessous-dedans-dehors.html" class="bottom-nav-card" title="Passer à la leçon suivante">
@@ -2901,13 +2906,17 @@
     // Estado del reproductor flotante
     let isAudioPaused = false;
     let activeSpeechElement = null;
+    let currentUtterance = null;
 
     function speakText(text, elem) {
       if ('speechSynthesis' in window) {
         window.speechSynthesis.cancel();
+        // cancel() ne lève pas la pause : sans resume(), la nouvelle lecture resterait muette
+        window.speechSynthesis.resume();
         isAudioPaused = false;
 
         const utterance = new SpeechSynthesisUtterance(text);
+        currentUtterance = utterance;
         utterance.lang = 'fr-FR';
         utterance.rate = currentSpeed;
         utterance.pitch = 1.0;
@@ -2939,9 +2948,14 @@
           }
           if (playPauseIcon) playPauseIcon.textContent = 'pause';
           floatingBar.style.display = 'flex';
+        } else if (floatingBar) {
+          floatingBar.style.display = 'none';
         }
 
         const cleanupAudio = () => {
+          // Une lecture annulée se termine après le début de la suivante : ne pas toucher à celle-ci
+          if (utterance !== currentUtterance) return;
+          currentUtterance = null;
           if (activeSpeechElement) {
             activeSpeechElement.classList.remove('playing');
             activeSpeechElement = null;
@@ -2981,6 +2995,7 @@
 
     function stopAudioPlayback() {
       if (!('speechSynthesis' in window)) return;
+      currentUtterance = null;
       window.speechSynthesis.cancel();
       isAudioPaused = false;
       if (activeSpeechElement) {
@@ -3079,9 +3094,40 @@
       }
     }
 
+    // Sauvegarde automatique des réponses (clé : bloc d'exercice + position du champ)
+    const ANSWERS_STORAGE_KEY = 'french_grammar_answers_lecon1';
+
+    function forEachAnswerInput(callback) {
+      document.querySelectorAll('.input-profrance[data-answers]').forEach(input => {
+        const block = input.closest('[id]');
+        const index = Array.from(block.querySelectorAll('.input-profrance[data-answers]')).indexOf(input);
+        callback(input, `${block.id}:${index}`);
+      });
+    }
+
+    function saveAnswers() {
+      const answers = {};
+      forEachAnswerInput((input, key) => {
+        if (input.value) answers[key] = input.value;
+      });
+      localStorage.setItem(ANSWERS_STORAGE_KEY, JSON.stringify(answers));
+    }
+
+    function restoreAnswers() {
+      const answers = JSON.parse(localStorage.getItem(ANSWERS_STORAGE_KEY) || '{}');
+      forEachAnswerInput((input, key) => {
+        if (answers[key]) input.value = answers[key];
+      });
+    }
+
     // Écouteur en temps réel pour tous les champs d'exercice
     document.addEventListener('input', (e) => {
       if (e.target.matches('.input-profrance[data-answers]')) {
+        // Une réponse modifiée doit être revérifiée : retirer l'ancienne correction et le score du bloc
+        e.target.classList.remove('is-correct', 'is-incorrect');
+        const scoreBadge = document.getElementById(e.target.closest('[id]').id + '-score');
+        if (scoreBadge) scoreBadge.style.display = 'none';
+        saveAnswers();
         updateGlobalProgress();
       }
     });
@@ -3147,6 +3193,7 @@
         scoreBadge.style.display = 'none';
       }
 
+      saveAnswers();
       updateGlobalProgress();
     }
 
@@ -3191,6 +3238,7 @@
 
     // Initialiser au chargement
     document.addEventListener('DOMContentLoaded', () => {
+      restoreAnswers();
       updateGlobalProgress();
     });
   </script>
