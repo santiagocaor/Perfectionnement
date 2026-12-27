@@ -102,9 +102,9 @@ const COURS_DATA = {
           title: "EN Provence, DANS le Var, AU Québec",
           subtitle: "Régions, provinces, départements, États",
           page: "26",
-          status: "planned",
-          url: "Clases/09-en-provence-dans-le-var-au-quebec.html",
-          tags: ["régions", "provinces", "départements"]
+          status: "ready",
+          url: "Clases/a-le-lieu/09-en-provence-dans-le-var-au-quebec/09-en-provence-dans-le-var-au-quebec.html",
+          tags: ["régions", "provinces", "départements", "prépositions", "États", "en", "dans le", "dans la", "au", "origine", "ailleurs", "quelque part", "partout", "nulle part", "lieu", "endroit", "place", "points cardinaux"]
         },
         {
           id: "a-rec-1",
