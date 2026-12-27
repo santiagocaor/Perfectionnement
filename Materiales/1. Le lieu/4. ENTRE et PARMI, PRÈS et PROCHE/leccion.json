@@ -257,7 +257,7 @@
         "items": [
           { "n": "2", "fr": "caché [[parmi]] les invités", "es": "escondido entre los invitados", "por_que": "Se mezcla con el grupo: *parmi*. *Entre* haría pensar en el hueco que queda de una persona a otra." },
           { "n": "3", "fr": "[[entre]] les deux fenêtres", "es": "entre las dos ventanas", "por_que": "Dos límites: *entre*." },
-          { "n": "4", "fr": "choisir [[entre|parmi]] tous ces candidats", "es": "elegir entre todos esos candidatos", "por_que": "Para elegir, el libro prefiere *entre*, aunque haya más de dos opciones. *Parmi* también es correcto." },
+          { "n": "4", "fr": "choisir [[parmi|entre]] tous ces candidats", "es": "elegir entre todos esos candidatos", "por_que": "Eliges a alguien dentro de un grupo: *parmi*. *Entre* también es correcto: con *choisir*, compara las opciones una con otra." },
           { "n": "5", "fr": "pas de secret [[entre]] nous", "es": "ningún secreto entre nosotros", "por_que": "Relación recíproca: *entre nous*." },
           { "n": "6", "fr": "vivre [[parmi]] eux", "es": "vivir entre ellos, en medio de ellos", "por_que": "Formar parte del grupo: *parmi*. *Vivre entre eux* sería «vivir unos con otros, sin nadie de fuera»." },
           { "n": "7", "fr": "[[de tous|parmi]] les vins, c'est le bordeaux", "es": "de todos los vinos, el burdeos", "por_que": "Se destaca uno de todo el grupo; *vins* es masculino: *de tous*. *Parmi les vins* también es posible." },
