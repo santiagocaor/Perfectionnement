@@ -298,7 +298,7 @@ def ejemplo(e, ind):
 
 
 def respuestas(a):
-    return '|'.join(dict.fromkeys(x.lower() for x in a.split('|')))
+    return '|'.join(dict.fromkeys(a.split('|')))
 
 
 def campo(a, pista, n):

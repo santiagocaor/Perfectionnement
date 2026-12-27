@@ -1,17 +1,18 @@
 // Partagé par toutes les leçons (01 et 02 comprises) : correction des accents et bouton flottant.
 
 // 1. CORRECTION DES RÉPONSES
-// Un accent oublié est signalé sans faire perdre le point, sauf s'il change le mot :
+// Un accent ou un trait d'union oublié est signalé sans faire perdre le point, sauf s'il change le mot :
 // « là » et « la », « où » et « ou », ou un é final (« rapporté » et « rapporte »).
 const MOTS_ACCENT_OBLIGATOIRE = new Set(['à', 'là', 'où', 'çà', 'dès', 'dû', 'sûr', 'sûre', 'sûrs', 'sûres',
   'mûr', 'nôtre', 'nôtres', 'vôtre', 'vôtres', 'côte', 'côtes', 'tâche', 'tâches', 'pêcher', 'pécher', 'jeûne', 'eût', 'fût', 'fît']);
 
 const normaliser = str => str.normalize('NFC').trim().replace(/[’‘]/g, "'").replace(/\s+/g, ' ');
 const sansAccents = str => str.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').replace(/Œ/g, 'OE');
+const squelette = str => sansAccents(str.toLowerCase()).replace(/-/g, ' ');
 const accentObligatoire = mot => MOTS_ACCENT_OBLIGATOIRE.has(mot) || /ée?s?$/.test(mot);
 
 function accentsSuffisants(saisie, attendu) {
-  const mots = attendu.split(/[ '-]/);
+  const mots = attendu.toLowerCase().split(/[ '-]/);
   return saisie.split(/[ '-]/).every((mot, i) => {
     const bas = mot.toLowerCase();
     if (bas === mots[i]) return true;
@@ -25,10 +26,10 @@ function accentsSuffisants(saisie, attendu) {
 // « accent » indique que seul un accent qui change le mot rend la réponse fausse.
 function corrigerReponse(valeur, reponses) {
   const saisie = normaliser(valeur);
-  const attendues = reponses.map(r => normaliser(r).toLowerCase());
+  const attendues = reponses.map(normaliser);
   if (!saisie) return { ok: false };
-  if (attendues.includes(saisie.toLowerCase())) return { ok: true };
-  const proches = attendues.filter(r => sansAccents(r) === sansAccents(saisie).toLowerCase());
+  if (attendues.some(r => r.toLowerCase() === saisie.toLowerCase())) return { ok: true };
+  const proches = attendues.filter(r => squelette(r) === squelette(saisie));
   const forme = proches.find(r => accentsSuffisants(saisie, r));
   return forme ? { ok: true, forme } : { ok: false, accent: proches.length > 0 };
 }

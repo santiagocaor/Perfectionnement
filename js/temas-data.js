@@ -92,9 +92,9 @@ const COURS_DATA = {
           title: "EN CHINE, AU CHILI, À CUBA",
           subtitle: "Villes, pays, continents, îles",
           page: "24",
-          status: "planned",
-          url: "Clases/08-en-chine-au-chili-a-cuba.html",
-          tags: ["pays", "villes", "géographie", "prépositions"]
+          status: "ready",
+          url: "Clases/a-le-lieu/08-en-chine-au-chili-a-cuba/08-en-chine-au-chili-a-cuba.html",
+          tags: ["pays", "villes", "géographie", "prépositions", "continents", "îles", "article", "à", "en", "au", "aux", "du", "de", "origine", "nationalités", "majuscule"]
         },
         {
           id: "a-09",

@@ -1,0 +1,1432 @@
+{
+  "id": "a-08",
+  "subtitulo_es": "Ciudades, países, continentes e islas: el artículo, *à, en, au, aux* y el origen con *de, du, des*",
+  "minutos": 45,
+  "tags": [
+    "prépositions",
+    "pays",
+    "villes",
+    "continents",
+    "îles",
+    "article",
+    "à",
+    "en",
+    "au",
+    "aux",
+    "du",
+    "de",
+    "origine",
+    "nationalités",
+    "majuscule"
+  ],
+  "tachados": [
+    {
+      "libro": "ce thé vient de la Chine",
+      "patrones": [
+        "vient de la Chine",
+        "vient de la Suède",
+        "vient de la Pologne"
+      ]
+    },
+    {
+      "libro": "le café de la Colombie",
+      "patrones": [
+        "café de la Colombie"
+      ]
+    }
+  ],
+  "intro": [
+    "En español todo es fácil: vives «en» cualquier sitio. «En París», «en Brasil», «en Cuba», «en Estados Unidos». El francés usa cuatro formas distintas, *à, en, au* y *aux*, y la elección depende de dos cosas: si el nombre lleva artículo y cuál es su género.",
+    "Por eso el primer paso no es la preposición, sino el artículo. En español decimos «Colombia es bonita»; en francés, *La Colombie est belle*. Aprende cada país con su artículo y la preposición sale sola: *la Colombie* da *en Colombie*, *le Chili* da *au Chili*, *Cuba* da *à Cuba*."
+  ],
+  "regla": {
+    "titulo": "Las 4 preguntas que resuelven la duda",
+    "puntos": [
+      "**¿Lleva artículo?** Si no lo lleva (ciudades, muchas islas, *Monaco*, *Singapour*…), *à*.",
+      "**¿Es plural?** *Aux*: *aux Pays-Bas*.",
+      "**¿Es femenino o empieza por vocal?** *En*: *en Suède, en Iran*.",
+      "**¿Es masculino y empieza por consonante?** *Au*: *au Canada*."
+    ]
+  },
+  "contraste_raiz": {
+    "texto": "Una sola preposición en español, cuatro formas en francés:",
+    "pares": [
+      {
+        "es": "Vivo **en** Lima.",
+        "fr": "J'habite **à** Lima."
+      },
+      {
+        "es": "Vivo **en** Colombia.",
+        "fr": "J'habite **en** Colombie."
+      },
+      {
+        "es": "Vivo **en** Perú.",
+        "fr": "J'habite **au** Pérou."
+      },
+      {
+        "es": "Vivo **en** Estados Unidos.",
+        "fr": "J'habite **aux** États-Unis."
+      }
+    ]
+  },
+  "tabla": [
+    {
+      "caso": "Nombrar una ciudad",
+      "estructura": "sin artículo",
+      "color": 1,
+      "criterio": "Casi todas las ciudades",
+      "fr": "**Lisbonne** me plaît beaucoup.",
+      "es": "Lisboa me gusta mucho.",
+      "audio": "Lisbonne"
+    },
+    {
+      "caso": "Ciudades que llevan artículo",
+      "estructura": "Le Havre, La Haye",
+      "color": 1,
+      "criterio": "Forma parte del nombre, con mayúscula: *Le Cap, Le Caire*",
+      "fr": "**Le Caire** compte dix millions d'habitants.",
+      "es": "El Cairo tiene diez millones de habitantes."
+    },
+    {
+      "caso": "Precisar qué momento o aspecto de una ciudad",
+      "estructura": "le + ville",
+      "color": 1,
+      "criterio": "Con una precisión, el artículo es obligatorio",
+      "fr": "Je regrette **le** Lyon de mon enfance.",
+      "es": "Echo de menos el Lyon de mi infancia.",
+      "audio": "le Lyon de mon enfance"
+    },
+    {
+      "caso": "Género de una ciudad",
+      "estructura": "-e → femenino",
+      "color": 1,
+      "criterio": "Es una tendencia. En la duda, *une belle ville*",
+      "fr": "**Marseille** est bruyante, mais **Madrid** aussi est **animé**.",
+      "es": "Marsella es ruidosa, pero Madrid también es animado.",
+      "audio": "Marseille est bruyante"
+    },
+    {
+      "caso": "Nombrar un país o un continente",
+      "estructura": "le, la, l', les",
+      "color": 2,
+      "criterio": "Con artículo, también como sujeto",
+      "fr": "**La** Norvège et **le** Danemark sont voisins.",
+      "es": "Noruega y Dinamarca son vecinos."
+    },
+    {
+      "caso": "Países sin artículo",
+      "estructura": "Monaco, Singapour",
+      "color": 2,
+      "criterio": "Vienen de una ciudad o de un nombre propio: *Andorre, Bahreïn, Djibouti, Dubaï, Gibraltar, Haïti, Hong Kong, Israël, Oman*",
+      "fr": "**Singapour** attire beaucoup d'entreprises.",
+      "es": "Singapur atrae a muchas empresas."
+    },
+    {
+      "caso": "Países terminados en -e",
+      "estructura": "la Suède",
+      "color": 1,
+      "criterio": "Femeninos",
+      "fr": "**La** Pologne et **la** Grèce sont en Europe.",
+      "es": "Polonia y Grecia están en Europa."
+    },
+    {
+      "caso": "Países con otra terminación",
+      "estructura": "le Pérou",
+      "color": 2,
+      "criterio": "Masculinos: *le Maroc, le Canada, le Danemark*",
+      "fr": "**Le** Pérou exporte du café.",
+      "es": "Perú exporta café."
+    },
+    {
+      "caso": "Masculinos a pesar de la -e",
+      "estructura": "le Mexique",
+      "color": 2,
+      "criterio": "También *le Mozambique, le Cambodge, le Belize* y *le Zaïre* (hoy, República Democrática del Congo)",
+      "fr": "**Le** Cambodge a beaucoup changé.",
+      "es": "Camboya ha cambiado mucho."
+    },
+    {
+      "caso": "Islas no europeas",
+      "estructura": "Cuba, Madagascar",
+      "color": 1,
+      "criterio": "La mayoría, sin artículo. Excepciones: *la Guadeloupe, la Martinique*. Se dice *Sri Lanka* o *le Sri Lanka*",
+      "fr": "**Madagascar** est plus grande que la France.",
+      "es": "Madagascar es más grande que Francia."
+    },
+    {
+      "caso": "Islas europeas",
+      "estructura": "la Sicile, la Crète",
+      "color": 1,
+      "criterio": "La mayoría, con artículo. Excepciones: *Malte, Chypre* y las que llevan nombre de ciudad (*Rhodes, Majorque, Ponza*)",
+      "fr": "**La** Corse est à une heure d'avion.",
+      "es": "Córcega está a una hora de avión."
+    },
+    {
+      "caso": "Islas en plural",
+      "estructura": "les Canaries",
+      "color": 1,
+      "criterio": "Siempre con artículo: *les Baléares, les Comores*",
+      "fr": "**Les** Baléares sont très touristiques.",
+      "es": "Las Baleares son muy turísticas."
+    },
+    {
+      "caso": "Estar en un lugar sin artículo, o ir a él",
+      "estructura": "à",
+      "color": 1,
+      "criterio": "Ciudades, países e islas sin artículo",
+      "fr": "Elle travaille **à** Singapour.",
+      "es": "Trabaja en Singapur."
+    },
+    {
+      "caso": "Estar en un país femenino, o ir a él",
+      "estructura": "en",
+      "color": 1,
+      "criterio": "También continentes e islas femeninas",
+      "fr": "On part **en** Suède, puis **en** Sicile.",
+      "es": "Vamos a Suecia y luego a Sicilia."
+    },
+    {
+      "caso": "Estar en un país masculino, o ir a él",
+      "estructura": "au",
+      "color": 2,
+      "criterio": "Delante de consonante",
+      "fr": "Ils vivent **au** Danemark.",
+      "es": "Viven en Dinamarca."
+    },
+    {
+      "caso": "Masculino que empieza por vocal",
+      "estructura": "en",
+      "color": 2,
+      "criterio": "*Au* pasa a *en* delante de *a, o, i, e, u*. También *en Israël*, aunque no lleva artículo",
+      "fr": "Il a un chantier **en** Angola.",
+      "es": "Tiene una obra en Angola."
+    },
+    {
+      "caso": "Estar en un lugar en plural, o ir a él",
+      "estructura": "aux",
+      "color": 2,
+      "criterio": "Países e islas en plural",
+      "fr": "Mon frère étudie **aux** Pays-Bas.",
+      "es": "Mi hermano estudia en los Países Bajos."
+    },
+    {
+      "caso": "Origen masculino",
+      "estructura": "du",
+      "color": 2,
+      "criterio": "*De + le*",
+      "fr": "Ces mangues viennent **du** Pérou.",
+      "es": "Estos mangos vienen de Perú."
+    },
+    {
+      "caso": "Origen femenino",
+      "estructura": "de / d'",
+      "color": 1,
+      "criterio": "Sin artículo",
+      "fr": "Ce fromage vient **de** Grèce et ce vin, **d'**Italie.",
+      "es": "Este queso viene de Grecia y este vino, de Italia."
+    },
+    {
+      "caso": "Nombre de un habitante",
+      "estructura": "un Français",
+      "color": 1,
+      "criterio": "Es un nombre: con mayúscula",
+      "fr": "**Les Belges** ont gagné le match.",
+      "es": "Los belgas ganaron el partido."
+    },
+    {
+      "caso": "Adjetivo o idioma",
+      "estructura": "français",
+      "color": 1,
+      "criterio": "Siempre con minúscula",
+      "fr": "Une amie **belge** m'apprend le **néerlandais**.",
+      "es": "Una amiga belga me enseña neerlandés."
+    }
+  ],
+  "modulos": [
+    {
+      "titulo": "Con artículo vs. Sin artículo",
+      "grupos": [
+        {
+          "idea": "**País o continente**: con artículo, aunque en español no lo lleve.",
+          "ejemplos": [
+            {
+              "fr": "**L'**Argentine a battu **le** Portugal.",
+              "es": "Argentina venció a Portugal.",
+              "nota": "Sujeto y complemento."
+            },
+            {
+              "fr": "J'aimerais visiter **l'**Afrique.",
+              "es": "Me gustaría visitar África.",
+              "nota": "También los continentes."
+            }
+          ]
+        },
+        {
+          "idea": "**Ciudad**: sin artículo, salvo que añadas una precisión.",
+          "ejemplos": [
+            {
+              "fr": "**Berlin** a beaucoup changé.",
+              "es": "Berlín ha cambiado mucho.",
+              "nota": "La ciudad sin más."
+            },
+            {
+              "fr": "**Le** Berlin d'aujourd'hui est cosmopolite.",
+              "es": "El Berlín de hoy es cosmopolita.",
+              "nota": "Un momento concreto de la ciudad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*En* vs. *au*",
+      "grupos": [
+        {
+          "idea": "__En__: femenino, o masculino que empieza por vocal.",
+          "ejemplos": [
+            {
+              "fr": "Nous avons ouvert un bureau **en** Allemagne.",
+              "es": "Abrimos una oficina en Alemania.",
+              "nota": "Femenino: *l'Allemagne*."
+            },
+            {
+              "fr": "Elle fait des fouilles **en** Iran.",
+              "es": "Hace excavaciones en Irán.",
+              "nota": "Masculino, pero empieza por vocal."
+            }
+          ]
+        },
+        {
+          "idea": "__Au__: masculino que empieza por consonante.",
+          "ejemplos": [
+            {
+              "fr": "Il neige souvent **au** Canada.",
+              "es": "Nieva a menudo en Canadá.",
+              "nota": "*Le Canada*."
+            },
+            {
+              "fr": "On mange très bien **au** Mexique.",
+              "es": "Se come muy bien en México.",
+              "nota": "Termina en *-e*, pero es masculino."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*À* vs. *en* con las islas",
+      "grupos": [
+        {
+          "idea": "__À__: islas sin artículo.",
+          "ejemplos": [
+            {
+              "fr": "Il enseigne la plongée **à** Chypre.",
+              "es": "Enseña buceo en Chipre.",
+              "nota": "Europea, pero sin artículo."
+            },
+            {
+              "fr": "Ils ont grandi **à** Cuba.",
+              "es": "Crecieron en Cuba.",
+              "nota": "En español, «en»."
+            }
+          ]
+        },
+        {
+          "idea": "__En__: islas con artículo femenino.",
+          "ejemplos": [
+            {
+              "fr": "Mes grands-parents vivent **en** Corse.",
+              "es": "Mis abuelos viven en Córcega.",
+              "nota": "*La Corse*."
+            },
+            {
+              "fr": "Il pleut souvent **en** Irlande.",
+              "es": "Llueve a menudo en Irlanda.",
+              "nota": "*L'Irlande*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Origen (*de Chine*) vs. Hablar del país (*de la Chine*)",
+      "grupos": [
+        {
+          "idea": "**Origen o producto**: *de* sin artículo si es femenino, *du* si es masculino.",
+          "ejemplos": [
+            {
+              "fr": "Mon collègue arrive **de** Belgique.",
+              "es": "Mi compañero llega de Bélgica.",
+              "nota": "Procedencia."
+            },
+            {
+              "fr": "Je préfère le riz **du** Japon.",
+              "es": "Prefiero el arroz de Japón.",
+              "nota": "Producto de un país masculino."
+            }
+          ]
+        },
+        {
+          "idea": "**El país como tal**: con artículo.",
+          "ejemplos": [
+            {
+              "fr": "Elle étudie l'histoire **de la** Chine.",
+              "es": "Estudia la historia de China.",
+              "nota": "China es el tema, no el origen."
+            },
+            {
+              "fr": "Rabat est la capitale **du** Maroc.",
+              "es": "Rabat es la capital de Marruecos.",
+              "nota": "En masculino, las dos construcciones coinciden."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Les Français* vs. *le vin français*",
+      "grupos": [
+        {
+          "idea": "**Habitante**: nombre, con mayúscula.",
+          "ejemplos": [
+            {
+              "fr": "**Un Italien** m'a donné cette recette.",
+              "es": "Un italiano me dio esta receta.",
+              "nota": "*Un* + nombre."
+            }
+          ]
+        },
+        {
+          "idea": "**Adjetivo o idioma**: con minúscula.",
+          "ejemplos": [
+            {
+              "fr": "La cuisine **italienne** est célèbre.",
+              "es": "La cocina italiana es famosa.",
+              "nota": "Adjetivo."
+            },
+            {
+              "fr": "**Les Italiens** parlent **italien**.",
+              "es": "Los italianos hablan italiano.",
+              "nota": "Habitantes con mayúscula, idioma con minúscula."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pares": [
+    {
+      "titulo": "Lugar vs. Origen",
+      "a": {
+        "fr": "Elle est **au** Japon.",
+        "es": "Está en Japón.",
+        "nota": "dónde está"
+      },
+      "b": {
+        "fr": "Elle vient **du** Japon.",
+        "es": "Viene de Japón.",
+        "nota": "de dónde viene"
+      }
+    },
+    {
+      "titulo": "Ciudad vs. País",
+      "a": {
+        "fr": "Je vais **à** Mexico.",
+        "es": "Voy a Ciudad de México.",
+        "nota": "la capital, sin artículo"
+      },
+      "b": {
+        "fr": "Je vais **au** Mexique.",
+        "es": "Voy a México.",
+        "nota": "el país, masculino"
+      }
+    },
+    {
+      "titulo": "Femenino vs. Masculino",
+      "a": {
+        "fr": "Il est parti **en** Guinée.",
+        "es": "Se fue a Guinea.",
+        "nota": "*la Guinée*"
+      },
+      "b": {
+        "fr": "Il est parti **au** Ghana.",
+        "es": "Se fue a Ghana.",
+        "nota": "*le Ghana*"
+      }
+    },
+    {
+      "titulo": "Consonante vs. Vocal",
+      "a": {
+        "fr": "On se retrouve **au** Koweït.",
+        "es": "Nos vemos en Kuwait.",
+        "nota": "masculino con consonante"
+      },
+      "b": {
+        "fr": "On se retrouve **en** Irak.",
+        "es": "Nos vemos en Irak.",
+        "nota": "masculino con vocal"
+      }
+    },
+    {
+      "titulo": "Origen vs. Tema",
+      "a": {
+        "fr": "Un vin **d'**Italie.",
+        "es": "Un vino de Italia.",
+        "nota": "de dónde viene"
+      },
+      "b": {
+        "fr": "Une carte **de l'**Italie.",
+        "es": "Un mapa de Italia.",
+        "nota": "qué representa"
+      }
+    }
+  ],
+  "extra": [
+    {
+      "fr": "Notre usine se trouve **en** Roumanie, mais le siège est **à** Genève.",
+      "es": "Nuestra fábrica está en Rumanía, pero la sede está en Ginebra.",
+      "nota": "país femenino y ciudad"
+    },
+    {
+      "fr": "Vous avez de la famille **aux** États-Unis ?",
+      "es": "¿Tiene familia en Estados Unidos?",
+      "nota": "plural"
+    },
+    {
+      "fr": "Le colis est arrivé **du** Vietnam en dix jours.",
+      "es": "El paquete llegó de Vietnam en diez días.",
+      "nota": "origen masculino"
+    },
+    {
+      "fr": "Elle vient d'être nommée **au** Caire.",
+      "es": "Acaban de destinarla a El Cairo.",
+      "nota": "*à + Le* = *au*"
+    }
+  ],
+  "alertas": [
+    {
+      "titulo": "Poner *la* para indicar el origen",
+      "mal": [
+        "Ce thé vient de la Chine.",
+        "J'aime le café de la Colombie."
+      ],
+      "bien": "Ce thé vient de Chine.",
+      "es": "Este té viene de China.",
+      "por_que": "Origen o producto de un país femenino: *de* sin artículo. Con un masculino sí aparece: *du Japon*."
+    },
+    {
+      "titulo": "Traducir «en» + ciudad con *en*",
+      "mal": [
+        "J'habite en Paris."
+      ],
+      "bien": "J'habite à Paris.",
+      "es": "Vivo en París.",
+      "por_que": "Delante de una ciudad, siempre *à*."
+    },
+    {
+      "titulo": "Usar *en* con un país masculino",
+      "mal": [
+        "Je travaille en Brésil."
+      ],
+      "bien": "Je travaille au Brésil.",
+      "es": "Trabajo en Brasil.",
+      "por_que": "*Le Brésil* es masculino y empieza por consonante: *au*."
+    },
+    {
+      "titulo": "Usar *en* con Cuba",
+      "mal": [
+        "Il est né en Cuba."
+      ],
+      "bien": "Il est né à Cuba.",
+      "es": "Nació en Cuba.",
+      "por_que": "*Cuba* no lleva artículo: *à*."
+    },
+    {
+      "titulo": "Olvidar el artículo del país",
+      "mal": [
+        "J'adore Italie."
+      ],
+      "bien": "J'adore l'Italie.",
+      "es": "Me encanta Italia.",
+      "por_que": "En francés, el país lleva artículo también como sujeto o complemento."
+    },
+    {
+      "titulo": "Usar *au* delante de una vocal",
+      "mal": [
+        "Elle vit au Iran."
+      ],
+      "bien": "Elle vit en Iran.",
+      "es": "Vive en Irán.",
+      "por_que": "Delante de vocal, *au* pasa a *en*."
+    },
+    {
+      "titulo": "No contraer el artículo de la ciudad",
+      "mal": [
+        "Nous allons à Le Havre."
+      ],
+      "bien": "Nous allons au Havre.",
+      "es": "Vamos a El Havre.",
+      "por_que": "*À + Le* = *au*; *de + Le* = *du*. Con *La* no hay contracción: *à La Haye*."
+    },
+    {
+      "titulo": "Elidir delante de *Hongrie*",
+      "mal": [
+        "Il revient d'Hongrie."
+      ],
+      "bien": "Il revient de Hongrie.",
+      "es": "Vuelve de Hungría.",
+      "por_que": "La *h* es aspirada: ni elisión ni liaison."
+    },
+    {
+      "titulo": "Escribir el idioma con mayúscula",
+      "mal": [
+        "Les français parlent Français."
+      ],
+      "bien": "Les Français parlent français.",
+      "es": "Los franceses hablan francés.",
+      "por_que": "Habitantes con mayúscula; idiomas y adjetivos con minúscula."
+    }
+  ],
+  "fonetica": {
+    "titulo": "Alerta fonética: *en Irak, en Hongrie*",
+    "intro": "Delante de una vocal, la preposición se une al nombre. Delante de una *h* aspirada, no.",
+    "items": [
+      {
+        "texto": "En Irak",
+        "ipa": "[ɑ̃n‿iʁak]",
+        "es": "en Irak",
+        "nota": "Se oye una *n* entre las dos palabras."
+      },
+      {
+        "texto": "En Ouganda",
+        "ipa": "[ɑ̃n‿uɡɑ̃da]",
+        "es": "en Uganda",
+        "nota": "La misma liaison."
+      },
+      {
+        "texto": "Aux États-Unis",
+        "ipa": "[oz‿etazyni]",
+        "es": "en Estados Unidos",
+        "nota": "La *x* suena como una *z* francesa, y hay otra dentro de *États-Unis*."
+      },
+      {
+        "texto": "En Hongrie",
+        "ipa": "[ɑ̃ ɔ̃ɡʁi]",
+        "es": "en Hungría",
+        "nota": "*H* aspirada: pausa mínima, sin *n*."
+      },
+      {
+        "texto": "De Hongrie",
+        "ipa": "[də ɔ̃ɡʁi]",
+        "es": "de Hungría",
+        "nota": "La *e* de *de* se mantiene."
+      }
+    ]
+  },
+  "formulas": [
+    {
+      "emoji": "🗺️",
+      "titulo": "Países en expresiones",
+      "items": [
+        {
+          "fr": "bâtir des châteaux en Espagne",
+          "es": "hacer castillos en el aire",
+          "nota": "soñar con cosas imposibles"
+        },
+        {
+          "fr": "Ce n'est pas le Pérou",
+          "es": "no es gran cosa",
+          "nota": "se dice de una ganancia pequeña"
+        },
+        {
+          "fr": "parler français comme une vache espagnole",
+          "es": "hablar francés fatal",
+          "nota": "familiar"
+        },
+        {
+          "fr": "C'est du chinois",
+          "es": "me suena a chino",
+          "nota": "no se entiende nada"
+        }
+      ]
+    },
+    {
+      "emoji": "🏙️",
+      "titulo": "Ciudades con artículo",
+      "items": [
+        {
+          "fr": "vivre au Mans",
+          "es": "vivir en Le Mans",
+          "nota": "*à + Le*"
+        },
+        {
+          "fr": "revenir du Caire",
+          "es": "volver de El Cairo",
+          "nota": "*de + Le*"
+        },
+        {
+          "fr": "s'installer à La Havane",
+          "es": "instalarse en La Habana",
+          "nota": "*La* no se contrae"
+        }
+      ]
+    },
+    {
+      "emoji": "✈️",
+      "titulo": "Con otros verbos y preposiciones",
+      "items": [
+        {
+          "fr": "partir pour la Chine",
+          "es": "salir hacia China",
+          "nota": "con *pour*, el país conserva el artículo"
+        },
+        {
+          "fr": "visiter le Portugal",
+          "es": "visitar Portugal",
+          "nota": "complemento directo, con artículo"
+        },
+        {
+          "fr": "faire le tour de l'Europe",
+          "es": "recorrer Europa",
+          "nota": "el continente como tal"
+        }
+      ]
+    },
+    {
+      "emoji": "🏛️",
+      "titulo": "Ciudades famosas",
+      "items": [
+        {
+          "fr": "Tous les chemins mènent à Rome",
+          "es": "todos los caminos llevan a Roma",
+          "nota": "proverbio"
+        },
+        {
+          "fr": "Paris ne s'est pas fait en un jour",
+          "es": "Roma no se hizo en un día",
+          "nota": "también se dice con *Rome*"
+        }
+      ]
+    }
+  ],
+  "libro": {
+    "pagina": "25",
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "public",
+        "titulo": "Exercice 1 : Francophonie",
+        "consigna": "Completa con *en, au, aux* o *à*. Sigue el orden del texto del libro; el primer lugar (*en France*) está resuelto.",
+        "items": [
+          {
+            "n": "1",
+            "fr": "[[en]] Belgique",
+            "es": "en Bélgica",
+            "por_que": "País femenino, termina en *-e*: *en*."
+          },
+          {
+            "n": "2",
+            "fr": "[[en]] Suisse",
+            "es": "en Suiza",
+            "por_que": "País femenino, termina en *-e*: *en*."
+          },
+          {
+            "n": "3",
+            "fr": "[[au]] Québec",
+            "es": "en Quebec",
+            "por_que": "Provincia que sigue la regla de los países: masculino, *au*. *À Québec* sería la ciudad."
+          },
+          {
+            "n": "4",
+            "fr": "[[au]] Luxembourg",
+            "es": "en Luxemburgo",
+            "por_que": "El país: masculino, *au*. *À Luxembourg* sería la ciudad."
+          },
+          {
+            "n": "5",
+            "fr": "[[à]] Monaco",
+            "es": "en Mónaco",
+            "por_que": "Nombre de ciudad, sin artículo: *à*."
+          },
+          {
+            "n": "6",
+            "fr": "[[au]] Sénégal",
+            "es": "en Senegal",
+            "por_que": "País masculino: *au*."
+          },
+          {
+            "n": "7",
+            "fr": "[[au]] Niger",
+            "es": "en Níger",
+            "por_que": "País masculino: *au*."
+          },
+          {
+            "n": "8",
+            "fr": "[[au]] Gabon",
+            "es": "en Gabón",
+            "por_que": "País masculino: *au*."
+          },
+          {
+            "n": "9",
+            "fr": "[[au]] Mali",
+            "es": "en Malí",
+            "por_que": "País masculino: *au*."
+          },
+          {
+            "n": "10",
+            "fr": "[[à|en]] Haïti",
+            "es": "en Haití",
+            "por_que": "Sin artículo: *à*. *En Haïti* también es muy usual, sobre todo entre los haitianos."
+          },
+          {
+            "n": "11",
+            "fr": "[[en]] Guyane",
+            "es": "en la Guayana Francesa",
+            "por_que": "Departamento de ultramar, femenino y en el continente: *en*."
+          },
+          {
+            "n": "12",
+            "fr": "[[en|à la]] Martinique",
+            "es": "en Martinica",
+            "por_que": "Isla con artículo: *en* o *à la*, las dos valen."
+          },
+          {
+            "n": "13",
+            "fr": "[[en]] Côte d'Ivoire",
+            "es": "en Costa de Marfil",
+            "por_que": "Femenino (*la Côte*): *en*."
+          },
+          {
+            "n": "14",
+            "fr": "[[au]] Bénin",
+            "es": "en Benín",
+            "por_que": "País masculino: *au*."
+          },
+          {
+            "n": "15",
+            "fr": "[[au]] Burkina Faso",
+            "es": "en Burkina Faso",
+            "por_que": "País masculino: *au*."
+          },
+          {
+            "n": "16",
+            "fr": "[[au]] Burundi",
+            "es": "en Burundi",
+            "por_que": "País masculino: *au*."
+          },
+          {
+            "n": "17",
+            "fr": "[[au]] Cameroun",
+            "es": "en Camerún",
+            "por_que": "País masculino: *au*."
+          },
+          {
+            "n": "18",
+            "fr": "[[en]] Centrafrique",
+            "es": "en la República Centroafricana",
+            "por_que": "Femenino (*la Centrafrique*): *en*."
+          },
+          {
+            "n": "19",
+            "fr": "[[à]] Djibouti",
+            "es": "en Yibuti",
+            "por_que": "Toma el nombre de su capital, sin artículo: *à*."
+          },
+          {
+            "n": "20",
+            "fr": "[[à]] Monaco",
+            "es": "en Mónaco",
+            "por_que": "Aparece dos veces en el texto. Sin artículo: *à*."
+          },
+          {
+            "n": "21",
+            "fr": "[[en]] Mauritanie",
+            "es": "en Mauritania",
+            "por_que": "País femenino, termina en *-e*: *en*."
+          },
+          {
+            "n": "22",
+            "fr": "[[en]] Nouvelle-Calédonie",
+            "es": "en Nueva Caledonia",
+            "por_que": "Isla con artículo femenino: *en*."
+          },
+          {
+            "n": "23",
+            "fr": "[[au]] Liban",
+            "es": "en el Líbano",
+            "por_que": "País masculino: *au*."
+          },
+          {
+            "n": "24",
+            "fr": "[[au]] Tchad",
+            "es": "en el Chad",
+            "por_que": "País masculino: *au*."
+          },
+          {
+            "n": "25",
+            "fr": "[[au]] Togo",
+            "es": "en Togo",
+            "por_que": "País masculino: *au*."
+          },
+          {
+            "n": "26",
+            "fr": "[[au]] Vanuatu",
+            "es": "en Vanuatu",
+            "por_que": "País masculino: *au*."
+          },
+          {
+            "n": "27",
+            "fr": "[[à]] Saint-Pierre-et-Miquelon",
+            "es": "en San Pedro y Miquelón",
+            "por_que": "Islas con nombre de santo, sin artículo: *à*."
+          },
+          {
+            "n": "28",
+            "fr": "[[au]] Rwanda",
+            "es": "en Ruanda",
+            "por_que": "País masculino: *au*."
+          },
+          {
+            "n": "29",
+            "fr": "[[à]] Saint-Martin",
+            "es": "en San Martín",
+            "por_que": "Isla sin artículo: *à*."
+          },
+          {
+            "n": "30",
+            "fr": "[[en|à la]] Guadeloupe",
+            "es": "en Guadalupe",
+            "por_que": "Como *la Martinique*: *en* o *à la*."
+          },
+          {
+            "n": "31",
+            "fr": "[[à la]] Réunion",
+            "es": "en la isla de la Reunión",
+            "por_que": "Con esta isla solo se usa *à la*."
+          },
+          {
+            "n": "32",
+            "fr": "[[à]] Mayotte",
+            "es": "en Mayotte",
+            "por_que": "Sin artículo: *à*."
+          },
+          {
+            "n": "33",
+            "fr": "[[à]] Madagascar",
+            "es": "en Madagascar",
+            "por_que": "Isla no europea, sin artículo: *à*."
+          },
+          {
+            "n": "34",
+            "fr": "[[aux]] Seychelles",
+            "es": "en las Seychelles",
+            "por_que": "Plural: *aux*."
+          },
+          {
+            "n": "35",
+            "fr": "[[aux]] Comores",
+            "es": "en las Comoras",
+            "por_que": "Plural: *aux*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "translate",
+        "titulo": "Exercice 2 : Langues et pays",
+        "consigna": "Sigue el modelo del libro: el idioma y un país donde se habla. El primero (*chinois*) está resuelto. Escribe la preposición y el país.",
+        "items": [
+          {
+            "n": "2",
+            "fr": "l'espagnol, pour aller [[en Espagne|en Colombie|au Mexique|en Argentine|au Pérou|au Chili|en Équateur|au Venezuela|en Bolivie|en Uruguay|au Paraguay|à Cuba|au Costa Rica|au Guatemala|au Honduras|au Nicaragua|au Panama|au Salvador|en République dominicaine|à Porto Rico]]",
+            "es": "el español, para ir a España",
+            "por_que": "*L'Espagne*, femenino. Vale cualquier país donde se hable español, con su preposición."
+          },
+          {
+            "n": "3",
+            "fr": "le portugais, pour aller [[au Portugal|au Brésil|en Angola|au Mozambique|au Cap-Vert]]",
+            "es": "el portugués, para ir a Portugal",
+            "por_que": "*Le Portugal*, masculino. También *au Brésil*."
+          },
+          {
+            "n": "4",
+            "fr": "le grec, pour aller [[en Grèce|à Chypre]]",
+            "es": "el griego, para ir a Grecia",
+            "por_que": "*La Grèce*, femenino. También *à Chypre*, isla sin artículo."
+          },
+          {
+            "n": "5",
+            "fr": "le russe, pour aller [[en Russie|en Biélorussie|au Kazakhstan]]",
+            "es": "el ruso, para ir a Rusia",
+            "por_que": "*La Russie*, femenino."
+          },
+          {
+            "n": "6",
+            "fr": "le japonais, pour aller [[au Japon]]",
+            "es": "el japonés, para ir a Japón",
+            "por_que": "*Le Japon*, masculino."
+          },
+          {
+            "n": "7",
+            "fr": "l'anglais, pour aller [[en Angleterre|en Grande-Bretagne|au Royaume-Uni|en Irlande|en Écosse|aux États-Unis|au Canada|en Australie|en Nouvelle-Zélande|en Afrique du Sud|à Malte]]",
+            "es": "el inglés, para ir a Inglaterra",
+            "por_que": "*L'Angleterre*, femenino. También *aux États-Unis*, *au Royaume-Uni*…"
+          },
+          {
+            "n": "8",
+            "fr": "l'allemand, pour aller [[en Allemagne|en Autriche|en Suisse]]",
+            "es": "el alemán, para ir a Alemania",
+            "por_que": "*L'Allemagne*, femenino. También *en Autriche* o *en Suisse*."
+          },
+          {
+            "n": "9",
+            "fr": "l'italien, pour aller [[en Italie|en Suisse]]",
+            "es": "el italiano, para ir a Italia",
+            "por_que": "*L'Italie*, femenino."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "payments",
+        "titulo": "Exercice 3 : Monnaies et pays",
+        "consigna": "Sigue el modelo del libro: la moneda y su país. El primero (*sol, au Pérou*) está resuelto. Escribe la preposición y el país.",
+        "items": [
+          {
+            "n": "2",
+            "fr": "On paie en peso [[en Colombie]].",
+            "es": "Se paga en pesos en Colombia.",
+            "por_que": "*La Colombie*, femenino."
+          },
+          {
+            "n": "3",
+            "fr": "On paie en dong [[au Vietnam|au Viêt Nam]].",
+            "es": "Se paga en dongs en Vietnam.",
+            "por_que": "*Le Vietnam*, masculino."
+          },
+          {
+            "n": "4",
+            "fr": "On paie en riel [[au Cambodge]].",
+            "es": "Se paga en rieles en Camboya.",
+            "por_que": "*Le Cambodge*: masculino, aunque termine en *-e*."
+          },
+          {
+            "n": "5a",
+            "fr": "On paie en roupie [[en Inde]].",
+            "es": "Se paga en rupias en la India.",
+            "por_que": "*L'Inde*, femenino."
+          },
+          {
+            "n": "5b",
+            "fr": "On paie en roupie [[au Sri Lanka|à Sri Lanka]].",
+            "es": "Se paga en rupias en Sri Lanka.",
+            "por_que": "Con artículo, *au*. Sin él, *à*: el libro admite las dos formas del nombre."
+          },
+          {
+            "n": "6",
+            "fr": "On paie en real [[au Brésil]].",
+            "es": "Se paga en reales en Brasil.",
+            "por_que": "*Le Brésil*, masculino."
+          },
+          {
+            "n": "7",
+            "fr": "On paie en dollar [[aux États-Unis]].",
+            "es": "Se paga en dólares en Estados Unidos.",
+            "por_que": "Plural: *aux*."
+          },
+          {
+            "n": "8",
+            "fr": "On paie en piastre [[au Québec]].",
+            "es": "Se paga en piastras en Quebec.",
+            "por_que": "*Le Québec*, masculino. *Piastre* es el nombre familiar del dólar canadiense."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "music_note",
+        "titulo": "Exercice 4 : Chants et danses du monde",
+        "consigna": "Completa los huecos del libro. *La valse* (*à Vienne, en Autriche*) está resuelta.",
+        "items": [
+          {
+            "n": "1a",
+            "fr": "le tango, né [[à]] Buenos Aires",
+            "es": "el tango, nacido en Buenos Aires",
+            "por_que": "Ciudad: *à*."
+          },
+          {
+            "n": "1b",
+            "fr": "et [[à]] Montevideo",
+            "es": "y en Montevideo",
+            "por_que": "Ciudad: *à*."
+          },
+          {
+            "n": "1c",
+            "fr": "[[en]] Argentine",
+            "es": "en Argentina",
+            "por_que": "País femenino: *en*."
+          },
+          {
+            "n": "1d",
+            "fr": "et [[en]] Uruguay",
+            "es": "y en Uruguay",
+            "por_que": "*L'Uruguay* es masculino, pero empieza por vocal: *en*."
+          },
+          {
+            "n": "1e",
+            "fr": "diffusé [[en]] Europe",
+            "es": "difundido en Europa",
+            "por_que": "Continente femenino: *en*."
+          },
+          {
+            "n": "1f",
+            "fr": "Gardel est né [[en]] France",
+            "es": "Gardel nació en Francia",
+            "por_que": "País femenino: *en*."
+          },
+          {
+            "n": "1g",
+            "fr": "[[à]] Toulouse",
+            "es": "en Toulouse",
+            "por_que": "Ciudad: *à*."
+          },
+          {
+            "n": "2a",
+            "fr": "la samba est née [[à]] Rio",
+            "es": "la samba nació en Río",
+            "por_que": "Ciudad: *à*."
+          },
+          {
+            "n": "2b",
+            "fr": "[[au]] Brésil",
+            "es": "en Brasil",
+            "por_que": "País masculino: *au*."
+          },
+          {
+            "n": "2c",
+            "fr": "venant [[d']]Angola",
+            "es": "procedentes de Angola",
+            "por_que": "Origen, delante de vocal: *d'*."
+          },
+          {
+            "n": "3a",
+            "fr": "le flamenco est apparu [[en]] Espagne",
+            "es": "el flamenco apareció en España",
+            "por_que": "País femenino: *en*."
+          },
+          {
+            "n": "3b",
+            "fr": "surtout [[en]] Andalousie",
+            "es": "sobre todo en Andalucía",
+            "por_que": "Región femenina: *en* (lección 9)."
+          },
+          {
+            "n": "4a",
+            "fr": "le raï est né [[à]] Oran",
+            "es": "el raï nació en Orán",
+            "por_que": "Ciudad: *à*."
+          },
+          {
+            "n": "4b",
+            "fr": "la jeunesse [[en|d']] Algérie",
+            "es": "la juventud en Argelia",
+            "por_que": "País femenino: *en*. También cabe *d'Algérie*, si se entiende «la juventud argelina»."
+          },
+          {
+            "n": "4c",
+            "fr": "et [[au|du]] Maroc",
+            "es": "y en Marruecos",
+            "por_que": "País masculino: *au*. *Du*, si antes has elegido *d'*."
+          },
+          {
+            "n": "4d",
+            "fr": "et dans tout [[le]] Maghreb",
+            "es": "y en todo el Magreb",
+            "por_que": "*Dans* ya está en la frase: solo falta el artículo."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "nightlife",
+        "titulo": "Exercice 5 : Pays d'origine",
+        "consigna": "Une cada música o baile con su país y escribe los dos grupos: dónde nació y de dónde viene. *La cumbia* está resuelta. Países: *États-Unis, Portugal, Mexique, Cuba, Jamaïque, Grèce, Antilles*.",
+        "items": [
+          {
+            "n": "2a",
+            "fr": "Le fado est né [[au Portugal]]",
+            "es": "nació en Portugal",
+            "por_que": "Masculino: *au*."
+          },
+          {
+            "n": "2b",
+            "fr": "Le fado vient [[du Portugal]]",
+            "es": "viene de Portugal",
+            "por_que": "Origen masculino: *du*."
+          },
+          {
+            "n": "3a",
+            "fr": "Le reggae est né [[en Jamaïque|à la Jamaïque]]",
+            "es": "nació en Jamaica",
+            "por_que": "Isla con artículo femenino (*la Jamaïque*): *en*. También se oye *à la Jamaïque*."
+          },
+          {
+            "n": "3b",
+            "fr": "Le reggae vient [[de Jamaïque|de la Jamaïque]]",
+            "es": "viene de Jamaica",
+            "por_que": "Origen femenino: *de*. *De la Jamaïque* también se encuentra con esta isla."
+          },
+          {
+            "n": "4a",
+            "fr": "Le zouk est né [[aux Antilles]]",
+            "es": "nació en las Antillas",
+            "por_que": "Plural: *aux*."
+          },
+          {
+            "n": "4b",
+            "fr": "Le zouk vient [[des Antilles]]",
+            "es": "viene de las Antillas",
+            "por_que": "Origen plural: *des*."
+          },
+          {
+            "n": "5a",
+            "fr": "Le mambo est né [[à Cuba]]",
+            "es": "nació en Cuba",
+            "por_que": "Isla sin artículo: *à*."
+          },
+          {
+            "n": "5b",
+            "fr": "Le mambo vient [[de Cuba]]",
+            "es": "viene de Cuba",
+            "por_que": "Sin artículo: *de*."
+          },
+          {
+            "n": "6a",
+            "fr": "Le sirtaki est né [[en Grèce]]",
+            "es": "nació en Grecia",
+            "por_que": "Femenino: *en*."
+          },
+          {
+            "n": "6b",
+            "fr": "Le sirtaki vient [[de Grèce]]",
+            "es": "viene de Grecia",
+            "por_que": "Origen femenino: *de*."
+          },
+          {
+            "n": "7a",
+            "fr": "Le rap est né [[aux États-Unis]]",
+            "es": "nació en Estados Unidos",
+            "por_que": "Plural: *aux*."
+          },
+          {
+            "n": "7b",
+            "fr": "Le rap vient [[des États-Unis]]",
+            "es": "viene de Estados Unidos",
+            "por_que": "Origen plural: *des*."
+          },
+          {
+            "n": "8a",
+            "fr": "Le mariachi est né [[au Mexique]]",
+            "es": "nació en México",
+            "por_que": "Masculino, aunque termine en *-e*: *au*."
+          },
+          {
+            "n": "8b",
+            "fr": "Le mariachi vient [[du Mexique]]",
+            "es": "viene de México",
+            "por_que": "Origen masculino: *du*."
+          }
+        ]
+      }
+    ]
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "checklist",
+        "titulo": "Exercice 1 : Discrimination binaire simple",
+        "consigna": "Choisissez l'option correcte entre les deux propositions.",
+        "consigna_es": "Elige la opción correcta entre las dos propuestas.",
+        "items": [
+          {
+            "fr": "Cet été, nous partons [[au]] Mexique.",
+            "es": "Este verano nos vamos a México.",
+            "por_que": "*Le Mexique* es masculino, aunque termine en *-e*.",
+            "opciones": "en / au"
+          },
+          {
+            "fr": "Ma sœur travaille [[à]] Cuba depuis deux ans.",
+            "es": "Mi hermana trabaja en Cuba desde hace dos años.",
+            "por_que": "Isla sin artículo: *à*.",
+            "opciones": "en / à"
+          },
+          {
+            "fr": "Ce café vient [[de]] Colombie.",
+            "es": "Este café viene de Colombia.",
+            "por_que": "Origen femenino: *de*, sin artículo.",
+            "opciones": "de la / de"
+          },
+          {
+            "fr": "Il a vécu dix ans [[en]] Iran.",
+            "es": "Vivió diez años en Irán.",
+            "por_que": "Masculino con vocal inicial: *en*.",
+            "opciones": "au / en"
+          },
+          {
+            "fr": "Notre avion a fait escale [[au]] Caire.",
+            "es": "Nuestro avión hizo escala en El Cairo.",
+            "por_que": "*À + Le Caire* = *au Caire*.",
+            "opciones": "à Le / au"
+          },
+          {
+            "fr": "Elle rêve de visiter [[la Suède]].",
+            "es": "Sueña con visitar Suecia.",
+            "por_que": "Complemento directo: el país lleva artículo.",
+            "opciones": "Suède / la Suède"
+          },
+          {
+            "fr": "Ils se sont mariés [[aux]] Baléares.",
+            "es": "Se casaron en las Baleares.",
+            "por_que": "Islas en plural: *aux*.",
+            "opciones": "à / aux"
+          },
+          {
+            "fr": "Ces oranges viennent [[du]] Maroc.",
+            "es": "Estas naranjas vienen de Marruecos.",
+            "por_que": "Origen masculino: *du*.",
+            "opciones": "de / du"
+          },
+          {
+            "fr": "Je ne suis jamais allé [[en]] Sicile.",
+            "es": "Nunca he ido a Sicilia.",
+            "por_que": "Isla con artículo femenino: *en*.",
+            "opciones": "à / en"
+          },
+          {
+            "fr": "J'aurais aimé connaître [[le Paris]] des années vingt.",
+            "es": "Me habría gustado conocer el París de los años veinte.",
+            "por_que": "Hay una precisión (*des années vingt*): artículo obligatorio.",
+            "opciones": "Paris / le Paris"
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "forum",
+        "titulo": "Exercice 2 : Questions et réponses",
+        "consigna": "Complétez avec la préposition qui convient, contractée avec l'article si nécessaire.",
+        "consigna_es": "Completa con la preposición adecuada, contraída con el artículo si hace falta.",
+        "items": [
+          {
+            "fr": "D'où vient ton collègue ? – [[Du]] Canada, je crois.",
+            "es": "¿De dónde es tu compañero? – De Canadá, creo.",
+            "por_que": "Origen masculino: *du*."
+          },
+          {
+            "fr": "Vous partez où en mars ? – [[À]] Madagascar.",
+            "es": "¿Adónde van en marzo? – A Madagascar.",
+            "por_que": "Isla sin artículo: *à*."
+          },
+          {
+            "fr": "D'où viennent ces pistaches ? – Elles viennent [[d']]Iran.",
+            "es": "¿De dónde vienen estos pistachos? – Vienen de Irán.",
+            "por_que": "Origen, delante de vocal: *d'*."
+          },
+          {
+            "fr": "Où habite ta fille ? – [[Aux]] Pays-Bas.",
+            "es": "¿Dónde vive tu hija? – En los Países Bajos.",
+            "por_que": "Plural: *aux*."
+          },
+          {
+            "fr": "Tes parents sont rentrés ? – Oui, ils sont revenus [[des]] États-Unis hier.",
+            "es": "¿Tus padres han vuelto? – Sí, volvieron de Estados Unidos ayer.",
+            "por_que": "Origen plural: *des*."
+          },
+          {
+            "fr": "Le siège est à Séoul ? – Oui, [[en]] Corée du Sud.",
+            "es": "¿La sede está en Seúl? – Sí, en Corea del Sur.",
+            "por_que": "*La Corée*, femenino: *en*."
+          },
+          {
+            "fr": "Où as-tu appris le khmer ? – [[Au]] Cambodge.",
+            "es": "¿Dónde aprendiste el jemer? – En Camboya.",
+            "por_que": "*Le Cambodge*, masculino a pesar de la *-e*: *au*."
+          },
+          {
+            "fr": "Vous avez froid, l'hiver, [[en]] Hongrie ? – Moins qu'en Suède !",
+            "es": "¿Pasan frío en invierno en Hungría? – ¡Menos que en Suecia!",
+            "por_que": "*La Hongrie*, femenino: *en*. Sin liaison, por la *h* aspirada."
+          },
+          {
+            "fr": "Ton frère vit toujours [[au]] Havre ? – Non, il a déménagé.",
+            "es": "¿Tu hermano sigue viviendo en El Havre? – No, se mudó.",
+            "por_que": "*À + Le Havre* = *au Havre*."
+          },
+          {
+            "fr": "Vous êtes d'où ? – Moi, je viens [[de]] Suède.",
+            "es": "¿De dónde es usted? – Yo vengo de Suecia.",
+            "por_que": "Origen femenino: *de*."
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "flight_takeoff",
+        "titulo": "Exercice 3 : L'année de Léa",
+        "consigna": "Complétez avec la préposition qui convient, contractée avec l'article si nécessaire.",
+        "consigna_es": "Completa el texto con la preposición adecuada, contraída con el artículo si hace falta.",
+        "fr": "Je m'appelle Léa et je travaille pour une agence de voyages. Cette année, j'ai passé plus de temps dans les aéroports que chez moi. En janvier, je suis allée [[en]] Norvège pour voir les aurores boréales. En février, j'ai visité des hôtels [[aux]] Canaries, puis [[à]] Malte. Au printemps, j'ai accompagné un groupe [[au]] Japon, et je suis revenue [[du]] Japon avec deux valises de plus ! En juin, une conférence m'a conduite [[à]] Singapour, et j'en ai profité pour faire un détour [[en]] Indonésie. L'été, j'ai enfin pris des vacances [[en]] Crète, avec ma famille. À l'automne, j'ai préparé de nouveaux circuits [[au]] Mexique et [[en]] Équateur. En décembre, je suis rentrée [[des]] États-Unis la veille de Noël. Ma résolution pour l'année prochaine ? Rester un peu chez moi, [[à]] La Rochelle.",
+        "es": "Me llamo Léa y trabajo para una agencia de viajes. Este año he pasado más tiempo en los aeropuertos que en mi casa. En enero fui a Noruega para ver las auroras boreales. En febrero visité hoteles en las Canarias y luego en Malta. En primavera acompañé a un grupo a Japón, ¡y volví de Japón con dos maletas más! En junio, una conferencia me llevó a Singapur, y aproveché para desviarme a Indonesia. En verano por fin me fui de vacaciones a Creta, con mi familia. En otoño preparé nuevos circuitos en México y en Ecuador. En diciembre volví de Estados Unidos la víspera de Navidad. ¿Mi propósito para el año que viene? Quedarme un poco en casa, en La Rochelle.",
+        "por_que": [
+          "*La Norvège*, femenino: *en*.",
+          "Islas en plural: *aux*.",
+          "Isla sin artículo: *à*.",
+          "*Le Japon*, masculino: *au*.",
+          "*Revenir de + le* = *du*.",
+          "País con nombre de ciudad, sin artículo: *à*.",
+          "*L'Indonésie*, femenino: *en*.",
+          "Isla europea con artículo femenino: *en*.",
+          "*Le Mexique*, masculino: *au*.",
+          "*L'Équateur*, masculino con vocal inicial: *en*.",
+          "*Rentrer de + les* = *des*.",
+          "Ciudad: *à*. El artículo *La* no se contrae."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "menu_book",
+        "titulo": "Exercice 4 : Le grand-père Elias",
+        "consigna": "Complétez avec la préposition ou l'article qui convient, contractés si nécessaire.",
+        "consigna_es": "Completa el relato con la preposición o el artículo adecuado, contraídos si hace falta.",
+        "fr": "Mon grand-père Elias est né [[à]] Beyrouth, [[au]] Liban, d'un père grec et d'une mère arménienne. À dix-huit ans, il a quitté [[le]] Liban pour étudier la médecine. Il rêvait d'aller [[en]] France, mais le premier bateau partait pour l'Égypte. Il a donc vécu un an [[au]] Caire, où il donnait des cours de français. Il a ensuite connu [[le]] Paris des années cinquante, ses cafés enfumés et ses chambres sans chauffage. C'est là qu'il a rencontré ma grand-mère, une infirmière qui venait [[de]] Pologne. Ils se sont mariés très vite et sont partis travailler [[en]] Ouganda, puis [[à]] Madagascar, où ma mère est née. À la maison, on buvait du café [[du]] Brésil dans des tasses rapportées [[des]] Antilles, et on se disputait en quatre langues. Quand on lui demandait d'où il venait, mon grand-père répondait : « [[Du]] Liban, [[de]] Grèce et d'un peu partout. »",
+        "es": "Mi abuelo Elias nació en Beirut, en el Líbano, de padre griego y madre armenia. A los dieciocho años dejó el Líbano para estudiar medicina. Soñaba con ir a Francia, pero el primer barco salía hacia Egipto. Así que vivió un año en El Cairo, donde daba clases de francés. Después conoció el París de los años cincuenta, con sus cafés llenos de humo y sus habitaciones sin calefacción. Allí conoció a mi abuela, una enfermera que venía de Polonia. Se casaron muy pronto y se fueron a trabajar a Uganda y luego a Madagascar, donde nació mi madre. En casa se bebía café de Brasil en tazas traídas de las Antillas, y se discutía en cuatro idiomas. Cuando le preguntaban de dónde venía, mi abuelo respondía: «Del Líbano, de Grecia y un poco de todas partes».",
+        "por_que": [
+          "Ciudad: *à*.",
+          "*Le Liban*, masculino: *au*.",
+          "Complemento directo de *quitter*: el país con su artículo.",
+          "*La France*, femenino: *en*.",
+          "*À + Le Caire* = *au Caire*.",
+          "Hay una precisión (*des années cinquante*): *le Paris*.",
+          "Origen femenino: *de*.",
+          "*L'Ouganda*, masculino con vocal inicial: *en*.",
+          "Isla sin artículo: *à*.",
+          "Producto de un país masculino: *du*.",
+          "Origen plural: *des*.",
+          "Origen masculino: *du*.",
+          "Origen femenino: *de*."
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "draw",
+        "titulo": "Exercice 5 : Ma carte du monde",
+        "fr": "Dans quels pays avez-vous vécu ou voyagé ? Où aimeriez-vous aller ? D'où viennent les objets et les produits de votre maison ? Citez au moins huit lieux.",
+        "es": "¿En qué países ha vivido o viajado? ¿Adónde le gustaría ir? ¿De dónde vienen los objetos y los productos de su casa? Cite al menos ocho lugares.",
+        "ayuda": "Rédigez ici votre texte (à, en, au, aux, de, du, des + pays, villes, îles)...",
+        "modelo_fr": "Je suis née **en** Colombie, **à** Medellín, et j'ai fait mes études **au** Chili. J'ai aussi travaillé six mois **aux** États-Unis. L'an dernier, j'ai découvert **le** Portugal et j'ai passé une semaine **à** Majorque. J'aimerais beaucoup aller **en** Iran, car l'histoire **de la** Perse me passionne. Chez moi, tout vient d'ailleurs : mon tapis vient **du** Maroc, mes tasses viennent **de** Pologne et mon thé vient **d'**Inde. Seul mon chat est **de** Lyon !",
+        "modelo_es": "Nací en Colombia, en Medellín, y estudié en Chile. También trabajé seis meses en Estados Unidos. El año pasado descubrí Portugal y pasé una semana en Mallorca. Me gustaría mucho ir a Irán, porque la historia de Persia me apasiona. En mi casa todo viene de fuera: mi alfombra viene de Marruecos, mis tazas vienen de Polonia y mi té viene de la India. ¡Solo mi gato es de Lyon!"
+      }
+    ]
+  }
+}
