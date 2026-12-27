@@ -1,6 +1,6 @@
 ---
 name: nueva-leccion
-description: Crea una lección completa del portal Grammaire Progressive (nivel Perfectionnement, para hispanohablantes) a partir del PDF de la lección del libro - explicación en español, ejercicios con solucionario, página HTML interactiva, Markdown, tarjeta del portal y pull request. Úsala siempre que el usuario adjunte o mencione el PDF de una lección ("adjunto la clase 4", "aquí va la siguiente", "haz la lección 12"), pida generar, rehacer o corregir una lección de este repositorio, o entregue la infografía o el Blueprint de una lección ya creada, aunque no nombre la skill.
+description: Crea una lección completa del portal Grammaire Progressive (nivel Perfectionnement, para hispanohablantes) a partir del PDF de la lección del libro, adjunto o guardado en el Google Drive del usuario - explicación en español, ejercicios con solucionario, página HTML interactiva, Markdown, tarjeta del portal y pull request. Úsala siempre que el usuario adjunte o mencione el PDF de una lección ("adjunto la clase 4", "aquí va la siguiente", "haz la lección 12"), pida generar, rehacer o corregir una lección de este repositorio, o entregue la infografía o el Blueprint de una lección ya creada, aunque no nombre la skill.
 ---
 
 # Nueva lección
@@ -22,8 +22,16 @@ Con varias lecciones, termina una (pasos 1 a 6, con su propio commit) antes de e
 
 ### 1. Leer el libro
 
+**Dónde están los PDF.** Usa el que el usuario adjunte. Si solo da un número o un título («haz la lección 7»), búscalo en su Google Drive, con las herramientas del conector (`search_files`, `download_file_content`):
+
+1. Localiza la carpeta privada `Grammaire_Progressive_Perfectionnement_por_Temas` por su título.
+2. Dentro de ella (`parentId`), las lecciones 1 a 80 empiezan por su número con dos cifras: `07 - JOINDRE, …`. Las récréations y los tests están en una subcarpeta, con numeración propia: no los confundas.
+3. Descarga el PDF y comprueba que su número y su título son los pedidos. El conector no descarga archivos de más de 10 MB.
+
+Si no hay conector o falta el archivo, pide al usuario que lo adjunte. No escribas en el repositorio enlaces ni identificadores de su Drive, y no cambies nada allí.
+
 ```bash
-pdftoppm -r 130 -png "<PDF adjunto>" "<carpeta temporal>/p"
+pdftoppm -r 130 -png "<PDF de la lección>" "<carpeta temporal>/p"
 ```
 
 Abre **cada página como imagen**. Usa `pdftotext -layout` solo para copiar palabras sin erratas. Anota:
@@ -34,7 +42,7 @@ Abre **cada página como imagen**. Usa `pdftotext -layout` solo para copiar pala
 
 Si algo no se lee, dilo; no lo inventes.
 
-**El solucionario.** El usuario tiene el oficial (*Corrigés*, 84 páginas escaneadas, sin texto que se pueda extraer). Búscalo entre los adjuntos de la conversación. Si no está, pídeselo una vez; si no lo tiene a mano, sigue sin él y deduce las respuestas. Va ordenado por la página de los ejercicios («EXERCICES – page 21»): convierte unas pocas páginas en imagen, localiza ese título y léelas. Incluye también las récréations y los tests. Úsalo en el paso 4, no antes: así tus respuestas y las suyas se comprueban entre sí.
+**El solucionario.** El usuario tiene el oficial (*Corrigés*, 84 páginas escaneadas, sin texto que se pueda extraer). Búscalo entre los adjuntos de la conversación y, si no, en la misma carpeta de Drive: `Corriges_Perfectionnement_ligero.pdf` (el original de 17 MB, también guardado allí, supera el límite de descarga). En su Drive hay solucionarios de otros niveles: solo sirve el de Perfectionnement. Si no lo encuentras, pídeselo una vez; si no lo tiene a mano, sigue sin él y deduce las respuestas. Va ordenado por la página de los ejercicios («EXERCICES – page 21»): convierte unas pocas páginas en imagen, localiza ese título y léelas. Incluye también las récréations y los tests. Úsalo en el paso 4, no antes: así tus respuestas y las suyas se comprueban entre sí.
 
 ### 2. Situar la lección
 
