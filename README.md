@@ -32,6 +32,7 @@ Perfectionnement/
 │   │   │   └── 03-devant-derriere-en-haut-en-bas.html # Leçon 3 interactive
 │   │   ├── 04-entre-et-parmi-pres-et-proche/ # Dossier de la Leçon 4
 │   │   │   └── 04-entre-et-parmi-pres-et-proche.html # Leçon 4 interactive
+│   │   ├── …                            # Un dossier par leçon publiée (liste : README du chapitre)
 │   │   └── README.md
 │   ├── b-le-moment/                     # Chapitre B · Le moment
 │   ├── c-le-nom/                        # Chapitre C · Le nom

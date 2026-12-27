@@ -1,0 +1,348 @@
+{
+  "id": "a-05",
+  "subtitulo_es": "Aquí, ahí, allí y el pronombre que el español no tiene: *ici, là, là-bas, y*",
+  "minutos": 35,
+  "tags": ["adverbes", "lieu", "ici", "là", "là-bas", "y", "mise en relief", "d'ici là", "jusqu'ici"],
+  "tachados": [
+    { "libro": "C'est ici où j'habite", "patrones": ["ici où"] },
+    { "libro": "Il a vécu dix ans là", "patrones": ["ans là.", "mois là.", "étés là."] },
+    { "libro": "j'(y) ai fait des courses", "patrones": [], "nota": "el libro tacha la «y» para indicar que es optativa, no incorrecta" }
+  ],
+  "intro": [
+    "El español reparte el espacio en tres zonas: «aquí», «ahí» y «allí». El francés las reparte de otra manera: *ici* y *là* designan lo cercano, y a menudo significan lo mismo; *là-bas* designa lo lejano. Por eso, «allí» casi nunca es *là* al final de una frase.",
+    "Además, el francés tiene una palabra que el español no necesita: *y*. Decimos «Conozco Roma: viví dos años», pero en francés hay que recordar el lugar: *j'y ai vécu deux ans*."
+  ],
+  "regla": {
+    "titulo": "Las 4 preguntas que resuelven la duda",
+    "puntos": [
+      "**¿El lugar está cerca de quien habla?** *Ici* o *là*. Para el sitio exacto desde el que hablas, *ici*.",
+      "**¿Está lejos?** *Là-bas*, sobre todo al final de la frase.",
+      "**¿Ya has nombrado el lugar y dices que alguien vivió, creció o trabajó allí?** *Y* delante del verbo: *j'y ai grandi*.",
+      "**¿Quieres decir «es aquí donde…»?** *C'est ici que…* o *c'est là que…* También es correcto *c'est là où…*, pero nunca ~~c'est ici où~~."
+    ]
+  },
+  "contraste_raiz": {
+    "texto": "Fíjate en cómo cambian las piezas de un idioma a otro:",
+    "pares": [
+      { "es": "Marta no **está**.", "fr": "Marta n'est pas **là**." },
+      { "es": "Trabajó un año **allí**.", "fr": "Elle a travaillé un an **là-bas**." },
+      { "es": "Es aquí **donde** trabajo.", "fr": "C'est ici **que** je travaille." },
+      { "es": "Conozco Roma: viví dos años.", "fr": "Je connais Rome : j'**y** ai vécu deux ans." }
+    ]
+  },
+  "tabla": [
+    { "caso": "El lugar desde el que hablas", "estructura": "ici", "color": 1, "criterio": "Donde estoy yo ahora",
+      "fr": "Attends-moi **ici**, je reviens tout de suite.", "es": "Espérame aquí, vuelvo enseguida." },
+    { "caso": "Presentarse por teléfono o en la radio", "estructura": "ici + nom", "audio": "ici", "color": 1, "criterio": "= «le habla…», «aquí…»",
+      "fr": "Bonjour, **ici** Nadia Benali, de l'agence Horizon.", "es": "Buenos días, le habla Nadia Benali, de la agencia Horizon." },
+    { "caso": "Un solo lugar cercano", "estructura": "ici = là", "audio": "ici, là", "color": 1, "criterio": "Los dos sirven para el mismo sitio",
+      "fr": "Vous travaillez **ici** ? – Oui, je travaille **là** depuis mars.", "es": "¿Trabaja usted aquí? – Sí, trabajo aquí desde marzo." },
+    { "caso": "Dos puntos distintos, los dos cerca", "estructura": "ici… là", "color": 1, "criterio": "Aquí uno, ahí el otro",
+      "fr": "Signez **ici** et mettez la date **là**.", "es": "Firme aquí y ponga la fecha ahí." },
+    { "caso": "Estar presente", "estructura": "être là", "color": 1, "criterio": "El lugar depende de quien habla",
+      "fr": "Le docteur n'**est** pas **là** le mercredi.", "es": "El doctor no está los miércoles." },
+    { "caso": "Poner de relieve el lugar", "estructura": "c'est ici que", "color": 1, "criterio": "Con *ici*, solo *que*",
+      "fr": "**C'est ici que** nous nous sommes rencontrés.", "es": "Fue aquí donde nos conocimos." },
+    { "caso": "Poner de relieve el lugar", "estructura": "c'est là que / c'est là où", "color": 1, "criterio": "Con *là*, *que* u *où*",
+      "fr": "Tu vois ce banc ? **C'est là où** je lis le matin.", "es": "¿Ves ese banco? Ahí es donde leo por la mañana." },
+    { "caso": "Un lugar alejado de quien habla", "estructura": "là-bas", "color": 2, "criterio": "Lejos, a la vista o no",
+      "fr": "Il fait trop froid **ici** ; **là-bas**, il fait trente degrés.", "es": "Aquí hace demasiado frío; allí hay treinta grados." },
+    { "caso": "Un lugar ya nombrado, con un verbo que dura", "estructura": "y + verbe", "audio": "y", "color": 2, "criterio": "Vivir, crecer, quedarse, trabajar, nacer…",
+      "fr": "Ma mère est née à Oran et elle **y** a passé son enfance.", "es": "Mi madre nació en Orán y pasó allí su infancia." },
+    { "caso": "Un lugar ya nombrado, con una acción puntual", "estructura": "(y) + verbe", "audio": "y", "color": 2, "criterio": "*Y* es optativo: solo para insistir",
+      "fr": "Je suis passée à la pharmacie et j'ai acheté du sirop.", "es": "Pasé por la farmacia y compré jarabe." },
+    { "caso": "«En ese lugar» o «en ese momento»", "estructura": "Là, …", "audio": "Là", "color": 2, "criterio": "Al principio de la frase y con una pausa",
+      "fr": "Il a ouvert la lettre. **Là**, il a tout compris.", "es": "Abrió la carta. En ese momento lo entendió todo." }
+  ],
+  "modulos": [
+    { "titulo": "*Ici* y *là*: lo que está cerca",
+      "grupos": [
+        { "idea": "__Ici__ = __là__: el mismo lugar. En la conversación, *là* es muy frecuente donde el español dice «aquí».",
+          "ejemplos": [
+            { "fr": "Tu dors **ici** ce soir ? – Oui, je reste **là**.", "es": "¿Duermes aquí esta noche? – Sí, me quedo aquí.", "nota": "Un solo lugar, dos palabras." },
+            { "fr": "Viens **là**, je voudrais te montrer quelque chose.", "es": "Ven aquí, quiero enseñarte algo.", "nota": "*Viens ici* también es correcto." }
+          ] },
+        { "idea": "__Ici__ ≠ __là__: dos puntos dentro del mismo espacio.",
+          "ejemplos": [
+            { "fr": "Mets les assiettes **ici** et les verres **là**.", "es": "Pon los platos aquí y los vasos ahí.", "nota": "Se reparten dos sitios cercanos." }
+          ] },
+        { "idea": "__Être là__: estar presente. El lugar es el de quien habla o el de la otra persona.",
+          "ejemplos": [
+            { "fr": "Je cherche mon chat, il n'**est** pas **là**.", "es": "Busco a mi gato, no está.", "nota": "No está donde estoy yo." },
+            { "fr": "Ne t'inquiète pas, il **est là**, dans ma cuisine.", "es": "No te preocupes, está aquí, en mi cocina.", "nota": "Está donde se encuentra la otra persona." }
+          ] }
+      ] },
+    { "titulo": "*Là* vs. *là-bas*: cerca o lejos",
+      "grupos": [
+        { "idea": "__Là-bas__: un lugar alejado. Se opone a *ici*.",
+          "ejemplos": [
+            { "fr": "Ne vous garez pas **ici**, il y a de la place **là-bas**.", "es": "No aparque aquí, hay sitio allí.", "nota": "Lejos, pero a la vista." },
+            { "fr": "Mon frère vit en Australie. Il a ouvert un restaurant **là-bas**.", "es": "Mi hermano vive en Australia. Ha abierto un restaurante allí.", "nota": "Lejos y fuera de la vista." }
+          ] },
+        { "idea": "__Là__ al final de la frase no expresa lejanía: se entiende como «aquí».",
+          "ejemplos": [
+            { "fr": "J'habite **là**.", "es": "Vivo aquí.", "nota": "Quien habla está en el lugar o lo señala de cerca." },
+            { "fr": "J'ai habité **là-bas**.", "es": "Viví allí.", "nota": "Quien habla está lejos de ese lugar." }
+          ] },
+        { "idea": "__Là__ al principio, seguido de una pausa: «en ese lugar» o «en ese momento». Aquí sí puede hablar de un sitio lejano.",
+          "ejemplos": [
+            { "fr": "Elle est arrivée à Montréal en 2010. **Là**, elle a appris le métier de cuisinière.", "es": "Llegó a Montreal en 2010. Allí aprendió el oficio de cocinera.", "nota": "En ese lugar." },
+            { "fr": "J'ai entendu un bruit bizarre. **Là**, j'ai eu peur.", "es": "Oí un ruido raro. En ese momento tuve miedo.", "nota": "En ese momento." }
+          ] }
+      ] },
+    { "titulo": "*Là-bas* vs. *y*: no olvidar el lugar",
+      "grupos": [
+        { "idea": "**Verbos que duran**: *habiter, vivre, grandir, passer sa vie, passer les vacances, rester, travailler, faire des études, naître, mourir*. El lugar no se puede callar: *y* o *là-bas*.",
+          "ejemplos": [
+            { "fr": "J'adore Séville : j'**y** ai travaillé deux ans.", "es": "Me encanta Sevilla: trabajé allí dos años.", "nota": "Más ligero que *là-bas*." },
+            { "fr": "J'adore Séville : j'ai travaillé deux ans **là-bas**.", "es": "Me encanta Sevilla: trabajé dos años allí.", "nota": "El mismo sentido; subraya la distancia." }
+          ] },
+        { "idea": "**Acciones puntuales**: *acheter, voir, faire des courses, lire*… *Y* sobra, salvo para insistir en el lugar.",
+          "ejemplos": [
+            { "fr": "Nous sommes allés au théâtre et nous avons vu une comédie.", "es": "Fuimos al teatro y vimos una comedia.", "nota": "El lugar se entiende solo." },
+            { "fr": "C'est ma librairie préférée : j'**y** ai acheté tous mes dictionnaires.", "es": "Es mi librería preferida: en ella compré todos mis diccionarios.", "nota": "Aquí sí se insiste en el lugar." }
+          ] }
+      ] },
+    { "titulo": "Poner de relieve: «es aquí donde…»",
+      "grupos": [
+        { "idea": "__C'est ici que__: con *ici*, el «donde» español se traduce por *que*.",
+          "ejemplos": [
+            { "fr": "**C'est ici que** le train s'arrête.", "es": "Es aquí donde para el tren.", "nota": "Nunca *où* detrás de *ici*." }
+          ] },
+        { "idea": "__C'est là que / c'est là où__: con *là*, las dos construcciones son correctas.",
+          "ejemplos": [
+            { "fr": "Regarde cette école : **c'est là que** j'ai appris à lire.", "es": "Mira esa escuela: ahí aprendí a leer.", "nota": "La forma más cuidada." },
+            { "fr": "Regarde cette école : **c'est là où** j'ai appris à lire.", "es": "Mira esa escuela: ahí es donde aprendí a leer.", "nota": "El libro también la acepta." }
+          ] }
+      ] }
+  ],
+  "pares": [
+    { "titulo": "Estar presente vs. Estar en aquel lugar",
+      "a": { "fr": "Il n'est pas **là**.", "es": "No está.", "nota": "ausente: ha salido, no ha venido" },
+      "b": { "fr": "Il n'est pas **là-bas**.", "es": "No está allí.", "nota": "no se encuentra en ese sitio alejado" } },
+    { "titulo": "Junto a mí vs. Lejos de mí",
+      "a": { "fr": "Assieds-toi **ici**.", "es": "Siéntate aquí.", "nota": "a mi lado" },
+      "b": { "fr": "Assieds-toi **là-bas**.", "es": "Siéntate allí.", "nota": "al otro lado de la sala" } },
+    { "titulo": "Momento vs. Lugar",
+      "a": { "fr": "**Là**, j'ai compris.", "es": "En ese momento lo entendí.", "nota": "*là* al principio, con pausa" },
+      "b": { "fr": "J'ai compris **là-bas**.", "es": "Lo entendí allí.", "nota": "en aquel lugar" } },
+    { "titulo": "Sin *y* vs. Con *y*",
+      "a": { "fr": "Je suis parti à Nantes et j'**ai** étudié.", "es": "Me fui a Nantes y estudié.", "nota": "no se dice dónde estudié" },
+      "b": { "fr": "Je suis parti à Nantes et j'**y ai** étudié.", "es": "Me fui a Nantes y estudié allí.", "nota": "los estudios fueron en Nantes" } },
+    { "titulo": "Hacia mí vs. Hacia el otro lado",
+      "a": { "fr": "Passez **par ici**.", "es": "Pase por aquí.", "nota": "por mi lado" },
+      "b": { "fr": "Passez **par là**.", "es": "Pase por ahí.", "nota": "por el lado que señalo" } }
+  ],
+  "extra": [
+    { "fr": "La directrice n'est pas **là** ; voulez-vous laisser un message ?", "es": "La directora no está; ¿quiere dejar un mensaje?", "nota": "por teléfono" },
+    { "fr": "Je rentre de congé le 12. **D'ici là**, écrivez à ma collègue.", "es": "Vuelvo de vacaciones el 12. Hasta entonces, escriba a mi compañera.", "nota": "respuesta automática de correo" },
+    { "fr": "Faites comme chez vous, vous êtes **ici** pour vous reposer.", "es": "Siéntase como en su casa, está aquí para descansar.", "nota": "recibir a alguien" },
+    { "fr": "Je ne connais pas l'Islande, mais je rêve d'**y** passer un hiver.", "es": "No conozco Islandia, pero sueño con pasar allí un invierno.", "nota": "*y* va delante del infinitivo" }
+  ],
+  "alertas": [
+    { "titulo": "Traducir «es aquí donde» con *où*", "mal": ["C'est ici où je travaille."],
+      "bien": "C'est ici que je travaille.", "es": "Es aquí donde trabajo.",
+      "por_que": "Con *ici*, solo *que*. Con *là* puedes elegir: *c'est là que* o *c'est là où*." },
+    { "titulo": "Terminar con *là* cuando el lugar está lejos", "mal": ["J'aime l'Italie. J'ai vécu trois ans là."],
+      "bien": "J'aime l'Italie. J'ai vécu trois ans là-bas.", "es": "Me gusta Italia. Viví allí tres años.",
+      "por_que": "Al final de la frase, *là* no expresa lejanía. Usa *là-bas*, o *y* delante del verbo: *j'y ai vécu trois ans*." },
+    { "titulo": "Decir «no está» sin *là*", "mal": ["Paul n'est pas aujourd'hui."],
+      "bien": "Paul n'est pas là aujourd'hui.", "es": "Paul no está hoy.",
+      "por_que": "«Estar» puede ir solo en español; *être* no. Para decir que alguien está presente, *être là*." },
+    { "titulo": "Olvidar el lugar con un verbo que dura", "mal": ["Je connais Berlin : j'ai habité cinq ans."],
+      "bien": "Je connais Berlin : j'y ai habité cinq ans.", "es": "Conozco Berlín: viví cinco años.",
+      "por_que": "*Habiter* necesita un lugar. Si ya lo has nombrado, recuérdalo con *y*." },
+    { "titulo": "Colocar mal *y*", "mal": ["J'ai y travaillé un an."],
+      "bien": "J'y ai travaillé un an.", "es": "Trabajé allí un año.",
+      "por_que": "En los tiempos compuestos, *y* va delante de *avoir* o *être*: *j'y ai travaillé*, *j'y suis resté*." },
+    { "titulo": "Escribir *là* sin tilde", "mal": ["Ta sœur est la ?"],
+      "bien": "Ta sœur est là ?", "es": "¿Está tu hermana?",
+      "por_que": "*Là* con tilde es el adverbio; *la* sin tilde es el artículo o el pronombre." }
+  ],
+  "fonetica": {
+    "titulo": "Alerta fonética y ortográfica: *là, la, l'a*",
+    "intro": "Tres escrituras para un solo sonido. Solo el sentido de la frase te dice cuál escribir.",
+    "items": [
+      { "texto": "Là", "ipa": "[la]", "es": "aquí, ahí", "nota": "La tilde no cambia el sonido: suena **igual que** *la* y que *l'a* (lo ha, la ha)." },
+      { "texto": "Là-bas", "ipa": "[laba]", "es": "allí, allá", "nota": "Lleva guion y la *s* final no suena." },
+      { "texto": "Ici", "ipa": "[isi]", "es": "aquí", "nota": "La *c* suena como una *s*." },
+      { "texto": "J'y ai", "ipa": "[ʒi.e]", "es": "he… allí", "nota": "Al hablar rápido se funde casi en una sola sílaba." },
+      { "texto": "Jusqu'ici", "ipa": "[ʒyskisi]", "es": "hasta ahora", "nota": "La *e* de *jusque* cae ante vocal." },
+      { "texto": "Jusque-là", "ipa": "[ʒyskəla]", "es": "hasta entonces, hasta ahí", "nota": "Ante consonante, la *e* se mantiene, y se añade un guion." }
+    ]
+  },
+  "formulas": [
+    { "emoji": "📍", "titulo": "Para el lugar",
+      "items": [
+        { "fr": "les gens d'ici", "es": "la gente de aquí", "nota": "los del país o del barrio" },
+        { "fr": "Venez par ici !", "es": "¡Venga por aquí!", "nota": "hacia mí, por este lado" },
+        { "fr": "par là", "es": "por ahí", "nota": "por aquel lado" },
+        { "fr": "ici et là", "es": "aquí y allá", "nota": "en varios sitios" }
+      ] },
+    { "emoji": "⏳", "titulo": "Para el tiempo",
+      "items": [
+        { "fr": "d'ici là", "es": "de aquí a entonces", "nota": "antes de la fecha que se acaba de nombrar" },
+        { "fr": "Jusqu'ici, tout va bien", "es": "hasta ahora, todo va bien", "nota": "fija un límite" },
+        { "fr": "Jusque-là, tout va bien", "es": "hasta aquí, todo va bien", "nota": "en un relato en pasado, *jusque-là* significa «hasta entonces»" }
+      ] },
+    { "emoji": "💬", "titulo": "Con *y*, muy frecuentes al hablar",
+      "items": [
+        { "fr": "On y va !", "es": "¡Vamos!", "nota": "para ponerse en marcha" },
+        { "fr": "Vas-y !", "es": "¡Adelante!", "nota": "para animar; con guion" },
+        { "fr": "Je n'y suis pour rien", "es": "no tengo nada que ver", "nota": "para negar una responsabilidad" }
+      ] }
+  ],
+  "libro": {
+    "pagina": "19",
+    "ejercicios": [
+      {
+        "tipo": "frases", "icono": "menu_book", "titulo": "Exercice 1 : Lisez, observez",
+        "consigna": "Este ejercicio solo pide leer. Lee el texto *Les immigrés* en el libro y luego, sin mirarlo, recupera las tres palabras en negrita: *ici, là, là-bas*.",
+        "items": [
+          { "n": "1a", "fr": "arrivé [[ici]], en France", "es": "llegado aquí, a Francia", "por_que": "El país donde está quien habla: *ici*." },
+          { "n": "1b", "fr": "c'est [[là]] qu'elle nous a élevés", "es": "fue ahí donde nos crio", "por_que": "Retoma el lugar que se acaba de nombrar y lo pone de relieve: *c'est là que*." },
+          { "n": "1c", "fr": "[[là-bas]], on nous appelait « les immigrés »", "es": "allí nos llamaban «los inmigrantes»", "por_que": "Túnez está lejos de quien habla: *là-bas*." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "flight_land", "titulo": "Exercice 2 : Là-bas et y",
+        "consigna": "Sigue el modelo de tres frases del libro. *Kenya / rester* está resuelto; quedan los otros tres países. En las respuestas, pon el verbo en *passé composé* con *y*.",
+        "items": [
+          { "n": "2a", "fr": "Norvège / vivre → Vous avez vécu longtemps [[là-bas]] ?", "es": "Noruega / vivir → ¿Vivió mucho tiempo allí?", "por_que": "Un país lejano, al final de la frase: *là-bas*, nunca *là* solo." },
+          { "n": "2b", "fr": "Norvège / vivre → [[J'y ai vécu]] dix ans.", "es": "Viví allí diez años.", "por_que": "*Vivre* dura en el tiempo: el lugar se retoma con *y*, delante de *ai*." },
+          { "n": "2c", "fr": "Gabon / travailler → Vous [[avez travaillé]] longtemps là-bas ?", "es": "Gabón / trabajar → ¿Trabajó mucho tiempo allí?", "por_que": "*Travailler* se conjuga con *avoir*. La primera pregunta es *Vous revenez du Gabon ?*" },
+          { "n": "2d", "fr": "Gabon / travailler → [[J'y ai travaillé]] dix ans.", "es": "Trabajé allí diez años.", "por_que": "*Y* + *avoir* + participio." },
+          { "n": "2e", "fr": "Antilles → Vous revenez [[des]] Antilles ?", "es": "Antillas → ¿Vuelve de las Antillas?", "por_que": "*Antilles* es plural: de + les = *des*. Compara: *du Gabon*, *de Norvège*." },
+          { "n": "2f", "fr": "Antilles / habiter → [[J'y ai habité]] dix ans.", "es": "Viví allí diez años.", "por_que": "*Habiter* necesita un lugar: *y*." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "highlight", "titulo": "Exercice 3 : Mise en évidence avec c'est",
+        "consigna": "Une cada lugar con su acontecimiento, como en el modelo del libro (*lycée / faire ses études*, ya resuelto). Cada frase tiene dos partes: la puesta en relieve y el verbo en *passé composé*.",
+        "items": [
+          { "n": "3a", "fr": "cet hôpital : [[c'est là où|c'est là que|c'est ici que]] j'ai été opéré du genou", "es": "ese hospital: ahí me operaron de la rodilla", "por_que": "El modelo usa *c'est là où*. También valen *c'est là que* y *c'est ici que*. En cambio, ~~c'est ici où~~ es incorrecto." },
+          { "n": "3b", "fr": "cet hôpital : c'est là où [[j'ai été opéré|j'ai été opérée]] du genou", "es": "ese hospital: ahí me operaron de la rodilla", "por_que": "Pasiva en *passé composé*: *j'ai été* + participio. En femenino, *opérée*." },
+          { "n": "3c", "fr": "cette mairie : [[c'est là où|c'est là que|c'est ici que]] je me suis marié", "es": "ese ayuntamiento: ahí me casé", "por_que": "Misma construcción que en 3a." },
+          { "n": "3d", "fr": "cette mairie : c'est là où [[je me suis marié|je me suis mariée]]", "es": "ese ayuntamiento: ahí me casé", "por_que": "Verbo pronominal: se conjuga con *être*. En femenino, *mariée*." },
+          { "n": "3e", "fr": "cette auto-école : c'est là où [[j'ai passé]] mon permis", "es": "esa autoescuela: ahí me saqué el carné", "por_que": "*Passer son permis* lleva complemento directo: se conjuga con *avoir*." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "location_on", "titulo": "Exercice 4 : Ici, là, là-bas",
+        "consigna": "Completa con *ici*, *là* o *là-bas*. El libro avisa de que a veces hay varias posibilidades: aquí se aceptan todas las correctas.",
+        "items": [
+          { "n": "1", "fr": "Oui, il est [[là|ici]], attendez un instant", "es": "Sí, está aquí, espere un momento", "por_que": "*Être là* = estar presente. *Ici* también es posible, como en la pregunta." },
+          { "n": "2a", "fr": "Oui, arrête-toi [[là|ici]]", "es": "Sí, para aquí", "por_que": "Un solo lugar cercano: *là* = *ici*." },
+          { "n": "2b", "fr": "je ne peux pas me garer [[là|ici]]", "es": "no puedo aparcar aquí", "por_que": "El mismo lugar que en 2a." },
+          { "n": "3a", "fr": "Allô, Paris ? [[Ici]] Ajaccio", "es": "¿Hola, París? Aquí Ajaccio", "por_que": "Para decir desde dónde hablas, solo *ici*." },
+          { "n": "3b", "fr": "la fumée que vous apercevez [[là-bas|là]] derrière la colline", "es": "el humo que ven allí, detrás de la colina", "por_que": "Está lejos: *là-bas*. *Là* también es posible, porque *derrière la colline* precisa el lugar." },
+          { "n": "4a", "fr": "tu te mets [[ici|là]] à ma gauche", "es": "tú te pones aquí, a mi izquierda", "por_que": "Se reparten dos puntos cercanos. Lo habitual es empezar por *ici*." },
+          { "n": "4b", "fr": "tu te mets [[là|ici]] à droite", "es": "tú te pones ahí, a la derecha", "por_que": "El segundo punto: *là*, para contrastar con *ici*." },
+          { "n": "5", "fr": "rentré vers minuit, et [[là]] j'ai trouvé ton message", "es": "volví hacia medianoche, y entonces encontré tu mensaje", "por_que": "Significa «en ese momento»: solo *là*." },
+          { "n": "6", "fr": "c'est [[là]] où tu as poussé un grand cri", "es": "fue ahí cuando pegaste un grito", "por_que": "Detrás viene *où*: *ici* queda excluido. Aquí *là* señala un momento de la película." },
+          { "n": "7", "fr": "cette vieille maison : c'est [[là]] où Hemingway a vécu", "es": "esa casa vieja: ahí vivió Hemingway", "por_que": "Otra vez *où*: solo *c'est là où*. Con *ici* habría que decir *c'est ici que*." },
+          { "n": "8", "fr": "Jusque-[[là]], tout va bien !", "es": "¡Hasta ahora todo va bien!", "por_que": "El guion y la *e* de *jusque* anuncian *là*. Con *ici* se escribe *jusqu'ici*." },
+          { "n": "9", "fr": "c'est [[ici|là]] que s'achève notre histoire", "es": "es aquí donde termina nuestra historia", "por_que": "Con *que* valen los dos. *Ici* es lo más natural: el punto al que hemos llegado." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "rule", "titulo": "Exercice 5 : J'ai ou j'y ai",
+        "consigna": "Completa con *j'ai* o *j'y ai*. Los números 1 (*j'y ai*) y 2 (*j'ai*) están resueltos en el libro.",
+        "items": [
+          { "n": "3", "fr": "Paris : [[j'y ai]] passé un mois", "es": "París: pasé allí un mes", "por_que": "Pasar un tiempo en un lugar dura: *y* es necesario." },
+          { "n": "4", "fr": "au marché, et [[j'ai|j'y ai]] acheté des poires", "es": "al mercado, y compré peras", "por_que": "Acción puntual: basta con *j'ai*. *J'y ai* es posible si quieres insistir en el lugar." },
+          { "n": "5", "fr": "ce quartier : [[j'y ai]] habité deux ans", "es": "este barrio: viví en él dos años", "por_que": "*Habiter* necesita un lugar: *y*." },
+          { "n": "6", "fr": "le lycée Molière : [[j'y ai]] fait mes études", "es": "el instituto Molière: estudié allí", "por_que": "*Faire ses études* dura en el tiempo: *y*." },
+          { "n": "7", "fr": "au zoo, et [[j'ai|j'y ai]] pris des photos", "es": "al zoo, e hice fotos", "por_que": "Acción puntual: *j'ai*. *Y* solo para insistir." },
+          { "n": "8", "fr": "au café, et [[j'ai|j'y ai]] lu le journal", "es": "en el café, y leí el periódico", "por_que": "El lugar se entiende solo: *j'ai*. *Y* solo para insistir." },
+          { "n": "9", "fr": "au Louvre, et [[j'ai|j'y ai]] vu la Joconde", "es": "al Louvre, y vi la Gioconda", "por_que": "Acción puntual: *j'ai*. *Y* solo para insistir." },
+          { "n": "10", "fr": "à Rome, et [[j'y ai]] laissé mon cœur", "es": "en Roma, y dejé allí mi corazón", "por_que": "Cuidado: *laisser* es puntual, pero lo importante es dónde se quedó el corazón. Sin *y*, la frase queda incompleta." }
+        ]
+      },
+      {
+        "tipo": "redaccion", "icono": "history_edu", "titulo": "Exercice 6 : Écrit",
+        "fr": "Imaginez les raisons qui poussent à émigrer, à s'expatrier, à quitter la ville ou la campagne.",
+        "es": "Imagine las razones que llevan a emigrar, a expatriarse, a dejar la ciudad o el campo.",
+        "ayuda": "Rédigez ici votre texte (ici, là, là-bas, y, c'est là que)...",
+        "modelo_fr": "On ne quitte pas son pays sans raison. Certains partent parce qu'il n'y a plus de travail **ici** et qu'on leur promet une vie meilleure **là-bas**. D'autres suivent la personne qu'ils aiment, ou fuient la guerre. J'ai une amie qui a passé une année à Berlin pour ses études ; elle **y** a trouvé un emploi, puis elle **y** a fondé une famille. « **C'est là que** je me sens chez moi », dit-elle. Il y a aussi ceux qui quittent la ville : ils en ont assez du bruit et rêvent d'un jardin. Mais, une fois à la campagne, certains regrettent les cinémas et les amis. Partir, c'est souvent se demander où l'on est vraiment **d'ici**.",
+        "modelo_es": "Nadie deja su país sin motivo. Algunos se van porque ya no hay trabajo aquí y les prometen una vida mejor allí. Otros siguen a la persona que aman, o huyen de la guerra. Tengo una amiga que pasó un año en Berlín por sus estudios; encontró allí un trabajo y luego formó allí una familia. «Es allí donde me siento en casa», dice. También están los que dejan la ciudad: están hartos del ruido y sueñan con un jardín. Pero, una vez en el campo, algunos echan de menos los cines y a los amigos. Irse es, a menudo, preguntarse de dónde es uno realmente."
+      }
+    ]
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases", "icono": "checklist", "titulo": "Exercice 1 : Discrimination binaire simple",
+        "consigna": "Choisissez l'option correcte entre les deux propositions.",
+        "consigna_es": "Elige la opción correcta entre las dos propuestas.",
+        "items": [
+          { "fr": "C'est ici [[que]] je prends le bus.", "opciones": "où / que", "es": "Es aquí donde tomo el autobús.", "por_que": "Con *ici*, siempre *que*." },
+          { "fr": "Ma sœur adore Montréal : elle a étudié trois ans [[là-bas]].", "opciones": "là / là-bas", "es": "A mi hermana le encanta Montreal: estudió allí tres años.", "por_que": "Lugar lejano al final de la frase: *là-bas*." },
+          { "fr": "Bonsoir, [[ici]] Claire Morel, du service clientèle.", "opciones": "ici / là", "es": "Buenas noches, le habla Claire Morel, del servicio de atención al cliente.", "por_que": "Para presentarse por teléfono: *ici* + nombre." },
+          { "fr": "Je voudrais parler à Marc. – Désolé, [[il n'est pas là]].", "opciones": "il n'est pas / il n'est pas là", "es": "Quisiera hablar con Marc. – Lo siento, no está.", "por_que": "«No está» = *il n'est pas là*." },
+          { "fr": "Je connais bien Bruxelles : [[j'y ai]] vécu dix ans.", "opciones": "j'ai / j'y ai", "es": "Conozco bien Bruselas: viví allí diez años.", "por_que": "*Vivre* dura y el lugar ya se ha nombrado: *y*." },
+          { "fr": "Nous aimons Lisbonne : nous [[y avons]] passé l'été.", "opciones": "avons y / y avons", "es": "Nos gusta Lisboa: pasamos allí el verano.", "por_que": "*Y* va delante de *avoir*." },
+          { "fr": "Ne reste pas à côté de moi, va jouer [[là-bas]], plus loin.", "opciones": "ici / là-bas", "es": "No te quedes a mi lado, vete a jugar allí, más lejos.", "por_que": "*Plus loin* indica lejanía: *là-bas*." },
+          { "fr": "Je reviens lundi. [[D'ici là]], repose-toi bien.", "opciones": "d'ici / d'ici là", "es": "Vuelvo el lunes. Hasta entonces, descansa bien.", "por_que": "«De aquí a entonces», antes del lunes: *d'ici là*." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "forum", "titulo": "Exercice 2 : Questions et réponses",
+        "consigna": "Complétez avec : **c'est là que, d'ici, d'ici là, ici, là, là-bas, par ici, y**.",
+        "consigna_es": "Completa con las expresiones propuestas. Cada una se usa una sola vez.",
+        "items": [
+          { "fr": "Allô, qui est à l'appareil ? – [[Ici]] le docteur Lambert.", "es": "¿Hola, quién es? – Le habla el doctor Lambert.", "por_que": "Presentación por teléfono: *ici*." },
+          { "fr": "On peut passer te voir ce soir ? – Désolée, je ne serai pas [[là]].", "es": "¿Podemos pasar a verte esta noche? – Lo siento, no estaré.", "por_que": "*Être là* = estar presente." },
+          { "fr": "Tu as des nouvelles de Léa, au Pérou ? – Oui, elle se plaît beaucoup [[là-bas]].", "es": "¿Tienes noticias de Léa, en Perú? – Sí, está muy a gusto allí.", "por_que": "País lejano, al final de la frase: *là-bas*." },
+          { "fr": "Vous connaissez le Sénégal ? – Très bien : nous [[y]] avons vécu six ans.", "es": "¿Conocen Senegal? – Muy bien: vivimos allí seis años.", "por_que": "Lugar ya nombrado + *vivre*: *y*, delante de *avons*." },
+          { "fr": "Par où faut-il passer ? – [[Par ici]], suivez-moi !", "es": "¿Por dónde hay que pasar? – ¡Por aquí, síganme!", "por_que": "La pregunta empieza por *par*: la respuesta también." },
+          { "fr": "Vous êtes en vacances ? – Non, je suis [[d'ici]], j'ai toujours vécu dans ce quartier.", "es": "¿Está de vacaciones? – No, soy de aquí, siempre he vivido en este barrio.", "por_que": "Origen: *être d'ici*, como en *les gens d'ici*." },
+          { "fr": "Je vous rends le rapport le 15. – Parfait. Et [[d'ici là]], appelez-moi si vous avez un problème.", "es": "Le entrego el informe el 15. – Perfecto. Y hasta entonces, llámeme si tiene algún problema.", "por_que": "Antes de la fecha nombrada: *d'ici là*." },
+          { "fr": "Pourquoi aimes-tu tant ce café ? – [[C'est là que]] j'ai rencontré mon mari.", "es": "¿Por qué te gusta tanto ese café? – Ahí conocí a mi marido.", "por_que": "Se pone de relieve el lugar: *c'est là que*." }
+        ]
+      },
+      {
+        "tipo": "texto", "icono": "voicemail", "titulo": "Exercice 3 : Un message sur le répondeur",
+        "consigna": "Complétez avec : **c'est là que, d'ici là, ici, jusqu'ici, là, là-bas, y**.",
+        "consigna_es": "Completa el mensaje con las expresiones propuestas. Cada una se usa una sola vez.",
+        "fr": "Allô, Nadia ? [[Ici]] Thomas, du bureau de Lyon. Tu es [[là]] ? Décroche, s'il te plaît… Bon, je te laisse un message. C'est au sujet de Karim : notre entreprise ouvre une agence à Québec et il va travailler [[là-bas]] pendant un an. Il est ravi, car il connaît bien la ville : il [[y]] a fait ses études. Il part le 3 mars ; [[d'ici là]], je voudrais organiser une petite fête. J'ai pensé à la salle du deuxième étage : [[c'est là que]] nous avons fêté Noël. [[Jusqu'ici]], personne ne lui a rien dit, alors garde le secret ! Rappelle-moi vite.",
+        "es": "¿Hola, Nadia? Soy Thomas, de la oficina de Lyon. ¿Estás ahí? Descuelga, por favor… Bueno, te dejo un mensaje. Es sobre Karim: nuestra empresa abre una agencia en Quebec y va a trabajar allí durante un año. Está encantado, porque conoce bien la ciudad: estudió allí. Se va el 3 de marzo; de aquí a entonces, me gustaría organizar una pequeña fiesta. He pensado en la sala de la segunda planta: ahí celebramos la Navidad. Hasta ahora nadie le ha dicho nada, ¡así que guarda el secreto! Llámame pronto.",
+        "por_que": [
+          "Se presenta por teléfono: *ici* + nombre.",
+          "Pregunta si Nadia está presente: *être là*. El lugar es el de la otra persona, por eso no cabe *ici*.",
+          "Quebec está lejos: *là-bas*.",
+          "*Faire ses études* dura y la ciudad ya se ha nombrado: *y*.",
+          "Antes del 3 de marzo: *d'ici là*.",
+          "Pone de relieve la sala: *c'est là que*.",
+          "«Hasta ahora», con un hecho que llega al presente: *jusqu'ici*."
+        ]
+      },
+      {
+        "tipo": "texto", "icono": "cottage", "titulo": "Exercice 4 : Le retour",
+        "consigna": "Complétez avec : **c'est là que, d'ici, ici, j'ai, j'y ai, jusque-là, là, là-bas, par ici**.",
+        "consigna_es": "Completa el relato con las expresiones propuestas. Cada una se usa una sola vez.",
+        "fr": "Je suis née dans un petit village de Bretagne et [[j'y ai]] grandi, entre la mer et les champs. À vingt ans, je suis partie au Chili et j'ai enseigné le français [[là-bas]] pendant trente ans. L'été dernier, je suis enfin revenue. À la gare, un jeune homme m'a demandé : « Vous n'êtes pas [[d'ici]], madame ? » J'ai souri sans répondre. Je suis d'abord allée au marché et [[j'ai]] acheté des fraises, comme autrefois. Ensuite, je n'ai pas retrouvé ma rue : tout avait changé. « C'est [[par ici]], suivez-moi ! » m'a crié un vieux monsieur. C'était notre ancien voisin. Devant ma maison natale, il s'est arrêté : « Vous voyez cette fenêtre, au premier étage ? [[C'est là que]] votre mère vous attendait tous les soirs. » [[Jusque-là]], j'avais retenu mes larmes ; mais [[là]], j'ai pleuré comme une enfant. Le soir même, j'ai appelé ma fille, à Santiago : « Ne m'attends pas, ma chérie. Je suis bien [[ici]], je reste ! »",
+        "es": "Nací en un pueblecito de Bretaña y crecí allí, entre el mar y los campos. A los veinte años me fui a Chile y enseñé francés allí durante treinta años. El verano pasado volví por fin. En la estación, un joven me preguntó: «¿Usted no es de aquí, señora?». Sonreí sin contestar. Primero fui al mercado y compré fresas, como antes. Después no encontré mi calle: todo había cambiado. «¡Es por aquí, sígame!», me gritó un señor mayor. Era nuestro antiguo vecino. Delante de la casa donde nací, se detuvo: «¿Ve esa ventana, en el primer piso? Ahí la esperaba su madre todas las noches». Hasta entonces había contenido las lágrimas; pero en ese momento lloré como una niña. Esa misma noche llamé a mi hija, a Santiago: «No me esperes, cariño. Estoy bien aquí, ¡me quedo!».",
+        "por_que": [
+          "*Grandir* dura y el pueblo ya se ha nombrado: *j'y ai*.",
+          "Chile está lejos de quien habla: *là-bas*.",
+          "Origen: *être d'ici*.",
+          "*Acheter* es puntual: *y* no hace falta. Además, *j'y ai* ya se ha usado con *grandir*, donde es necesario.",
+          "Indica el camino, por este lado: *par ici*.",
+          "Pone de relieve la ventana: *c'est là que*.",
+          "«Hasta entonces», en un relato en pasado: *jusque-là*.",
+          "*Là* seguido de una pausa: «en ese momento».",
+          "El lugar desde el que habla por teléfono: *ici*."
+        ]
+      },
+      {
+        "tipo": "redaccion", "icono": "draw", "titulo": "Exercice 5 : Ici et là-bas",
+        "fr": "Comparez l'endroit où vous habitez avec un lieu lointain où vous avez vécu ou voyagé. Utilisez au moins six expressions de la leçon.",
+        "es": "Compare el lugar donde vive con un sitio lejano donde haya vivido o viajado. Utilice al menos seis expresiones de la lección.",
+        "ayuda": "Rédigez ici votre texte (ici, là, là-bas, y, c'est ici que, d'ici là, jusqu'ici)...",
+        "modelo_fr": "J'habite à Valence, mais je ne suis pas **d'ici** : je suis née à Bogota et j'**y** ai passé toute mon enfance. **Là-bas**, il pleut souvent et la ville est immense ; **ici**, il fait beau et je vais partout à vélo. Au début, tout était difficile. Un soir, ma voisine m'a invitée à dîner. **Là**, j'ai compris que je n'étais plus seule. **C'est ici que** j'ai trouvé mon premier emploi, et **c'est là que** ma vie a changé. **Jusqu'ici**, je ne regrette rien. Mes parents viendront me voir en juin ; **d'ici là**, je vais leur préparer une belle chambre.",
+        "modelo_es": "Vivo en Valencia, pero no soy de aquí: nací en Bogotá y pasé allí toda mi infancia. Allí llueve a menudo y la ciudad es inmensa; aquí hace buen tiempo y voy a todas partes en bicicleta. Al principio todo era difícil. Una noche, mi vecina me invitó a cenar. En ese momento comprendí que ya no estaba sola. Aquí encontré mi primer trabajo, y fue entonces cuando cambió mi vida. Hasta ahora no me arrepiento de nada. Mis padres vendrán a verme en junio; de aquí a entonces, les voy a preparar una habitación bonita."
+      }
+    ]
+  }
+}
