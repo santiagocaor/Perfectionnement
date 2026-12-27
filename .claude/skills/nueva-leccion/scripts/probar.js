@@ -101,6 +101,25 @@ const contraste = () => {
       return o;
     });
     ver(!tildes.mal.length, `las tildes se exigen solo donde cambian la palabra (${tildes.n} casos)`, tildes.mal.join(', '));
+    // Bilans: con dos fallos en una lección, la nota baja dos puntos y solo se aconseja esa lección
+    const bilan = await p.evaluate(() => {
+      const b = document.querySelector('.test-bilan');
+      if (!b) return null;
+      const bloque = b.closest('.exercise-block'), campos = [...bloque.querySelectorAll('[data-answers]')];
+      const visibles = () => [...b.querySelectorAll('li[data-lecon]')].filter(l => l.offsetParent).map(l => l.dataset.lecon + l.querySelector('span').textContent);
+      campos.forEach(i => { i.value = i.dataset.answers.split('|')[0]; });
+      checkExercise(bloque.id);
+      const lleno = b.querySelector('.test-note').textContent + visibles();
+      const n = campos.map(i => i.dataset.lecon).find((x, k, t) => t.filter(y => y === x).length > 2);
+      const mal = campos.filter(i => i.dataset.lecon === n).slice(0, 2);
+      mal.forEach(i => { i.value = 'zzz'; });
+      checkExercise(bloque.id);
+      const fallos = b.querySelector('.test-note').textContent + visibles();
+      mal.forEach(i => { i.value = i.dataset.answers.split('|')[0]; i.dispatchEvent(new Event('input', { bubbles: true })); });
+      const t = campos.length;
+      return { ok: lleno === `Tu nota: ${t} / ${t}` && fallos === `Tu nota: ${t - 2} / ${t}${n}(2 huecos)` && !b.offsetParent, detalle: lleno + ' | ' + fallos };
+    });
+    if (bilan) ver(bilan.ok, 'el test da la nota y señala las lecciones que hay que repasar', bilan.detalle);
     const voz = await p.evaluate(() => {
       const original = window.speakText, o = { mudos: [], sin: [] };
       let dicho;
@@ -179,6 +198,7 @@ const contraste = () => {
       await p.screenshot({ path: path.join(salida, `${++n}-${nombre}.png`) });
     };
     await foto('inicio', 'body');
+    await foto('repaso', '#sec-repaso .exercise-items-list');
     await foto('tabla', '#sec-tableau');
     await foto('modulos', '.concept-list');
     await foto('pares', '#sec-contrastes');
@@ -186,6 +206,14 @@ const contraste = () => {
     await foto('fonetica', '.box-phonetics');
     await foto('formulas', '#sec-particuliers');
     await foto('libro', '#sec-exercices-livre');
+    await foto('lectura', '.exercise-block:has(.fr-phrase):not(:has(input, textarea))');
+    await foto('test', '#sec-test');
+    if (await p.locator('.test-bilan').count()) {
+      await p.evaluate(() => { const b = document.querySelector('.test-bilan').closest('.exercise-block');
+        b.querySelectorAll('[data-answers]').forEach((i, k) => { i.value = k % 6 ? i.dataset.answers.split('|')[0] : 'zzz'; }); checkExercise(b.id); });
+      await foto('nota', '.exercise-actions:has(+ .test-bilan)');
+      await p.evaluate(() => resetExercise(document.querySelector('.test-bilan').closest('.exercise-block').id));
+    }
     await foto('graduados', '#sec-exercices-gradues');
     await foto('texto', '.exercise-block:has(input):has(.profrance-details + .exercise-actions)');
     await p.evaluate(() => document.querySelectorAll('details').forEach(d => { d.open = true; }));

@@ -269,6 +269,7 @@ document.addEventListener('input', (e) => {
     e.target.classList.remove('is-correct', 'is-incorrect');
     const scoreBadge = document.getElementById(e.target.closest('[id]').id + '-score');
     if (scoreBadge) scoreBadge.style.display = 'none';
+    masquerBilan(e.target.closest('[id]').id);
     saveAnswers();
     updateGlobalProgress();
   }
@@ -297,6 +298,8 @@ function checkExercise(blockId) {
     }
   });
 
+  afficherBilan(blockId, inputs, correctCount);
+
   const scoreBadge = document.getElementById(blockId + '-score');
   if (scoreBadge) {
     scoreBadge.style.display = 'inline-flex';
@@ -310,6 +313,32 @@ function checkExercise(blockId) {
   }
 
   updateGlobalProgress();
+}
+
+// Tests de fin de chapitre : note, conseil et leçons à revoir (la page contient la liste des leçons)
+function afficherBilan(blockId, inputs, points) {
+  const bilan = document.getElementById(blockId + '-bilan');
+  if (!bilan) return;
+  const total = inputs.length, part = points / total;
+  bilan.querySelector('.test-note').textContent = `Tu nota: ${points} / ${total}`;
+  let fallos = 0;
+  bilan.querySelectorAll('li[data-lecon]').forEach(li => {
+    const n = [...inputs].filter(i => i.dataset.lecon === li.dataset.lecon && i.classList.contains('is-incorrect')).length;
+    li.hidden = !n;
+    li.querySelector('span').textContent = n === 1 ? '(1 hueco)' : `(${n} huecos)`;
+    fallos += n;
+  });
+  const mensaje = part === 1 ? '¡Perfecto! Dominas todo el capítulo.'
+    : part >= 0.8 ? 'Muy bien. Solo te quedan algunos detalles.'
+    : part >= 0.6 ? 'Bien. Repasa los puntos que se te resisten y repite el test.'
+    : 'Todavía no está asentado. Repasa con calma y repite el test en unos días.';
+  bilan.querySelector('.test-conseil').textContent = mensaje + (fallos ? ' Lecciones que conviene repasar:' : '');
+  bilan.hidden = false;
+}
+
+function masquerBilan(blockId) {
+  const bilan = document.getElementById(blockId + '-bilan');
+  if (bilan) bilan.hidden = true;
 }
 
 function resetExercise(blockId) {
@@ -327,6 +356,7 @@ function resetExercise(blockId) {
   if (scoreBadge) {
     scoreBadge.style.display = 'none';
   }
+  masquerBilan(blockId);
 
   saveAnswers();
   updateGlobalProgress();

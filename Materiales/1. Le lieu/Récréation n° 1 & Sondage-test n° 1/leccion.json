@@ -1,0 +1,879 @@
+{
+  "id": "a-rec-1",
+  "subtitulo_es": "Juegos, un poema y un test de 50 puntos sobre las lecciones 1 a 9",
+  "minutos": 60,
+  "tags": [
+    "bilan",
+    "expressions",
+    "poème",
+    "surnoms de pays",
+    "prépositions",
+    "lieu"
+  ],
+  "intro": [
+    "Has terminado la primera parte del libro. Aquí no hay reglas nuevas: se trata de jugar con las que ya conoces y comprobar cuáles siguen dándote problemas.",
+    "Lee primero este recordatorio, una idea por lección. Después pasa a los juegos y al test. Al corregir el test verás tu nota y qué lecciones te conviene repasar."
+  ],
+  "repaso": [
+    {
+      "leccion": 1,
+      "clave": "*Dans* rodea, *sur* apoya, *à* indica la función del lugar y *chez* va con personas.",
+      "fr": "Je suis **chez** le coiffeur, **dans** une petite rue.",
+      "es": "Estoy en la peluquería, en una callecita.",
+      "nota": "*chez* + persona, *dans* + calle"
+    },
+    {
+      "leccion": 2,
+      "clave": "*Sur* y *sous* llevan un nombre detrás. *Dessus, dessous, dedans* y *dehors* van solos.",
+      "fr": "Le tiroir est ouvert, mais il n'y a rien **dedans**.",
+      "es": "El cajón está abierto, pero no hay nada dentro.",
+      "nota": "sin nombre detrás"
+    },
+    {
+      "leccion": 3,
+      "clave": "*Devant* y *derrière* van sin *de*. *En face, à côté, à l'avant* lo necesitan.",
+      "fr": "L'arrêt de bus est **devant** la mairie, **en face de** l'école.",
+      "es": "La parada de autobús está delante del ayuntamiento, enfrente de la escuela.",
+      "nota": "*devant* directo, *en face de*"
+    },
+    {
+      "leccion": 4,
+      "clave": "*Entre* separa dos elementos o delimita un grupo pequeño. *Parmi* escoge dentro de un conjunto. *Près* lleva *de*.",
+      "fr": "**Parmi** ces trois appartements, je préfère celui qui est **près du** parc.",
+      "es": "De estos tres pisos, prefiero el que está cerca del parque.",
+      "nota": "escoger y estar cerca"
+    },
+    {
+      "leccion": 5,
+      "clave": "*Ici* es donde estoy, *là-bas* queda lejos. *Là* recupera un lugar ya nombrado, igual que *y*.",
+      "fr": "J'adore Porto : j'**y** suis allé trois fois.",
+      "es": "Me encanta Oporto: he ido tres veces.",
+      "nota": "*y* = a ese lugar"
+    },
+    {
+      "leccion": 6,
+      "clave": "*Porter* es para cosas y *mener*, para personas. *A-* acerca y *em-* aleja.",
+      "fr": "Tu **apportes** le dessert et tu **amènes** ta sœur ?",
+      "es": "¿Traes el postre y vienes con tu hermana?",
+      "nota": "cosa y persona"
+    },
+    {
+      "leccion": 7,
+      "clave": "*Quitter* necesita un complemento; *partir* no lo admite. Con un destino, *aller*.",
+      "fr": "Elle **a quitté** le bureau et elle **est allée** à la gare à pied.",
+      "es": "Salió de la oficina y fue a la estación caminando.",
+      "nota": "lugar que se deja y destino"
+    },
+    {
+      "leccion": 8,
+      "clave": "País femenino o con vocal, *en*. Masculino, *au*. Plural, *aux*. Sin artículo, *à*.",
+      "fr": "Il a vécu **en** Grèce, **au** Maroc et **à** Cuba.",
+      "es": "Vivió en Grecia, en Marruecos y en Cuba.",
+      "nota": "tres formas para un solo «en»"
+    },
+    {
+      "leccion": 9,
+      "clave": "Región femenina, *en*. Masculina o departamento, *dans* + artículo. Un lugar cualquiera es *un endroit*.",
+      "fr": "Je connais un **endroit** magnifique **dans le** Jura.",
+      "es": "Conozco un lugar precioso en el Jura.",
+      "nota": "*endroit*, no *place*"
+    }
+  ],
+  "formulas": [
+    {
+      "emoji": "🗯️",
+      "titulo": "Del texto *Quelle famille !*",
+      "items": [
+        {
+          "fr": "faire une gaffe",
+          "es": "meter la pata",
+          "nota": "familiar"
+        },
+        {
+          "fr": "enfoncer le clou",
+          "es": "insistir para que quede claro",
+          "nota": "a menudo, más de la cuenta"
+        },
+        {
+          "fr": "tenir le coup",
+          "es": "aguantar",
+          "nota": "ante una dificultad"
+        },
+        {
+          "fr": "un bouquin",
+          "es": "un libro",
+          "nota": "familiar"
+        }
+      ]
+    },
+    {
+      "emoji": "🌍",
+      "titulo": "Otros apodos de lugares",
+      "items": [
+        {
+          "fr": "la Ville Lumière",
+          "es": "París",
+          "nota": "por su alumbrado y su vida cultural"
+        },
+        {
+          "fr": "l'île de Beauté",
+          "es": "Córcega",
+          "nota": "muy usado en la prensa"
+        },
+        {
+          "fr": "le Plat Pays",
+          "es": "Bélgica",
+          "nota": "por una canción de Jacques Brel"
+        },
+        {
+          "fr": "outre-Manche",
+          "es": "en el Reino Unido",
+          "nota": "al otro lado del canal de la Mancha"
+        },
+        {
+          "fr": "outre-Rhin",
+          "es": "en Alemania",
+          "nota": "al otro lado del Rin"
+        }
+      ]
+    },
+    {
+      "emoji": "🧠",
+      "titulo": "Más expresiones con preposiciones de lugar",
+      "items": [
+        {
+          "fr": "avoir un mot sur le bout de la langue",
+          "es": "tener una palabra en la punta de la lengua",
+          "nota": "*sur*"
+        },
+        {
+          "fr": "passer sous silence",
+          "es": "callar algo, omitirlo",
+          "nota": "*sous*"
+        },
+        {
+          "fr": "être dans de beaux draps",
+          "es": "estar en un buen lío",
+          "nota": "*dans*, con ironía"
+        },
+        {
+          "fr": "couper l'herbe sous le pied de quelqu'un",
+          "es": "adelantarse a alguien y quitarle la ventaja",
+          "nota": "*sous*"
+        }
+      ]
+    }
+  ],
+  "libro": {
+    "pagina": "28-29",
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "theater_comedy",
+        "titulo": "Exercice 1 : Quelle famille !",
+        "consigna": "Lee el texto en el libro y busca la expresión en negrita que corresponde a cada definición. Escríbela con el verbo en infinitivo. El número 1 (*avoir les pieds sur terre*) está resuelto.",
+        "items": [
+          {
+            "n": "2",
+            "fr": "réfléchir avant de parler → [[tourner sept fois sa langue dans sa bouche|tourner 7 fois sa langue dans sa bouche]]",
+            "es": "pensar antes de hablar",
+            "por_que": "Literalmente, «dar siete vueltas a la lengua en la boca». En español, pensárselo dos veces antes de hablar."
+          },
+          {
+            "n": "3",
+            "fr": "être rêveur, distrait → [[être dans la lune|être toujours dans la lune]]",
+            "es": "ser soñador, despistado",
+            "por_que": "Casi igual en español: «estar en la luna» o «en las nubes»."
+          },
+          {
+            "n": "4",
+            "fr": "être un peu fou → [[avoir une araignée dans le plafond|avoir une araignée au plafond]]",
+            "es": "estar un poco loco",
+            "por_que": "El techo es la cabeza: «estar mal de la azotea». Lo más corriente hoy es *avoir une araignée au plafond*."
+          },
+          {
+            "n": "5",
+            "fr": "alimenter un conflit → [[jeter de l'huile sur le feu|mettre de l'huile sur le feu]]",
+            "es": "alimentar un conflicto",
+            "por_que": "En español se echa leña al fuego; en francés, aceite."
+          },
+          {
+            "n": "6",
+            "fr": "dire du mal d'un absent → [[casser du sucre sur le dos des gens|casser du sucre sur le dos de quelqu'un]]",
+            "es": "hablar mal de alguien que no está",
+            "por_que": "Se critica a sus espaldas: *sur le dos de*. En español, «poner verde a alguien»."
+          },
+          {
+            "n": "7",
+            "fr": "être bouleversé → [[être sens dessus dessous]]",
+            "es": "estar trastornado",
+            "por_que": "«Estar patas arriba», para una casa o para una persona. *Sens* se pronuncia aquí sin la *s* final: *sens dessus dessous*."
+          },
+          {
+            "n": "8",
+            "fr": "parler sans discernement → [[mettre les pieds dans le plat]]",
+            "es": "hablar sin tacto",
+            "por_que": "Abordar sin ningún tacto un tema delicado. Se parece a «meter la pata»."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "apartment",
+        "titulo": "Exercice 2 : Un peu d'humour",
+        "consigna": "Lee el texto de Raymond Devos y luego, sin mirarlo, completa estos cinco trozos. Está lleno de juegos con la lección 2.",
+        "items": [
+          {
+            "n": "2a",
+            "fr": "les locataires de [[dessous]]",
+            "es": "los inquilinos de abajo",
+            "por_que": "Con *de*, sin nombre detrás: *dessous*."
+          },
+          {
+            "n": "2b",
+            "fr": "ils voudraient habiter [[au-dessus]]",
+            "es": "querrían vivir arriba",
+            "por_que": "Más arriba, sin nombre detrás: *au-dessus*."
+          },
+          {
+            "n": "2c",
+            "fr": "raconter quelque chose [[par en dessous|par-en dessous]]",
+            "es": "contar algo a escondidas",
+            "por_que": "*Par en dessous* significa «de forma hipócrita, a escondidas»: Devos aprovecha el doble sentido."
+          },
+          {
+            "n": "2d",
+            "fr": "mépriser celui qui est [[en dessous|au-dessous]]",
+            "es": "despreciar al que está debajo",
+            "por_que": "*En dessous* y *au-dessous* son equivalentes."
+          },
+          {
+            "n": "2e",
+            "fr": "Moi, je suis [[au-dessus]] de ça !",
+            "es": "¡Yo estoy por encima de eso!",
+            "por_que": "Otro doble sentido: vivir más arriba y no rebajarse a esas peleas."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "history_edu",
+        "titulo": "Exercice 3 : Étymologie",
+        "consigna": "El libro cuenta de dónde viene *bureau*: de *la bure*, una tela áspera que cubría la mesa. La palabra pasó de la tela al mueble, luego a la habitación y por fin al edificio. Cada sentido lleva su preposición.",
+        "items": [
+          {
+            "n": "3a",
+            "fr": "poser un livre [[sur]] un bureau",
+            "es": "poner un libro en un escritorio",
+            "por_que": "El mueble: una superficie, *sur*."
+          },
+          {
+            "n": "3b",
+            "fr": "travailler [[dans]] un bureau",
+            "es": "trabajar en un despacho",
+            "por_que": "La habitación: un espacio cerrado, *dans*."
+          },
+          {
+            "n": "3c",
+            "fr": "aller [[au]] bureau",
+            "es": "ir a la oficina",
+            "por_que": "El lugar por su función: *à + le* = *au*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "travel_explore",
+        "titulo": "Exercice 4 : Ça s'est passé où ?",
+        "consigna": "Son apodos que usan los franceses. Escribe el nombre real del país con su preposición. El número 1 (*en France*) está resuelto.",
+        "items": [
+          {
+            "n": "2",
+            "fr": "au pays de l'oncle Sam → [[aux États-Unis]]",
+            "es": "en la tierra del tío Sam",
+            "por_que": "Plural: *aux*."
+          },
+          {
+            "n": "3",
+            "fr": "dans la péninsule Ibérique → [[en Espagne|au Portugal|en Espagne et au Portugal|en Espagne ou au Portugal]]",
+            "es": "en la península ibérica",
+            "por_que": "*L'Espagne*, femenino. *Au Portugal* también es posible."
+          },
+          {
+            "n": "4",
+            "fr": "au pays du Soleil-Levant → [[au Japon]]",
+            "es": "en el país del sol naciente",
+            "por_que": "*Le Japon*, masculino."
+          },
+          {
+            "n": "5",
+            "fr": "chez nos voisins transalpins → [[en Italie]]",
+            "es": "en el país vecino, al otro lado de los Alpes",
+            "por_que": "*L'Italie*, femenino."
+          },
+          {
+            "n": "6",
+            "fr": "chez nos cousins germains → [[en Allemagne]]",
+            "es": "entre nuestros primos hermanos",
+            "por_que": "Juego de palabras: *cousin germain* es «primo hermano» y *germain*, también «germánico»."
+          },
+          {
+            "n": "7",
+            "fr": "chez les Hellènes → [[en Grèce]]",
+            "es": "entre los helenos",
+            "por_que": "*La Grèce*, femenino."
+          },
+          {
+            "n": "8",
+            "fr": "dans l'Empire du Milieu → [[en Chine]]",
+            "es": "en el Imperio del Centro",
+            "por_que": "*La Chine*, femenino."
+          },
+          {
+            "n": "9",
+            "fr": "dans la Belle Province → [[au Canada|au Québec]]",
+            "es": "en la Bella Provincia",
+            "por_que": "El solucionario responde *au Canada*; en rigor, la Bella Provincia es *le Québec*, y la página acepta las dos."
+          },
+          {
+            "n": "10",
+            "fr": "chez les Helvètes → [[en Suisse]]",
+            "es": "entre los helvecios",
+            "por_que": "*La Suisse*, femenino."
+          }
+        ]
+      },
+      {
+        "tipo": "lectura",
+        "icono": "local_library",
+        "titulo": "Exercice 5 : Heureux qui comme Ulysse",
+        "fr": "Heureux qui, comme Ulysse, a fait un beau voyage,\nOu comme cestuy-là qui conquit la Toison,\nEt puis est retourné, plein d'usage et raison,\nVivre entre ses parents le reste de son âge !\n\nQuand reverrai-je, hélas, de mon petit village\nFumer la cheminée, et en quelle saison\nReverrai-je le clos de ma pauvre maison,\nQui m'est une province et beaucoup davantage ?\n\nPlus me plaît le séjour qu'ont bâti mes aïeux,\nQue des palais romains le front audacieux ;\nPlus que le marbre dur me plaît l'ardoise fine,\n\nPlus mon Loire gaulois que le Tibre latin,\nPlus mon petit Liré que le mont Palatin,\nEt plus que l'air marin la douceur angevine.",
+        "fuente": "Joachim du Bellay, *Les Regrets* (1558). Toca cada verso para oírlo.",
+        "es": "Feliz quien, como Ulises, ha hecho un buen viaje,\no como aquel que conquistó el Toisón,\ny después ha vuelto, lleno de experiencia y de juicio,\na vivir entre los suyos el resto de su vida.\n\n¿Cuándo volveré a ver, ay, humear la chimenea\nde mi pequeño pueblo, y en qué estación\nvolveré a ver el huerto de mi pobre casa,\nque es para mí una provincia, y mucho más?\n\nMe gusta más la morada que construyeron mis abuelos\nque la fachada altiva de los palacios romanos;\nmás que el mármol duro me gusta la pizarra fina,\n\nmás mi Loira galo que el Tíber latino,\nmás mi pequeño Liré que el monte Palatino,\ny más que el aire marino, la dulzura de Anjou.",
+        "nota": [
+          "*Est retourné*: vuelve al lugar de donde salió. Es el verbo de la lección 6.",
+          "*Entre ses parents*: *entre*, y no *parmi*, porque el grupo es íntimo (lección 4). *Parents* significa aquí «parientes».",
+          "*Cestuy-là* es la forma antigua de *celui-là*: es Jasón, que conquistó el Toisón de oro.",
+          "*Mon Loire*: el río era masculino en el siglo XVI. Hoy se dice *la Loire*.",
+          "Du Bellay escribió el poema en Roma. *Liré* es su pueblo, *en Anjou*; *angevin* es el adjetivo de esa región."
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "draw",
+        "titulo": "Exercice 5 (suite) : Le départ et l'exil",
+        "fr": "En 2007, le chanteur Ridan a mis ce poème en musique et y a ajouté deux strophes sur l'émigration. Lisez-les dans le livre et commentez : qu'est-ce qui rapproche Du Bellay et les exilés d'aujourd'hui ? Et vous, quel lieu vous manque ?",
+        "es": "En 2007, el cantante Ridan puso música a este poema y le añadió dos estrofas sobre la emigración. Léalas en el libro y comente: ¿qué acerca a Du Bellay a los exiliados de hoy? Y a usted, ¿qué lugar le falta?",
+        "ayuda": "Rédigez ici votre commentaire (partir, quitter, retourner, là-bas, ici, y, chez, entre)...",
+        "modelo_fr": "Du Bellay vit **à** Rome, une ville magnifique, mais il ne rêve que de son village. Il sait pourtant qu'il pourra **y** retourner. Dans la chanson de Ridan, le voyage est bien plus dur : on **quitte** son pays par nécessité, on risque sa vie **sur** la mer et on n'est pas toujours bien accueilli. Ce qui les rapproche, c'est l'idée qu'on laisse une partie de soi **là-bas**. Moi, je pense souvent à la cuisine de ma grand-mère, **au** Pérou. **Chez** elle, il y avait toujours une place pour un invité de plus.",
+        "modelo_es": "Du Bellay vive en Roma, una ciudad magnífica, pero solo sueña con su pueblo. Sabe, sin embargo, que podrá volver. En la canción de Ridan el viaje es mucho más duro: se deja el país por necesidad, se arriesga la vida en el mar y no siempre se recibe una buena acogida. Lo que los acerca es la idea de que uno deja allí una parte de sí mismo. Yo pienso a menudo en la cocina de mi abuela, en Perú. En su casa siempre había sitio para un invitado más."
+      }
+    ]
+  },
+  "test": {
+    "pagina": "30",
+    "puntos": 50,
+    "ejercicio": {
+      "tipo": "frases",
+      "icono": "quiz",
+      "titulo": "Sondage-test : 50 points",
+      "consigna": "Haz el test sin mirar las lecciones: 50 huecos, un punto cada uno. Abre el libro para leer las preguntas completas y pulsa el botón de verificar solo al final. El altavoz de cada línea dice la respuesta: úsalo después de corregir. Obtendrás tu nota y las lecciones que te conviene repasar.",
+      "items": [
+        {
+          "n": "1a",
+          "leccion": 1,
+          "fr": "habiter [[dans une]] rue",
+          "es": "vivir en una calle",
+          "por_que": "La calle es un espacio entre dos filas de casas: *dans*.",
+          "grupo": "Question 1 (6 points)"
+        },
+        {
+          "n": "1b",
+          "leccion": 1,
+          "fr": "ou [[sur un]] boulevard",
+          "es": "o en un bulevar",
+          "por_que": "Vía ancha y abierta: *sur*."
+        },
+        {
+          "n": "1c",
+          "leccion": 1,
+          "fr": "vivre [[en]] ville",
+          "es": "vivir en la ciudad",
+          "por_que": "En general, sin precisar cuál: *en ville*."
+        },
+        {
+          "n": "1d",
+          "leccion": 1,
+          "fr": "ou [[en]] banlieue",
+          "es": "o en las afueras",
+          "por_que": "En general: *en banlieue*."
+        },
+        {
+          "n": "1e",
+          "leccion": 1,
+          "fr": "[[dans un]] petit village",
+          "es": "en un pueblo pequeño",
+          "por_que": "Con un adjetivo que precisa el lugar: *dans un*."
+        },
+        {
+          "n": "1f",
+          "leccion": 1,
+          "fr": "ou [[dans une]] grande ville",
+          "es": "o en una gran ciudad",
+          "por_que": "*En ville*, pero *dans une grande ville*: el adjetivo cambia la preposición."
+        },
+        {
+          "n": "2a",
+          "leccion": 1,
+          "fr": "les courses [[au]] supermarché",
+          "es": "la compra en el supermercado",
+          "por_que": "Un comercio: *à*, contraído en *au*.",
+          "grupo": "Question 2 (5 points)"
+        },
+        {
+          "n": "2b",
+          "leccion": 1,
+          "fr": "[[chez des|chez les|chez de]] petits commerçants",
+          "es": "en pequeños comercios",
+          "por_que": "*Commerçants* son personas: *chez*. *Chez de petits commerçants* es la forma más cuidada."
+        },
+        {
+          "n": "2c",
+          "leccion": 1,
+          "fr": "déjeuner [[à la]] cantine",
+          "es": "almorzar en el comedor",
+          "por_que": "Lugar visto por su función: *à la*."
+        },
+        {
+          "n": "2d",
+          "leccion": 1,
+          "fr": "[[dans un]] petit restaurant",
+          "es": "en un restaurante pequeño",
+          "por_que": "Un lugar descrito con un adjetivo: *dans un*."
+        },
+        {
+          "n": "2e",
+          "leccion": 1,
+          "fr": "ou [[à la]] maison",
+          "es": "o en casa",
+          "por_que": "Expresión fija: *à la maison*."
+        },
+        {
+          "n": "3a",
+          "leccion": 1,
+          "fr": "étudier le français [[au]] lycée",
+          "es": "estudiar francés en el instituto",
+          "por_que": "Lugar visto por su función: *au*.",
+          "grupo": "Question 3 (6 points)"
+        },
+        {
+          "n": "3b",
+          "leccion": 1,
+          "fr": "ou [[dans une]] école de langue",
+          "es": "o en una escuela de idiomas",
+          "por_que": "Una escuela en concreto, precisada (*de langue*): *dans une*."
+        },
+        {
+          "n": "3c",
+          "leccion": 8,
+          "fr": "il vient [[de]] France",
+          "es": "viene de Francia",
+          "por_que": "Origen femenino: *de*, sin artículo."
+        },
+        {
+          "n": "3d",
+          "leccion": 8,
+          "fr": "[[de]] Suisse",
+          "es": "de Suiza",
+          "por_que": "Origen femenino: *de*."
+        },
+        {
+          "n": "3e",
+          "leccion": 8,
+          "fr": "[[de]] Belgique",
+          "es": "de Bélgica",
+          "por_que": "Origen femenino: *de*."
+        },
+        {
+          "n": "3f",
+          "leccion": 9,
+          "fr": "[[du]] Québec",
+          "es": "de Quebec",
+          "por_que": "Origen masculino: *du*."
+        },
+        {
+          "n": "4a",
+          "leccion": 1,
+          "fr": "assis [[sur une]] chaise",
+          "es": "sentado en una silla",
+          "por_que": "Asiento plano, sin brazos: *sur*.",
+          "grupo": "Question 4 (5 points)"
+        },
+        {
+          "n": "4b",
+          "leccion": 1,
+          "fr": "[[dans un]] fauteuil",
+          "es": "en un sillón",
+          "por_que": "Los brazos te rodean: *dans*."
+        },
+        {
+          "n": "4c",
+          "leccion": 1,
+          "fr": "allongé [[sur]] votre lit",
+          "es": "tumbado en la cama",
+          "por_que": "Encima de la cama: *sur*. Dentro, con las sábanas, sería *dans*."
+        },
+        {
+          "n": "4d",
+          "leccion": 1,
+          "fr": "lire [[au]] lit",
+          "es": "leer en la cama",
+          "por_que": "Expresión fija: *être au lit, lire au lit*."
+        },
+        {
+          "n": "4e",
+          "leccion": 3,
+          "fr": "en face [[de la|d'une]] fenêtre",
+          "es": "enfrente de la ventana",
+          "por_que": "*En face* siempre lleva *de*."
+        },
+        {
+          "n": "5a",
+          "leccion": 1,
+          "fr": "posés [[sur]] des guéridons",
+          "es": "colocados en veladores",
+          "por_que": "Contacto con una superficie: *sur*.",
+          "grupo": "Question 5 (2 points)"
+        },
+        {
+          "n": "5b",
+          "leccion": 2,
+          "fr": "un lustre [[au-dessus de]] la table",
+          "es": "una lámpara de araña encima de la mesa",
+          "por_que": "Sin contacto: *au-dessus de*."
+        },
+        {
+          "n": "6a",
+          "leccion": 1,
+          "fr": "aller [[à]] la plage",
+          "es": "ir a la playa",
+          "por_que": "Destino visto por su función: *à la plage*.",
+          "grupo": "Question 6 (5 points)"
+        },
+        {
+          "n": "6b",
+          "leccion": 1,
+          "fr": "s'allonger [[sur]] le sable",
+          "es": "tumbarse en la arena",
+          "por_que": "Superficie: *sur*."
+        },
+        {
+          "n": "6c",
+          "leccion": 1,
+          "fr": "[[dans|sur]] une chaise longue",
+          "es": "en una tumbona",
+          "por_que": "La tela te envuelve: *dans*, como en el solucionario. *Sur une chaise longue* también se usa mucho."
+        },
+        {
+          "n": "6d",
+          "leccion": 2,
+          "fr": "se mettre [[à l']]ombre",
+          "es": "ponerse a la sombra",
+          "por_que": "Expresión fija: *à l'ombre*."
+        },
+        {
+          "n": "6e",
+          "leccion": 2,
+          "fr": "ou [[au]] soleil",
+          "es": "o al sol",
+          "por_que": "Expresión fija: *au soleil*."
+        },
+        {
+          "n": "7a",
+          "leccion": 1,
+          "fr": "des vacances [[à la]] mer",
+          "es": "vacaciones en el mar",
+          "por_que": "Destino general: *à la mer*.",
+          "grupo": "Question 7 (7 points)"
+        },
+        {
+          "n": "7b",
+          "leccion": 1,
+          "fr": "[[sur la]] Côte d'Azur",
+          "es": "en la Costa Azul",
+          "por_que": "Una costa: *sur la*."
+        },
+        {
+          "n": "7c",
+          "leccion": 1,
+          "fr": "[[à la]] montagne",
+          "es": "en la montaña",
+          "por_que": "Destino general: *à la montagne*."
+        },
+        {
+          "n": "7d",
+          "leccion": 9,
+          "fr": "[[dans les]] Alpes",
+          "es": "en los Alpes",
+          "por_que": "Nombre de montañas en plural: *dans les*."
+        },
+        {
+          "n": "7e",
+          "leccion": 1,
+          "fr": "monter [[sur]] le Kilimandjaro",
+          "es": "subir al Kilimanjaro",
+          "por_que": "Llegar a lo alto de una montaña: *sur*."
+        },
+        {
+          "n": "7f",
+          "leccion": 8,
+          "fr": "la plongée [[en]] Papouasie",
+          "es": "el buceo en Papúa",
+          "por_que": "Femenino: *en*."
+        },
+        {
+          "n": "7g",
+          "leccion": 8,
+          "fr": "ou [[à]] Cuba",
+          "es": "o en Cuba",
+          "por_que": "Isla sin artículo: *à*."
+        },
+        {
+          "n": "8a",
+          "leccion": 6,
+          "fr": "voyager [[en]] hélicoptère",
+          "es": "viajar en helicóptero",
+          "por_que": "Vas dentro del vehículo: *en*.",
+          "grupo": "Question 8 (7 points)"
+        },
+        {
+          "n": "8b",
+          "leccion": 6,
+          "fr": "[[à|en]] moto",
+          "es": "en moto",
+          "por_que": "Vas montado encima: *à*. *En moto* es igual de corriente."
+        },
+        {
+          "n": "8c",
+          "leccion": 6,
+          "fr": "[[à]] dos d'âne",
+          "es": "a lomos de un burro",
+          "por_que": "Sobre un animal: *à*."
+        },
+        {
+          "n": "8d",
+          "leccion": 6,
+          "fr": "voyager [[en]] avion",
+          "es": "viajar en avión",
+          "por_que": "Vas dentro: *en*."
+        },
+        {
+          "n": "8e",
+          "leccion": 3,
+          "fr": "être [[à l']]avant de l'avion",
+          "es": "ir en la parte delantera del avión",
+          "por_que": "Parte interior de un vehículo: *à l'avant de*."
+        },
+        {
+          "n": "8f",
+          "leccion": 3,
+          "fr": "ou [[à l']]arrière",
+          "es": "o en la parte trasera",
+          "por_que": "Lo contrario: *à l'arrière de*."
+        },
+        {
+          "n": "8g",
+          "leccion": 6,
+          "fr": "dormir [[en|dans l'|dans un]] avion",
+          "es": "dormir en el avión",
+          "por_que": "Medio de transporte: *en avion*. *Dans l'avion* o *dans un avion* también son correctos."
+        },
+        {
+          "n": "9a",
+          "leccion": 6,
+          "fr": "quels objets [[emportez-vous|vous emportez|est-ce que vous emportez]] ?",
+          "es": "¿qué objetos se lleva?",
+          "por_que": "Irse con una cosa: *emporter*. En una pregunta cuidada, con inversión.",
+          "grupo": "Question 9 (3 points)"
+        },
+        {
+          "n": "9b",
+          "leccion": 6,
+          "fr": "vous [[emmenez]] parfois des amis",
+          "es": "lleva a veces a amigos",
+          "por_que": "Irse con personas: *emmener*."
+        },
+        {
+          "n": "9c",
+          "leccion": 6,
+          "fr": "vous [[rapportez|ramenez]] des souvenirs",
+          "es": "trae recuerdos",
+          "por_que": "Volver con una cosa: *rapporter*. *Ramener* se usa también en la lengua corriente."
+        },
+        {
+          "n": "10a",
+          "leccion": 1,
+          "fr": "rencontrer quelqu'un [[dans la]] rue",
+          "es": "conocer a alguien en la calle",
+          "por_que": "La calle: *dans la*.",
+          "grupo": "Question 10 (4 points)"
+        },
+        {
+          "n": "10b",
+          "leccion": 2,
+          "fr": "[[sur]] Internet",
+          "es": "en internet",
+          "por_que": "Expresión fija: *sur Internet*."
+        },
+        {
+          "n": "10c",
+          "leccion": 1,
+          "fr": "[[au|dans un]] café",
+          "es": "en un café",
+          "por_que": "Lugar visto por su función: *au*. *Dans un café* también es correcto."
+        },
+        {
+          "n": "10d",
+          "leccion": 1,
+          "fr": "ou [[chez des|chez les]] amis",
+          "es": "o en casa de amigos",
+          "por_que": "Personas: *chez*."
+        }
+      ]
+    }
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "checklist",
+        "titulo": "Exercice 1 : Chassez l'erreur",
+        "consigna": "Choisissez l'option correcte. Chaque phrase cache un piège d'une des neuf leçons.",
+        "consigna_es": "Elige la opción correcta. Cada frase esconde una trampa de una de las nueve lecciones.",
+        "items": [
+          {
+            "fr": "Ma mère est [[chez le]] dentiste.",
+            "es": "Mi madre está en el dentista.",
+            "por_que": "Persona o profesión: *chez*. Lección 1.",
+            "opciones": "au / chez le"
+          },
+          {
+            "fr": "Les enfants jouent [[dans la]] rue.",
+            "es": "Los niños juegan en la calle.",
+            "por_que": "*Dans la rue*. Lección 1.",
+            "opciones": "en la / dans la"
+          },
+          {
+            "fr": "Range la valise [[sous]] le lit.",
+            "es": "Guarda la maleta debajo de la cama.",
+            "por_que": "Con un nombre detrás, *sous*. *Dessous* va solo. Lección 2.",
+            "opciones": "dessous / sous"
+          },
+          {
+            "fr": "Il gèle, ne reste pas [[dehors]].",
+            "es": "Está helando, no te quedes fuera.",
+            "por_que": "Sin nombre detrás: *dehors*. Lección 2.",
+            "opciones": "hors / dehors"
+          },
+          {
+            "fr": "Le jardin est [[derrière]] la maison.",
+            "es": "El jardín está detrás de la casa.",
+            "por_que": "*Derrière* va sin *de*. Lección 3.",
+            "opciones": "derrière de / derrière"
+          },
+          {
+            "fr": "La pharmacie est [[près du]] cinéma.",
+            "es": "La farmacia está cerca del cine.",
+            "por_que": "*Près* siempre lleva *de*. Lección 4.",
+            "opciones": "près le / près du"
+          },
+          {
+            "fr": "Il n'y a pas de secrets [[entre]] nous deux.",
+            "es": "No hay secretos entre nosotros dos.",
+            "por_que": "Dos personas: *entre*. Lección 4.",
+            "opciones": "parmi / entre"
+          },
+          {
+            "fr": "Je connais bien Oslo : [[j'y ai]] vécu deux ans.",
+            "es": "Conozco bien Oslo: viví allí dos años.",
+            "por_que": "*Vivre* necesita decir dónde: *y* recupera *à Oslo*. Lección 5.",
+            "opciones": "j'ai / j'y ai"
+          },
+          {
+            "fr": "Il faut [[emmener]] le chien chez le vétérinaire.",
+            "es": "Hay que llevar el perro al veterinario.",
+            "por_que": "Un ser vivo: familia de *mener*. Lección 6.",
+            "opciones": "emporter / emmener"
+          },
+          {
+            "fr": "Le taxi est là ? Dis-lui que [[j'arrive]] !",
+            "es": "¿El taxi está aquí? ¡Dile que ya voy!",
+            "por_que": "«Ya voy» se dice *j'arrive*. Lección 6.",
+            "opciones": "je vais / j'arrive"
+          },
+          {
+            "fr": "Hier, elle [[a quitté]] le bureau à huit heures.",
+            "es": "Ayer salió de la oficina a las ocho.",
+            "por_que": "Hay complemento directo (*le bureau*): *quitter*. Lección 7.",
+            "opciones": "est partie / a quitté"
+          },
+          {
+            "fr": "Ce parfum vient [[de]] France.",
+            "es": "Este perfume viene de Francia.",
+            "por_que": "Origen femenino: *de*, sin artículo. Lección 8.",
+            "opciones": "de la / de"
+          },
+          {
+            "fr": "Ma cousine habite [[dans le]] Cantal.",
+            "es": "Mi prima vive en el Cantal.",
+            "por_que": "Departamento masculino: *dans le*. Lección 9.",
+            "opciones": "en / dans le"
+          },
+          {
+            "fr": "Tu connais un bon [[endroit]] pour pique-niquer ?",
+            "es": "¿Conoces un buen lugar para hacer un pícnic?",
+            "por_que": "«Lugar» = *endroit*. *Place* es una plaza o un asiento. Lección 9.",
+            "opciones": "place / endroit"
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "landscape",
+        "titulo": "Exercice 2 : Un week-end dans le Jura",
+        "consigna": "Complétez avec : **au, chez, dans le, dans les, dehors, derrière, emporté, en, endroit, entre, là-bas, parmi, quitté, rejoindre, sous, sur**.",
+        "consigna_es": "Completa el relato con las expresiones propuestas. Cada una se usa una sola vez.",
+        "fr": "Vendredi soir, j'ai [[quitté]] le bureau à six heures pour aller [[rejoindre]] mes amis [[dans le]] Jura. J'avais tout [[emporté]] : des pulls, du chocolat et trois jeux de société. Nous dormions [[chez]] la grand-mère de Marc, qui possède une vieille ferme juste [[derrière]] l'église du village. Samedi, il a plu toute la journée et personne n'a mis le nez [[dehors]]. Nous avons joué aux cartes [[sur]] la grande table de la cuisine, pendant que le chien dormait [[sous]] nos chaises. Dimanche, le soleil est revenu. [[Parmi]] toutes les promenades possibles, nous avons choisi la plus longue. Le sentier passait [[entre]] deux lacs, puis montait jusqu'à un col. « Vous voyez cette montagne, [[là-bas]] ? a dit Marc. Elle est déjà [[en]] Suisse ! » Nous avons pique-niqué [[au]] soleil, sans parler. C'était le plus bel [[endroit]] de la région. Je suis rentré dimanche soir, mais, lundi matin, j'étais encore [[dans les]] nuages.",
+        "es": "El viernes por la tarde salí de la oficina a las seis para reunirme con mis amigos en el Jura. Me lo había llevado todo: jerséis, chocolate y tres juegos de mesa. Dormíamos en casa de la abuela de Marc, que tiene una vieja granja justo detrás de la iglesia del pueblo. El sábado llovió todo el día y nadie asomó la nariz fuera. Jugamos a las cartas en la gran mesa de la cocina, mientras el perro dormía debajo de nuestras sillas. El domingo volvió el sol. Entre todos los paseos posibles, elegimos el más largo. El sendero pasaba entre dos lagos y luego subía hasta un puerto de montaña. «¿Ven aquella montaña, allí a lo lejos? —dijo Marc—. ¡Ya está en Suiza!». Comimos al sol, sin hablar. Era el lugar más bonito de la región. Volví el domingo por la noche, pero el lunes por la mañana todavía estaba en las nubes.",
+        "por_que": [
+          "Con complemento directo: *quitter*. Lección 7.",
+          "Reunirse con alguien: *rejoindre*. Lección 7.",
+          "Zona montañosa masculina: *dans le*. Lección 9.",
+          "Irse con cosas: *emporter*. Lección 6.",
+          "En casa de una persona: *chez*. Lección 1.",
+          "Sin *de*, delante del nombre: *derrière*. Lección 3.",
+          "Sin nombre detrás: *dehors*. Lección 2.",
+          "Sobre una superficie: *sur*. Lección 1.",
+          "Con un nombre detrás: *sous*. Lección 2.",
+          "Escoger dentro de un conjunto: *parmi*. Lección 4.",
+          "Dos elementos: *entre*. Lección 4.",
+          "Un lugar alejado que se señala: *là-bas*. Lección 5.",
+          "*La Suisse*, femenino: *en*. Lección 8.",
+          "Expresión fija: *au soleil*. Lección 2.",
+          "*Bel* anuncia un masculino que empieza por vocal: *endroit*. Lección 9.",
+          "Expresión fija: *être dans les nuages*, estar en las nubes."
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "poll",
+        "titulo": "Exercice 3 : Répondez au sondage",
+        "fr": "Répondez maintenant pour de vrai aux questions du test : où habitez-vous, où étudiez-vous, où aimez-vous lire et partir en vacances, qu'est-ce que vous emportez ? Puis posez trois questions à quelqu'un.",
+        "es": "Responda ahora de verdad a las preguntas del test: ¿dónde vive, dónde estudia, dónde le gusta leer e ir de vacaciones, qué se lleva? Después, haga tres preguntas a otra persona.",
+        "ayuda": "Rédigez ici vos réponses et vos trois questions...",
+        "modelo_fr": "J'habite **dans une** petite rue, **en** banlieue, mais je préférerais vivre **en** ville. Je fais mes courses **au** marché et je déjeune souvent **à la** maison. J'étudie le français **dans une** école de langue ; ma professeure vient **de** Belgique. Le soir, je lis **dans un** fauteuil, **au-dessous d'**une grande lampe, et jamais **au** lit. L'été, je pars **à la** montagne, **dans les** Pyrénées. J'**emporte** toujours trop de livres et je **rapporte** du fromage. Et vous, habitez-vous **sur une** place ou **dans une** rue ? Préférez-vous voyager **en** train ou **en** avion ? **Chez** qui passez-vous vos vacances ?",
+        "modelo_es": "Vivo en una callecita, en las afueras, pero preferiría vivir en la ciudad. Hago la compra en el mercado y almuerzo a menudo en casa. Estudio francés en una escuela de idiomas; mi profesora es de Bélgica. Por la noche leo en un sillón, debajo de una gran lámpara, y nunca en la cama. En verano voy a la montaña, a los Pirineos. Siempre me llevo demasiados libros y traigo queso. Y usted, ¿vive en una plaza o en una calle? ¿Prefiere viajar en tren o en avión? ¿En casa de quién pasa las vacaciones?"
+      }
+    ]
+  }
+}
