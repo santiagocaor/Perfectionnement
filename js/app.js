@@ -159,14 +159,20 @@ function renderTopicCard(topic, section) {
     cardClass += ' status-ready';
   } else if (isReview) {
     statusBadge = `<span class="topic-status-tag review"><i class="fa-solid fa-star"></i> Bilan</span>`;
-    actionText = `Consulter <i class="fa-solid fa-arrow-right"></i>`;
+    actionText = 'À venir';
+    cardClass += ' status-unavailable';
   } else {
     statusBadge = `<span class="topic-status-tag planned"><i class="fa-regular fa-clock"></i> Au programme</span>`;
-    actionText = `Voir fiche <i class="fa-solid fa-arrow-right"></i>`;
+    actionText = 'À venir';
+    cardClass += ' status-unavailable';
   }
 
+  // Seules les fiches « ready » ont une page : les autres cartes ne sont pas des liens
+  const tag = isReady ? 'a' : 'div';
+  const href = isReady ? ` href="${topic.url}"` : '';
+
   return `
-    <a href="${topic.url}" class="${cardClass}" title="${escapeHtml(topic.title)} - ${escapeHtml(topic.subtitle)}">
+    <${tag}${href} class="${cardClass}" title="${escapeHtml(topic.title)} - ${escapeHtml(topic.subtitle)}">
       <div>
         <div class="topic-card-top">
           <span class="topic-index-badge">${topic.num}</span>
@@ -187,7 +193,7 @@ function renderTopicCard(topic, section) {
           ${actionText}
         </span>
       </div>
-    </a>
+    </${tag}>
   `;
 }
 
@@ -219,9 +225,26 @@ function initSearch() {
   }
 }
 
+// Ignore la casse, les accents et les ligatures (« negation » trouve « négation »)
+function normalizeText(text) {
+  return text
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/œ/g, 'oe')
+    .replace(/’/g, "'");
+}
+
+// Une page comme « 46-48 » ou « 28/30 » couvre toutes les pages de l'intervalle
+function coversPage(topicPage, page) {
+  const [first, last = first] = topicPage.split(/[-/]/).map(Number);
+  return page >= first && page <= last;
+}
+
 function applyFiltersAndSearch() {
   const searchInput = document.getElementById('searchInput');
-  const query = searchInput ? searchInput.value.trim().toLowerCase() : '';
+  const query = searchInput ? normalizeText(searchInput.value.trim()) : '';
+  const pageQuery = query.match(/^p(?:age|\.)?\s*(\d+)$/); // « p. 10 », « page 10 »
 
   let filtered = COURS_DATA.sections.map(section => {
     // Filtrer par chip de section d'abord
@@ -235,10 +258,12 @@ function applyFiltersAndSearch() {
     }
 
     const matchingTopics = section.topics.filter(topic => {
-      const matchTitle = topic.title.toLowerCase().includes(query);
-      const matchSubtitle = topic.subtitle.toLowerCase().includes(query);
+      if (pageQuery) return coversPage(topic.page, Number(pageQuery[1]));
+
+      const matchTitle = normalizeText(topic.title).includes(query);
+      const matchSubtitle = normalizeText(topic.subtitle).includes(query);
       const matchPage = topic.page.toLowerCase().includes(query);
-      const matchTags = topic.tags && topic.tags.some(t => t.toLowerCase().includes(query));
+      const matchTags = topic.tags && topic.tags.some(t => normalizeText(t).includes(query));
       const matchNum = topic.num.toString().toLowerCase().includes(query);
 
       return matchTitle || matchSubtitle || matchPage || matchTags || matchNum;

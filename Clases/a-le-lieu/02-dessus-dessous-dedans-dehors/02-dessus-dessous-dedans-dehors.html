@@ -4,6 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="DESSUS, DESSOUS, DEDANS, DEHORS - Prépositions et adverbes de lieu en français. Cours interactif avancé B2/C1/C2, règles de grammaire, synthèse audio et exercices corrigés.">
+  <script>
+    // Même thème que le portail (sombre par défaut), appliqué avant le premier affichage
+    document.documentElement.setAttribute('data-theme', localStorage.getItem('french_grammar_theme') || 'dark');
+  </script>
   <title>DESSUS, DESSOUS, DEDANS, DEHORS - Prépositions et adverbes de lieu | Grammaire Progressive</title>
 
   <!-- Google Fonts: Outfit -->
@@ -1416,6 +1420,7 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="../../../css/lecon-dark.css">
 </head>
 <body>
 
@@ -1855,6 +1860,20 @@
             <li class="example-sentence-row">
               <span class="bullet-square">▪</span>
               <div class="word-pills-group">
+                <span class="word-pill">Dans</span>
+                <span class="word-pill">l'entreprise,</span>
+                <span class="word-pill">Paul</span>
+                <span class="word-pill">est</span>
+                <span class="word-pill target-word">au-dessous</span>
+                <span class="word-pill target-word">de</span>
+                <span class="word-pill">Sophie.</span>
+              </div>
+              <button class="audio-icon-btn" onclick="speakText('Dans l\'entreprise, Paul est au-dessous de Sophie.')"><span class="material-symbols-outlined">volume_up</span></button>
+              <span class="translation-text">(En la empresa, Paul está por debajo de Sophie. → Jerarquía entre personas: ✗ <del>sous Sophie</del>).</span>
+            </li>
+            <li class="example-sentence-row">
+              <span class="bullet-square">▪</span>
+              <div class="word-pills-group">
                 <span class="word-pill">Mon</span>
                 <span class="word-pill">voisin</span>
                 <span class="word-pill">vit</span>
@@ -1864,7 +1883,7 @@
                 <span class="word-pill">moi.</span>
               </div>
               <button class="audio-icon-btn" onclick="speakText('Mon voisin vit au-dessous de chez moi.')"><span class="material-symbols-outlined">volume_up</span></button>
-              <span class="translation-text">(Mi vecino vive en el piso de abajo / debajo de mi casa).</span>
+              <span class="translation-text">(Mi vecino vive en el piso de abajo / debajo de mi casa. → En un edificio se añade <em>chez</em>: ✗ <del>au-dessous de moi</del>).</span>
             </li>
           </ul>
         </li>
@@ -1969,6 +1988,43 @@
             <span class="translation-text">(El gato salta por encima del muro — movimiento de cruce dinámico sin «de»).</span>
           </div>
         </div>
+
+        <div class="exercise-row-item">
+          <div style="font-weight: 700; color: var(--md-sys-color-primary);">Par Mínimo 4 : Au-dessus (sin contacto) vs. Dessus (con contacto)</div>
+          <div class="example-sentence-row">
+            <strong>Phrase A :</strong>
+            <div class="word-pills-group">
+              <span class="word-pill">Voici</span>
+              <span class="word-pill">ma</span>
+              <span class="word-pill">porte</span>
+              <span class="word-pill">:</span>
+              <span class="word-pill">il</span>
+              <span class="word-pill">y</span>
+              <span class="word-pill">a</span>
+              <span class="word-pill">une</span>
+              <span class="word-pill">lampe</span>
+              <span class="word-pill target-word">au-dessus.</span>
+            </div>
+            <button class="audio-icon-btn" onclick="speakText('Voici ma porte : il y a une lampe au-dessus.')"><span class="material-symbols-outlined">volume_up</span></button>
+            <span class="translation-text">(Esta es mi puerta: hay una lámpara encima, más arriba — sin contacto).</span>
+          </div>
+          <div class="example-sentence-row">
+            <strong>Phrase B :</strong>
+            <div class="word-pills-group">
+              <span class="word-pill">Voici</span>
+              <span class="word-pill">ma</span>
+              <span class="word-pill">porte</span>
+              <span class="word-pill">:</span>
+              <span class="word-pill">mon</span>
+              <span class="word-pill">nom</span>
+              <span class="word-pill">est</span>
+              <span class="word-pill">écrit</span>
+              <span class="word-pill target-word">dessus.</span>
+            </div>
+            <button class="audio-icon-btn" onclick="speakText('Voici ma porte : mon nom est écrit dessus.')"><span class="material-symbols-outlined">volume_up</span></button>
+            <span class="translation-text">(Esta es mi puerta: mi nombre está escrito en ella — con contacto).</span>
+          </div>
+        </div>
       </div>
 
       <!-- Alertas para hispanohablantes -->
@@ -2007,7 +2063,7 @@
         </p>
         <ul style="padding-left: 20px;">
           <li>
-            <strong>Dessus [dəsjy] :</strong> Se pronuncia con la <strong>«u» francesa</strong> (boca en posición de «u» pronunciando «i»).
+            <strong>Dessus [dəsy] :</strong> Se pronuncia con la <strong>«u» francesa</strong> (boca en posición de «u» pronunciando «i»).
             <button class="audio-icon-btn" onclick="speakText('dessus')"><span class="material-symbols-outlined">volume_up</span></button>
           </li>
           <li>
@@ -2143,7 +2199,7 @@
           <div class="exercise-main-title">
             <span class="material-symbols-outlined">quiz</span> Exercice 1 : Au-dessus de, au-dessous de, en dessous de, par-dessus, par-dessous + articles
           </div>
-          <button class="btn-audio-full" onclick="speakText('1,92 m est une taille au-dessus de la moyenne. 9/20 est une note au-dessous de la moyenne. L\'Eurostar passe sous la Manche. Les enfants au-dessous de 12 ans payent plein tarif. Un grand miroir est accroché au-dessus du lit. L\'eau gèle au-dessous de zéro. Le cheval a eu peur de sauter par-dessus l\'obstacle. Pour entrer, le chat s\'est glissé par-dessous la grille.')">
+          <button class="btn-audio-full" onclick="speakText('1,92 m est une taille au-dessus de la moyenne. 9/20 est une note au-dessous de la moyenne. L\'Eurostar passe sous la Manche. Les enfants au-dessus de 12 ans payent plein tarif. Un grand miroir est accroché au-dessus du lit. L\'eau gèle au-dessous de zéro. Le cheval a eu peur de sauter par-dessus l\'obstacle. Pour entrer, le chat s\'est glissé par-dessous la grille.')">
             <span class="material-symbols-outlined">volume_up</span> Écouter l'exercice
           </button>
         </div>
@@ -2167,7 +2223,7 @@
             <div class="exercise-row-q">
               <span class="item-num">2.</span>
               <span>9/20 est une note</span>
-              <input type="text" class="input-profrance" data-answers="au-dessous de la|en dessous de la" placeholder="au-dessous de la..." style="min-width: 170px;">
+              <input type="text" class="input-profrance" data-answers="au-dessous de la|en dessous de la" placeholder="..." style="min-width: 170px;">
               <span>moyenne.</span>
               <button class="audio-icon-btn" onclick="speakText('9/20 est une note au-dessous de la moyenne.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2178,7 +2234,7 @@
             <div class="exercise-row-q">
               <span class="item-num">3.</span>
               <span>L'Eurostar passe</span>
-              <input type="text" class="input-profrance" data-answers="sous la|par-dessous la" placeholder="sous la..." style="min-width: 150px;">
+              <input type="text" class="input-profrance" data-answers="sous la|par-dessous la|au-dessous de la|en dessous de la" placeholder="..." style="min-width: 150px;">
               <span>Manche.</span>
               <button class="audio-icon-btn" onclick="speakText('L\'Eurostar passe sous la Manche.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2189,18 +2245,18 @@
             <div class="exercise-row-q">
               <span class="item-num">4.</span>
               <span>Les enfants</span>
-              <input type="text" class="input-profrance" data-answers="au-dessous de|en dessous de" placeholder="au-dessous de..." style="min-width: 150px;">
+              <input type="text" class="input-profrance" data-answers="au-dessus de" placeholder="..." style="min-width: 150px;">
               <span>12 ans payent plein tarif.</span>
-              <button class="audio-icon-btn" onclick="speakText('Les enfants au-dessous de 12 ans payent plein tarif.')"><span class="material-symbols-outlined">volume_up</span></button>
+              <button class="audio-icon-btn" onclick="speakText('Les enfants au-dessus de 12 ans payent plein tarif.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
-            <div class="translation-text">(Los niños por debajo de 12 años pagan tarifa completa).</div>
+            <div class="translation-text">(Los niños por encima de 12 años pagan tarifa completa).</div>
           </div>
 
           <div class="exercise-row-item">
             <div class="exercise-row-q">
               <span class="item-num">5.</span>
               <span>Un grand miroir est accroché</span>
-              <input type="text" class="input-profrance" data-answers="au-dessus du" placeholder="au-dessus du..." style="min-width: 150px;">
+              <input type="text" class="input-profrance" data-answers="au-dessus du" placeholder="..." style="min-width: 150px;">
               <span>lit.</span>
               <button class="audio-icon-btn" onclick="speakText('Un grand miroir est accroché au-dessus du lit.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2211,7 +2267,7 @@
             <div class="exercise-row-q">
               <span class="item-num">6.</span>
               <span>L'eau gèle</span>
-              <input type="text" class="input-profrance" data-answers="au-dessous de|en dessous de" placeholder="au-dessous de..." style="min-width: 150px;">
+              <input type="text" class="input-profrance" data-answers="au-dessous de|en dessous de" placeholder="..." style="min-width: 150px;">
               <span>zéro.</span>
               <button class="audio-icon-btn" onclick="speakText('L\'eau gèle au-dessous de zéro.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2222,7 +2278,7 @@
             <div class="exercise-row-q">
               <span class="item-num">7.</span>
               <span>Le cheval a eu peur de sauter</span>
-              <input type="text" class="input-profrance" data-answers="par-dessus l'|par-dessus l’" placeholder="par-dessus l'..." style="min-width: 160px;">
+              <input type="text" class="input-profrance" data-answers="par-dessus l'|par-dessus l’" placeholder="..." style="min-width: 160px;">
               <span>obstacle.</span>
               <button class="audio-icon-btn" onclick="speakText('Le cheval a eu peur de sauter par-dessus l\'obstacle.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2233,7 +2289,7 @@
             <div class="exercise-row-q">
               <span class="item-num">8.</span>
               <span>Pour entrer, le chat s'est glissé</span>
-              <input type="text" class="input-profrance" data-answers="par-dessous la|sous la" placeholder="par-dessous la..." style="min-width: 160px;">
+              <input type="text" class="input-profrance" data-answers="par-dessous la|sous la" placeholder="..." style="min-width: 160px;">
               <span>grille.</span>
               <button class="audio-icon-btn" onclick="speakText('Pour entrer, le chat s\'est glissé par-dessous la grille.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2259,8 +2315,8 @@
           <div class="profrance-details-content">
             <div class="solution-item-row"><strong>1. au-dessus de la (moyenne) :</strong> Estatura superior a un promedio (modelo resuelto).</div>
             <div class="solution-item-row"><strong>2. au-dessous de la / en dessous de la (moyenne) :</strong> Expresa valor inferior en una escala numérica de notas.</div>
-            <div class="solution-item-row"><strong>3. sous la / par-dessous la (Manche) :</strong> Cruce submarino por la parte baja del canal sin añadir «de».</div>
-            <div class="solution-item-row"><strong>4. au-dessous de / en dessous de (12 ans) :</strong> Límite o umbral numérico de edad.</div>
+            <div class="solution-item-row"><strong>3. sous la / par-dessous la / au-dessous de la / en dessous de la (Manche) :</strong> El túnel cruza por debajo del canal. <em>Sous</em> y <em>par-dessous</em> van sin «de»; <em>au-dessous</em> y <em>en dessous</em> lo exigen.</div>
+            <div class="solution-item-row"><strong>4. au-dessus de (12 ans) :</strong> Límite o umbral numérico de edad: la tarifa completa se aplica por encima de él.</div>
             <div class="solution-item-row"><strong>5. au-dessus du (lit) :</strong> Suspendido en la pared sin contacto con la cama; contracción <em>de + le = du</em>.</div>
             <div class="solution-item-row"><strong>6. au-dessous de / en dessous de (zéro) :</strong> Escala de temperatura inferior al punto de congelación.</div>
             <div class="solution-item-row"><strong>7. par-dessus l' (obstacle) :</strong> Superación dinámica en salto de una barrera vertical; rechaza «de».</div>
@@ -2298,7 +2354,7 @@
             <div class="exercise-row-q">
               <span class="item-num">2.</span>
               <span>Il fait très chaud : déjeunons dedans. → Il fait très chaud : déjeunons</span>
-              <input type="text" class="input-profrance" data-answers="dehors" placeholder="dehors..." style="min-width: 120px;">
+              <input type="text" class="input-profrance" data-answers="dehors" placeholder="..." style="min-width: 120px;">
               <span>.</span>
               <button class="audio-icon-btn" onclick="speakText('Il fait très chaud : déjeunons dehors.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2309,7 +2365,7 @@
             <div class="exercise-row-q">
               <span class="item-num">3.</span>
               <span>Restez à l'intérieur du terrain. → Restez</span>
-              <input type="text" class="input-profrance" data-answers="à l'extérieur du|a l'exterieur du|hors du" placeholder="à l'extérieur du..." style="min-width: 160px;">
+              <input type="text" class="input-profrance" data-answers="à l'extérieur du|a l'exterieur du|hors du" placeholder="..." style="min-width: 160px;">
               <span>terrain.</span>
               <button class="audio-icon-btn" onclick="speakText('Restez à l\'extérieur du terrain.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2320,7 +2376,7 @@
             <div class="exercise-row-q">
               <span class="item-num">4.</span>
               <span>Vous trouverez mon adresse ci-dessous. → Vous trouverez mon adresse</span>
-              <input type="text" class="input-profrance" data-answers="ci-dessus" placeholder="ci-dessus..." style="min-width: 130px;">
+              <input type="text" class="input-profrance" data-answers="ci-dessus" placeholder="..." style="min-width: 130px;">
               <span>.</span>
               <button class="audio-icon-btn" onclick="speakText('Vous trouverez mon adresse ci-dessus.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2331,7 +2387,7 @@
             <div class="exercise-row-q">
               <span class="item-num">5.</span>
               <span>Il y a un médecin au-dessus de chez moi. → Il y a un médecin</span>
-              <input type="text" class="input-profrance" data-answers="au-dessous de|en dessous de" placeholder="au-dessous de..." style="min-width: 160px;">
+              <input type="text" class="input-profrance" data-answers="au-dessous de|en dessous de" placeholder="..." style="min-width: 160px;">
               <span>chez moi.</span>
               <button class="audio-icon-btn" onclick="speakText('Il y a un médecin au-dessous de chez moi.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2342,7 +2398,7 @@
             <div class="exercise-row-q">
               <span class="item-num">6.</span>
               <span>Le marathon aura lieu dans la ville. → Le marathon aura lieu</span>
-              <input type="text" class="input-profrance" data-answers="hors de la|à l'extérieur de la|a l'exterieur de la|en dehors de la" placeholder="hors de la..." style="min-width: 160px;">
+              <input type="text" class="input-profrance" data-answers="hors de la|à l'extérieur de la|a l'exterieur de la|en dehors de la" placeholder="..." style="min-width: 160px;">
               <span>ville.</span>
               <button class="audio-icon-btn" onclick="speakText('Le marathon aura lieu hors de la ville.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2395,7 +2451,7 @@
             <div class="exercise-row-q">
               <span class="item-num">1.</span>
               <span>Il y a un bon film ce soir</span>
-              <input type="text" class="input-profrance" data-answers="à la|a la" placeholder="à la..." style="min-width: 100px;">
+              <input type="text" class="input-profrance" data-answers="à la|a la" placeholder="..." style="min-width: 100px;">
               <span>télévision.</span>
               <button class="audio-icon-btn" onclick="speakText('Il y a un bon film ce soir à la télévision.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2406,7 +2462,7 @@
             <div class="exercise-row-q">
               <span class="item-num">2.</span>
               <span>Sur la plage, je reste</span>
-              <input type="text" class="input-profrance" data-answers="à l'|a l'|à l’|a l’" placeholder="à l'..." style="min-width: 100px;">
+              <input type="text" class="input-profrance" data-answers="à l'|a l'|à l’|a l’" placeholder="..." style="min-width: 100px;">
               <span>ombre.</span>
               <button class="audio-icon-btn" onclick="speakText('Sur la plage, je reste à l\'ombre.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2417,7 +2473,7 @@
             <div class="exercise-row-q">
               <span class="item-num">3.</span>
               <span>J'adore lire bien installé</span>
-              <input type="text" class="input-profrance" data-answers="dans un|dans le" placeholder="dans un..." style="min-width: 120px;">
+              <input type="text" class="input-profrance" data-answers="dans un|dans le" placeholder="..." style="min-width: 120px;">
               <span>fauteuil.</span>
               <button class="audio-icon-btn" onclick="speakText('J\'adore lire bien installé dans un fauteuil.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2428,7 +2484,7 @@
             <div class="exercise-row-q">
               <span class="item-num">4.</span>
               <span>Allonge-toi</span>
-              <input type="text" class="input-profrance" data-answers="sur le|sur un" placeholder="sur le..." style="min-width: 110px;">
+              <input type="text" class="input-profrance" data-answers="sur le|sur un" placeholder="..." style="min-width: 110px;">
               <span>canapé, tu seras mieux.</span>
               <button class="audio-icon-btn" onclick="speakText('Allonge-toi sur le canapé, tu seras mieux.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2439,7 +2495,7 @@
             <div class="exercise-row-q">
               <span class="item-num">5.</span>
               <span>Le matin, j'écoute les nouvelles</span>
-              <input type="text" class="input-profrance" data-answers="à la|a la" placeholder="à la..." style="min-width: 100px;">
+              <input type="text" class="input-profrance" data-answers="à la|a la" placeholder="..." style="min-width: 100px;">
               <span>radio.</span>
               <button class="audio-icon-btn" onclick="speakText('Le matin, j\'écoute les nouvelles à la radio.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2450,7 +2506,7 @@
             <div class="exercise-row-q">
               <span class="item-num">6.</span>
               <span>Comme on est bien</span>
-              <input type="text" class="input-profrance" data-answers="au" placeholder="au..." style="min-width: 90px;">
+              <input type="text" class="input-profrance" data-answers="au" placeholder="..." style="min-width: 90px;">
               <span>soleil !</span>
               <button class="audio-icon-btn" onclick="speakText('Comme on est bien au soleil !')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2461,7 +2517,7 @@
             <div class="exercise-row-q">
               <span class="item-num">7.</span>
               <span>Moi, j'adore marcher</span>
-              <input type="text" class="input-profrance" data-answers="sous la|sous une" placeholder="sous la..." style="min-width: 110px;">
+              <input type="text" class="input-profrance" data-answers="sous la|sous une" placeholder="..." style="min-width: 110px;">
               <span>pluie.</span>
               <button class="audio-icon-btn" onclick="speakText('Moi, j\'adore marcher sous la pluie.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2472,7 +2528,7 @@
             <div class="exercise-row-q">
               <span class="item-num">8.</span>
               <span>Je regarde les infos</span>
-              <input type="text" class="input-profrance" data-answers="sur" placeholder="sur..." style="min-width: 90px;">
+              <input type="text" class="input-profrance" data-answers="sur" placeholder="..." style="min-width: 90px;">
               <span>Internet.</span>
               <button class="audio-icon-btn" onclick="speakText('Je regarde les infos sur Internet.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2519,7 +2575,7 @@
         </div>
 
         <div class="exercise-consigna">
-          <span>Complétez avec : <strong>dans</strong>, <strong>sur</strong>, <strong>sous</strong>, <strong>dedans</strong>, <strong>dessous</strong>, <strong>dehors</strong>.</span>
+          <span>Complétez avec : <strong>dans</strong>, <strong>sur</strong>, <strong>sous</strong>, <strong>à l'extérieur</strong>, <strong>dedans</strong>, <strong>dessous</strong>, <strong>dehors</strong>.</span>
         </div>
 
         <div style="background-color: var(--md-sys-color-surface-container-low); padding: 20px; border-radius: 14px; line-height: 2; font-size: 1rem; border: 1px solid var(--md-sys-color-surface-variant); margin-bottom: 18px;">
@@ -2536,7 +2592,7 @@
           les chaises, ne les laissez pas traîner par terre. Mettez vos chaussures 
           <input type="text" class="input-profrance" data-answers="sur" placeholder="6..." style="min-width: 90px;"> 
           le balcon, mais ne les laissez pas 
-          <input type="text" class="input-profrance" data-answers="dehors" placeholder="7..." style="min-width: 100px;"> 
+          <input type="text" class="input-profrance" data-answers="dehors|à l'extérieur|a l'exterieur" placeholder="7..." style="min-width: 100px;"> 
           toute la nuit, il pourrait pleuvoir et elles seraient trempées.
         </div>
 
@@ -2561,7 +2617,7 @@
             <div class="solution-item-row"><strong>4. dans :</strong> Introduce el sustantivo contenedor (<em>leurs boîtes</em>).</div>
             <div class="solution-item-row"><strong>5. sur :</strong> Introduce la superficie de apoyo (<em>les chaises</em>).</div>
             <div class="solution-item-row"><strong>6. sur :</strong> Introduce la superficie del balcón (<em>le balcon</em>).</div>
-            <div class="solution-item-row"><strong>7. dehors :</strong> Adverbio que significa «en el exterior / a la intemperie», sin sustantivo acompañante.</div>
+            <div class="solution-item-row"><strong>7. dehors / à l'extérieur :</strong> Adverbio que significa «en el exterior / a la intemperie», sin sustantivo acompañante.</div>
           </div>
         </details>
       </div>
@@ -2593,7 +2649,7 @@
             <div class="exercise-row-q">
               <span class="item-num">2.</span>
               <span>-</span>
-              <input type="text" class="input-profrance" data-answers="dans les|dans des" placeholder="dans les..." style="min-width: 120px;">
+              <input type="text" class="input-profrance" data-answers="dans les|dans des" placeholder="..." style="min-width: 120px;">
               <span>entrées d'immeubles,</span>
               <button class="audio-icon-btn" onclick="speakText('dans les entrées d\'immeubles')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2604,7 +2660,7 @@
             <div class="exercise-row-q">
               <span class="item-num">3.</span>
               <span>-</span>
-              <input type="text" class="input-profrance" data-answers="sous les|sous des" placeholder="sous les..." style="min-width: 120px;">
+              <input type="text" class="input-profrance" data-answers="sous les|sous des" placeholder="..." style="min-width: 120px;">
               <span>ponts,</span>
               <button class="audio-icon-btn" onclick="speakText('sous les ponts')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2615,7 +2671,7 @@
             <div class="exercise-row-q">
               <span class="item-num">4.</span>
               <span>-</span>
-              <input type="text" class="input-profrance" data-answers="sur les|sur des" placeholder="sur les..." style="min-width: 120px;">
+              <input type="text" class="input-profrance" data-answers="sur les|sur des" placeholder="..." style="min-width: 120px;">
               <span>bancs publics,</span>
               <button class="audio-icon-btn" onclick="speakText('sur les bancs publics')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2626,7 +2682,7 @@
             <div class="exercise-row-q">
               <span class="item-num">5.</span>
               <span>-</span>
-              <input type="text" class="input-profrance" data-answers="sur les|sur des" placeholder="sur les..." style="min-width: 120px;">
+              <input type="text" class="input-profrance" data-answers="sur les|sur des" placeholder="..." style="min-width: 120px;">
               <span>bouches d'aération de métro,</span>
               <button class="audio-icon-btn" onclick="speakText('sur les bouches d\'aération de métro')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2637,7 +2693,7 @@
             <div class="exercise-row-q">
               <span class="item-num">6.</span>
               <span>-</span>
-              <input type="text" class="input-profrance" data-answers="dans les|dans des" placeholder="dans les..." style="min-width: 120px;">
+              <input type="text" class="input-profrance" data-answers="dans les|dans des" placeholder="..." style="min-width: 120px;">
               <span>squares,</span>
               <button class="audio-icon-btn" onclick="speakText('dans les squares')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2648,7 +2704,7 @@
             <div class="exercise-row-q">
               <span class="item-num">7.</span>
               <span>-</span>
-              <input type="text" class="input-profrance" data-answers="sous des|dans des|sous les|dans les" placeholder="sous des..." style="min-width: 120px;">
+              <input type="text" class="input-profrance" data-answers="sous des|dans des|sous les|dans les" placeholder="..." style="min-width: 120px;">
               <span>tentes,</span>
               <button class="audio-icon-btn" onclick="speakText('sous des tentes')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2659,7 +2715,7 @@
             <div class="exercise-row-q">
               <span class="item-num">8.</span>
               <span>-</span>
-              <input type="text" class="input-profrance" data-answers="sous les|sous des" placeholder="sous les..." style="min-width: 120px;">
+              <input type="text" class="input-profrance" data-answers="sous les|sous des" placeholder="..." style="min-width: 120px;">
               <span>arbres,</span>
               <button class="audio-icon-btn" onclick="speakText('sous les arbres')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2670,7 +2726,7 @@
             <div class="exercise-row-q">
               <span class="item-num">9.</span>
               <span>-</span>
-              <input type="text" class="input-profrance" data-answers="sur les|sur des" placeholder="sur les..." style="min-width: 120px;">
+              <input type="text" class="input-profrance" data-answers="sur les|sur des" placeholder="..." style="min-width: 120px;">
               <span>places,</span>
               <button class="audio-icon-btn" onclick="speakText('sur les places')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2681,7 +2737,7 @@
             <div class="exercise-row-q">
               <span class="item-num">10.</span>
               <span>-</span>
-              <input type="text" class="input-profrance" data-answers="dans des|dans les" placeholder="dans des..." style="min-width: 120px;">
+              <input type="text" class="input-profrance" data-answers="dans des|dans les" placeholder="..." style="min-width: 120px;">
               <span>cartons,</span>
               <button class="audio-icon-btn" onclick="speakText('dans des cartons')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2692,7 +2748,7 @@
             <div class="exercise-row-q">
               <span class="item-num">11.</span>
               <span>-</span>
-              <input type="text" class="input-profrance" data-answers="sur les|sur des" placeholder="sur les..." style="min-width: 120px;">
+              <input type="text" class="input-profrance" data-answers="sur les|sur des" placeholder="..." style="min-width: 120px;">
               <span>trottoirs.</span>
               <button class="audio-icon-btn" onclick="speakText('sur les trottoirs')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2795,7 +2851,7 @@
           <div class="exercise-main-title">
             <span class="material-symbols-outlined">checklist</span> Exercice 1 : Discrimination binaire simple
           </div>
-          <button class="btn-audio-full" onclick="speakText('Range ce passeport dans le tiroir ; mets-le vite dedans ! L\'oiseau s\'est posé directement sur le toit du garage. Il fait trop froid dans le jardin, rentrons dedans. Voici ton nouveau carnet, écris ton numéro dessus. Ne laisse pas traîner ce sac par terre, il y a de la place sous la table. Le thermomètre indique deux degrés au-dessous de zéro.')">
+          <button class="btn-audio-full" onclick="speakText('Range ce passeport dans le tiroir ; mets-le vite dedans ! L\'oiseau s\'est posé directement sur le toit du garage. Il fait trop froid dans le jardin, restons dedans. Voici ton nouveau carnet, écris ton numéro dessus. Ne laisse pas traîner ce sac par terre, il y a de la place sous la table. Le thermomètre indique deux degrés au-dessous de zéro.')">
             <span class="material-symbols-outlined">volume_up</span> Écouter
           </button>
         </div>
@@ -2830,12 +2886,12 @@
           <div class="exercise-row-item">
             <div class="exercise-row-q">
               <span class="item-num">3.</span>
-              <span>Il fait trop froid dans le jardin, rentrons</span>
+              <span>Il fait trop froid dans le jardin, restons</span>
               <input type="text" class="input-profrance" data-answers="dedans" placeholder="(dehors / dedans)" style="min-width: 130px;">
               <span>.</span>
-              <button class="audio-icon-btn" onclick="speakText('Il fait trop froid dans le jardin, rentrons dedans.')"><span class="material-symbols-outlined">volume_up</span></button>
+              <button class="audio-icon-btn" onclick="speakText('Il fait trop froid dans le jardin, restons dedans.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
-            <div class="translation-text">(Hace demasiado frío en el jardín, entremos adentro).</div>
+            <div class="translation-text">(Hace demasiado frío en el jardín, quedémonos adentro).</div>
           </div>
 
           <div class="exercise-row-item">
@@ -2889,7 +2945,7 @@
           <div class="profrance-details-content">
             <div class="solution-item-row"><strong>1. dedans :</strong> El verbo <em>mettre</em> termina la cláusula sin sustantivo; el adverbio <em>dedans</em> reemplaza al cajón ya nombrado.</div>
             <div class="solution-item-row"><strong>2. sur :</strong> Existe contacto directo y el sustantivo complementario está explícito (<em>le toit</em>).</div>
-            <div class="solution-item-row"><strong>3. dedans :</strong> El verbo de movimiento <em>rentrer</em> va solo sin sustantivo; indica volver al interior.</div>
+            <div class="solution-item-row"><strong>3. dedans :</strong> El verbo <em>rester</em> va sin sustantivo detrás; <em>dedans</em> indica el interior.</div>
             <div class="solution-item-row"><strong>4. dessus :</strong> No se repite <em>carnet</em>; <em>dessus</em> indica contacto con la superficie del objeto precedente.</div>
             <div class="solution-item-row"><strong>5. sous :</strong> La posición inferior va continuada de su sustantivo explícito (<em>la table</em>).</div>
             <div class="solution-item-row"><strong>6. au-dessous de :</strong> Expresa un nivel inferior en una escala térmica graduada respecto a un punto de referencia (<em>zéro</em>).</div>
@@ -2917,7 +2973,7 @@
             <div class="exercise-row-q">
               <span class="item-num">1.</span>
               <span>Pour lire confortablement, mon grand-père s'assoit toujours</span>
-              <input type="text" class="input-profrance" data-answers="dans" placeholder="dans..." style="min-width: 90px;">
+              <input type="text" class="input-profrance" data-answers="dans" placeholder="..." style="min-width: 90px;">
               <span>un bon vieux fauteuil.</span>
               <button class="audio-icon-btn" onclick="speakText('Pour lire confortablement, mon grand-père s\'assoit toujours dans un bon vieux fauteuil.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2928,7 +2984,7 @@
             <div class="exercise-row-q">
               <span class="item-num">2.</span>
               <span>Nous avons discuté pendant deux heures, assis</span>
-              <input type="text" class="input-profrance" data-answers="sur" placeholder="sur..." style="min-width: 90px;">
+              <input type="text" class="input-profrance" data-answers="sur" placeholder="..." style="min-width: 90px;">
               <span>un banc en bois du parc.</span>
               <button class="audio-icon-btn" onclick="speakText('Nous avons discuté pendant deux heures, assis sur un banc en bois du parc.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2939,7 +2995,7 @@
             <div class="exercise-row-q">
               <span class="item-num">3.</span>
               <span>Quand nous sommes sortis du musée, nous avons marché une demi-heure</span>
-              <input type="text" class="input-profrance" data-answers="sous" placeholder="sous..." style="min-width: 90px;">
+              <input type="text" class="input-profrance" data-answers="sous" placeholder="..." style="min-width: 90px;">
               <span>une pluie battante.</span>
               <button class="audio-icon-btn" onclick="speakText('Quand nous sommes sortis du musée, nous avons marché une demi-heure sous une pluie battante.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2950,7 +3006,7 @@
             <div class="exercise-row-q">
               <span class="item-num">4.</span>
               <span>Tous les soirs à vingt heures, mes parents regardent le journal</span>
-              <input type="text" class="input-profrance" data-answers="à la|a la" placeholder="à la..." style="min-width: 90px;">
+              <input type="text" class="input-profrance" data-answers="à la|a la" placeholder="..." style="min-width: 90px;">
               <span>télévision.</span>
               <button class="audio-icon-btn" onclick="speakText('Tous les soirs à vingt heures, mes parents regardent le journal à la télévision.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2961,7 +3017,7 @@
             <div class="exercise-row-q">
               <span class="item-num">5.</span>
               <span>J'ai commandé ces chaussures directement</span>
-              <input type="text" class="input-profrance" data-answers="sur" placeholder="sur..." style="min-width: 90px;">
+              <input type="text" class="input-profrance" data-answers="sur" placeholder="..." style="min-width: 90px;">
               <span>Internet.</span>
               <button class="audio-icon-btn" onclick="speakText('J\'ai commandé ces chaussures directement sur Internet.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -2972,7 +3028,7 @@
             <div class="exercise-row-q">
               <span class="item-num">6.</span>
               <span>Veuillez trouver la confirmation de votre commande en cliquant sur le lien</span>
-              <input type="text" class="input-profrance" data-answers="ci-dessous" placeholder="ci-dessous..." style="min-width: 120px;">
+              <input type="text" class="input-profrance" data-answers="ci-dessous" placeholder="..." style="min-width: 120px;">
               <span>.</span>
               <button class="audio-icon-btn" onclick="speakText('Veuillez trouver la confirmation de votre commande en cliquant sur le lien ci-dessous.')"><span class="material-symbols-outlined">volume_up</span></button>
             </div>
@@ -3186,7 +3242,7 @@
 
       <div class="bottom-nav-status">
         <span class="material-symbols-outlined" style="font-size: 18px; color: var(--md-sys-color-primary);">school</span>
-        <span>Leçon 02 / 25</span>
+        <span>Leçon 02 / 85</span>
       </div>
 
       <a href="../03-devant-derriere-en-haut-en-bas/03-devant-derriere-en-haut-en-bas.html" class="bottom-nav-card" title="Passer à la leçon suivante">
@@ -3299,13 +3355,17 @@
     // Estado del reproductor flotante
     let isAudioPaused = false;
     let activeSpeechElement = null;
+    let currentUtterance = null;
 
     function speakText(text, elem) {
       if ('speechSynthesis' in window) {
         window.speechSynthesis.cancel();
+        // cancel() ne lève pas la pause : sans resume(), la nouvelle lecture resterait muette
+        window.speechSynthesis.resume();
         isAudioPaused = false;
 
         const utterance = new SpeechSynthesisUtterance(text);
+        currentUtterance = utterance;
         utterance.lang = 'fr-FR';
         utterance.rate = currentSpeed;
         utterance.pitch = 1.0;
@@ -3337,9 +3397,14 @@
           }
           if (playPauseIcon) playPauseIcon.textContent = 'pause';
           floatingBar.style.display = 'flex';
+        } else if (floatingBar) {
+          floatingBar.style.display = 'none';
         }
 
         const cleanupAudio = () => {
+          // Une lecture annulée se termine après le début de la suivante : ne pas toucher à celle-ci
+          if (utterance !== currentUtterance) return;
+          currentUtterance = null;
           if (activeSpeechElement) {
             activeSpeechElement.classList.remove('playing');
             activeSpeechElement = null;
@@ -3379,6 +3444,7 @@
 
     function stopAudioPlayback() {
       if (!('speechSynthesis' in window)) return;
+      currentUtterance = null;
       window.speechSynthesis.cancel();
       isAudioPaused = false;
       if (activeSpeechElement) {
@@ -3477,9 +3543,40 @@
       }
     }
 
+    // Sauvegarde automatique des réponses (clé : bloc d'exercice + position du champ)
+    const ANSWERS_STORAGE_KEY = 'french_grammar_answers_lecon2';
+
+    function forEachAnswerInput(callback) {
+      document.querySelectorAll('.input-profrance[data-answers]').forEach(input => {
+        const block = input.closest('[id]');
+        const index = Array.from(block.querySelectorAll('.input-profrance[data-answers]')).indexOf(input);
+        callback(input, `${block.id}:${index}`);
+      });
+    }
+
+    function saveAnswers() {
+      const answers = {};
+      forEachAnswerInput((input, key) => {
+        if (input.value) answers[key] = input.value;
+      });
+      localStorage.setItem(ANSWERS_STORAGE_KEY, JSON.stringify(answers));
+    }
+
+    function restoreAnswers() {
+      const answers = JSON.parse(localStorage.getItem(ANSWERS_STORAGE_KEY) || '{}');
+      forEachAnswerInput((input, key) => {
+        if (answers[key]) input.value = answers[key];
+      });
+    }
+
     // Écouteur en temps réel pour tous les champs d'exercice
     document.addEventListener('input', (e) => {
       if (e.target.matches('.input-profrance[data-answers]')) {
+        // Une réponse modifiée doit être revérifiée : retirer l'ancienne correction et le score du bloc
+        e.target.classList.remove('is-correct', 'is-incorrect');
+        const scoreBadge = document.getElementById(e.target.closest('[id]').id + '-score');
+        if (scoreBadge) scoreBadge.style.display = 'none';
+        saveAnswers();
         updateGlobalProgress();
       }
     });
@@ -3545,6 +3642,7 @@
         scoreBadge.style.display = 'none';
       }
 
+      saveAnswers();
       updateGlobalProgress();
     }
 
@@ -3594,6 +3692,7 @@
 
     // Initialiser au chargement
     document.addEventListener('DOMContentLoaded', () => {
+      restoreAnswers();
       updateGlobalProgress();
     });
   </script>

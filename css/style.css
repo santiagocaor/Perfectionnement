@@ -445,6 +445,18 @@ body {
   max-width: 520px;
 }
 
+@media (min-width: 860px) {
+  /* Largeur réservée : sinon la rangée de filtres écrase le champ de recherche */
+  .search-box-container {
+    flex: 0 0 clamp(300px, 34%, 520px);
+  }
+
+  .section-filter-scroll {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
 .search-icon {
   position: absolute;
   left: 16px;
@@ -696,6 +708,31 @@ body {
 
 .topic-card:hover::before {
   background: var(--french-gold);
+}
+
+.topic-card.status-unavailable {
+  cursor: default;
+}
+
+.topic-card.status-unavailable:hover {
+  transform: none;
+  background: var(--bg-surface);
+  border-color: var(--border-subtle);
+  box-shadow: var(--shadow-sm);
+}
+
+.topic-card.status-unavailable:hover::before {
+  background: transparent;
+}
+
+.topic-card.status-unavailable:hover .topic-title {
+  color: var(--text-primary);
+}
+
+.topic-card.status-unavailable .topic-action-link,
+.topic-card.status-unavailable:hover .topic-action-link {
+  color: var(--text-muted);
+  transform: none;
 }
 
 .topic-card.status-ready {

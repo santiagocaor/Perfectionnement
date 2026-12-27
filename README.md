@@ -14,10 +14,13 @@ Le projet suit une architecture modulaire et standardisée divisée en trois pil
 Perfectionnement/
 ├── index.html                           # Tableau de bord principal interactif
 ├── css/
-│   └── style.css                        # Système de design responsive & thèmes (Clair/Sombre)
+│   ├── style.css                        # Système de design responsive & thèmes (Clair/Sombre)
+│   ├── lecon.css                        # Styles communs aux leçons (à partir de la leçon 3)
+│   └── lecon-dark.css                   # Mode sombre des leçons
 ├── js/
 │   ├── temas-data.js                    # Base de données structurée des 95 sujets du cours
-│   └── app.js                           # Moteur de recherche temps réel, filtres et interactions
+│   ├── app.js                           # Moteur de recherche temps réel, filtres et interactions
+│   └── lecon.js                         # Audio, exercices et rédactions (à partir de la leçon 3)
 │
 ├── Clases/                              # 🌐 Fiches de cours interactives Web (HTML)
 │   ├── a-le-lieu/                       # Chapitre A · Le lieu
@@ -29,6 +32,8 @@ Perfectionnement/
 │   │   │   ├── 02-dessus-dessous-dedans-dehors.html # Leçon 2 interactive
 │   │   │   ├── Código_Espacial_Francés.pdf # Fiche Synthèse Blueprint (PDF)
 │   │   │   └── Preposición_o_Adverbio_en_Francés.png # Infographie HD
+│   │   ├── 03-devant-derriere-en-haut-en-bas/ # Dossier de la Leçon 3
+│   │   │   └── 03-devant-derriere-en-haut-en-bas.html # Leçon 3 interactive
 │   │   └── README.md
 │   ├── b-le-moment/                     # Chapitre B · Le moment
 │   ├── c-le-nom/                        # Chapitre C · Le nom
@@ -48,18 +53,15 @@ Perfectionnement/
 │   ├── 6. Le verbe - Les modes/
 │   └── 7. Le discours - Les articulations logiques/
 │
-├── docs/                                # 📖 Documentation et Syllabus
-│   └── temas.md                         # Sommaire exhaustif des 95 sujets et pagination
-│
-└── templates/                           # 🤖 Modèles et Prompts de génération
-    └── prompt-tutor.md                  # Prompt du Système Hybride en 4 Phases
+└── docs/                                # 📖 Documentation et Syllabus
+    └── temas.md                         # Sommaire exhaustif des sujets du cours
 ```
 
 ---
 
 ## 🎯 Méthodologie Pédagogique (Système Hybride en 4 Phases)
 
-Toutes les leçons créées dans `Materiales/` et `Clases/` respectent la structure méthodique définie dans [`templates/prompt-tutor.md`](templates/prompt-tutor.md) :
+Toutes les leçons créées dans `Materiales/` et `Clases/` respectent la structure méthodique suivante :
 
 1. **Paso 1 : Comprensión Lógica Rápida (Atajo Técnico)**
    - Explication comparative Français ↔ Espagnol.

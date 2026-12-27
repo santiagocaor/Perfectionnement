@@ -80,13 +80,13 @@
 
 #### D. Le pronom
 
-29\. **JE, TU, IL... MOI, TOI, LUI...** - Les pronoms personnels
+29\. **ÇA ou IL ?** - Pronom sujet neutre ou impersonnel
 
-30\. **ME, TE, SE, NOUS, VOUS** - Les verbes pronominaux
+30\. **ÇA, C'EST, IL EST** - « Ça » ou « C'est », « C'est » ou « Il est »
 
-31\. **Il lui donne, il leur donne, il s'achète...** - Pronoms compléments indirects : difficultés
+31\. **MOI, je... TOI, tu... LUI, il** - Pronoms personnels sujets et toniques
 
-32\. **Les pronoms compléments directs et indirects** - Tableau récapitulatif
+32\. **JE LE vois. JE LUI parle. Je LUI ressemble.** - Pronoms compléments directs et indirects
 
 33\. **Je L'interroge. Je LUI pose une question** - Pronoms compléments directs et indirects : difficultés
 

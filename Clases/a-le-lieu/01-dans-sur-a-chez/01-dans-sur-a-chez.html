@@ -4,6 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="DANS, SUR, À, CHEZ - Prépositions de lieu (Preposiciones de lugar: en, sobre, a, en casa de/donde). Reglas gramaticales, ejemplos con audio y ejercicios interactivos.">
+  <script>
+    // Même thème que le portail (sombre par défaut), appliqué avant le premier affichage
+    document.documentElement.setAttribute('data-theme', localStorage.getItem('french_grammar_theme') || 'dark');
+  </script>
   <title>DANS, SUR, À, CHEZ - Prépositions de lieu | Grammaire Progressive</title>
 
   <!-- Google Fonts: Outfit -->
@@ -1459,6 +1463,7 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="../../../css/lecon-dark.css">
 </head>
 <body>
 
@@ -2098,16 +2103,14 @@
             <button class="audio-icon-btn" onclick="speakText('en enfer')" title="Écouter"><span class="material-symbols-outlined">volume_up</span></button>.
           </li>
           <li>
-            <strong>Variantes aceptadas en destinos geográficos:</strong>
+            <strong>Destinos geográficos con preposición propia:</strong>
             Para cordilleras: 
-            <span class="word-pill" onclick="speakText('dans les Alpes')">dans les Alpes</span> <button class="audio-icon-btn" onclick="speakText('dans les Alpes')" title="Écouter"><span class="material-symbols-outlined">volume_up</span></button> o 
-            <span class="word-pill" onclick="speakText('aux Alpes')">aux Alpes</span> <button class="audio-icon-btn" onclick="speakText('aux Alpes')" title="Écouter"><span class="material-symbols-outlined">volume_up</span></button>. 
+            <span class="word-pill" onclick="speakText('dans les Alpes')">dans les Alpes</span> <button class="audio-icon-btn" onclick="speakText('dans les Alpes')" title="Écouter"><span class="material-symbols-outlined">volume_up</span></button> (en los Alpes — ✗ <del>aux Alpes</del>). 
             Para la Costa Azul: 
-            <span class="word-pill" onclick="speakText('sur la Côte d\'Azur')">sur la Côte d'Azur</span> <button class="audio-icon-btn" onclick="speakText('sur la Côte d\'Azur')" title="Écouter"><span class="material-symbols-outlined">volume_up</span></button> o 
-            <span class="word-pill" onclick="speakText('à la Côte d\'Azur')">à la Côte d'Azur</span> <button class="audio-icon-btn" onclick="speakText('à la Côte d\'Azur')" title="Écouter"><span class="material-symbols-outlined">volume_up</span></button>. 
+            <span class="word-pill" onclick="speakText('sur la Côte d\'Azur')">sur la Côte d'Azur</span> <button class="audio-icon-btn" onclick="speakText('sur la Côte d\'Azur')" title="Écouter"><span class="material-symbols-outlined">volume_up</span></button> (en la Costa Azul — ✗ <del>à la Côte d'Azur</del>). 
             Para islas: 
             <span class="word-pill" onclick="speakText('dans une île')">dans une île</span> <button class="audio-icon-btn" onclick="speakText('dans une île')" title="Écouter"><span class="material-symbols-outlined">volume_up</span></button> o 
-            <span class="word-pill" onclick="speakText('sur une île')">sur une île</span> <button class="audio-icon-btn" onclick="speakText('sur une île')" title="Écouter"><span class="material-symbols-outlined">volume_up</span></button>. 
+            <span class="word-pill" onclick="speakText('sur une île')">sur une île</span> <button class="audio-icon-btn" onclick="speakText('sur une île')" title="Écouter"><span class="material-symbols-outlined">volume_up</span></button> (en una isla — ✗ <del>à une île</del>). 
             Para grandes entornos naturales en sentido genérico: 
             <span class="word-pill" onclick="speakText('aller à la mer')">aller à la mer</span> <button class="audio-icon-btn" onclick="speakText('aller à la mer')" title="Écouter"><span class="material-symbols-outlined">volume_up</span></button>, 
             <span class="word-pill" onclick="speakText('à la campagne')">à la campagne</span> <button class="audio-icon-btn" onclick="speakText('à la campagne')" title="Écouter"><span class="material-symbols-outlined">volume_up</span></button>, 
@@ -2577,9 +2580,9 @@
           Choisissez votre logement: une maisonnette blanche 
           (5) <input type="text" class="input-profrance" data-answers="dans une|sur une" style="min-width: 120px;" placeholder="..."> île grecque, 
           un hôtel de luxe 
-          (6) <input type="text" class="input-profrance" data-answers="sur la|à la|a la" style="min-width: 110px;" placeholder="..."> Côte d'Azur, 
+          (6) <input type="text" class="input-profrance" data-answers="sur la" style="min-width: 110px;" placeholder="..."> Côte d'Azur, 
           un chalet 
-          (7) <input type="text" class="input-profrance" data-answers="dans les|aux" style="min-width: 110px;" placeholder="..."> Alpes, 
+          (7) <input type="text" class="input-profrance" data-answers="dans les" style="min-width: 110px;" placeholder="..."> Alpes, 
           une maison d'hôtes 
           (8) <input type="text" class="input-profrance" data-answers="à|a|À|A" style="min-width: 70px;" placeholder="..."> Rome, 
           un bungalow en bois 
@@ -2618,8 +2621,8 @@
             <div class="solution-item-row"><strong>1, 2, 3. à la (mer / montagne / campagne):</strong> Espacio natural en sentido general (fórmula fija).</div>
             <div class="solution-item-row"><strong>4. en (ville):</strong> Locución fija de contraste genérico (<em>en ville</em>).</div>
             <div class="solution-item-row"><strong>5. dans une / sur une (île grecque):</strong> Ambas preposiciones son admitidas explícitamente por el autor para islas.</div>
-            <div class="solution-item-row"><strong>6. sur la / à la (Côte d'Azur):</strong> Variante consagrada para la Costa Azul (preferente <em>sur la</em>).</div>
-            <div class="solution-item-row"><strong>7. dans les / aux (Alpes):</strong> Para cordilleras ambas opciones son válidas.</div>
+            <div class="solution-item-row"><strong>6. sur la (Côte d'Azur):</strong> La costa se concibe como una franja abierta: <em>sur</em>. El libro marca <em>à la Côte d'Azur</em> como incorrecto.</div>
+            <div class="solution-item-row"><strong>7. dans les (Alpes):</strong> Una cordillera se concibe como un espacio que rodea: <em>dans les</em>. El libro marca <em>aux Alpes</em> como incorrecto.</div>
             <div class="solution-item-row"><strong>8. à (Rome):</strong> Las ciudades siempre llevan la preposición <em>à</em>.</div>
             <div class="solution-item-row"><strong>9. sur la (plage):</strong> Superficie abierta y plana de arena.</div>
             <div class="solution-item-row"><strong>10. dans un (camping ombragé):</strong> Espacio delimitado y calificado con adjetivo.</div>
@@ -2668,7 +2671,7 @@
           (9) <input type="text" class="input-profrance" data-answers="dans la" style="min-width: 105px;" placeholder="..."> banlieue nord de Paris.
           <div style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 8px;">(Pascale en Esso, en los suburbios; Anne en un banco; Jean-Pierre en los suburbios del norte).</div>
 
-          Nous échangeons nos expériences et défendons nos opinions. On s'échauffe parfois, pero siempre de buen humor. De temps en temps, on va tous dîner 
+          Nous échangeons nos expériences et défendons nos opinions. On s'échauffe parfois, mais toujours dans la bonne humeur. De temps en temps, on va tous dîner
           (10) <input type="text" class="input-profrance" data-answers="dans un" style="min-width: 110px;" placeholder="..."> restaurant chinois minuscule, 
           (11) <input type="text" class="input-profrance" data-answers="chez" style="min-width: 90px;" placeholder="..."> Li Li. Notre ami Fred nous y rejoint parfois et là, on continue de refaire le monde.
         </div>
@@ -2769,7 +2772,7 @@
 
       <div class="bottom-nav-status">
         <span class="material-symbols-outlined" style="font-size: 18px; color: var(--md-sys-color-primary);">school</span>
-        <span>Leçon 01 / 25</span>
+        <span>Leçon 01 / 85</span>
       </div>
 
       <a href="../02-dessus-dessous-dedans-dehors/02-dessus-dessous-dedans-dehors.html" class="bottom-nav-card" title="Passer à la leçon suivante">
@@ -2901,13 +2904,17 @@
     // Estado del reproductor flotante
     let isAudioPaused = false;
     let activeSpeechElement = null;
+    let currentUtterance = null;
 
     function speakText(text, elem) {
       if ('speechSynthesis' in window) {
         window.speechSynthesis.cancel();
+        // cancel() ne lève pas la pause : sans resume(), la nouvelle lecture resterait muette
+        window.speechSynthesis.resume();
         isAudioPaused = false;
 
         const utterance = new SpeechSynthesisUtterance(text);
+        currentUtterance = utterance;
         utterance.lang = 'fr-FR';
         utterance.rate = currentSpeed;
         utterance.pitch = 1.0;
@@ -2939,9 +2946,14 @@
           }
           if (playPauseIcon) playPauseIcon.textContent = 'pause';
           floatingBar.style.display = 'flex';
+        } else if (floatingBar) {
+          floatingBar.style.display = 'none';
         }
 
         const cleanupAudio = () => {
+          // Une lecture annulée se termine après le début de la suivante : ne pas toucher à celle-ci
+          if (utterance !== currentUtterance) return;
+          currentUtterance = null;
           if (activeSpeechElement) {
             activeSpeechElement.classList.remove('playing');
             activeSpeechElement = null;
@@ -2981,6 +2993,7 @@
 
     function stopAudioPlayback() {
       if (!('speechSynthesis' in window)) return;
+      currentUtterance = null;
       window.speechSynthesis.cancel();
       isAudioPaused = false;
       if (activeSpeechElement) {
@@ -3079,9 +3092,40 @@
       }
     }
 
+    // Sauvegarde automatique des réponses (clé : bloc d'exercice + position du champ)
+    const ANSWERS_STORAGE_KEY = 'french_grammar_answers_lecon1';
+
+    function forEachAnswerInput(callback) {
+      document.querySelectorAll('.input-profrance[data-answers]').forEach(input => {
+        const block = input.closest('[id]');
+        const index = Array.from(block.querySelectorAll('.input-profrance[data-answers]')).indexOf(input);
+        callback(input, `${block.id}:${index}`);
+      });
+    }
+
+    function saveAnswers() {
+      const answers = {};
+      forEachAnswerInput((input, key) => {
+        if (input.value) answers[key] = input.value;
+      });
+      localStorage.setItem(ANSWERS_STORAGE_KEY, JSON.stringify(answers));
+    }
+
+    function restoreAnswers() {
+      const answers = JSON.parse(localStorage.getItem(ANSWERS_STORAGE_KEY) || '{}');
+      forEachAnswerInput((input, key) => {
+        if (answers[key]) input.value = answers[key];
+      });
+    }
+
     // Écouteur en temps réel pour tous les champs d'exercice
     document.addEventListener('input', (e) => {
       if (e.target.matches('.input-profrance[data-answers]')) {
+        // Une réponse modifiée doit être revérifiée : retirer l'ancienne correction et le score du bloc
+        e.target.classList.remove('is-correct', 'is-incorrect');
+        const scoreBadge = document.getElementById(e.target.closest('[id]').id + '-score');
+        if (scoreBadge) scoreBadge.style.display = 'none';
+        saveAnswers();
         updateGlobalProgress();
       }
     });
@@ -3147,6 +3191,7 @@
         scoreBadge.style.display = 'none';
       }
 
+      saveAnswers();
       updateGlobalProgress();
     }
 
@@ -3191,6 +3236,7 @@
 
     // Initialiser au chargement
     document.addEventListener('DOMContentLoaded', () => {
+      restoreAnswers();
       updateGlobalProgress();
     });
   </script>

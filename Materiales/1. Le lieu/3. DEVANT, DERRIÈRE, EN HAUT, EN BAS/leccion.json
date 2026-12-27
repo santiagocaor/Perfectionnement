@@ -1,0 +1,1081 @@
+{
+  "id": "a-03",
+  "subtitulo_es": "Preposiciones y adverbios de lugar: delante, detrás, arriba, abajo, al fondo, enfrente",
+  "minutos": 35,
+  "tags": [
+    "prépositions",
+    "adverbes",
+    "lieu",
+    "position",
+    "devant",
+    "derrière"
+  ],
+  "tachados": [
+    {
+      "libro": "arrière les livres",
+      "patrones": [
+        "arrière le",
+        "arrière les",
+        "arrière la"
+      ]
+    },
+    {
+      "libro": "derrière de la maison",
+      "patrones": [
+        "derrière de",
+        "devant de"
+      ]
+    },
+    {
+      "libro": "la porte derrière / les dents devant",
+      "patrones": [
+        "porte derrière",
+        "dents devant",
+        "roue devant",
+        "pneu derrière"
+      ]
+    },
+    {
+      "libro": "dans le 6e étage",
+      "patrones": [
+        "dans le sixième étage",
+        "dans le 6e étage"
+      ]
+    },
+    {
+      "libro": "à la droite",
+      "patrones": [
+        "à la droite",
+        "à la gauche"
+      ]
+    },
+    {
+      "libro": "à l'autre côté",
+      "patrones": [
+        "à l'autre côté"
+      ]
+    },
+    {
+      "libro": "d'autre côté (ideas)",
+      "patrones": [
+        "d'autre côté"
+      ]
+    },
+    {
+      "libro": "de l'autre côté (ideas)",
+      "patrones": [],
+      "nota": "correcto para lugares, tachado para ideas"
+    },
+    {
+      "libro": "en haut leído «ano»",
+      "patrones": [
+        "an-no"
+      ]
+    }
+  ],
+  "intro": [
+    "En español, *atrás* y *adelante* sirven para casi todo: «da un paso atrás», «siéntate atrás», «la puerta de atrás». Además, unimos *detrás* y *delante* al sustantivo con «de»: «detrás **de** la casa». El francés reparte esos usos entre varias expresiones y, con *devant* y *derrière*, **elimina el «de»**."
+  ],
+  "regla": {
+    "titulo": "Las 3 preguntas que resuelven la duda",
+    "puntos": [
+      "**¿Espacio o tiempo?** Para el lugar, *devant / derrière* (delante / detrás). Para el tiempo, *avant / après* (antes / después).",
+      "**¿Posición o movimiento?** Si algo se desplaza o se inclina, *en avant / en arrière* (hacia delante / hacia atrás).",
+      "**¿Dentro de un vehículo?** Entonces *à l'avant / à l'arrière* (en la parte delantera / en la parte trasera)."
+    ]
+  },
+  "contraste_raiz": {
+    "texto": "El error típico es traducir palabra por palabra y decir ~~derrière de la maison~~. En francés, *devant* y *derrière* se apoyan directamente en el sustantivo:",
+    "pares": [
+      {
+        "es": "detrás **de** la escuela",
+        "fr": "**derrière** l'école"
+      },
+      {
+        "es": "delante **de** mí",
+        "fr": "**devant** moi"
+      }
+    ]
+  },
+  "tabla": [
+    {
+      "caso": "Delante de algo (espacio)",
+      "estructura": "devant",
+      "color": 1,
+      "criterio": "Lugar, **sin «de»**",
+      "fr": "Le taxi attend **devant** l'hôtel.",
+      "es": "El taxi espera delante del hotel."
+    },
+    {
+      "caso": "Detrás de algo (espacio)",
+      "estructura": "derrière",
+      "color": 1,
+      "criterio": "Lugar, **sin «de»**",
+      "fr": "Le jardin est **derrière** l'immeuble.",
+      "es": "El jardín está detrás del edificio."
+    },
+    {
+      "caso": "Antes / después (tiempo)",
+      "estructura": "avant / après",
+      "color": 1,
+      "criterio": "Hora, fecha o momento",
+      "fr": "Appelle-moi **avant** midi ou **après** le déjeuner.",
+      "es": "Llámame antes del mediodía o después del almuerzo."
+    },
+    {
+      "caso": "Hacia delante / hacia atrás",
+      "estructura": "en avant / en arrière",
+      "color": 2,
+      "criterio": "Movimiento; no lleva sustantivo",
+      "fr": "Penche-toi **en avant**, puis **en arrière**.",
+      "es": "Inclínate hacia delante y luego hacia atrás."
+    },
+    {
+      "caso": "Parte delantera o trasera de un vehículo",
+      "estructura": "à l'avant (de) / à l'arrière (de)",
+      "color": 1,
+      "criterio": "Estás **dentro** del vehículo",
+      "fr": "Je préfère voyager **à l'avant du** train.",
+      "es": "Prefiero viajar en la parte delantera del tren."
+    },
+    {
+      "caso": "Precisar de qué objeto se habla",
+      "estructura": "de devant / de derrière",
+      "color": 2,
+      "criterio": "Sustantivo + **de** + devant/derrière",
+      "fr": "La roue **de devant** est crevée.",
+      "es": "La rueda delantera está pinchada."
+    },
+    {
+      "caso": "Enfrente, cara a cara",
+      "estructura": "en face de",
+      "color": 1,
+      "criterio": "Frente a frente",
+      "fr": "La pharmacie est **en face de** la gare.",
+      "es": "La farmacia está enfrente de la estación."
+    },
+    {
+      "caso": "De espaldas a",
+      "estructura": "dos à",
+      "color": 1,
+      "criterio": "Lo contrario de *en face de*; sin artículo",
+      "fr": "Il s'est assis **dos à** la porte.",
+      "es": "Se sentó de espaldas a la puerta."
+    },
+    {
+      "caso": "Al dorso de un papel u objeto",
+      "estructura": "au dos de",
+      "color": 1,
+      "criterio": "El reverso de una hoja, un libro, un cheque",
+      "fr": "Écris ton adresse **au dos de** l'enveloppe.",
+      "es": "Escribe tu dirección al dorso del sobre."
+    },
+    {
+      "caso": "Ante una situación o una idea",
+      "estructura": "face à",
+      "color": 1,
+      "criterio": "Sobre todo ideas abstractas",
+      "fr": "Elle reste calme **face aux** difficultés.",
+      "es": "Mantiene la calma ante las dificultades."
+    },
+    {
+      "caso": "Pasar por delante / por detrás",
+      "estructura": "par-devant / par-derrière",
+      "color": 2,
+      "criterio": "Indica por dónde se pasa",
+      "fr": "Le livreur est entré **par-derrière**.",
+      "es": "El repartidor entró por detrás."
+    },
+    {
+      "caso": "Parte alta o baja de algo construido",
+      "estructura": "en haut (de) / en bas (de)",
+      "color": 1,
+      "criterio": "Escalera, edificio, página…",
+      "fr": "Je t'attends **en bas de** l'immeuble.",
+      "es": "Te espero abajo, en la entrada del edificio."
+    },
+    {
+      "caso": "Cima o pie de un lugar geográfico",
+      "estructura": "au sommet de / au pied de",
+      "color": 1,
+      "criterio": "Montaña, colina, volcán…",
+      "fr": "Le village se trouve **au pied de** la montagne.",
+      "es": "El pueblo está al pie de la montaña."
+    },
+    {
+      "caso": "El punto más bajo o más alejado",
+      "estructura": "au fond (de)",
+      "color": 1,
+      "criterio": "Fondo del mar, de un pasillo, de una bolsa",
+      "fr": "Les toilettes sont **au fond du** couloir.",
+      "es": "Los baños están al fondo del pasillo."
+    },
+    {
+      "caso": "En el suelo",
+      "estructura": "par terre",
+      "color": 2,
+      "criterio": "Al nivel del suelo; expresión fija",
+      "fr": "Les enfants jouent **par terre**.",
+      "es": "Los niños juegan en el suelo."
+    },
+    {
+      "caso": "A la izquierda / a la derecha",
+      "estructura": "à gauche / à droite",
+      "color": 2,
+      "criterio": "Sin artículo con *à*; con artículo con *sur*",
+      "fr": "La banque est **à gauche**, la poste est **sur la droite**.",
+      "es": "El banco está a la izquierda; correos, a la derecha."
+    },
+    {
+      "caso": "Piso de un edificio",
+      "estructura": "au rez-de-chaussée / au 2e étage",
+      "color": 1,
+      "criterio": "Siempre **au**, nunca *dans le*",
+      "fr": "J'habite **au** troisième étage.",
+      "es": "Vivo en el tercer piso."
+    },
+    {
+      "caso": "Dos lados opuestos en el espacio",
+      "estructura": "d'un côté… de l'autre (côté)",
+      "color": 2,
+      "criterio": "Lugares reales, uno frente a otro",
+      "fr": "**D'un côté** du fleuve, il y a le port ; **de l'autre côté**, la vieille ville.",
+      "es": "A un lado del río está el puerto; al otro lado, el casco antiguo."
+    },
+    {
+      "caso": "Dos ideas opuestas",
+      "estructura": "d'un côté… d'un autre côté",
+      "color": 2,
+      "criterio": "Argumentos a favor y en contra",
+      "fr": "**D'un côté**, ce travail est bien payé ; **d'un autre côté**, il me fatigue.",
+      "es": "Por un lado, este trabajo está bien pagado; por otro, me cansa."
+    }
+  ],
+  "modulos": [
+    {
+      "titulo": "Espacio (*devant / derrière*) vs. Tiempo (*avant / après*)",
+      "grupos": [
+        {
+          "idea": "**Devant / derrière**: responden a *¿dónde?*",
+          "ejemplos": [
+            {
+              "fr": "Il y a un arbre **devant** ma fenêtre.",
+              "es": "Hay un árbol delante de mi ventana.",
+              "nota": "Lugar, sin «de»."
+            },
+            {
+              "fr": "Le chat s'est caché **derrière** le canapé.",
+              "es": "El gato se escondió detrás del sofá.",
+              "nota": "Lugar, sin «de»."
+            }
+          ]
+        },
+        {
+          "idea": "**Avant / après**: responden a *¿cuándo?*",
+          "ejemplos": [
+            {
+              "fr": "Je prends toujours un café **avant** la réunion.",
+              "es": "Siempre tomo un café antes de la reunión.",
+              "nota": "Momento."
+            },
+            {
+              "fr": "**Après** les vacances, tout le monde est en retard.",
+              "es": "Después de las vacaciones, todo el mundo va con retraso.",
+              "nota": "Momento."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Movimiento (*en avant*) vs. Vehículo (*à l'avant*)",
+      "grupos": [
+        {
+          "idea": "**En avant / en arrière**: algo o alguien se mueve en esa dirección.",
+          "ejemplos": [
+            {
+              "fr": "La foule a fait un bond **en avant**.",
+              "es": "La multitud dio un salto hacia delante.",
+              "nota": "Movimiento."
+            },
+            {
+              "fr": "Ne te balance pas **en arrière**, tu vas tomber.",
+              "es": "No te balancees hacia atrás, te vas a caer.",
+              "nota": "Movimiento."
+            }
+          ]
+        },
+        {
+          "idea": "**À l'avant / à l'arrière**: posición en el interior de un vehículo.",
+          "ejemplos": [
+            {
+              "fr": "Il reste deux places **à l'arrière du** bus.",
+              "es": "Quedan dos asientos en la parte trasera del autobús.",
+              "nota": "Dentro del vehículo."
+            },
+            {
+              "fr": "Le capitaine se tient **à l'avant du** bateau.",
+              "es": "El capitán está en la parte delantera del barco.",
+              "nota": "Dentro del vehículo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Cara, espalda y reverso (*en face de, dos à, face à, au dos de*)",
+      "grupos": [
+        {
+          "idea": "**En face de** y **dos à**: hacia dónde mira tu cuerpo o un lugar.",
+          "ejemplos": [
+            {
+              "fr": "Mon bureau est **en face du** tien.",
+              "es": "Mi escritorio está enfrente del tuyo.",
+              "nota": "De + le = du."
+            },
+            {
+              "fr": "Les musiciens jouent **dos au** mur.",
+              "es": "Los músicos tocan de espaldas a la pared.",
+              "nota": "À + le = au."
+            }
+          ]
+        },
+        {
+          "idea": "**Face à**: ante un problema, una crisis, una responsabilidad.",
+          "ejemplos": [
+            {
+              "fr": "**Face à** ce problème, nous devons agir vite.",
+              "es": "Ante este problema, debemos actuar rápido.",
+              "nota": "Idea abstracta."
+            }
+          ]
+        },
+        {
+          "idea": "**Au dos de**: el reverso de algo escrito o plano.",
+          "ejemplos": [
+            {
+              "fr": "La date limite est indiquée **au dos du** billet.",
+              "es": "La fecha límite está indicada al dorso del billete.",
+              "nota": "Reverso del papel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Arriba, abajo y al fondo (*en haut, au sommet, au fond, par terre*)",
+      "grupos": [
+        {
+          "idea": "**En haut de / en bas de**: escaleras, edificios, muebles, páginas.",
+          "ejemplos": [
+            {
+              "fr": "Range ces verres **en haut du** placard.",
+              "es": "Guarda estos vasos en la parte alta del armario.",
+              "nota": "Objeto construido."
+            },
+            {
+              "fr": "Votre nom apparaît **en bas de** la page.",
+              "es": "Su nombre aparece al pie de la página.",
+              "nota": "Parte inferior."
+            }
+          ]
+        },
+        {
+          "idea": "**Au sommet de / au pied de**: lugares geográficos.",
+          "ejemplos": [
+            {
+              "fr": "Nous avons pique-niqué **au sommet de** la colline.",
+              "es": "Hicimos un pícnic en la cima de la colina.",
+              "nota": "Relieve natural."
+            }
+          ]
+        },
+        {
+          "idea": "**Au fond de** (lo más hondo o lejano) y **par terre** (en el suelo).",
+          "ejemplos": [
+            {
+              "fr": "Mes clés sont **au fond de** mon sac.",
+              "es": "Mis llaves están en el fondo de mi bolso.",
+              "nota": "Punto más bajo."
+            },
+            {
+              "fr": "Tu as laissé tes chaussettes **par terre**.",
+              "es": "Dejaste los calcetines en el suelo.",
+              "nota": "Nivel del suelo."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pares": [
+    {
+      "titulo": "Tiempo vs. Espacio",
+      "a": {
+        "fr": "Elle est passée **avant** moi.",
+        "es": "Pasó antes que yo.",
+        "nota": "fue la primera: tiempo"
+      },
+      "b": {
+        "fr": "Elle est passée **devant** moi.",
+        "es": "Pasó por delante de mí.",
+        "nota": "cruzó mi campo de visión: espacio"
+      }
+    },
+    {
+      "titulo": "Fuera vs. Dentro del vehículo",
+      "a": {
+        "fr": "Il est **devant** le bus.",
+        "es": "Está delante del autobús.",
+        "nota": "en la calle, fuera"
+      },
+      "b": {
+        "fr": "Il est **à l'avant du** bus.",
+        "es": "Está en la parte delantera del autobús.",
+        "nota": "dentro, cerca del conductor"
+      }
+    },
+    {
+      "titulo": "La posición vs. El objeto",
+      "a": {
+        "fr": "Il attend **derrière** la porte.",
+        "es": "Espera detrás de la puerta.",
+        "nota": "la puerta lo tapa"
+      },
+      "b": {
+        "fr": "Il attend à la porte **de derrière**.",
+        "es": "Espera en la puerta trasera.",
+        "nota": "precisa qué puerta es"
+      }
+    },
+    {
+      "titulo": "Delante vs. Enfrente",
+      "a": {
+        "fr": "Le café est **devant** la gare.",
+        "es": "La cafetería está delante de la estación.",
+        "nota": "justo delante de su entrada"
+      },
+      "b": {
+        "fr": "Le café est **en face de** la gare.",
+        "es": "La cafetería está enfrente de la estación.",
+        "nota": "cara a cara, por ejemplo al otro lado de la calle"
+      }
+    },
+    {
+      "titulo": "Detrás vs. Al dorso",
+      "a": {
+        "fr": "Il y a une clé **derrière** la photo.",
+        "es": "Hay una llave detrás de la foto.",
+        "nota": "entre la foto y la pared"
+      },
+      "b": {
+        "fr": "Il y a une date **au dos de** la photo.",
+        "es": "Hay una fecha al dorso de la foto.",
+        "nota": "escrita en el reverso"
+      }
+    }
+  ],
+  "extra": [
+    {
+      "fr": "Veuillez patienter **devant** le guichet.",
+      "es": "Espere delante de la ventanilla, por favor.",
+      "nota": "trámite"
+    },
+    {
+      "fr": "La salle de réunion est **au fond du** couloir, **à droite**.",
+      "es": "La sala de reuniones está al fondo del pasillo, a la derecha.",
+      "nota": "oficina"
+    },
+    {
+      "fr": "Cliquez sur le menu **en haut de** la page.",
+      "es": "Haga clic en el menú de la parte superior de la página.",
+      "nota": "informática"
+    },
+    {
+      "fr": "Le numéro de série figure **au dos de** l'appareil.",
+      "es": "El número de serie figura en la parte de atrás del aparato.",
+      "nota": "producto"
+    }
+  ],
+  "alertas": [
+    {
+      "titulo": "Añadir «de» a *derrière* o *devant*",
+      "mal": [
+        "Le parking est derrière de l'école."
+      ],
+      "bien": "Le parking est derrière l'école.",
+      "es": "El aparcamiento está detrás de la escuela.",
+      "por_que": "*Devant* y *derrière* van directamente con el sustantivo."
+    },
+    {
+      "titulo": "Usar *arrière* solo como preposición",
+      "mal": [
+        "J'ai mis la clé arrière le miroir."
+      ],
+      "bien": "J'ai mis la clé derrière le miroir.",
+      "es": "Puse la llave detrás del espejo.",
+      "por_que": "*Arrière* necesita *en* o *à l'*."
+    },
+    {
+      "titulo": "Olvidar «de» al precisar un objeto",
+      "mal": [
+        "La roue devant est crevée."
+      ],
+      "bien": "La roue de devant est crevée.",
+      "es": "La rueda delantera está pinchada.",
+      "por_que": "Aquí sí: sustantivo + *de* + *devant / derrière*."
+    },
+    {
+      "titulo": "Confundir lugar y tiempo",
+      "mal": [
+        "Je t'appelle devant midi."
+      ],
+      "bien": "Je t'appelle avant midi.",
+      "es": "Te llamo antes del mediodía.",
+      "por_que": "*Devant* nunca indica tiempo."
+    },
+    {
+      "titulo": "Pisos y lados con la preposición equivocada",
+      "mal": [
+        "J'habite dans le sixième étage, à la droite."
+      ],
+      "bien": "J'habite au sixième étage, à droite.",
+      "es": "Vivo en el sexto piso, a la derecha.",
+      "por_que": "También es correcto *sur la droite*."
+    },
+    {
+      "titulo": "Calcar «al otro lado»",
+      "mal": [
+        "La pharmacie est à l'autre côté de la rue."
+      ],
+      "bien": "La pharmacie est de l'autre côté de la rue.",
+      "es": "La farmacia está al otro lado de la calle.",
+      "por_que": "Siempre *de l'autre côté*, con *de*."
+    },
+    {
+      "titulo": "Calcar «por otro lado»",
+      "mal": [
+        "C'est cher ; d'autre côté, c'est solide."
+      ],
+      "bien": "C'est cher ; d'un autre côté, c'est solide.",
+      "es": "Es caro; por otro lado, es resistente.",
+      "por_que": "No se omite el artículo *un*."
+    }
+  ],
+  "fonetica": {
+    "titulo": "Alerta fonética: ¿con liaison o sin liaison?",
+    "intro": "La *h* de **haut** es «aspirada»: no suena, pero impide unir la palabra anterior.",
+    "items": [
+      {
+        "texto": "En haut",
+        "ipa": "[ɑ̃ o]",
+        "es": "arriba",
+        "nota": "**Sin liaison**: dos vocales separadas. No se dice ~~«an-no»~~."
+      },
+      {
+        "texto": "En avant",
+        "ipa": "[ɑ̃n‿avɑ̃]",
+        "es": "hacia delante",
+        "nota": "**Con liaison**: la *n* sí se une a la vocal."
+      },
+      {
+        "texto": "En arrière",
+        "ipa": "[ɑ̃n‿aʁjɛʁ]",
+        "es": "hacia atrás",
+        "nota": "**Con liaison**, igual que *en avant*."
+      },
+      {
+        "texto": "Rez-de-chaussée",
+        "ipa": "[ʁe d(ə) ʃose]",
+        "es": "planta baja",
+        "nota": "La *z* de *rez* no se pronuncia."
+      }
+    ]
+  },
+  "formulas": [
+    {
+      "emoji": "🏢",
+      "titulo": "Los pisos en Francia",
+      "items": [
+        {
+          "fr": "au rez-de-chaussée",
+          "es": "en la planta baja",
+          "nota": "a nivel de la calle"
+        },
+        {
+          "fr": "au premier étage",
+          "es": "en el primer piso",
+          "nota": "una planta **por encima** de la calle; en algunos países hispanohablantes ese sería el «segundo piso»"
+        }
+      ]
+    },
+    {
+      "emoji": "↔️",
+      "titulo": "*Le côté*: lugares e ideas",
+      "items": [
+        {
+          "fr": "de l'autre côté de la rue",
+          "es": "al otro lado de la calle",
+          "nota": "espacio"
+        },
+        {
+          "fr": "D'un côté… d'un autre côté…",
+          "es": "Por un lado… por otro lado…",
+          "nota": "ideas. El libro no admite *de l'autre côté* con este sentido, aunque en la lengua corriente oirás a menudo *d'un côté… de l'autre*"
+        }
+      ]
+    },
+    {
+      "emoji": "💬",
+      "titulo": "Sentido figurado",
+      "items": [
+        {
+          "fr": "Au fond, tu as raison.",
+          "es": "En el fondo, tienes razón.",
+          "nota": "= si se piensa bien"
+        },
+        {
+          "fr": "mettre en avant ses qualités",
+          "es": "destacar sus cualidades",
+          "nota": "ponerlas en primer plano"
+        },
+        {
+          "fr": "faire face à une dépense",
+          "es": "hacer frente a un gasto",
+          "nota": "asumirlo"
+        },
+        {
+          "fr": "revenir en arrière",
+          "es": "volver atrás",
+          "nota": "en el camino, en el tiempo o en una grabación"
+        }
+      ]
+    },
+    {
+      "emoji": "👕",
+      "titulo": "Expresiones cotidianas",
+      "items": [
+        {
+          "fr": "de haut en bas",
+          "es": "de arriba abajo",
+          "nota": "recorrido completo"
+        },
+        {
+          "fr": "Tu as mis ton pull devant derrière.",
+          "es": "Te has puesto el jersey al revés.",
+          "nota": "la parte de delante, detrás"
+        },
+        {
+          "fr": "tomber par terre",
+          "es": "caerse al suelo",
+          "nota": "fórmula fija"
+        }
+      ]
+    }
+  ],
+  "libro": {
+    "pagina": "15",
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "swap_horiz",
+        "titulo": "Exercice 1 : Donnez les contraires",
+        "consigna": "Escribe la expresión contraria. El número 1 (*devant → derrière*) está resuelto en el libro.",
+        "items": [
+          {
+            "n": "2",
+            "fr": "un pas en avant → un pas [[en arrière]]",
+            "es": "un paso adelante → un paso atrás",
+            "por_que": "Movimiento: *en avant* ≠ *en arrière*."
+          },
+          {
+            "n": "3",
+            "fr": "à l'avant de la voiture → [[à l'arrière de]] la voiture",
+            "es": "en la parte delantera → en la parte trasera del coche",
+            "por_que": "Dentro de un vehículo: *à l'avant* ≠ *à l'arrière*."
+          },
+          {
+            "n": "4",
+            "fr": "en face de la fenêtre → [[dos à]] la fenêtre",
+            "es": "frente a la ventana → de espaldas a la ventana",
+            "por_que": "Lo contrario de *en face de* es *dos à*, sin artículo delante de *dos*."
+          },
+          {
+            "n": "5",
+            "fr": "tournez à droite → tournez [[à gauche]]",
+            "es": "gire a la derecha → gire a la izquierda",
+            "por_que": "*À* sin artículo: *à droite* ≠ *à gauche*."
+          },
+          {
+            "n": "6",
+            "fr": "en haut de l'armoire → [[en bas de]] l'armoire",
+            "es": "en lo alto del armario → en la parte baja del armario",
+            "por_que": "Mueble u objeto construido: *en haut de* ≠ *en bas de*."
+          },
+          {
+            "n": "7",
+            "fr": "derrière moi → [[devant]] moi",
+            "es": "detrás de mí → delante de mí",
+            "por_que": "Posición en el espacio, sin «de»."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "edit",
+        "titulo": "Exercice 2 : Complétez avec les mots proposés",
+        "consigna": "Opciones del libro: *en avant, en arrière, (de) devant, derrière, au fond, à l'avant de, à l'arrière de*.",
+        "items": [
+          {
+            "n": "1",
+            "fr": "[[devant]] elle, lorsqu'elle descend",
+            "es": "delante de ella, cuando baja",
+            "por_que": "Para sujetarla si cae al bajar, hay que ir un escalón más abajo: *devant*."
+          },
+          {
+            "n": "2a",
+            "fr": "petits mouvements [[en arrière|en avant]]",
+            "es": "pequeños movimientos (primer hueco)",
+            "por_que": "Aparcar exige moverse: *en arrière* y *en avant*. Vale cualquier orden, uno en cada hueco."
+          },
+          {
+            "n": "2b",
+            "fr": "petits mouvements [[en avant|en arrière]]",
+            "es": "pequeños movimientos (segundo hueco)",
+            "por_que": "El movimiento contrario al del hueco anterior."
+          },
+          {
+            "n": "3a",
+            "fr": "[[à l'avant de]] l'avion, près de la cabine",
+            "es": "en la parte delantera del avión, cerca de la cabina",
+            "por_que": "Posición dentro de un vehículo."
+          },
+          {
+            "n": "3b",
+            "fr": "[[derrière]] un rideau",
+            "es": "detrás de una cortina",
+            "por_que": "La cortina los separa y los oculta: *derrière*."
+          },
+          {
+            "n": "3c",
+            "fr": "[[à l'arrière de|au fond de]] l'avion, près des réacteurs",
+            "es": "en la parte trasera del avión, cerca de los reactores",
+            "por_que": "*À l'arrière de* es la expresión para vehículos; *au fond de* (lo más alejado) también es posible."
+          },
+          {
+            "n": "4",
+            "fr": "les dents [[de devant]]",
+            "es": "los dientes de delante",
+            "por_que": "Se precisa qué dientes son: sustantivo + *de* + *devant*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "format_list_bulleted",
+        "titulo": "Exercice 3 : Complétez avec les prépositions manquantes",
+        "consigna": "Una sola palabra por hueco.",
+        "items": [
+          {
+            "n": "1",
+            "fr": "un peu [[avant|après]] 8 h",
+            "es": "un poco antes / después de las 8",
+            "por_que": "Hora = tiempo: *avant* o *après*, nunca *devant*."
+          },
+          {
+            "n": "2",
+            "fr": "conduire [[à]] gauche",
+            "es": "conducir por la izquierda",
+            "por_que": "*À gauche*, sin artículo."
+          },
+          {
+            "n": "3",
+            "fr": "passer [[de]] l'autre côté",
+            "es": "pasar al otro lado",
+            "por_que": "*De l'autre côté*, nunca *à l'autre côté*."
+          },
+          {
+            "n": "4",
+            "fr": "tomber [[par|à]] terre",
+            "es": "caer al suelo",
+            "por_que": "*Par terre* es la fórmula de la lección; *à terre* también existe."
+          },
+          {
+            "n": "5",
+            "fr": "[[au]] fond de l'océan",
+            "es": "en el fondo del océano",
+            "por_que": "*Au fond de*: el punto más bajo."
+          },
+          {
+            "n": "6",
+            "fr": "signer [[au]] dos du chèque",
+            "es": "firmar al dorso del cheque",
+            "por_que": "*Au dos de*: el reverso de un papel."
+          },
+          {
+            "n": "7",
+            "fr": "face [[à]] l'adversité",
+            "es": "ante la adversidad",
+            "por_que": "*Face à* + idea abstracta."
+          },
+          {
+            "n": "8",
+            "fr": "[[au]] 5e étage",
+            "es": "en el quinto piso",
+            "por_que": "Pisos: siempre *au*."
+          },
+          {
+            "n": "9",
+            "fr": "caché [[derrière|dans]] un arbre",
+            "es": "escondido detrás de un árbol",
+            "por_que": "*Derrière*, sin «de». *Dans un arbre* (entre las ramas) también es posible."
+          },
+          {
+            "n": "10",
+            "fr": "[[en]] haut de la tour",
+            "es": "en lo alto de la torre",
+            "por_que": "*En haut de* + construcción. Sin liaison: *en // haut*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "two_wheeler",
+        "titulo": "Exercice 4 : Un petit tour",
+        "consigna": "Opciones del libro: *à, devant, derrière, en arrière, à l'arrière de, par-derrière, au milieu de, en face de, au sommet de* + artículos.",
+        "items": [
+          {
+            "n": "1",
+            "fr": "grimper [[derrière]] lui",
+            "es": "subirse detrás de él",
+            "por_que": "El pasajero de una moto va detrás del conductor."
+          },
+          {
+            "n": "2",
+            "fr": "se retrouver [[derrière]] un bus",
+            "es": "encontrarse detrás de un autobús",
+            "por_que": "No consiguen adelantarlo: están detrás."
+          },
+          {
+            "n": "3",
+            "fr": "assis [[à l'arrière du]] bus",
+            "es": "sentados en la parte trasera del autobús",
+            "por_que": "Dentro de un vehículo; de + le = *du*."
+          },
+          {
+            "n": "4",
+            "fr": "une queue [[derrière]] nous",
+            "es": "una cola detrás de nosotros",
+            "por_que": "Posición en el espacio, sin «de»."
+          },
+          {
+            "n": "5",
+            "fr": "retourner [[en arrière]]",
+            "es": "volver hacia atrás",
+            "por_que": "Movimiento, sin sustantivo detrás."
+          },
+          {
+            "n": "6",
+            "fr": "[[à]] droite",
+            "es": "a la derecha",
+            "por_que": "*À droite*, sin artículo."
+          },
+          {
+            "n": "7",
+            "fr": "se retrouver [[devant un|en face d'un]] château",
+            "es": "encontrarse delante de un castillo",
+            "por_que": "*Devant un* o *en face d'un*: las dos encajan."
+          },
+          {
+            "n": "8",
+            "fr": "[[au milieu d'|devant|derrière]] une forêt",
+            "es": "en medio de un bosque",
+            "por_que": "*Au milieu de* + *une* = *au milieu d'une*. Es la opción más natural; *devant* o *derrière une forêt* también son correctos gramaticalmente."
+          },
+          {
+            "n": "9",
+            "fr": "se faufiler [[par-derrière]]",
+            "es": "colarse por detrás",
+            "por_que": "Indica por dónde se pasa."
+          },
+          {
+            "n": "10",
+            "fr": "mener [[au sommet de|en haut de]] la tour",
+            "es": "llevar a lo alto de la torre",
+            "por_que": "*Au sommet de* es la opción de la lista; *en haut de* también es correcto."
+          }
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "history_edu",
+        "titulo": "Exercice 4 (suite) : Imaginez la fin de l'histoire",
+        "fr": "Qu'est-ce que Jim a vu en haut de la tour ? Imaginez une suite à l'histoire.",
+        "es": "¿Qué vio Jim en lo alto de la torre? Imagine una continuación de la historia.",
+        "ayuda": "Rédigez ici la suite de l'histoire (devant, derrière, en arrière, au fond de...)...",
+        "modelo_fr": "**Devant** lui, **au milieu de** la terrasse, un grand chien noir nous regardait sans bouger. J'ai fait un pas **en arrière** et j'ai failli tomber dans l'escalier. **Derrière** nous, une voix a dit : « N'ayez pas peur, il est gentil. » Un vieil homme est sorti de l'ombre. Il vivait seul **en haut de** la tour depuis vingt ans. Il nous a offert un café, puis il nous a raccompagnés jusqu'**en bas**. **De l'autre côté de** la porte, la moto nous attendait, mais elle n'était plus à la même place…",
+        "modelo_es": "Delante de él, en medio de la terraza, un gran perro negro nos miraba sin moverse. Di un paso atrás y estuve a punto de caerme por la escalera. Detrás de nosotros, una voz dijo: «No tengan miedo, es bueno». Un anciano salió de la sombra. Vivía solo en lo alto de la torre desde hacía veinte años. Nos ofreció un café y luego nos acompañó hasta abajo. Al otro lado de la puerta nos esperaba la moto, pero ya no estaba en el mismo sitio…"
+      }
+    ]
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "checklist",
+        "titulo": "Exercice 1 : Discrimination binaire simple",
+        "consigna": "Choisissez l'option correcte entre les deux propositions.",
+        "consigna_es": "Elige la opción correcta entre las dos propuestas.",
+        "items": [
+          {
+            "fr": "Rendez-vous [[devant]] le cinéma à vingt heures.",
+            "opciones": "avant / devant",
+            "es": "Nos vemos delante del cine a las ocho de la tarde.",
+            "por_que": "El cine es un lugar: *devant*. La hora va después y no cambia nada."
+          },
+          {
+            "fr": "Il faut finir ce rapport [[avant]] vendredi.",
+            "opciones": "avant / devant",
+            "es": "Hay que terminar este informe antes del viernes.",
+            "por_que": "*Vendredi* es un momento: *avant*."
+          },
+          {
+            "fr": "Le chauffeur est assis [[à l'avant]] du camion.",
+            "opciones": "devant / à l'avant",
+            "es": "El conductor está sentado en la parte delantera del camión.",
+            "por_que": "Está dentro del vehículo; *devant du* no existe."
+          },
+          {
+            "fr": "Attention, le chien dort [[derrière]] la porte.",
+            "opciones": "derrière / derrière de",
+            "es": "Cuidado, el perro duerme detrás de la puerta.",
+            "por_que": "*Derrière* va sin «de»."
+          },
+          {
+            "fr": "Nos amis habitent [[au]] quatrième étage.",
+            "opciones": "au / dans le",
+            "es": "Nuestros amigos viven en el cuarto piso.",
+            "por_que": "Los pisos llevan *au*."
+          },
+          {
+            "fr": "Le pneu [[de derrière]] est à plat.",
+            "opciones": "derrière / de derrière",
+            "es": "El neumático trasero está desinflado.",
+            "por_que": "Se precisa cuál es: sustantivo + *de* + *derrière*."
+          },
+          {
+            "fr": "Tu es trop près du tableau : fais deux pas [[en arrière]].",
+            "opciones": "derrière / en arrière",
+            "es": "Estás demasiado cerca del cuadro: da dos pasos hacia atrás.",
+            "por_que": "Hay movimiento: *en arrière*."
+          },
+          {
+            "fr": "D'un côté, ce quartier est calme ; [[d'un autre côté]], il est loin de tout.",
+            "opciones": "d'autre côté / d'un autre côté",
+            "es": "Por un lado, este barrio es tranquilo; por otro, está lejos de todo.",
+            "por_que": "Dos ideas opuestas: *d'un autre côté*, con el artículo *un*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "forum",
+        "titulo": "Exercice 2 : Questions et réponses",
+        "consigna": "Complétez avec : **par terre, au dos de, au fond de, au pied de, en face de, au sommet de, dos à, sur la**. Attention : *de + le = du*.",
+        "consigna_es": "Completa con las expresiones propuestas. Cuidado con la contracción *de + le = du*.",
+        "items": [
+          {
+            "fr": "Où as-tu trouvé cette pièce de monnaie ? – [[Par terre]], dans la rue.",
+            "es": "¿Dónde encontraste esta moneda? – En el suelo, en la calle.",
+            "por_que": "Al nivel del suelo: *par terre*, expresión fija."
+          },
+          {
+            "fr": "Où faut-il signer ? – [[Au dos de]] la feuille.",
+            "es": "¿Dónde hay que firmar? – Al dorso de la hoja.",
+            "por_que": "El reverso de un papel."
+          },
+          {
+            "fr": "Où se trouvent les archives ? – [[Au fond du]] couloir.",
+            "es": "¿Dónde están los archivos? – Al fondo del pasillo.",
+            "por_que": "El punto más alejado; *de + le couloir* = *du couloir*."
+          },
+          {
+            "fr": "Où avez-vous planté la tente ? – [[Au pied de]] la montagne, près du lac.",
+            "es": "¿Dónde montaron la tienda? – Al pie de la montaña, cerca del lago.",
+            "por_que": "Parte baja de un lugar geográfico."
+          },
+          {
+            "fr": "Où est la boulangerie ? – Juste [[en face de]] l'école, de l'autre côté de la rue.",
+            "es": "¿Dónde está la panadería? – Justo enfrente de la escuela, al otro lado de la calle.",
+            "por_que": "Cara a cara, con la calle en medio."
+          },
+          {
+            "fr": "Où est arrivée l'alpiniste ? – [[Au sommet de]] la montagne, à plus de 4 000 mètres.",
+            "es": "¿Adónde llegó la alpinista? – A la cima de la montaña, a más de 4000 metros.",
+            "por_que": "Punto más alto de un lugar geográfico."
+          },
+          {
+            "fr": "Pourquoi ne voit-il pas la mer ? – Parce qu'il est assis [[dos à]] la fenêtre.",
+            "es": "¿Por qué no ve el mar? – Porque está sentado de espaldas a la ventana.",
+            "por_que": "Lo contrario de *en face de*."
+          },
+          {
+            "fr": "La sortie, s'il vous plaît ? – Au bout du couloir, [[sur la|à]] droite.",
+            "es": "¿La salida, por favor? – Al final del pasillo, a la derecha.",
+            "por_que": "*Sur la droite* o *à droite*; nunca *à la droite*."
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "apartment",
+        "titulo": "Exercice 3 : La visite de l'appartement",
+        "consigna": "Complétez avec : **à, au, au fond du, d'un côté, derrière, devant, en face de, en haut de**.",
+        "consigna_es": "Completa el texto con las expresiones propuestas.",
+        "fr": "L'agent immobilier nous attendait [[devant|en bas de]] l'immeuble, un parapluie à la main. L'appartement se trouve [[au]] deuxième étage, sans ascenseur. Arrivés [[en haut de]] l'escalier, nous étions déjà fatigués. Quand on entre, la cuisine est juste [[à]] gauche et le salon, sur la droite. La chambre est [[au fond du]] couloir : elle est très calme, car elle donne sur la cour, [[derrière]] l'immeuble. Il y a une école juste [[en face de]] chez nous, de l'autre côté de la rue : c'est pratique pour les enfants. [[D'un côté]], le prix est intéressant ; d'un autre côté, il faut refaire toute la peinture.",
+        "es": "El agente inmobiliario nos esperaba delante del edificio, con un paraguas en la mano. El piso está en la segunda planta, sin ascensor. Al llegar a lo alto de la escalera, ya estábamos cansados. Al entrar, la cocina está justo a la izquierda y el salón, a la derecha. El dormitorio está al fondo del pasillo: es muy tranquilo, porque da al patio, detrás del edificio. Hay una escuela justo enfrente de casa, al otro lado de la calle: es práctico para los niños. Por un lado, el precio es interesante; por otro lado, hay que rehacer toda la pintura.",
+        "por_que": [
+          "Posición delante de un edificio, sin «de». También se puede decir *en bas de l'immeuble*.",
+          "Los pisos siempre llevan *au*.",
+          "Parte superior de una escalera: *en haut de*.",
+          "*À gauche*, sin artículo. Compara con *sur la droite*.",
+          "El punto más alejado; *de + le couloir* = *du*.",
+          "El patio está al otro lado del edificio: *derrière*, sin «de».",
+          "Cara a cara, con la calle en medio.",
+          "Anuncia el primer argumento; el segundo llega con *d'un autre côté*."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "hiking",
+        "titulo": "Exercice 4 : Randonnée dans le brouillard",
+        "consigna": "Complétez avec : **à l'arrière de, au pied du, au sommet du, avant, derrière, devant, dos à, en arrière, par-derrière, par terre**.",
+        "consigna_es": "Completa la historia con las expresiones propuestas.",
+        "fr": "Nous sommes partis [[avant]] l'aube, vers cinq heures. Léa conduisait et moi, je dormais [[à l'arrière de]] la voiture, entre les sacs. Nous nous sommes garés [[au pied du|en bas du]] volcan, puis nous avons commencé à monter. Léa marchait vite, toujours dix mètres [[devant]] moi ; notre ami Hugo, lui, traînait loin [[derrière]] nous. Soudain, le brouillard est tombé. Hugo a glissé et s'est retrouvé [[par terre]]. Impossible de revenir [[en arrière]] : on ne voyait plus le chemin. Nous avons donc continué et, vers midi, nous sommes enfin arrivés [[au sommet du|en haut du]] volcan. Il y avait là un refuge, mais la porte principale était fermée ; nous sommes entrés [[par-derrière]]. À l'intérieur, une vieille dame était assise près du feu, [[dos à]] la porte. « Vous êtes en retard », a-t-elle dit sans se retourner.",
+        "es": "Salimos antes del amanecer, hacia las cinco. Léa conducía y yo dormía en la parte trasera del coche, entre las mochilas. Aparcamos al pie del volcán y empezamos a subir. Léa caminaba rápido, siempre diez metros por delante de mí; nuestro amigo Hugo, en cambio, iba muy rezagado detrás de nosotros. De repente, cayó la niebla. Hugo resbaló y acabó en el suelo. Imposible volver atrás: ya no se veía el camino. Así que seguimos y, hacia el mediodía, llegamos por fin a la cima del volcán. Allí había un refugio, pero la puerta principal estaba cerrada; entramos por detrás. Dentro, una anciana estaba sentada cerca del fuego, de espaldas a la puerta. «Llegan tarde», dijo sin volverse.",
+        "por_que": [
+          "*L'aube* es un momento: *avant*.",
+          "Posición dentro de un vehículo.",
+          "Parte baja de un lugar geográfico; *de + le volcan* = *du*.",
+          "Posición en el espacio: Léa va primero.",
+          "Posición en el espacio, sin «de».",
+          "Al nivel del suelo: expresión fija.",
+          "Movimiento de regreso: *revenir en arrière*.",
+          "Punto más alto de un lugar geográfico.",
+          "Indica por dónde se entra.",
+          "No los ve al entrar: les da la espalda. *Dos à*, sin artículo."
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "edit_note",
+        "titulo": "Exercice 5 : Décrivez votre rue ou votre quartier",
+        "fr": "Décrivez votre rue ou votre quartier en utilisant au moins six expressions de la leçon.",
+        "es": "Describa su calle o su barrio utilizando al menos seis expresiones de la lección.",
+        "ayuda": "Rédigez ici votre description (devant, derrière, en face de, au fond de, à droite...)...",
+        "modelo_fr": "J'habite **au** deuxième étage d'un petit immeuble, dans une rue calme. **Devant** la porte, il y a un vieux banc où les voisins discutent. **En face de** chez moi, **de l'autre côté de** la rue, se trouve une boulangerie. **Derrière** l'immeuble, il y a une cour ; on gare les vélos **au fond**. Au bout de la rue, **à droite**, on aperçoit un parc. Le soir, je marche jusqu'**en haut de** la colline, d'où l'on voit toute la ville. **D'un côté**, j'aime cette tranquillité ; **d'un autre côté**, les magasins me manquent un peu.",
+        "modelo_es": "Vivo en el segundo piso de un pequeño edificio, en una calle tranquila. Delante de la puerta hay un viejo banco donde charlan los vecinos. Enfrente de mi casa, al otro lado de la calle, hay una panadería. Detrás del edificio hay un patio; las bicicletas se dejan al fondo. Al final de la calle, a la derecha, se ve un parque. Por la tarde camino hasta lo alto de la colina, desde donde se ve toda la ciudad. Por un lado, me gusta esta tranquilidad; por otro, echo un poco de menos las tiendas."
+      }
+    ]
+  }
+}

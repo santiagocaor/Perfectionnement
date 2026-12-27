@@ -1,0 +1,118 @@
+# El archivo `leccion.json`
+
+1. [Criterios de calidad](#criterios-de-calidad)
+2. [Marcas de texto](#marcas-de-texto)
+3. [Campos de teoría](#campos-de-teoría)
+4. [Tachados](#tachados)
+5. [Ejercicios](#ejercicios)
+6. [Recursos](#recursos)
+
+## Criterios de calidad
+
+El alumno es hispanohablante, de nivel B2 a C2. Necesita matices de nivel avanzado explicados con palabras sencillas.
+
+- **Parte del error, no de la regla.** Muestra primero qué haría un hispanohablante por instinto y por qué falla en francés.
+- **Traduce todo.** Cada ejemplo, enunciado y modelo en francés lleva su traducción. El script lo exige.
+- **Ejemplos propios y verosímiles.** Situaciones de la vida diaria y del trabajo; una idea por frase. No reutilices los del libro.
+- **Contrasta.** Un par mínimo cambia una sola cosa y explica qué cambia en el significado.
+- **Di la verdad sobre el uso.** Si el libro es más estricto que la lengua corriente, enseña la norma del libro y añade el matiz.
+- **Sin adornos.** Nada de saludos, citas de fuentes ni LaTeX. Símbolos permitidos: → ← • ✓ ✗ ≠.
+- **Ortografía francesa completa:** mayúsculas con tilde (À, É), œ, espacio antes de `? ! : ;` y comillas « ».
+- **Español neutro y coherente** dentro de la lección.
+
+Fallos reales que conviene vigilar: pleonasmos (*reculer en arrière*), un hueco con dos respuestas válidas y solo una aceptada, la solución visible en la pista, y contracciones olvidadas (*de + le*).
+
+## Marcas de texto
+
+| Marca | Efecto |
+| :--- | :--- |
+| `**texto**` | Negrita. En las frases en francés resalta la palabra que se estudia |
+| `*texto*` | Cursiva, para citar francés dentro de una explicación |
+| `~~texto~~` | Tachado, solo para formas incorrectas |
+| `[[derrière]]` | Hueco |
+| `[[devant un\|en face d'un]]` | Hueco con varias respuestas; la primera es la que se muestra y se escucha |
+
+No juntes negrita y cursiva (`***`). Mayúsculas, tildes que falten y tipo de apóstrofo no cuentan al corregir: no hace falta añadir variantes por eso.
+
+## Campos de teoría
+
+| Campo | Contenido |
+| :--- | :--- |
+| `id` | El del tema, por ejemplo `a-04` |
+| `subtitulo_es` | Resumen del tema en español |
+| `minutos` | Duración estimada |
+| `tags` | Palabras para el buscador del portal, en francés |
+| `slug` | Opcional. Solo si el nombre de carpeta automático resulta confuso |
+| `tachados` | Ver [Tachados](#tachados) |
+| `intro` | Lista de párrafos: el error raíz |
+| `regla` | `titulo` y `puntos`: las preguntas o pasos que resuelven la duda |
+| `contraste_raiz` | Opcional. `texto` y `pares` de `es` y `fr` |
+| `tabla` | Una fila por **cada** caso del libro: `caso`, `estructura`, `color` (1 o 2, para distinguir dos categorías), `criterio`, `fr`, `es`. `audio` es opcional, si `estructura` no se puede leer en voz alta |
+| `modulos` | Contrastes de dos en dos: `titulo` y `grupos`; cada grupo tiene `idea` y `ejemplos` (`fr`, `es`, `nota`). El número de módulo se añade solo |
+| `pares` | Pares mínimos: `titulo`, `a` y `b` (`fr`, `es`, `nota`) |
+| `extra` | Opcional. Ejemplos de la vida diaria y profesional |
+| `alertas` | `titulo`, `mal` (lista), `bien`, `es`, `por_que` |
+| `fonetica` | Opcional. `titulo`, `intro` e `items` (`texto`, `ipa`, `es`, `nota`). Inclúyela si el libro trae una nota de pronunciación o hay una confusión real |
+| `formulas` | Opcional. Casos particulares y expresiones fijas: `emoji`, `titulo`, `items` (`fr`, `es`, `nota`) |
+
+Las `nota` completan la frase tras una flecha: breves y sin punto final en `pares`, `extra` y `formulas`.
+
+## Tachados
+
+Una entrada por cada forma tachada del libro. El script comprueba que ninguna frase correcta ni respuesta aceptada la usa y que la lección la enseña como error.
+
+```json
+"tachados": [
+  { "libro": "derrière de la maison", "patrones": ["derrière de", "devant de"] },
+  { "libro": "de l'autre côté (ideas)", "patrones": [], "nota": "correcto para lugares, tachado para ideas" }
+]
+```
+
+`patrones` son los trozos que delatan el error en cualquier frase, no la frase literal del libro. Déjalo vacío cuando la forma solo sea incorrecta en cierto sentido, explica cuál en `nota` y compruébalo a mano. Usa `"tachados": []` solo si has mirado las imágenes y no hay nada tachado.
+
+## Ejercicios
+
+`libro` lleva `pagina` (por ejemplo `"15"` o `"17-18"`) y `ejercicios`; `graduados` lleva solo `ejercicios`. Todos tienen `tipo`, `titulo` e `icono` (un nombre de Material Symbols).
+
+**`frases`**: `consigna`, `consigna_es` (opcional) e `items` con exactamente un hueco cada uno.
+
+```json
+{ "n": "3a", "fr": "[[à l'avant de]] l'avion, près de la cabine",
+  "es": "en la parte delantera del avión, cerca de la cabina",
+  "por_que": "Posición dentro de un vehículo." }
+```
+
+`n` es opcional (por defecto 1, 2, 3…); en el libro, usa su numeración. `opciones` muestra una elección: `"avant / devant"`. `audio` es opcional, si lo que debe oírse no es la frase resuelta.
+
+**`texto`**: `consigna`, `consigna_es`, `fr` con varios huecos, `es` y `por_que`, una lista con una justificación por hueco. Solo para los graduados.
+
+**`redaccion`**: `fr` (la pregunta), `es`, `ayuda` (texto del recuadro vacío), `modelo_fr` y `modelo_es`.
+
+### Los del libro
+
+Recorre todos los ejercicios del manual, en orden. Los textos largos se tratan como `frases`: una pista por hueco. La pista contiene lo justo para reconocer el hueco («retourner [[…]]»), no el enunciado. Si el libro pide continuar una historia o responder libremente, añade una `redaccion`; ponle «(suite)» en el título si es la continuación de otro ejercicio.
+
+El PDF no suele traer soluciones. Dedúcelas de la teoría y la consigna, y acepta todo lo que la consigna permita. En `por_que`, explica el criterio y menciona las alternativas.
+
+### Los graduados
+
+Cinco ejercicios nuevos, de menor a mayor dificultad:
+
+1. Elección entre dos opciones (`frases` con `opciones`; la opción incorrecta debe ser un error real, a ser posible un tachado).
+2. Frases o preguntas cortas para completar (`frases`).
+3. Texto con contexto cotidiano o profesional (`texto`).
+4. Relato más largo y exigente (`texto`).
+5. Expresión escrita (`redaccion`), con un modelo que use de verdad lo estudiado.
+
+Si la consigna da una lista de palabras, comprueba que cada una se usa y que el contexto descarta las demás. Reparte las reglas de la lección entre los cinco; no evalúes solo las fáciles.
+
+## Recursos
+
+Opcional, cuando existan la infografía o el Blueprint en la carpeta de la página:
+
+```json
+"recursos": [
+  { "archivo": "infographie.png", "titulo": "Infographie : …", "descripcion": "…" },
+  { "archivo": "blueprint.pdf", "titulo": "Fiche synthèse : …", "descripcion": "…" }
+]
+```
