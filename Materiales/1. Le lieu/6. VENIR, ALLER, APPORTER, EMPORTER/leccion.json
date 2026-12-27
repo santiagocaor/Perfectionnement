@@ -1,0 +1,409 @@
+{
+  "id": "a-06",
+  "subtitulo_es": "Ir, venir, volver, traer y llevar: *venir, aller, revenir, retourner, rentrer, apporter, emporter, amener, emmener*",
+  "minutos": 45,
+  "tags": ["verbes", "mouvement", "voyage", "transport", "venir", "aller", "revenir", "retourner", "rentrer", "apporter", "emporter", "amener", "emmener", "déposer"],
+  "tachados": [
+    { "libro": "Je suis venu depuis dix minutes", "patrones": ["venu depuis", "venue depuis", "venus depuis", "venues depuis"] },
+    { "libro": "tu vas avec nous ? (ejercicio 3)", "patrones": ["vas avec nous", "allez avec nous"] }
+  ],
+  "intro": [
+    "El español tiene un verbo donde el francés tiene dos o tres. «Volver» puede ser *revenir*, *retourner* o *rentrer*. «Llevar» es *emporter* si llevas una cosa y *emmener* si llevas a una persona. «Traer» es *apporter* o *amener*.",
+    "Además, los dos idiomas no miran el movimiento desde el mismo sitio. En español «vamos» a casa de la persona con la que hablamos; en francés solemos ponernos en su lugar: *Je viens chez toi*. Por eso, «¡Ya voy!» no es ~~Je vais !~~, sino *J'arrive !*"
+  ],
+  "regla": {
+    "titulo": "Las 4 preguntas que resuelven la duda",
+    "puntos": [
+      "**¿Hacia dónde es el movimiento?** Hacia donde está quien habla o quien escucha, *venir*. Hacia otro lugar, *aller*.",
+      "**¿Es una vuelta?** *Revenir* = venir otra vez. *Retourner* = ir otra vez. *Rentrer* = volver a casa o al propio país.",
+      "**¿Traes o llevas?** Para traer, *a-*: *apporter, amener*. Para llevar, *em-*: *emporter, emmener*.",
+      "**¿Es una cosa o una persona?** Cosa, *-porter*. Persona o animal, *-mener*."
+    ]
+  },
+  "contraste_raiz": {
+    "texto": "Fíjate en lo que cambia de un idioma a otro:",
+    "pares": [
+      { "es": "¡Ya **voy**!", "fr": "**J'arrive** !" },
+      { "es": "Esta noche **voy** a tu casa.", "fr": "Ce soir, je **viens** chez toi." },
+      { "es": "**Llevo** una maleta.", "fr": "J'**emporte** une valise." },
+      { "es": "**Llevo** a mi hijo al colegio.", "fr": "J'**emmène** mon fils à l'école." }
+    ]
+  },
+  "tabla": [
+    { "caso": "Hacia donde está quien habla", "estructura": "venir", "color": 1, "criterio": "Se acerca a mí",
+      "fr": "**Viens** dans la cuisine, le café est prêt.", "es": "Ven a la cocina, el café está listo." },
+    { "caso": "Hacia otro lugar", "estructura": "aller", "color": 2, "criterio": "Se aleja de aquí",
+      "fr": "Je **vais** chez le dentiste à cinq heures.", "es": "Voy al dentista a las cinco." },
+    { "caso": "Hacia la persona con la que hablas", "estructura": "venir", "color": 1, "criterio": "Te pones en su lugar",
+      "fr": "Je peux **venir** te voir demain ? – Oui, **viens** vers midi.", "es": "¿Puedo ir a verte mañana? – Sí, ven hacia el mediodía." },
+    { "caso": "Responder a una llamada", "estructura": "J'arrive !", "color": 1, "criterio": "Más frecuente que *Je viens !*",
+      "fr": "Le taxi est là ! – **J'arrive** !", "es": "¡Ya está aquí el taxi! – ¡Ya voy!" },
+    { "caso": "Volver aquí", "estructura": "revenir", "color": 1, "criterio": "*Venir* otra vez",
+      "fr": "Ne partez pas, je **reviens** dans une minute.", "es": "No se vaya, vuelvo en un minuto." },
+    { "caso": "Volver allí", "estructura": "retourner", "color": 2, "criterio": "*Aller* otra vez",
+      "fr": "Ce musée est superbe, je veux y **retourner**.", "es": "Ese museo es precioso, quiero volver." },
+    { "caso": "Volver a casa o al propio país", "estructura": "rentrer", "color": 1, "criterio": "Mi casa, mi país",
+      "fr": "Il est tard, je **rentre**.", "es": "Es tarde, me voy a casa." },
+    { "caso": "Girarse para mirar", "estructura": "se retourner", "color": 2, "criterio": "Volver la cabeza",
+      "fr": "Elle **s'est retournée** pour me dire au revoir.", "es": "Se volvió para decirme adiós." },
+    { "caso": "Dar la vuelta a algo", "estructura": "retourner + nom", "audio": "retourner", "color": 2, "criterio": "Con complemento directo y *avoir*",
+      "fr": "J'**ai retourné** la crêpe trop tôt.", "es": "Le di la vuelta a la crepe demasiado pronto." },
+    { "caso": "Tiempo transcurrido desde la llegada", "estructura": "arrivé / revenu / rentré depuis", "color": 1, "criterio": "Nunca con *venir*",
+      "fr": "Ma collègue est **rentrée depuis** lundi.", "es": "Mi compañera está de vuelta desde el lunes." },
+    { "caso": "Medios de transporte técnicos", "estructura": "en", "color": 2, "criterio": "Coche, autobús, barca, avión…",
+      "fr": "Nous y allons **en** voiture ou **en** bus ?", "es": "¿Vamos en coche o en autobús?" },
+    { "caso": "Sin máquina: piernas o animales", "estructura": "à", "color": 2, "criterio": "*À pied, à cheval, à dos de* + animal",
+      "fr": "Je vais au bureau **à** pied.", "es": "Voy a la oficina a pie." },
+    { "caso": "Bicicleta, moto, esquí", "estructura": "à / en", "color": 2, "criterio": "Las dos son correctas",
+      "fr": "Il traverse la ville **à** vélo, même en hiver.", "es": "Cruza la ciudad en bicicleta, incluso en invierno." },
+    { "caso": "Viajar en tren", "estructura": "en train / par le train", "color": 2, "criterio": "*Par train*, solo para mercancías",
+      "fr": "Je préfère voyager **par le** train.", "es": "Prefiero viajar en tren." },
+    { "caso": "Traer una cosa", "estructura": "apporter", "color": 1, "criterio": "*Venir* con un objeto",
+      "fr": "**Apporte** ta guitare quand tu viendras.", "es": "Trae tu guitarra cuando vengas." },
+    { "caso": "Llevarse una cosa", "estructura": "emporter", "color": 2, "criterio": "*Aller* con un objeto",
+      "fr": "N'oublie pas d'**emporter** ton passeport.", "es": "No olvides llevarte el pasaporte." },
+    { "caso": "Traer a una persona", "estructura": "amener", "color": 1, "criterio": "*Venir* con alguien",
+      "fr": "Tu peux **amener** un ami à la fête.", "es": "Puedes traer a un amigo a la fiesta." },
+    { "caso": "Llevar a una persona o un animal", "estructura": "emmener", "color": 2, "criterio": "*Aller* con alguien",
+      "fr": "Ce soir, je t'**emmène** au restaurant.", "es": "Esta noche te llevo a un restaurante." },
+    { "caso": "Guiar, conducir", "estructura": "mener / amener", "color": 1, "criterio": "También para un vehículo",
+      "fr": "Il faut **amener** la moto chez le mécanicien.", "es": "Hay que llevar la moto al mecánico." },
+    { "caso": "Traer una cosa, en la lengua corriente", "estructura": "amener", "color": 1, "criterio": "Se oye mucho, pero no para un regalo: *apporter*",
+      "fr": "J'ai **amené** les boissons et j'ai **apporté** des fleurs à ta mère.", "es": "He traído las bebidas y le he traído flores a tu madre." },
+    { "caso": "Llevar a alguien a su destino", "estructura": "accompagner / déposer / amener", "color": 2, "criterio": "La persona no está en su casa",
+      "fr": "Il pleut, je vous **dépose** chez vous ?", "es": "Está lloviendo, ¿lo dejo en su casa?" },
+    { "caso": "Ir a recoger a alguien", "estructura": "aller chercher / passer prendre", "color": 1, "criterio": "La persona espera en su casa u otro sitio",
+      "fr": "Sois prête à huit heures, je **passe te prendre**.", "es": "Estate lista a las ocho, paso a recogerte." }
+  ],
+  "modulos": [
+    { "titulo": "*Aller* vs. *venir*",
+      "grupos": [
+        { "idea": "__Aller__: hacia un lugar donde no está ninguno de los dos.",
+          "ejemplos": [
+            { "fr": "Demain, nous **allons** à la montagne.", "es": "Mañana vamos a la montaña.", "nota": "Otro lugar." }
+          ] },
+        { "idea": "__Venir__: hacia quien habla, hacia quien escucha o junto a ellos.",
+          "ejemplos": [
+            { "fr": "Demain, nous allons à la montagne. Tu **viens** avec nous ?", "es": "Mañana vamos a la montaña. ¿Vienes con nosotros?", "nota": "Te unes a mi grupo." },
+            { "fr": "Je suis dans ton quartier. Je peux **venir** ?", "es": "Estoy en tu barrio. ¿Puedo ir a tu casa?", "nota": "Me muevo hacia ti: el español dice «ir»." }
+          ] }
+      ] },
+    { "titulo": "Volver: *revenir*, *retourner*, *rentrer*",
+      "grupos": [
+        { "idea": "__Revenir__: volver al lugar donde estoy ahora.",
+          "ejemplos": [
+            { "fr": "Le médecin est sorti, **revenez** à quinze heures.", "es": "El médico ha salido, vuelva a las tres.", "nota": "Quien habla está en la consulta." }
+          ] },
+        { "idea": "__Retourner__: volver a un lugar donde no estoy ahora.",
+          "ejemplos": [
+            { "fr": "J'ai laissé mon écharpe au cinéma, je dois y **retourner**.", "es": "Olvidé la bufanda en el cine, tengo que volver.", "nota": "Quien habla ya no está en el cine." }
+          ] },
+        { "idea": "__Rentrer__: volver a casa o al propio país.",
+          "ejemplos": [
+            { "fr": "Après dix ans à Londres, ils **sont rentrés** en Espagne.", "es": "Después de diez años en Londres, volvieron a España.", "nota": "Es su país." }
+          ] },
+        { "idea": "__Depuis__: *arriver, revenir, rentrer* señalan un resultado que dura. *Venir* solo cuenta el movimiento y no lo admite.",
+          "ejemplos": [
+            { "fr": "Les invités **sont arrivés depuis** une heure.", "es": "Los invitados llegaron hace una hora.", "nota": "Siguen aquí." },
+            { "fr": "Les invités **sont venus** il y a une semaine.", "es": "Los invitados vinieron hace una semana.", "nota": "Con *venir*, usa *il y a*." }
+          ] }
+      ] },
+    { "titulo": "Traer y llevar: *a-* vs. *em-*, *-porter* vs. *-mener*",
+      "grupos": [
+        { "idea": "__Apporter / amener__: llegar con algo o con alguien. Es la misma idea que *venir*.",
+          "ejemplos": [
+            { "fr": "**Apportez** vos livres demain.", "es": "Traigan sus libros mañana.", "nota": "Cosas." },
+            { "fr": "Vous pouvez **amener** vos enfants.", "es": "Pueden traer a sus hijos.", "nota": "Personas." }
+          ] },
+        { "idea": "__Emporter / emmener__: irse con algo o con alguien. Es la misma idea que *aller*.",
+          "ejemplos": [
+            { "fr": "Elle **a emporté** tous ses disques.", "es": "Se llevó todos sus discos.", "nota": "Cosas." },
+            { "fr": "Elle **a emmené** son chat.", "es": "Se llevó a su gato.", "nota": "Los animales, como las personas." }
+          ] },
+        { "idea": "__Rapporter / ramener__: la *r-* añade la idea de vuelta. *Rapporter* una cosa, *ramener* a una persona.",
+          "ejemplos": [
+            { "fr": "J'ai **rapporté** ce thé du Maroc.", "es": "Traje este té de Marruecos.", "nota": "Vuelvo con un objeto." },
+            { "fr": "Après le match, je **ramène** les enfants à la maison.", "es": "Después del partido, llevo a los niños de vuelta a casa.", "nota": "Vuelven al punto de partida." }
+          ] }
+      ] },
+    { "titulo": "Llevar a alguien vs. Ir a buscarlo",
+      "grupos": [
+        { "idea": "__Accompagner / déposer / amener__: la persona no está en su casa y la llevas a algún sitio.",
+          "ejemplos": [
+            { "fr": "Je peux te **déposer** à la gare, c'est sur ma route.", "es": "Puedo dejarte en la estación, me queda de camino.", "nota": "*Déposer*: en coche, sin quedarse." },
+            { "fr": "Je t'**accompagne** jusqu'à l'arrêt de bus.", "es": "Te acompaño hasta la parada del autobús.", "nota": "Vas con la persona." }
+          ] },
+        { "idea": "__Aller chercher / passer prendre__: la persona espera en su casa o en otro lugar y vas por ella.",
+          "ejemplos": [
+            { "fr": "Je **vais chercher** ma fille à l'école.", "es": "Voy a recoger a mi hija al colegio.", "nota": "Es el objetivo del viaje." },
+            { "fr": "Je **passe** vous **prendre** en rentrant du travail.", "es": "Paso a recogerlos al volver del trabajo.", "nota": "Queda de camino." }
+          ] }
+      ] },
+    { "titulo": "Los transportes: *en*, *à*, *par le*",
+      "grupos": [
+        { "idea": "__En__: vehículos y máquinas.",
+          "ejemplos": [
+            { "fr": "Ils ont fait le tour du lac **en** barque.", "es": "Dieron la vuelta al lago en barca.", "nota": "También *en avion, en métro, en Vespa*." }
+          ] },
+        { "idea": "__À__: el cuerpo o un animal.",
+          "ejemplos": [
+            { "fr": "Dans ce village, on se déplaçait **à dos d'**âne.", "es": "En ese pueblo la gente se desplazaba en burro.", "nota": "Aquí el español usa «en»: ¡cuidado!" }
+          ] },
+        { "idea": "__À / en__: con *bicyclette, vélo, moto* y *ski*, las dos.",
+          "ejemplos": [
+            { "fr": "Elle est venue **à** moto et repartie **en** taxi.", "es": "Vino en moto y se fue en taxi.", "nota": "También *en moto*. Con *taxi*, en cambio, solo *en*." }
+          ] }
+      ] }
+  ],
+  "pares": [
+    { "titulo": "Estoy aquí vs. Estoy en otro sitio",
+      "a": { "fr": "Je **reviens** à Lyon en mai.", "es": "Vuelvo a Lyon en mayo.", "nota": "lo digo desde Lyon" },
+      "b": { "fr": "Je **retourne** à Lyon en mai.", "es": "Vuelvo a Lyon en mayo.", "nota": "lo digo desde otra ciudad" } },
+    { "titulo": "Con él vs. Contigo",
+      "a": { "fr": "Je **vais** avec lui.", "es": "Voy con él.", "nota": "él no participa en la conversación" },
+      "b": { "fr": "Je **viens** avec toi.", "es": "Voy contigo.", "nota": "me uno a la persona con la que hablo" } },
+    { "titulo": "Volver a un sitio vs. Volver la cabeza",
+      "a": { "fr": "Elle **est retournée** à la fenêtre.", "es": "Volvió a la ventana.", "nota": "fue otra vez" },
+      "b": { "fr": "Elle **s'est retournée** vers la fenêtre.", "es": "Se volvió hacia la ventana.", "nota": "giró la cabeza o el cuerpo" } },
+    { "titulo": "Traer vs. Llevarse",
+      "a": { "fr": "**Apporte** les chaises.", "es": "Trae las sillas.", "nota": "hacia mí" },
+      "b": { "fr": "**Emporte** les chaises.", "es": "Llévate las sillas.", "nota": "lejos de mí" } },
+    { "titulo": "Venir con alguien vs. Irse con alguien",
+      "a": { "fr": "Il **a amené** son fils.", "es": "Trajo a su hijo.", "nota": "llegaron juntos" },
+      "b": { "fr": "Il **a emmené** son fils.", "es": "Se llevó a su hijo.", "nota": "se fueron juntos" } },
+    { "titulo": "Te llevo vs. Te recojo",
+      "a": { "fr": "Je te **dépose** à huit heures ?", "es": "¿Te llevo a las ocho?", "nota": "te dejo en tu destino" },
+      "b": { "fr": "Je **passe** te **prendre** à huit heures ?", "es": "¿Paso a buscarte a las ocho?", "nota": "tú me esperas" } }
+  ],
+  "extra": [
+    { "fr": "Un café **à emporter**, s'il vous plaît.", "es": "Un café para llevar, por favor.", "nota": "en la cafetería" },
+    { "fr": "Je vous **rapporte** le dossier signé cet après-midi.", "es": "Le devuelvo el expediente firmado esta tarde.", "nota": "en la oficina" },
+    { "fr": "Un chauffeur **viendra** vous **chercher** à l'aéroport.", "es": "Un chófer irá a recogerlo al aeropuerto.", "nota": "viaje de trabajo: se adopta el punto de vista del viajero" },
+    { "fr": "Je suis **rentrée** de vacances **depuis** hier.", "es": "Estoy de vuelta de vacaciones desde ayer.", "nota": "una mujer habla: *rentrée*" }
+  ],
+  "alertas": [
+    { "titulo": "Usar *venir* con *depuis*", "mal": ["Je suis venu depuis une heure."],
+      "bien": "Je suis arrivé depuis une heure.", "es": "Llegué hace una hora.",
+      "por_que": "*Venir* solo cuenta el movimiento. Con *depuis*, usa *arriver, revenir* o *rentrer*. También puedes decir *Je suis là depuis une heure*." },
+    { "titulo": "Invitar con *aller*", "mal": ["On va au cinéma : tu vas avec nous ?"],
+      "bien": "On va au cinéma : tu viens avec nous ?", "es": "Vamos al cine: ¿vienes con nosotros?",
+      "por_que": "Quien se une a tu grupo se acerca a ti: *venir*." },
+    { "titulo": "Traducir «¡Ya voy!» palabra por palabra", "mal": ["À table ! – Je vais !"],
+      "bien": "À table ! – J'arrive !", "es": "¡A comer! – ¡Ya voy!",
+      "por_que": "Te mueves hacia quien te llama. *Je viens !* es posible, pero *J'arrive !* es lo habitual. Además, *aller* necesita un lugar: *J'y vais !*" },
+    { "titulo": "Llevar o traer personas con *-porter*", "mal": ["J'emporte les enfants au parc.", "Il a apporté sa femme à la fête."],
+      "bien": "J'emmène les enfants au parc.", "es": "Llevo a los niños al parque.",
+      "por_que": "Para personas y animales, *-mener*: *emmener, amener*. *Porter* es para lo que se carga." },
+    { "titulo": "Llevar cosas con *emmener*", "mal": ["Elle est partie sans emmener de manteau."],
+      "bien": "Elle est partie sans emporter de manteau.", "es": "Se fue sin llevarse un abrigo.",
+      "por_que": "Lo oirás en la lengua corriente, pero la regla es clara: con un objeto, *emporter*." },
+    { "titulo": "Equivocarse de preposición con el transporte", "mal": ["Je vais au travail en pied.", "Nous avons voyagé par train."],
+      "bien": "Nous avons voyagé en train.", "es": "Viajamos en tren.",
+      "por_que": "Personas: *en train* o *par le train*. *Par train* es para mercancías. Y siempre *à pied*, *à cheval*." },
+    { "titulo": "Usar *avoir* para «volver a un lugar»", "mal": ["J'ai retourné à Paris."],
+      "bien": "Je suis retourné à Paris.", "es": "Volví a París.",
+      "por_que": "*Retourner* con *être* es un movimiento. Con *avoir* significa dar la vuelta a algo: *j'ai retourné le matelas*." }
+  ],
+  "fonetica": {
+    "titulo": "Alerta fonética: *amener, emmener, apporter, emporter*",
+    "intro": "La diferencia entre traer y llevar está solo en la primera vocal: [a] abierta para traer, [ɑ̃] nasal para llevar. Exagérala al principio.",
+    "items": [
+      { "texto": "Amener", "ipa": "[amne]", "es": "traer a alguien", "nota": "La *e* del centro casi no se oye." },
+      { "texto": "Emmener", "ipa": "[ɑ̃mne]", "es": "llevar a alguien", "nota": "Aunque lleva dos *m*, empieza por vocal nasal." },
+      { "texto": "Apporter", "ipa": "[apɔʁte]", "es": "traer algo", "nota": "Dos *p* al escribir, una sola al hablar." },
+      { "texto": "Emporter", "ipa": "[ɑ̃pɔʁte]", "es": "llevarse algo", "nota": "La *m* no se pronuncia: solo indica que la vocal es nasal." },
+      { "texto": "J'emmène", "ipa": "[ʒɑ̃mɛn]", "es": "llevo a alguien", "nota": "Acento grave delante de una sílaba muda: *j'emmène, tu amènes*; pero *nous emmenons, vous amenez*." },
+      { "texto": "Ils viennent", "ipa": "[il vjɛn]", "es": "vienen", "nota": "En plural se oye la *n*. En *il vient* [vjɛ̃], la vocal es nasal." }
+    ]
+  },
+  "formulas": [
+    { "emoji": "🏃", "titulo": "Al ponerse en marcha",
+      "items": [
+        { "fr": "J'y vais !", "es": "¡Me voy!", "nota": "al salir hacia un sitio o al despedirse" },
+        { "fr": "Allons-y !", "es": "¡Vamos!", "nota": "con guion" },
+        { "fr": "Je suis de retour", "es": "ya estoy de vuelta", "nota": "= *je suis revenu*" }
+      ] },
+    { "emoji": "🚆", "titulo": "De viaje",
+      "items": [
+        { "fr": "un billet aller-retour", "es": "un billete de ida y vuelta", "nota": "un billete solo de ida es *un aller simple*" },
+        { "fr": "à dos de chameau", "es": "en camello", "nota": "*à dos de* + animal, sin artículo" }
+      ] },
+    { "emoji": "🧳", "titulo": "Entrar y salir de un país",
+      "items": [
+        { "fr": "importer / exporter", "es": "importar / exportar", "nota": "mercancías: hacia dentro y hacia fuera" },
+        { "fr": "immigrer / émigrer", "es": "inmigrar / emigrar", "nota": "personas: la misma lógica que *apporter / emporter*" }
+      ] },
+    { "emoji": "🐑", "titulo": "Con *mener*",
+      "items": [
+        { "fr": "Cette route mène à la mer", "es": "esta carretera lleva al mar", "nota": "guiar, conducir" },
+        { "fr": "mener une équipe", "es": "dirigir un equipo", "nota": "sentido figurado" }
+      ] }
+  ],
+  "libro": {
+    "pagina": "21",
+    "ejercicios": [
+      {
+        "tipo": "frases", "icono": "menu_book", "titulo": "Exercice 1 : Lisez, observez",
+        "consigna": "Este ejercicio solo pide leer. Lee *Énigme* en el libro y luego, sin mirarlo, recupera los cuatro verbos en negrita: *aller, emmener, ramener, retourner*, en la forma adecuada.",
+        "items": [
+          { "n": "1a", "fr": "il doit [[aller]] au marché", "es": "tiene que ir al mercado", "por_que": "Hacia otro lugar: *aller*. Detrás de *devoir*, infinitivo." },
+          { "n": "1b", "fr": "il [[emmène]] le loup sur l'autre rive", "es": "se lleva al lobo a la otra orilla", "por_que": "Se va con un animal: *emmener*." },
+          { "n": "1c", "fr": "il [[ramène]] le loup", "es": "trae de vuelta al lobo", "por_que": "Vuelve al punto de partida con el animal: *ramener*." },
+          { "n": "1d", "fr": "il [[retourne]] sur l'autre rive", "es": "vuelve a la otra orilla", "por_que": "Va allí otra vez: *retourner*." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "sync_alt", "titulo": "Exercice 2 : Aller, venir, revenir, arriver, retourner",
+        "consigna": "Completa con *aller, venir, revenir, arriver* o *retourner* en la forma adecuada. Haz la elisión si hace falta.",
+        "items": [
+          { "n": "1", "fr": "Vous [[êtes venus|êtes venues|êtes arrivés|êtes arrivées]] en taxi ?", "es": "¿Han venido en taxi?", "por_que": "Se pregunta cómo han llegado hasta aquí: *venir*, con *être*. *Vous êtes arrivés* también es correcto, pero repite el verbo de la frase anterior." },
+          { "n": "2", "fr": "attendre, ou [[revenir]] plus tard", "es": "esperar, o volver más tarde", "por_que": "*Venir* otra vez al lugar donde está quien habla." },
+          { "n": "3", "fr": "je dois [[retourner]] au marché", "es": "tengo que volver al mercado", "por_que": "*Aller* otra vez: quien habla ya no está en el mercado. «Por tercera vez» lo confirma." },
+          { "n": "4", "fr": "les hommes se [[retournent]] sur son passage", "es": "los hombres se vuelven a su paso", "por_que": "*Se retourner* = girar la cabeza." },
+          { "n": "5", "fr": "Voilà, voilà : [[j'arrive|je viens]] !", "es": "¡Ya va, ya va: ya voy!", "por_que": "Para responder a una llamada, *J'arrive !*, con elisión. *Je viens !* es posible, pero menos frecuente." },
+          { "n": "6", "fr": "je l'ai [[retourné]] de l'autre côté", "es": "le he dado la vuelta", "por_que": "*Retourner quelque chose* = dar la vuelta, con *avoir*." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "rule", "titulo": "Exercice 3 : Choisissez",
+        "consigna": "Escribe la opción correcta. El número 1 (*viens*) está resuelto en el libro.",
+        "items": [
+          { "n": "2", "fr": "[[arrivés]] depuis trois jours", "opciones": "arrivés / venus", "es": "llegados hace tres días", "por_que": "Con *depuis*, nunca *venir*." },
+          { "n": "3", "fr": "ici, je [[reviens]] !", "opciones": "retourne / reviens", "es": "aquí, ¡ahora vuelvo!", "por_que": "Vuelvo al mismo lugar donde estoy (*ici*): *revenir*." },
+          { "n": "4", "fr": "[[emmène]] le chien", "opciones": "emporte / emmène", "es": "llévate al perro", "por_que": "Un animal: *emmener*." },
+          { "n": "5", "fr": "parti sans [[emporter]] de valise", "opciones": "emporter / emmener", "es": "se fue sin llevarse una maleta", "por_que": "Un objeto: *emporter*." },
+          { "n": "6", "fr": "Le bateau [[arrivera]] demain", "opciones": "arrivera / viendra", "es": "El barco llegará mañana", "por_que": "Se anuncia el final del trayecto, con una hora precisa: *arriver*." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "directions_bike", "titulo": "Exercice 4 : Les moyens de transport",
+        "consigna": "Pon la preposición que falta delante de cada medio de transporte.",
+        "items": [
+          { "n": "4a", "fr": "ni [[en]] métro", "es": "ni en metro", "por_que": "Transporte técnico: *en*." },
+          { "n": "4b", "fr": "ni [[en|par le]] train", "es": "ni en tren", "por_que": "*En train* o *par le train*. Sin artículo, *par train* es para mercancías." },
+          { "n": "4c", "fr": "ni [[en]] bus", "es": "ni en autobús", "por_que": "Transporte técnico: *en*." },
+          { "n": "4d", "fr": "j'irai [[à]] pied", "es": "iré a pie", "por_que": "El cuerpo: *à*." },
+          { "n": "4e", "fr": "j'irai [[à|en]] vélo", "es": "iré en bicicleta", "por_que": "Con *vélo*, *à* o *en*." },
+          { "n": "4f", "fr": "j'irai [[à]] cheval", "es": "iré a caballo", "por_que": "Un animal: *à*." },
+          { "n": "4g", "fr": "j'irai [[en]] rollers", "es": "iré en patines", "por_que": "Es un calzado con ruedas: *en*." },
+          { "n": "4h", "fr": "j'irai [[en|à]] scooter", "es": "iré en scooter", "por_que": "Transporte técnico: *en*. También se dice *à scooter*, como *à moto*." },
+          { "n": "4i", "fr": "j'irai [[en|à]] trottinette", "es": "iré en patinete", "por_que": "Lo más corriente es *en*. *À trottinette* también es correcto, como *à vélo*." },
+          { "n": "4j", "fr": "j'irai [[à|en]] ski", "es": "iré esquiando", "por_que": "Con *ski*, *à* o *en*." },
+          { "n": "4k", "fr": "j'irai [[à|en]] moto", "es": "iré en moto", "por_que": "Con *moto*, *à* o *en*." },
+          { "n": "4l", "fr": "j'irai [[en]] deltaplane", "es": "iré en ala delta", "por_que": "Transporte técnico: *en*." },
+          { "n": "4m", "fr": "j'irai [[à]] dos de chameau", "es": "iré en camello", "por_que": "*À dos de* + animal." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "local_cafe", "titulo": "Exercice 5 : Migraine et chocolat",
+        "consigna": "Verbos del libro: *aller, venir, rentrer, apporter, emporter, rapporter, emmener, ramener, aller chercher, passer prendre, déposer*. Cuida el tiempo y el modo. El primer hueco (*va*) está resuelto.",
+        "items": [
+          { "n": "5a", "fr": "Je préférerais qu'on [[aille]] chez toi", "es": "Preferiría que fuéramos a tu casa", "por_que": "Ninguno de los dos está allí ahora: *aller*. Tras *je préférerais que*, subjuntivo." },
+          { "n": "5b", "fr": "la femme de ménage [[vient]] chez moi", "es": "la señora de la limpieza viene a mi casa", "por_que": "Hacia la casa de quien habla: *venir*." },
+          { "n": "5c", "fr": "Et si on [[allait]] au café", "es": "¿Y si fuéramos al café?", "por_que": "Otro lugar: *aller*. *Et si* + imperfecto sirve para proponer." },
+          { "n": "5d", "fr": "Allez, on [[va]] chez Marco !", "es": "¡Anda, vamos a casa de Marco!", "por_que": "Otro lugar: *aller*." },
+          { "n": "5e", "fr": "pour qu'elle [[vienne]] nous rejoindre", "es": "para que venga a reunirse con nosotros", "por_que": "Hacia nosotros: *venir*. *Pour que* pide subjuntivo." },
+          { "n": "5f", "fr": "je lui dis d'[[apporter]] un cachet", "es": "le digo que traiga una pastilla", "por_que": "Viene con un objeto: *apporter*." },
+          { "n": "5g", "fr": "j'ai [[rapporté|ramené]] de Chine", "es": "lo traje de China", "por_que": "Volver con un objeto: *rapporter*. *Ramené* es muy corriente al hablar." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "task_alt", "titulo": "Exercice 5 (suite) : Mille choses",
+        "consigna": "Los mismos verbos, en *passé composé*. El primer hueco (*emmené*) está resuelto. Escribe solo el participio.",
+        "items": [
+          { "n": "5h", "fr": "j'ai [[emmené|déposé]] le chat chez le vétérinaire", "es": "llevé al gato al veterinario", "por_que": "Ir con un animal: *emmener*. *Déposé* es posible si lo dejas allí." },
+          { "n": "5i", "fr": "je lui ai [[apporté]] un gâteau", "es": "le llevé un pastel", "por_que": "Es un regalo: siempre *apporter*." },
+          { "n": "5j", "fr": "j'ai [[déposé|emmené|amené]] la voiture au garage", "es": "dejé el coche en el taller", "por_que": "*Déposer* = llevar y dejar. *Emmené* también vale para un vehículo, y *amené* es el verbo del ejemplo de la página 20." },
+          { "n": "5k", "fr": "j'ai [[rapporté|déposé|ramené]] les livres à la bibliothèque", "es": "devolví los libros a la biblioteca", "por_que": "Los libros vuelven a su sitio: *rapporter*. *Déposé* y, al hablar, *ramené* también son posibles." },
+          { "n": "5l", "fr": "j'ai [[ramené]] les enfants à la maison", "es": "llevé a los niños de vuelta a casa", "por_que": "Personas que vuelven al punto de partida: *ramener*." },
+          { "n": "5m", "fr": "je n'avais pas [[emporté]] de parapluie", "es": "no me había llevado el paraguas", "por_que": "Salir de casa con un objeto: *emporter*." },
+          { "n": "5n", "fr": "je suis [[allé chercher|allée chercher|passé prendre|passée prendre]] ma cousine à l'aéroport", "es": "fui a recoger a mi prima al aeropuerto", "por_que": "Es el objetivo del viaje: *aller chercher*. *Passer prendre* también es correcto." },
+          { "n": "5o", "fr": "je l'ai [[déposée|emmenée]] à son hôtel", "es": "la dejé en su hotel", "por_que": "La llevas a su destino: *déposer*. El complemento *l'* (la prima) va delante: participio en femenino." },
+          { "n": "5p", "fr": "je suis [[passé prendre|passée prendre|allé chercher|allée chercher]] Jo au bureau", "es": "pasé a recoger a Jo a la oficina", "por_que": "Queda de camino (*sur le chemin du retour*): *passer prendre*. *Aller chercher* también es correcto." },
+          { "n": "5q", "fr": "nous sommes [[rentrés|rentrées]] chez nous", "es": "volvimos a casa", "por_que": "Volver a casa: *rentrer*, con *être* y concordancia en plural." }
+        ]
+      }
+    ]
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases", "icono": "checklist", "titulo": "Exercice 1 : Discrimination binaire simple",
+        "consigna": "Choisissez l'option correcte entre les deux propositions.",
+        "consigna_es": "Elige la opción correcta entre las dos propuestas.",
+        "items": [
+          { "fr": "Léo, on t'attend ! – [[J'arrive]] !", "opciones": "Je vais / J'arrive", "es": "¡Léo, te esperamos! – ¡Ya voy!", "por_que": "Respuesta a una llamada: *J'arrive !*" },
+          { "fr": "Samedi, on fait un pique-nique : tu [[viens]] avec nous ?", "opciones": "vas / viens", "es": "El sábado hacemos un pícnic: ¿vienes con nosotros?", "por_que": "Te unes a mi grupo: *venir*." },
+          { "fr": "Mon frère est [[arrivé]] depuis deux jours.", "opciones": "venu / arrivé", "es": "Mi hermano llegó hace dos días.", "por_que": "*Venir* no admite *depuis*." },
+          { "fr": "J'ai oublié mes clés au bureau : je dois y [[retourner]].", "opciones": "revenir / retourner", "es": "Olvidé las llaves en la oficina: tengo que volver.", "por_que": "Ya no estoy en la oficina: *aller* otra vez = *retourner*." },
+          { "fr": "Si tu pars en montagne, [[emporte]] un pull.", "opciones": "emmène / emporte", "es": "Si te vas a la montaña, llévate un suéter.", "por_que": "Un objeto: *emporter*." },
+          { "fr": "Quand tu viendras, [[amène]] ton cousin.", "opciones": "apporte / amène", "es": "Cuando vengas, trae a tu primo.", "por_que": "Una persona: *amener*." },
+          { "fr": "Elle va au lycée [[à]] pied.", "opciones": "en / à", "es": "Va al instituto a pie.", "por_que": "Siempre *à pied*." },
+          { "fr": "Mes grands-parents voyagent toujours [[par le]] train.", "opciones": "par / par le", "es": "Mis abuelos viajan siempre en tren.", "por_que": "Personas: *par le train*. *Par train* es para mercancías." },
+          { "fr": "Cet été, nous [[sommes]] retournés en Grèce.", "opciones": "avons / sommes", "es": "Este verano volvimos a Grecia.", "por_que": "Movimiento: *retourner* con *être*." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "forum", "titulo": "Exercice 2 : Questions et réponses",
+        "consigna": "Complétez avec le verbe à la forme correcte : **amener, apporter, emmener, emporter, rentrer, retourner, revenir, se retourner**.",
+        "consigna_es": "Completa con el verbo en la forma adecuada. Cada uno se usa una sola vez.",
+        "items": [
+          { "fr": "Qu'est-ce que je peux [[apporter]] pour le dîner ? – Un dessert, si tu veux.", "es": "¿Qué puedo llevar para la cena? – Un postre, si quieres.", "por_que": "Venir a tu casa con una cosa: *apporter*. El español dice «llevar» porque piensa en «ir»." },
+          { "fr": "Je peux venir avec ma sœur ? – Bien sûr, tu peux l'[[amener]].", "es": "¿Puedo ir con mi hermana? – Claro, puedes traerla.", "por_que": "Venir con una persona: *amener*." },
+          { "fr": "Où vas-tu avec le chien ? – Je l'[[emmène]] au parc.", "es": "¿Adónde vas con el perro? – Lo llevo al parque.", "por_que": "Ir con un animal: *emmener*." },
+          { "fr": "Tu pars trois jours et tu [[emportes]] deux valises ? – Oui, j'ai besoin de tout !", "es": "¿Te vas tres días y te llevas dos maletas? – ¡Sí, lo necesito todo!", "por_que": "Irse con objetos: *emporter*." },
+          { "fr": "Tu dors chez ta mère ce soir ? – Non, je préfère [[rentrer]] chez moi.", "es": "¿Duermes en casa de tu madre esta noche? – No, prefiero volver a mi casa.", "por_que": "Volver a la propia casa: *rentrer*." },
+          { "fr": "Tu t'en vas déjà ? – Non, attends-moi ici, je [[reviens]] !", "es": "¿Ya te vas? – No, espérame aquí, ¡ahora vuelvo!", "por_que": "Vuelvo a este mismo lugar: *revenir*." },
+          { "fr": "Vous avez aimé le Japon ? – Oui, nous voulons y [[retourner]] l'an prochain.", "es": "¿Les gustó Japón? – Sí, queremos volver el año que viene.", "por_que": "Ir allí otra vez: *retourner*." },
+          { "fr": "Comment l'as-tu reconnu ? – J'ai entendu sa voix derrière moi et je me suis [[retourné|retournée]].", "es": "¿Cómo lo reconociste? – Oí su voz detrás de mí y me volví.", "por_que": "Girarse: *se retourner*." }
+        ]
+      },
+      {
+        "tipo": "texto", "icono": "cottage", "titulo": "Exercice 3 : Un week-end à la campagne",
+        "consigna": "Complétez avec : **à, aller vous chercher, amenez, apportez, arrivez, déposer, emmènerons, en, venez**.",
+        "consigna_es": "Completa el correo con las expresiones propuestas. Cada una se usa una sola vez.",
+        "fr": "Chers Julie et Marc, c'est décidé : samedi, vous [[venez]] passer le week-end chez nous ! Le plus simple est de voyager [[en]] train, car il y a des travaux sur la route. Dites-moi à quelle heure vous [[arrivez]] : je peux [[aller vous chercher]] à la gare. Sinon, la maison est à dix minutes [[à]] pied. Pour le repas, tout est prêt ; [[apportez]] seulement un bon fromage. Et surtout, [[amenez]] les enfants : mon fils veut les revoir ! Dimanche, nous les [[emmènerons]] au lac. Le soir, Paul rentre à Lyon en voiture : il pourra vous [[déposer]] devant chez vous. À samedi ! Inès",
+        "es": "Queridos Julie y Marc: está decidido, ¡el sábado vienen a pasar el fin de semana a nuestra casa! Lo más sencillo es viajar en tren, porque hay obras en la carretera. Díganme a qué hora llegan: puedo ir a recogerlos a la estación. Si no, la casa está a diez minutos a pie. Para la comida, todo está listo; traigan solo un buen queso. Y sobre todo, traigan a los niños: ¡mi hijo quiere volver a verlos! El domingo los llevaremos al lago. Por la noche, Paul vuelve a Lyon en coche: podrá dejarlos delante de su casa. ¡Hasta el sábado! Inès",
+        "por_que": [
+          "Hacia la casa de quien escribe: *venir*.",
+          "Transporte técnico: *en train*.",
+          "La hora de llegada: *arriver*.",
+          "Los invitados esperan en la estación: *aller chercher*.",
+          "Siempre *à pied*.",
+          "Venir con una cosa: *apporter*.",
+          "Venir con personas: *amener*.",
+          "Ir con personas a otro lugar: *emmener*.",
+          "Llevar a alguien en coche y dejarlo en su destino: *déposer*."
+        ]
+      },
+      {
+        "tipo": "texto", "icono": "luggage", "titulo": "Exercice 4 : Le voyage de ma grand-mère",
+        "consigna": "Complétez avec : **à, aller les chercher, apporté, dépose, emmenées, emporté, par le, rentrer, retournée, revenu, s'est retourné**.",
+        "consigna_es": "Completa el relato con las expresiones propuestas. Cada una se usa una sola vez.",
+        "fr": "Ma grand-mère est née en Sicile. À dix-huit ans, elle a décidé de partir pour la France avec sa sœur. Elle n'a presque rien [[emporté]] : deux robes et une photo de ses parents. Elles ont voyagé [[par le]] train pendant deux jours. Leur cousin, qui habitait près de Marseille, avait promis d'[[aller les chercher]] à la gare, mais il s'était trompé de jour. Elles sont donc parties [[à]] pied, sous la pluie. Au bout d'une heure, un camion s'est arrêté : « Vous êtes trempées ! Je vous [[dépose]] quelque part ? » Le conducteur les a [[emmenées]] jusqu'à la maison du cousin. Le lendemain, il est [[revenu]] les voir et leur a [[apporté]] des oranges. Quand il est reparti, ma grand-mère le regardait par la fenêtre ; au coin de la rue, il [[s'est retourné]] et lui a souri. C'était mon grand-père. Elle n'est [[retournée]] en Sicile que trente ans plus tard, pour un mois. « J'étais heureuse de revoir mon village, m'a-t-elle raconté, mais au bout d'une semaine, j'avais envie de [[rentrer]] : ma maison, c'était ici. »",
+        "es": "Mi abuela nació en Sicilia. A los dieciocho años decidió irse a Francia con su hermana. No se llevó casi nada: dos vestidos y una foto de sus padres. Viajaron en tren durante dos días. Su primo, que vivía cerca de Marsella, había prometido ir a recogerlas a la estación, pero se había equivocado de día. Así que se fueron a pie, bajo la lluvia. Al cabo de una hora, un camión se detuvo: «¡Están empapadas! ¿Las llevo a algún sitio?». El conductor las llevó hasta la casa del primo. Al día siguiente volvió a verlas y les trajo naranjas. Cuando se marchó, mi abuela lo miraba por la ventana; en la esquina, él se volvió y le sonrió. Era mi abuelo. Ella no volvió a Sicilia hasta treinta años después, por un mes. «Estaba feliz de volver a ver mi pueblo, me contó, pero al cabo de una semana tenía ganas de volver a casa: mi hogar estaba aquí».",
+        "por_que": [
+          "Irse con objetos: *emporter*.",
+          "Viajar en tren: *par le train*, con artículo.",
+          "Ellas llegan a la estación y él va por ellas: *aller chercher*.",
+          "*Partir à pied*.",
+          "Llevar a alguien en un vehículo: *déposer*.",
+          "Ir con personas: *emmener*. El complemento *les* va delante: femenino plural.",
+          "*Venir* otra vez, hacia ellas: *revenir*.",
+          "Un regalo: siempre *apporter*.",
+          "Girarse para mirar: *se retourner*, con *être*.",
+          "Ir allí otra vez: *retourner*, con *être* y concordancia.",
+          "Volver a su casa: *rentrer*."
+        ]
+      },
+      {
+        "tipo": "redaccion", "icono": "draw", "titulo": "Exercice 5 : Une invitation",
+        "fr": "Vous invitez un ami étranger à passer quelques jours chez vous. Expliquez-lui comment venir, ce qu'il doit apporter et où vous l'emmènerez. Utilisez au moins six verbes de la leçon.",
+        "es": "Invita a un amigo extranjero a pasar unos días en su casa. Explíquele cómo llegar, qué debe traer y adónde lo llevará. Utilice al menos seis verbos de la lección.",
+        "ayuda": "Rédigez ici votre texte (venir, arriver, aller chercher, apporter, amener, emmener, rentrer)...",
+        "modelo_fr": "Cher Tom, je suis ravie que tu **viennes** me voir en juillet ! De Paris, le plus rapide est de voyager **en** train. Quand tu **arriveras**, appelle-moi : j'**irai** te **chercher** à la gare. **Apporte** un maillot de bain et de bonnes chaussures, car nous marcherons beaucoup. Tu peux aussi **amener** ta sœur, il y a de la place pour tout le monde. Le premier jour, je vous **emmènerai** au marché, puis nous ferons le tour de l'île **à** vélo. Je connais un petit restaurant où je **retourne** chaque été ; tu vas l'adorer. Et le dernier soir, nous **rentrerons** tard, c'est promis ! Je t'embrasse, Elena",
+        "modelo_es": "Querido Tom: ¡estoy encantada de que vengas a verme en julio! Desde París, lo más rápido es viajar en tren. Cuando llegues, llámame: iré a recogerte a la estación. Trae un traje de baño y buenos zapatos, porque caminaremos mucho. También puedes traer a tu hermana, hay sitio para todos. El primer día los llevaré al mercado y luego daremos la vuelta a la isla en bicicleta. Conozco un pequeño restaurante al que vuelvo todos los veranos; te va a encantar. Y la última noche volveremos tarde a casa, ¡prometido! Un abrazo, Elena"
+      }
+    ]
+  }
+}
