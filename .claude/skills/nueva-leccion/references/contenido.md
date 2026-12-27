@@ -35,7 +35,7 @@ Fallos reales que conviene vigilar: pleonasmos (*reculer en arrière*), un hueco
 
 **Todo el francés debe poder oírse**, porque así lo quiere el usuario: marca cada palabra francesa de las explicaciones, notas y títulos con `*…*` o `__…__`. El español citado va entre «» (con voz francesa sonaría mal). Las formas incorrectas van con `~~…~~` y no suenan, para no enseñar el error al oído.
 
-No juntes negrita y cursiva (`***`). Mayúsculas, tildes que falten y tipo de apóstrofo no cuentan al corregir: no hace falta añadir variantes por eso.
+No juntes negrita y cursiva (`***`). Mayúsculas y tipo de apóstrofo no cuentan al corregir. Una tilde o un guion olvidados tampoco quitan el punto, y la página muestra la forma correcta; la tilde solo se exige cuando cambia la palabra (*là, à, où, dès, sûr*…, o una *é* final como *rapporté*). No añadas variantes por eso. La lista está en `js/lecon-commun.js`: amplíala si la lección practica otra pareja.
 
 ## Campos de teoría
 

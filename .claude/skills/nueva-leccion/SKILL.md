@@ -89,7 +89,7 @@ node .claude/skills/nueva-leccion/scripts/probar.js 4 "<carpeta temporal>/captur
 - `probar.js` abre la lección en un navegador. **Mira las capturas**: ninguna prueba automática ve si algo queda feo.
 - Las lecciones se abren en modo claro; el oscuro se activa con el botón de arriba. Así lo quiere el usuario.
 - Corrige siempre en `leccion.json` y vuelve a generar. No edites a mano el HTML ni el Markdown: el siguiente cambio los sobrescribe.
-- Si el fallo está en un script, en la plantilla (`assets/plantilla.html`), en `css/lecon.css` o en `js/lecon.js`, arréglalo allí y vuelve a probar también una lección anterior, porque todas lo comparten. Las lecciones 1 y 2 llevan sus estilos dentro y no se generan así.
+- Si el fallo está en un script, en la plantilla (`assets/plantilla.html`), en `css/lecon.css` o en `js/lecon.js`, arréglalo allí y vuelve a probar también una lección anterior, porque todas lo comparten. `js/lecon-commun.js` (tildes y botón flotante) sirve también a las lecciones 1 y 2, que por lo demás llevan sus estilos dentro y no se generan así.
 
 ### 6. Entregar
 

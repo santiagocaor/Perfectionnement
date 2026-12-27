@@ -81,6 +81,26 @@ const contraste = () => {
     ver(!r.vacias && !r.falsas, 'se rechazan respuestas vacías o inventadas');
     ver(r.progreso.startsWith(`${r.n} / ${r.n} `), 'la barra de progreso llega al total', r.progreso);
     ver(!r.js, 'los botones no tienen código roto', String(r.js));
+    const tildes = await p.evaluate(() => {
+      const o = { mal: [], n: 0 };
+      const quitar = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      for (const i of document.querySelectorAll('.input-profrance[data-answers]')) {
+        const todas = i.dataset.answers.split('|');
+        for (const a of todas) {
+          const v = quitar(a);
+          if (v === a || todas.includes(v)) continue;
+          o.n++;
+          const exigida = /(^|[ '-])(à|là|où|dès|sûr|dû)(?=$|[ '-])|ée?s?(?=$|[ '-])/.test(a);
+          i.value = v; i.dispatchEvent(new Event('input', { bubbles: true })); checkExercise(i.closest('.exercise-block').id);
+          const nota = i.nextElementSibling;
+          if (i.classList.contains('is-correct') === exigida || !nota || !nota.matches('.accent-note')) o.mal.push(v);
+          i.value = todas[0]; i.dispatchEvent(new Event('input', { bubbles: true }));
+          if (i.nextElementSibling && i.nextElementSibling.matches('.accent-note')) o.mal.push('nota sin borrar: ' + v);
+        }
+      }
+      return o;
+    });
+    ver(!tildes.mal.length, `las tildes se exigen solo donde cambian la palabra (${tildes.n} casos)`, tildes.mal.join(', '));
     const voz = await p.evaluate(() => {
       const original = window.speakText, o = { mudos: [], sin: [] };
       let dicho;
@@ -112,6 +132,29 @@ const contraste = () => {
       const ancho = await p.evaluate(() => document.documentElement.scrollWidth);
       ver(ancho <= w, `sin desplazamiento horizontal a ${w} px`, String(ancho));
     }
+    await p.setViewportSize({ width: 375, height: 812 });
+    const tapados = await p.evaluate(async () => {
+      const fab = document.getElementById('miniSommaireFab'), malos = [];
+      const espera = () => new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+      document.documentElement.style.scrollBehavior = 'auto';
+      let vistos = 0;
+      for (const b of document.querySelectorAll('.btn-reset-m3, .btn-verify-m3, .audio-icon-btn, .input-profrance')) {
+        const r = b.getBoundingClientRect(), f = fab.getBoundingClientRect();
+        if (!r.width || r.right <= f.left || r.left >= f.right) continue;
+        window.scrollBy(0, r.top + r.height / 2 - (f.top + f.height / 2));
+        await espera();
+        const q = b.getBoundingClientRect(), x = Math.min(q.right, f.right) - 3, y = q.top + q.height / 2;
+        // Lo que queda recortado por una tabla con desplazamiento no se ve: no cuenta
+        const pila = document.elementsFromPoint(x, y);
+        if (!pila.some(e => b.contains(e))) continue;
+        vistos++;
+        if (fab.contains(pila[0])) malos.push(b.textContent.trim().slice(0, 20) || b.className);
+      }
+      window.scrollTo(0, 0); await espera();
+      return { malos, vistos, visible: !document.getElementById('miniSommaireWrapper').classList.contains('efface') };
+    });
+    ver(tapados.vistos && !tapados.malos.length, `el botón flotante no tapa controles en el móvil (${tapados.vistos} comprobados)`, tapados.malos.slice(0, 5).join(' | '));
+    await p.setViewportSize({ width: 1280, height: 900 });
     for (const modo of ['light', 'dark']) {
       if (modo === 'dark') await p.click('#themeToggleBtn');
       await p.reload({ waitUntil: 'load' });

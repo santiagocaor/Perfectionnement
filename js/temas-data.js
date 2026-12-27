@@ -82,9 +82,9 @@ const COURS_DATA = {
           title: "JOINDRE, REJOINDRE, PARTIR, QUITTER",
           subtitle: "Verbes du voyage (2)",
           page: "22",
-          status: "planned",
-          url: "Clases/07-joindre-rejoindre-partir-quitter.html",
-          tags: ["verbes", "quitter", "partir", "rejoindre"]
+          status: "ready",
+          url: "Clases/a-le-lieu/07-joindre-rejoindre-partir-quitter/07-joindre-rejoindre-partir-quitter.html",
+          tags: ["verbes", "quitter", "partir", "rejoindre", "mouvement", "voyage", "joindre", "rencontrer", "retrouver", "s'en aller", "se rendre", "regagner", "descendre", "bouger", "se déplacer", "marcher", "conduire", "voyager"]
         },
         {
           id: "a-08",
@@ -92,9 +92,9 @@ const COURS_DATA = {
           title: "EN CHINE, AU CHILI, À CUBA",
           subtitle: "Villes, pays, continents, îles",
           page: "24",
-          status: "planned",
-          url: "Clases/08-en-chine-au-chili-a-cuba.html",
-          tags: ["pays", "villes", "géographie", "prépositions"]
+          status: "ready",
+          url: "Clases/a-le-lieu/08-en-chine-au-chili-a-cuba/08-en-chine-au-chili-a-cuba.html",
+          tags: ["pays", "villes", "géographie", "prépositions", "continents", "îles", "article", "à", "en", "au", "aux", "du", "de", "origine", "nationalités", "majuscule"]
         },
         {
           id: "a-09",
@@ -102,9 +102,9 @@ const COURS_DATA = {
           title: "EN Provence, DANS le Var, AU Québec",
           subtitle: "Régions, provinces, départements, États",
           page: "26",
-          status: "planned",
-          url: "Clases/09-en-provence-dans-le-var-au-quebec.html",
-          tags: ["régions", "provinces", "départements"]
+          status: "ready",
+          url: "Clases/a-le-lieu/09-en-provence-dans-le-var-au-quebec/09-en-provence-dans-le-var-au-quebec.html",
+          tags: ["régions", "provinces", "départements", "prépositions", "États", "en", "dans le", "dans la", "au", "origine", "ailleurs", "quelque part", "partout", "nulle part", "lieu", "endroit", "place", "points cardinaux"]
         },
         {
           id: "a-rec-1",

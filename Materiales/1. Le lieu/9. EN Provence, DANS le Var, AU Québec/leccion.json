@@ -1,0 +1,1190 @@
+{
+  "id": "a-09",
+  "subtitulo_es": "Regiones, provincias, departamentos y estados: *en, dans le, dans la, dans les, au*, y otras palabras de lugar",
+  "minutos": 45,
+  "tags": [
+    "prépositions",
+    "régions",
+    "provinces",
+    "départements",
+    "États",
+    "en",
+    "dans le",
+    "dans la",
+    "au",
+    "origine",
+    "ailleurs",
+    "quelque part",
+    "partout",
+    "nulle part",
+    "lieu",
+    "endroit",
+    "place",
+    "points cardinaux"
+  ],
+  "tachados": [
+    {
+      "libro": "À quelle place aimeriez-vous vivre ?",
+      "patrones": [
+        "À quelle place",
+        "à quelle place"
+      ]
+    }
+  ],
+  "intro": [
+    "«Vivo en Bretaña, en el Var, en Quebec». En español basta con «en». En francés, cada lugar pide algo distinto: *en Bretagne*, *dans le Var*, *au Québec*. La diferencia ya no depende solo del género, como en la lección 8, sino también del tipo de territorio.",
+    "La segunda trampa es la palabra «lugar». El francés la reparte entre *lieu*, *endroit* y *place*. Y *place* engaña: no es el sitio donde vives, sino la plaza del pueblo, un asiento o el espacio libre."
+  ],
+  "regla": {
+    "titulo": "Las 4 preguntas que resuelven la duda",
+    "puntos": [
+      "**¿Es una región o un estado femenino?** *En*: *en Alsace*.",
+      "**¿Es masculino o plural?** *Dans* + artículo: *dans le Montana, dans les Alpes*.",
+      "**¿Es un departamento francés?** *Dans* + artículo, también si es femenino: *dans la Sarthe*.",
+      "**¿Es una provincia canadiense?** Regla de los países: *au Québec, en Ontario*."
+    ]
+  },
+  "contraste_raiz": {
+    "texto": "El mismo «en» del español, cuatro soluciones en francés:",
+    "pares": [
+      {
+        "es": "Vivo **en** Normandía.",
+        "fr": "J'habite **en** Normandie."
+      },
+      {
+        "es": "Vivo **en** el Jura.",
+        "fr": "J'habite **dans le** Jura."
+      },
+      {
+        "es": "Vivo **en** la Sarthe.",
+        "fr": "J'habite **dans la** Sarthe."
+      },
+      {
+        "es": "Vivo **en** Quebec, la provincia.",
+        "fr": "J'habite **au** Québec."
+      }
+    ]
+  },
+  "tabla": [
+    {
+      "caso": "Región o estado femenino",
+      "estructura": "en",
+      "color": 1,
+      "criterio": "Casi todos terminan en *e*",
+      "fr": "Ils ont une ferme **en** Normandie.",
+      "es": "Tienen una granja en Normandía."
+    },
+    {
+      "caso": "Región o estado masculino",
+      "estructura": "dans le",
+      "color": 2,
+      "criterio": "Terminan en consonante o en otra vocal",
+      "fr": "Elle est née **dans le** Montana.",
+      "es": "Nació en Montana."
+    },
+    {
+      "caso": "Masculino que empieza por vocal",
+      "estructura": "dans l'",
+      "color": 2,
+      "criterio": "Estados y condados",
+      "fr": "Il enseigne **dans l'**Oregon.",
+      "es": "Da clases en Oregón.",
+      "audio": "dans l'Oregon"
+    },
+    {
+      "caso": "Nombre en plural",
+      "estructura": "dans les",
+      "color": 2,
+      "criterio": "Regiones, montañas, departamentos",
+      "fr": "Nous skions **dans les** Alpes.",
+      "es": "Esquiamos en los Alpes."
+    },
+    {
+      "caso": "Departamento francés femenino",
+      "estructura": "dans la",
+      "color": 2,
+      "criterio": "No sigue la regla de las regiones: *dans la Drôme, dans la Marne, dans la Creuse, dans la Meuse*",
+      "fr": "Reims se trouve **dans la** Marne.",
+      "es": "Reims está en el departamento de la Marne."
+    },
+    {
+      "caso": "Departamento que empieza por vocal",
+      "estructura": "dans l'",
+      "color": 2,
+      "criterio": "*L'Aude, l'Ardèche, l'Oise*",
+      "fr": "On fait du canoë **dans l'**Ardèche.",
+      "es": "Se practica canoa en Ardèche.",
+      "audio": "dans l'Ardèche"
+    },
+    {
+      "caso": "Masculinos a pesar de la -e",
+      "estructura": "le Maine, le Finistère",
+      "color": 2,
+      "criterio": "También *le Vaucluse*",
+      "fr": "Brest est **dans le** Finistère.",
+      "es": "Brest está en el Finistère."
+    },
+    {
+      "caso": "Estados con dos construcciones",
+      "estructura": "dans le Texas / au Texas",
+      "color": 2,
+      "criterio": "También *dans le Colorado* o *au Colorado*",
+      "fr": "Ma cousine étudie **au** Texas.",
+      "es": "Mi prima estudia en Texas."
+    },
+    {
+      "caso": "Provincia canadiense",
+      "estructura": "au / en",
+      "color": 1,
+      "criterio": "Como los países: *au Yukon, au Manitoba, en Ontario, en Alberta*",
+      "fr": "Il a trouvé du travail **en** Alberta.",
+      "es": "Encontró trabajo en Alberta."
+    },
+    {
+      "caso": "La excepción canadiense",
+      "estructura": "en Saskatchewan",
+      "color": 1,
+      "criterio": "Femenino, aunque no termina en *-e*",
+      "fr": "L'hiver est rude **en** Saskatchewan.",
+      "es": "El invierno es duro en Saskatchewan."
+    },
+    {
+      "caso": "Guadalupe y Martinica",
+      "estructura": "en / à la",
+      "color": 1,
+      "criterio": "Las dos formas valen",
+      "fr": "Ils passent Noël **à la** Martinique.",
+      "es": "Pasan la Navidad en Martinica."
+    },
+    {
+      "caso": "La Guayana Francesa",
+      "estructura": "en Guyane",
+      "color": 1,
+      "criterio": "No es una isla",
+      "fr": "La fusée décolle **en** Guyane.",
+      "es": "El cohete despega en la Guayana Francesa."
+    },
+    {
+      "caso": "La isla de la Reunión",
+      "estructura": "à la Réunion",
+      "color": 1,
+      "criterio": "Única forma posible",
+      "fr": "On cultive la vanille **à la** Réunion.",
+      "es": "En la isla de la Reunión se cultiva vainilla."
+    },
+    {
+      "caso": "Origen masculino",
+      "estructura": "du",
+      "color": 2,
+      "criterio": "*De + le*",
+      "fr": "Ce miel vient **du** Var.",
+      "es": "Esta miel viene del Var."
+    },
+    {
+      "caso": "Origen femenino",
+      "estructura": "de",
+      "color": 1,
+      "criterio": "Sin artículo",
+      "fr": "Mes voisins viennent **de** Bretagne.",
+      "es": "Mis vecinos vienen de Bretaña."
+    },
+    {
+      "caso": "Origen delante de vocal",
+      "estructura": "de l' / d'",
+      "color": 1,
+      "criterio": "Se puede conservar el artículo para que se entienda mejor: *de l'Aude*. Igual con *d'Inde* o *de l'Inde*",
+      "fr": "Ces châtaignes viennent **de l'**Ardèche.",
+      "es": "Estas castañas vienen de Ardèche.",
+      "audio": "de l'Ardèche"
+    },
+    {
+      "caso": "Nombre de una región",
+      "estructura": "le Nord, le Centre",
+      "color": 2,
+      "criterio": "Es un nombre propio: con mayúscula",
+      "fr": "Lille est la grande ville **du Nord**.",
+      "es": "Lille es la gran ciudad del Norte."
+    },
+    {
+      "caso": "Punto cardinal",
+      "estructura": "au nord de",
+      "color": 1,
+      "criterio": "Con minúscula: *dans le nord de la France*",
+      "fr": "Lille est **au nord de** Paris.",
+      "es": "Lille está al norte de París."
+    },
+    {
+      "caso": "País frente a ciudad del mismo nombre",
+      "estructura": "au Luxembourg / à Luxembourg",
+      "color": 1,
+      "criterio": "El país o la provincia sigue su regla; la ciudad, siempre *à*. Igual: *en Andorre* y *à Andorre*",
+      "fr": "Elle vit **au Luxembourg**, mais pas **à Luxembourg**.",
+      "es": "Vive en Luxemburgo, pero no en la ciudad de Luxemburgo."
+    },
+    {
+      "caso": "Avignon",
+      "estructura": "à Avignon",
+      "color": 1,
+      "criterio": "*En Avignon* se decía cuando era territorio del papa",
+      "fr": "Le festival a lieu **à** Avignon en juillet.",
+      "es": "El festival se celebra en Aviñón en julio."
+    },
+    {
+      "caso": "En otro lugar",
+      "estructura": "ailleurs / autre part",
+      "color": 1,
+      "criterio": "Sinónimos",
+      "fr": "Ce café est fermé, allons **ailleurs**.",
+      "es": "Este café está cerrado, vamos a otro sitio."
+    },
+    {
+      "caso": "En algún lugar",
+      "estructura": "quelque part",
+      "color": 1,
+      "criterio": "Lugar sin precisar",
+      "fr": "Je t'ai déjà vu **quelque part**.",
+      "es": "Ya te he visto en alguna parte."
+    },
+    {
+      "caso": "En todos los lugares",
+      "estructura": "partout",
+      "color": 1,
+      "criterio": "En ninguno: *nulle part*, con *ne*",
+      "fr": "Il y a des travaux **partout**.",
+      "es": "Hay obras por todas partes."
+    },
+    {
+      "caso": "Lugar, en lengua formal",
+      "estructura": "le lieu",
+      "color": 2,
+      "criterio": "Documentos y expresiones fijas",
+      "fr": "Indiquez la date et le **lieu** de l'accident.",
+      "es": "Indique la fecha y el lugar del accidente."
+    },
+    {
+      "caso": "Lugar, en lengua corriente",
+      "estructura": "un endroit",
+      "color": 2,
+      "criterio": "La palabra de todos los días",
+      "fr": "C'est l'**endroit** idéal pour lire.",
+      "es": "Es el lugar ideal para leer."
+    },
+    {
+      "caso": "Plaza de una ciudad",
+      "estructura": "une place",
+      "color": 2,
+      "criterio": "También un asiento o espacio libre",
+      "fr": "Le marché est sur la **place** de l'église.",
+      "es": "El mercado está en la plaza de la iglesia."
+    }
+  ],
+  "modulos": [
+    {
+      "titulo": "*En* vs. *dans le*",
+      "grupos": [
+        {
+          "idea": "__En__: región o estado femenino.",
+          "ejemplos": [
+            {
+              "fr": "Ils se sont rencontrés **en** Andalousie.",
+              "es": "Se conocieron en Andalucía.",
+              "nota": "*L'Andalousie*, femenino."
+            },
+            {
+              "fr": "Elle possède un vignoble **en** Californie.",
+              "es": "Tiene un viñedo en California.",
+              "nota": "*La Californie*."
+            }
+          ]
+        },
+        {
+          "idea": "__Dans le__: región o estado masculino.",
+          "ejemplos": [
+            {
+              "fr": "Ils élèvent des chevaux **dans le** Kentucky.",
+              "es": "Crían caballos en Kentucky.",
+              "nota": "*Le Kentucky*."
+            },
+            {
+              "fr": "On a randonné **dans le** Devon.",
+              "es": "Hicimos senderismo en Devon.",
+              "nota": "Un condado inglés."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Región (*en*) vs. Departamento (*dans la*)",
+      "grupos": [
+        {
+          "idea": "**Región**: *en* si es femenina.",
+          "ejemplos": [
+            {
+              "fr": "Colmar est **en** Alsace.",
+              "es": "Colmar está en Alsacia.",
+              "nota": "Una región."
+            }
+          ]
+        },
+        {
+          "idea": "**Departamento**: *dans* con el artículo, aunque sea femenino.",
+          "ejemplos": [
+            {
+              "fr": "Verdun est **dans la** Meuse.",
+              "es": "Verdún está en el departamento de la Meuse.",
+              "nota": "Femenino, pero departamento."
+            },
+            {
+              "fr": "Nice est **dans les** Alpes-Maritimes.",
+              "es": "Niza está en los Alpes Marítimos.",
+              "nota": "Plural."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Provincia canadiense vs. Estado de Estados Unidos",
+      "grupos": [
+        {
+          "idea": "**Canadá**: como los países.",
+          "ejemplos": [
+            {
+              "fr": "Le français est la langue officielle **au** Québec.",
+              "es": "El francés es la lengua oficial en Quebec.",
+              "nota": "Masculino con consonante: *au*."
+            },
+            {
+              "fr": "Toronto se trouve **en** Ontario.",
+              "es": "Toronto está en Ontario.",
+              "nota": "Masculino con vocal: *en*."
+            }
+          ]
+        },
+        {
+          "idea": "**Estados Unidos**: como las regiones.",
+          "ejemplos": [
+            {
+              "fr": "Chicago se trouve **dans l'**Illinois.",
+              "es": "Chicago está en Illinois.",
+              "nota": "Masculino con vocal: *dans l'*."
+            },
+            {
+              "fr": "Miami se trouve **en** Floride.",
+              "es": "Miami está en Florida.",
+              "nota": "Femenino: *en*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Ailleurs* vs. *quelque part, partout, nulle part*",
+      "grupos": [
+        {
+          "idea": "__Ailleurs__: en otro sitio.",
+          "ejemplos": [
+            {
+              "fr": "Ma sœur ne se plaît pas ici : elle veut vivre **ailleurs**.",
+              "es": "Mi hermana no está a gusto aquí: quiere vivir en otro sitio.",
+              "nota": "= *autre part*."
+            }
+          ]
+        },
+        {
+          "idea": "__Quelque part, partout, nulle part__: en alguno, en todos, en ninguno.",
+          "ejemplos": [
+            {
+              "fr": "Mon passeport est **quelque part** dans ce tiroir.",
+              "es": "Mi pasaporte está en algún lugar de este cajón.",
+              "nota": "Existe, pero no sé dónde."
+            },
+            {
+              "fr": "Je **ne** trouve mes lunettes **nulle part**.",
+              "es": "No encuentro mis gafas en ninguna parte.",
+              "nota": "Con *ne*, sin *pas*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Endroit* vs. *lieu* vs. *place*",
+      "grupos": [
+        {
+          "idea": "__Endroit__ y __lieu__: el sitio donde algo está o pasa.",
+          "ejemplos": [
+            {
+              "fr": "Tu connais un **endroit** calme pour travailler ?",
+              "es": "¿Conoces un lugar tranquilo para trabajar?",
+              "nota": "Lengua corriente."
+            },
+            {
+              "fr": "Précisez votre **lieu** de résidence.",
+              "es": "Indique su lugar de residencia.",
+              "nota": "Formularios y expresiones fijas."
+            }
+          ]
+        },
+        {
+          "idea": "__Place__: plaza, asiento o espacio libre.",
+          "ejemplos": [
+            {
+              "fr": "Il reste deux **places** au premier rang.",
+              "es": "Quedan dos asientos en la primera fila.",
+              "nota": "Asiento."
+            },
+            {
+              "fr": "Il n'y a plus de **place** dans le coffre.",
+              "es": "Ya no hay sitio en el maletero.",
+              "nota": "Espacio libre, sin artículo."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pares": [
+    {
+      "titulo": "Provincia vs. Ciudad",
+      "a": {
+        "fr": "Je pars **au** Québec.",
+        "es": "Me voy a Quebec, la provincia.",
+        "nota": "territorio: Montreal también está incluida"
+      },
+      "b": {
+        "fr": "Je pars **à** Québec.",
+        "es": "Me voy a Quebec, la ciudad.",
+        "nota": "ciudad: sin artículo"
+      }
+    },
+    {
+      "titulo": "Región vs. Punto cardinal",
+      "a": {
+        "fr": "Il vit **dans le Nord**.",
+        "es": "Vive en el Norte, la zona de Lille.",
+        "nota": "nombre propio, con mayúscula"
+      },
+      "b": {
+        "fr": "Il vit **dans le nord** du Brésil.",
+        "es": "Vive en el norte de Brasil.",
+        "nota": "punto cardinal, con minúscula"
+      }
+    },
+    {
+      "titulo": "Región vs. Departamento",
+      "a": {
+        "fr": "Elle travaille **en** Bretagne.",
+        "es": "Trabaja en Bretaña.",
+        "nota": "región femenina"
+      },
+      "b": {
+        "fr": "Elle travaille **dans le** Finistère.",
+        "es": "Trabaja en el Finistère.",
+        "nota": "departamento de esa región"
+      }
+    },
+    {
+      "titulo": "Lugar vs. Plaza",
+      "a": {
+        "fr": "C'est un bel **endroit**.",
+        "es": "Es un lugar bonito.",
+        "nota": "un sitio cualquiera"
+      },
+      "b": {
+        "fr": "C'est une belle **place**.",
+        "es": "Es una plaza bonita.",
+        "nota": "espacio abierto en una ciudad"
+      }
+    },
+    {
+      "titulo": "*Ailleurs* vs. *d'ailleurs*",
+      "a": {
+        "fr": "Il habite **ailleurs**.",
+        "es": "Vive en otro sitio.",
+        "nota": "lugar"
+      },
+      "b": {
+        "fr": "**D'ailleurs**, il habite ici.",
+        "es": "Por cierto, vive aquí.",
+        "nota": "añade un argumento o un detalle"
+      }
+    }
+  ],
+  "extra": [
+    {
+      "fr": "Notre entrepôt est **dans l'**Oise, à une heure de Paris.",
+      "es": "Nuestro almacén está en el Oise, a una hora de París.",
+      "nota": "departamento con vocal"
+    },
+    {
+      "fr": "Vous livrez **partout** en France ?",
+      "es": "¿Hacen envíos a toda Francia?",
+      "nota": "compras y reparto"
+    },
+    {
+      "fr": "La réunion **aura lieu** jeudi à Lyon.",
+      "es": "La reunión tendrá lugar el jueves en Lyon.",
+      "nota": "*avoir lieu* = celebrarse"
+    },
+    {
+      "fr": "Cette **place** est libre ?",
+      "es": "¿Está libre este asiento?",
+      "nota": "en el tren o en el cine"
+    }
+  ],
+  "alertas": [
+    {
+      "titulo": "Usar *place* para «lugar»",
+      "mal": [
+        "À quelle place aimeriez-vous vivre ?"
+      ],
+      "bien": "À quel endroit aimeriez-vous vivre ?",
+      "es": "¿En qué lugar le gustaría vivir?",
+      "por_que": "*Place* es una plaza, un asiento o el espacio libre. Para «lugar», *endroit* o *lieu*."
+    },
+    {
+      "titulo": "Usar *lieu* para «espacio libre»",
+      "mal": [
+        "Il n'y a pas de lieu dans ma valise."
+      ],
+      "bien": "Il n'y a pas de place dans ma valise.",
+      "es": "No hay sitio en mi maleta.",
+      "por_que": "Aquí ocurre lo contrario: el espacio disponible es *de la place*."
+    },
+    {
+      "titulo": "Conservar el artículo con una región femenina",
+      "mal": [
+        "Je vis dans la Bretagne."
+      ],
+      "bien": "Je vis en Bretagne.",
+      "es": "Vivo en Bretaña.",
+      "por_que": "Región femenina: *en*, sin artículo. El artículo vuelve si añades una precisión: *dans la Bretagne d'autrefois*."
+    },
+    {
+      "titulo": "Usar *en* con un nombre masculino",
+      "mal": [
+        "Il habite en Var."
+      ],
+      "bien": "Il habite dans le Var.",
+      "es": "Vive en el Var.",
+      "por_que": "*Le Var* es masculino: *dans le*."
+    },
+    {
+      "titulo": "Tratar Quebec como una región francesa",
+      "mal": [
+        "Elle vit dans le Québec."
+      ],
+      "bien": "Elle vit au Québec.",
+      "es": "Vive en Quebec.",
+      "por_que": "Las provincias canadienses siguen la regla de los países."
+    },
+    {
+      "titulo": "Traducir «en la Reunión» palabra por palabra",
+      "mal": [
+        "Ils vivent en la Réunion."
+      ],
+      "bien": "Ils vivent à la Réunion.",
+      "es": "Viven en la isla de la Reunión.",
+      "por_que": "*En* nunca va seguido de *la* o *le* delante del nombre de un territorio."
+    },
+    {
+      "titulo": "Traducir «en todas partes» con *parties*",
+      "mal": [
+        "J'ai cherché dans toutes les parties."
+      ],
+      "bien": "J'ai cherché partout.",
+      "es": "He buscado en todas partes.",
+      "por_que": "«Parte» en el sentido de lugar es *part*, y solo en expresiones fijas: *quelque part, nulle part, autre part*."
+    },
+    {
+      "titulo": "Añadir *pas* con *nulle part*",
+      "mal": [
+        "Je ne vais pas nulle part."
+      ],
+      "bien": "Je ne vais nulle part.",
+      "es": "No voy a ninguna parte.",
+      "por_que": "*Nulle part* ya es la negación: solo necesita *ne*."
+    }
+  ],
+  "fonetica": {
+    "titulo": "Alerta fonética: *ailleurs* y nombres de departamentos",
+    "intro": "Los nombres de lugar guardan consonantes que a veces suenan y a veces no.",
+    "items": [
+      {
+        "texto": "Ailleurs",
+        "ipa": "[ajœʁ]",
+        "es": "en otro sitio",
+        "nota": "La *s* final no suena."
+      },
+      {
+        "texto": "Endroit",
+        "ipa": "[ɑ̃dʁwa]",
+        "es": "lugar",
+        "nota": "La *t* final no suena."
+      },
+      {
+        "texto": "Dans l'Aude",
+        "ipa": "[dɑ̃ lod]",
+        "es": "en el Aude",
+        "nota": "*Au* se lee «o»."
+      },
+      {
+        "texto": "Dans le Doubs",
+        "ipa": "[dɑ̃ lə du]",
+        "es": "en el Doubs",
+        "nota": "No suenan ni la *b* ni la *s*."
+      },
+      {
+        "texto": "Dans le Gers",
+        "ipa": "[dɑ̃ lə ʒɛʁs]",
+        "es": "en el Gers",
+        "nota": "Aquí la *s* sí suena."
+      },
+      {
+        "texto": "Dans les Alpes",
+        "ipa": "[dɑ̃ le‿zalp]",
+        "es": "en los Alpes",
+        "nota": "La *s* de *les* se une a la vocal."
+      }
+    ]
+  },
+  "formulas": [
+    {
+      "emoji": "📍",
+      "titulo": "Con *lieu*",
+      "items": [
+        {
+          "fr": "avoir lieu",
+          "es": "tener lugar, celebrarse",
+          "nota": "un acontecimiento"
+        },
+        {
+          "fr": "au lieu de",
+          "es": "en lugar de",
+          "nota": "*au lieu de partir*"
+        },
+        {
+          "fr": "un lieu commun",
+          "es": "un tópico",
+          "nota": "una idea muy repetida"
+        }
+      ]
+    },
+    {
+      "emoji": "🪑",
+      "titulo": "Con *place*",
+      "items": [
+        {
+          "fr": "À ta place, je partirais",
+          "es": "yo que tú, me iría",
+          "nota": "para dar un consejo"
+        },
+        {
+          "fr": "faire de la place",
+          "es": "hacer sitio",
+          "nota": "espacio libre"
+        },
+        {
+          "fr": "sur place",
+          "es": "allí mismo, en el lugar",
+          "nota": "*manger sur place*, por ejemplo"
+        }
+      ]
+    },
+    {
+      "emoji": "🧭",
+      "titulo": "Con *part* y *ailleurs*",
+      "items": [
+        {
+          "fr": "d'ailleurs",
+          "es": "por cierto, además",
+          "nota": "no indica lugar"
+        },
+        {
+          "fr": "par ailleurs",
+          "es": "por otra parte",
+          "nota": "registro formal"
+        },
+        {
+          "fr": "de toutes parts",
+          "es": "por todos lados",
+          "nota": "registro literario"
+        }
+      ]
+    },
+    {
+      "emoji": "🇫🇷",
+      "titulo": "Usos que también oirás",
+      "items": [
+        {
+          "fr": "en région PACA",
+          "es": "en la región Provenza-Alpes-Costa Azul",
+          "nota": "*Provence-Alpes-Côte d'Azur*"
+        },
+        {
+          "fr": "en Dordogne, en Vendée",
+          "es": "en Dordoña, en Vendée",
+          "nota": "departamentos que en la práctica se usan con *en*"
+        },
+        {
+          "fr": "en Anjou, en Limousin",
+          "es": "en Anjou, en Lemosín",
+          "nota": "antiguas provincias: *en* también en masculino"
+        }
+      ]
+    }
+  ],
+  "libro": {
+    "pagina": "27",
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "music_note",
+        "titulo": "Lecture : D'où viens-tu gitan ?",
+        "consigna": "Lee la canción al principio de la página 27 y luego, sin mirarla, recupera las tres respuestas sobre el origen.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "Je viens [[de]] Bohême",
+            "es": "vengo de Bohemia",
+            "por_que": "Femenino con consonante: *de*, sin artículo."
+          },
+          {
+            "n": "b",
+            "fr": "Je viens [[d']]Italie",
+            "es": "vengo de Italia",
+            "por_que": "País femenino con vocal: *d'*."
+          },
+          {
+            "n": "c",
+            "fr": "[[De l'|D']]Andalousie",
+            "es": "de Andalucía",
+            "por_que": "Delante de vocal se puede conservar el artículo. *D'Andalousie* también es correcto."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "public",
+        "titulo": "Exercice 1 : Vies",
+        "consigna": "Completa con *à, à la, au, en* o *dans le*. *À Paris* está resuelto en el libro.",
+        "items": [
+          {
+            "n": "1",
+            "fr": "On naît [[à]] Lisbonne",
+            "es": "se nace en Lisboa",
+            "por_que": "Ciudad: *à*."
+          },
+          {
+            "n": "2",
+            "fr": "[[à La]] Havane",
+            "es": "en La Habana",
+            "por_que": "Ciudad con artículo femenino: *à La Havane*, sin contracción."
+          },
+          {
+            "n": "3",
+            "fr": "ou [[au]] Cap",
+            "es": "o en Ciudad del Cabo",
+            "por_que": "Ciudad con artículo masculino: *à + Le Cap* = *au Cap*."
+          },
+          {
+            "n": "4",
+            "fr": "On vit [[en]] Chine",
+            "es": "se vive en China",
+            "por_que": "País femenino: *en*."
+          },
+          {
+            "n": "5",
+            "fr": "ou [[en]] Pologne",
+            "es": "o en Polonia",
+            "por_que": "País femenino: *en*."
+          },
+          {
+            "n": "6",
+            "fr": "[[au]] Chili",
+            "es": "en Chile",
+            "por_que": "País masculino: *au*."
+          },
+          {
+            "n": "7",
+            "fr": "ou [[en]] Ouganda",
+            "es": "o en Uganda",
+            "por_que": "Masculino que empieza por vocal: *en*."
+          },
+          {
+            "n": "8",
+            "fr": "vivre [[en]] Catalogne",
+            "es": "vivir en Cataluña",
+            "por_que": "Región femenina: *en*."
+          },
+          {
+            "n": "9",
+            "fr": "[[en]] Floride",
+            "es": "en Florida",
+            "por_que": "Estado femenino: *en*."
+          },
+          {
+            "n": "10",
+            "fr": "ou [[dans le]] Jura",
+            "es": "o en el Jura",
+            "por_que": "Departamento y montaña, masculino: *dans le*."
+          },
+          {
+            "n": "11",
+            "fr": "passer l'été [[en]] Provence",
+            "es": "pasar el verano en Provenza",
+            "por_que": "Región femenina: *en*."
+          },
+          {
+            "n": "12",
+            "fr": "[[en]] Toscane",
+            "es": "en Toscana",
+            "por_que": "Región femenina: *en*."
+          },
+          {
+            "n": "13",
+            "fr": "ou [[dans le]] Vermont",
+            "es": "o en Vermont",
+            "por_que": "Estado masculino: *dans le*. En Quebec se oye también *au Vermont*."
+          },
+          {
+            "n": "14",
+            "fr": "passer l'hiver [[à]] Tahiti",
+            "es": "pasar el invierno en Tahití",
+            "por_que": "Isla sin artículo: *à*."
+          },
+          {
+            "n": "15",
+            "fr": "et l'automne [[à la]] Réunion",
+            "es": "y el otoño en la isla de la Reunión",
+            "por_que": "Con esta isla, solo *à la*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "shopping_basket",
+        "titulo": "Exercice 2 : Produits, pays et régions",
+        "consigna": "Une cada producto con su descripción y sigue el modelo del libro (*le parmesan*, resuelto). Escribe la preposición y el lugar.",
+        "items": [
+          {
+            "n": "2a",
+            "fr": "Le « pata negra », jambon espagnol, produit [[en Espagne]]",
+            "es": "producido en España",
+            "por_que": "*L'Espagne*, femenino: *en*."
+          },
+          {
+            "n": "2b",
+            "fr": "Le « pata negra », jambon espagnol : un produit qui vient [[d'Espagne]]",
+            "es": "un producto que viene de España",
+            "por_que": "Origen, delante de vocal: *d'*."
+          },
+          {
+            "n": "3a",
+            "fr": "Le vinho verde, vin portugais, produit [[au Portugal]]",
+            "es": "producido en Portugal",
+            "por_que": "*Le Portugal*, masculino: *au*."
+          },
+          {
+            "n": "3b",
+            "fr": "Le vinho verde, vin portugais : un produit qui vient [[du Portugal]]",
+            "es": "un producto que viene de Portugal",
+            "por_que": "Origen masculino: *du*."
+          },
+          {
+            "n": "4a",
+            "fr": "Le lapsang souchong, thé chinois, produit [[en Chine]]",
+            "es": "producido en China",
+            "por_que": "*La Chine*, femenino: *en*."
+          },
+          {
+            "n": "4b",
+            "fr": "Le lapsang souchong, thé chinois : un produit qui vient [[de Chine]]",
+            "es": "un producto que viene de China",
+            "por_que": "Origen femenino: *de*, sin artículo."
+          },
+          {
+            "n": "5a",
+            "fr": "Le calvados, alcool normand, produit [[en Normandie]]",
+            "es": "producido en Normandía",
+            "por_que": "*La Normandie*, región femenina: *en*."
+          },
+          {
+            "n": "5b",
+            "fr": "Le calvados, alcool normand : un produit qui vient [[de Normandie]]",
+            "es": "un producto que viene de Normandía",
+            "por_que": "Origen femenino: *de*."
+          },
+          {
+            "n": "6a",
+            "fr": "Le shiitaké, champignon japonais, produit [[au Japon]]",
+            "es": "producido en Japón",
+            "por_que": "*Le Japon*, masculino: *au*."
+          },
+          {
+            "n": "6b",
+            "fr": "Le shiitaké, champignon japonais : un produit qui vient [[du Japon]]",
+            "es": "un producto que viene de Japón",
+            "por_que": "Origen masculino: *du*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "map",
+        "titulo": "Exercice 3 : La carte des pays",
+        "consigna": "Este ejercicio pide observar el mapa: masculinos en azul, femeninos en rosa. Mira la terminación y el color, y escribe *le* o *la*. *Cuba* y *Madagascar* no llevan ninguno de los dos colores: no tienen artículo.",
+        "items": [
+          {
+            "n": "3a",
+            "fr": "[[la]] Bolivie",
+            "es": "Bolivia",
+            "por_que": "Termina en *-e*: femenino."
+          },
+          {
+            "n": "3b",
+            "fr": "[[le]] Venezuela",
+            "es": "Venezuela",
+            "por_que": "No termina en *-e*: masculino. Se dice *au Venezuela*."
+          },
+          {
+            "n": "3c",
+            "fr": "[[la]] Namibie",
+            "es": "Namibia",
+            "por_que": "Termina en *-e*: femenino."
+          },
+          {
+            "n": "3d",
+            "fr": "[[le]] Mozambique",
+            "es": "Mozambique",
+            "por_que": "Excepción: masculino con *-e*."
+          },
+          {
+            "n": "3e",
+            "fr": "[[la]] Mongolie",
+            "es": "Mongolia",
+            "por_que": "Termina en *-e*: femenino."
+          },
+          {
+            "n": "3f",
+            "fr": "[[le]] Kenya",
+            "es": "Kenia",
+            "por_que": "No termina en *-e*: masculino."
+          },
+          {
+            "n": "3g",
+            "fr": "[[le]] Mexique",
+            "es": "México",
+            "por_que": "Excepción: masculino con *-e*."
+          },
+          {
+            "n": "3h",
+            "fr": "[[la]] Nouvelle-Zélande",
+            "es": "Nueva Zelanda",
+            "por_que": "Termina en *-e*: femenino."
+          },
+          {
+            "n": "3i",
+            "fr": "[[le]] Kazakhstan",
+            "es": "Kazajistán",
+            "por_que": "No termina en *-e*: masculino."
+          },
+          {
+            "n": "3j",
+            "fr": "[[la]] Russie",
+            "es": "Rusia",
+            "por_que": "Termina en *-e*: femenino."
+          }
+        ]
+      }
+    ]
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "checklist",
+        "titulo": "Exercice 1 : Discrimination binaire simple",
+        "consigna": "Choisissez l'option correcte entre les deux propositions.",
+        "consigna_es": "Elige la opción correcta entre las dos propuestas.",
+        "items": [
+          {
+            "fr": "Nous avons loué une maison [[en]] Bretagne.",
+            "es": "Alquilamos una casa en Bretaña.",
+            "por_que": "Región femenina: *en*.",
+            "opciones": "dans la / en"
+          },
+          {
+            "fr": "Mon oncle est agriculteur [[dans la]] Creuse.",
+            "es": "Mi tío es agricultor en la Creuse.",
+            "por_que": "Departamento francés: *dans* + artículo.",
+            "opciones": "en la / dans la"
+          },
+          {
+            "fr": "Elle a grandi [[dans le]] Finistère.",
+            "es": "Creció en el Finistère.",
+            "por_que": "Masculino, aunque termine en *-e*.",
+            "opciones": "en / dans le"
+          },
+          {
+            "fr": "Il fait très froid [[au]] Manitoba.",
+            "es": "Hace mucho frío en Manitoba.",
+            "por_que": "Provincia canadiense: como los países.",
+            "opciones": "dans le / au"
+          },
+          {
+            "fr": "J'ai étudié un an [[en]] Saskatchewan.",
+            "es": "Estudié un año en Saskatchewan.",
+            "por_que": "La excepción: femenino sin *-e*.",
+            "opciones": "au / en"
+          },
+          {
+            "fr": "La capitale de la province se trouve [[à]] Québec.",
+            "es": "La capital de la provincia está en la ciudad de Quebec.",
+            "por_que": "Aquí es la ciudad: *à*.",
+            "opciones": "au / à"
+          },
+          {
+            "fr": "Ce cidre vient [[de]] Normandie.",
+            "es": "Esta sidra viene de Normandía.",
+            "por_que": "Origen femenino: *de*, sin artículo.",
+            "opciones": "de la / de"
+          },
+          {
+            "fr": "À quel [[endroit]] avez-vous garé la voiture ?",
+            "es": "¿En qué lugar han aparcado el coche?",
+            "por_que": "«Lugar» = *endroit*. Además, *quel* es masculino y *place* es femenino.",
+            "opciones": "place / endroit"
+          },
+          {
+            "fr": "Il fait trop chaud ici, allons [[ailleurs]].",
+            "es": "Hace demasiado calor aquí, vamos a otro sitio.",
+            "por_que": "En otro lugar: *ailleurs*.",
+            "opciones": "partout / ailleurs"
+          },
+          {
+            "fr": "Il n'y a plus de [[place]] dans l'ascenseur.",
+            "es": "Ya no hay sitio en el ascensor.",
+            "por_que": "Espacio libre: *place*.",
+            "opciones": "lieu / place"
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "forum",
+        "titulo": "Exercice 2 : Questions et réponses",
+        "consigna": "Complétez avec : **à la, ailleurs, dans la, dans les, du, en, lieu, partout, place, quelque part**.",
+        "consigna_es": "Completa con las expresiones propuestas. Cada una se usa una sola vez.",
+        "items": [
+          {
+            "fr": "Où passes-tu tes vacances ? – [[En]] Toscane, chez ma tante.",
+            "es": "¿Dónde pasas las vacaciones? – En Toscana, en casa de mi tía.",
+            "por_que": "Región femenina: *en*."
+          },
+          {
+            "fr": "Votre fille travaille toujours [[à la]] Réunion ? – Oui, à Saint-Denis.",
+            "es": "¿Su hija sigue trabajando en la isla de la Reunión? – Sí, en Saint-Denis.",
+            "por_que": "Con esta isla, *à la*."
+          },
+          {
+            "fr": "D'où vient ce vin ? – [[Du]] Jura.",
+            "es": "¿De dónde viene este vino? – Del Jura.",
+            "por_que": "Origen masculino: *du*."
+          },
+          {
+            "fr": "Où campez-vous, l'été ? – [[Dans les]] Landes.",
+            "es": "¿Dónde acampan en verano? – En las Landas.",
+            "por_que": "Nombre en plural: *dans les*."
+          },
+          {
+            "fr": "Où se trouve Montélimar ? – [[Dans la]] Drôme.",
+            "es": "¿Dónde está Montélimar? – En el departamento de la Drôme.",
+            "por_que": "Departamento femenino: *dans la*."
+          },
+          {
+            "fr": "Tu as vu mes clés ? – Oui, elles sont [[quelque part]] dans le salon.",
+            "es": "¿Has visto mis llaves? – Sí, están en algún lugar del salón.",
+            "por_que": "Lugar sin precisar: *quelque part*."
+          },
+          {
+            "fr": "On trouve facilement ce journal ? – Oui, [[partout]], même dans les gares.",
+            "es": "¿Es fácil encontrar este periódico? – Sí, en todas partes, incluso en las estaciones.",
+            "por_que": "En todos los lugares: *partout*."
+          },
+          {
+            "fr": "Ce restaurant est complet. – Tant pis, allons dîner [[ailleurs]].",
+            "es": "Este restaurante está lleno. – Qué le vamos a hacer, vamos a cenar a otro sitio.",
+            "por_que": "En otro lugar: *ailleurs*."
+          },
+          {
+            "fr": "Je peux monter avec vous ? – Bien sûr, il reste une [[place]] à l'arrière.",
+            "es": "¿Puedo ir con ustedes? – Claro, queda un asiento atrás.",
+            "por_que": "Asiento: *place*."
+          },
+          {
+            "fr": "Que faut-il écrire ici ? – Votre [[lieu]] de naissance.",
+            "es": "¿Qué hay que escribir aquí? – Su lugar de nacimiento.",
+            "por_que": "Expresión fija de los formularios: *lieu de naissance*."
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "local_shipping",
+        "titulo": "Exercice 3 : La tournée du fromager",
+        "consigna": "Complétez avec la préposition qui convient (et l'article, si nécessaire).",
+        "consigna_es": "Completa el texto con la preposición adecuada (y el artículo, si hace falta).",
+        "fr": "Je suis représentant pour une marque de fromages et je connais les routes de France par cœur. Le lundi, je visite des fermes [[en]] Normandie. Le mardi, je m'arrête [[dans la]] Sarthe et je dors au Mans. Le mercredi, j'ai des rendez-vous [[dans les]] Landes, puis [[dans le]] Gers. Le vendredi, je termine ma tournée [[en]] Provence, où habitent mes parents. Notre marque se développe aussi à l'étranger : nous avons des clients [[en]] Catalogne, [[en]] Bavière et même au Canada, [[au]] Québec et [[en]] Ontario. Là-bas, tout le monde adore notre comté, qui arrive directement [[du]] Jura. L'an prochain, nous ouvrirons une boutique aux États-Unis, [[dans le]] Vermont. Et le samedi ? Je reste chez moi et je ne mange que des légumes !",
+        "es": "Soy representante de una marca de quesos y me sé de memoria las carreteras de Francia. Los lunes visito granjas en Normandía. Los martes paro en la Sarthe y duermo en Le Mans. Los miércoles tengo citas en las Landas y luego en el Gers. Los viernes termino la ruta en Provenza, donde viven mis padres. Nuestra marca también crece en el extranjero: tenemos clientes en Cataluña, en Baviera e incluso en Canadá, en Quebec y en Ontario. Allí a todo el mundo le encanta nuestro queso comté, que llega directamente del Jura. El año que viene abriremos una tienda en Estados Unidos, en Vermont. ¿Y los sábados? ¡Me quedo en casa y solo como verduras!",
+        "por_que": [
+          "Región femenina: *en*.",
+          "Departamento femenino: *dans la*. En la práctica también se oye *en Sarthe*.",
+          "Nombre en plural: *dans les*.",
+          "Departamento masculino: *dans le*.",
+          "Región femenina: *en*.",
+          "*La Catalogne*, femenino: *en*.",
+          "*La Bavière*, femenino: *en*.",
+          "Provincia canadiense masculina: *au*.",
+          "Provincia canadiense con vocal inicial: *en*.",
+          "Origen masculino: *du*.",
+          "Estado masculino: *dans le*."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "inventory_2",
+        "titulo": "Exercice 4 : La boîte de tante Odile",
+        "consigna": "Complétez avec : **à, à la, ailleurs, au, dans l', dans le, du, en, endroit, partout, quelque part**.",
+        "consigna_es": "Completa el relato con las expresiones propuestas. Cada una se usa una sola vez.",
+        "fr": "Ma tante Odile était géographe et farceuse. Dans son testament, elle avait écrit : « J'ai caché une boîte [[quelque part]] en France. À vous de la trouver ! » Sa première lettre nous a envoyés [[en]] Alsace, où un boulanger nous attendait avec une carte postale. Au dos, une seule phrase : « Cherchez [[ailleurs]], plus au sud. » Nous avons traversé la France jusqu'à un petit hôtel [[dans l']]Aude. La patronne nous a remis un pot de miel : c'était du miel [[du]] Vaucluse. Le lendemain, nous étions donc [[dans le]] Vaucluse, devant un vieux moulin. Nous avons cherché [[partout]] : sous la porte, dans le puits, sur le toit. Rien. C'est mon cousin, étudiant [[au]] Manitoba, qui a trouvé la solution par téléphone : « Le Moulin, c'est aussi un café, [[à]] Avignon ! » Là, sous la table numéro neuf, se trouvait la boîte. Elle contenait une photo de toute la famille, prise [[à la]] Réunion, et ces mots : « Voici le plus bel [[endroit]] du monde : celui où vous êtes ensemble. »",
+        "es": "Mi tía Odile era geógrafa y bromista. En su testamento había escrito: «He escondido una caja en algún lugar de Francia. ¡Les toca encontrarla!». Su primera carta nos envió a Alsacia, donde un panadero nos esperaba con una postal. Al dorso, una sola frase: «Busquen en otro sitio, más al sur». Cruzamos Francia hasta un pequeño hotel en el Aude. La dueña nos entregó un tarro de miel: era miel del Vaucluse. Al día siguiente estábamos, pues, en el Vaucluse, delante de un viejo molino. Buscamos por todas partes: debajo de la puerta, en el pozo, en el tejado. Nada. Fue mi primo, que estudia en Manitoba, quien encontró la solución por teléfono: «¡Le Moulin también es un café, en Aviñón!». Allí, debajo de la mesa número nueve, estaba la caja. Contenía una foto de toda la familia, tomada en la isla de la Reunión, y estas palabras: «Este es el lugar más bonito del mundo: aquel donde están juntos».",
+        "por_que": [
+          "Lugar sin precisar: *quelque part*.",
+          "*L'Alsace*, región femenina: *en*.",
+          "En otro sitio: *ailleurs*.",
+          "Departamento con vocal inicial: *dans l'*.",
+          "Origen masculino: *du*. *Le Vaucluse* es masculino.",
+          "Departamento masculino, aunque termine en *-e*: *dans le*.",
+          "En todos los lugares: *partout*.",
+          "Provincia canadiense masculina: *au*.",
+          "Hoy es una ciudad como las demás: *à*.",
+          "Con esta isla, *à la*.",
+          "*Bel* anuncia un nombre masculino que empieza por vocal: *endroit*."
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "draw",
+        "titulo": "Exercice 5 : Ma région",
+        "fr": "Présentez la région où vous vivez ou une région que vous aimez. Où se trouve-t-elle ? Quels produits en viennent ? Quels endroits faut-il visiter ? Aimeriez-vous vivre ailleurs ?",
+        "es": "Presente la región donde vive o una región que le guste. ¿Dónde está? ¿Qué productos vienen de allí? ¿Qué lugares hay que visitar? ¿Le gustaría vivir en otro sitio?",
+        "ayuda": "Rédigez ici votre texte (en, dans le, dans la, au, du, de, endroit, partout, ailleurs)...",
+        "modelo_fr": "Depuis trois ans, je vis à Valence, **dans la** Drôme. C'est **dans le sud-est** de la France, entre Lyon et Avignon. De l'autre côté du Rhône, **dans l'**Ardèche, on trouve d'excellentes châtaignes. Nos olives viennent **de** Provence et nos fromages, **du** Vercors. Le Vercors est d'ailleurs l'**endroit** que je préfère : il y a **partout** des sentiers et des grottes. Quand mes amis arrivent **du** Québec, c'est là que je les emmène. Je pourrais vivre **ailleurs**, **en** Bretagne par exemple, mais je n'ai trouvé **nulle part** une lumière pareille.",
+        "modelo_es": "Desde hace tres años vivo en Valence, en la Drôme. Está en el sureste de Francia, entre Lyon y Aviñón. Al otro lado del Ródano, en Ardèche, hay castañas excelentes. Nuestras aceitunas vienen de Provenza y nuestros quesos, del Vercors. El Vercors es, por cierto, el lugar que prefiero: hay senderos y cuevas por todas partes. Cuando mis amigos llegan de Quebec, los llevo allí. Podría vivir en otro sitio, en Bretaña, por ejemplo, pero no he encontrado en ninguna parte una luz igual."
+      }
+    ]
+  }
+}

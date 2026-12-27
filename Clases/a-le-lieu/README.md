@@ -14,6 +14,6 @@ Ce dossier regroupe les fiches de cours interactives et les ressources pédagogi
 | **04** | **ENTRE et PARMI, PRÈS et PROCHE** | [`04-entre-et-parmi-pres-et-proche.html`](04-entre-et-parmi-pres-et-proche/04-entre-et-parmi-pres-et-proche.html) | — | ✅ Prêt |
 | **05** | **ICI, LÀ, LÀ-BAS** | [`05-ici-la-la-bas.html`](05-ici-la-la-bas/05-ici-la-la-bas.html) | — | ✅ Prêt |
 | **06** | **VENIR, ALLER, APPORTER, EMPORTER** | [`06-venir-aller-apporter-emporter.html`](06-venir-aller-apporter-emporter/06-venir-aller-apporter-emporter.html) | — | ✅ Prêt |
-| **07** | JOINDRE, REJOINDRE, PARTIR, QUITTER | *À venir* | — | ⏳ Planifié |
-| **08** | EN CHINE, AU CHILI, À CUBA | *À venir* | — | ⏳ Planifié |
-| **09** | EN Provence, DANS le Var, AU Québec | *À venir* | — | ⏳ Planifié |
+| **07** | **JOINDRE, REJOINDRE, PARTIR, QUITTER** | [`07-joindre-rejoindre-partir-quitter.html`](07-joindre-rejoindre-partir-quitter/07-joindre-rejoindre-partir-quitter.html) | — | ✅ Prêt |
+| **08** | **EN CHINE, AU CHILI, À CUBA** | [`08-en-chine-au-chili-a-cuba.html`](08-en-chine-au-chili-a-cuba/08-en-chine-au-chili-a-cuba.html) | — | ✅ Prêt |
+| **09** | **EN Provence, DANS le Var, AU Québec** | [`09-en-provence-dans-le-var-au-quebec.html`](09-en-provence-dans-le-var-au-quebec/09-en-provence-dans-le-var-au-quebec.html) | — | ✅ Prêt |
