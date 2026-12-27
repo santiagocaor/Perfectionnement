@@ -148,9 +148,9 @@ function stopAudioPlayback() {
   if (floatingBar) floatingBar.style.display = 'none';
 }
 
-// Permitir reproducir cualquier pastilla francesa con un simple clic
+// Todo el francés suena al tocarlo: citas (.fr) y pastillas
 document.addEventListener('click', (e) => {
-  const pill = e.target.closest('.word-pill, .table-pill-prep, .table-pill-adv');
+  const pill = e.target.closest('.fr, .word-pill, .table-pill-prep, .table-pill-adv');
   if (pill && !e.target.closest('button')) {
     const text = pill.getAttribute('data-speak') || pill.textContent.trim();
     if (text) {

@@ -1,7 +1,7 @@
 /* ==========================================================================
    THÈME SOMBRE DES LEÇONS
-   Chargé après les styles de chaque leçon ; actif seulement si le portail est
-   en mode sombre (<html data-theme="dark">).
+   Chargé après les styles de chaque leçon ; actif quand le bouton de
+   js/lecon-theme.js pose <html data-theme="dark">. Clair par défaut.
    ========================================================================== */
 
 :root[data-theme="dark"] {
@@ -124,4 +124,67 @@
 
 [data-theme="dark"] .floating-audio-bar {
   background-color: #36343B;
+}
+
+/* Bouton clair / sombre (commun aux deux thèmes) */
+.top-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.theme-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: 50%;
+  background: var(--md-sys-color-surface);
+  color: var(--md-sys-color-primary);
+  cursor: pointer;
+}
+
+.theme-toggle-btn:hover {
+  background: var(--md-sys-color-primary-container);
+}
+
+.theme-toggle-btn:focus-visible {
+  outline: 2px solid var(--md-sys-color-primary);
+  outline-offset: 2px;
+}
+
+/* Français cité dans le texte : un clic le lit (commun aux deux thèmes) */
+.fr {
+  cursor: pointer;
+  text-decoration: underline dotted 1.5px var(--md-sys-color-primary);
+  text-underline-offset: 4px;
+  border-radius: 4px;
+}
+
+.fr-phrase {
+  text-decoration: none;
+}
+
+.fr:hover,
+.fr.playing {
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+}
+
+.audio-hint {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 12px 0 0;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.audio-hint .material-symbols-outlined {
+  font-size: 18px;
+  color: var(--md-sys-color-primary);
 }

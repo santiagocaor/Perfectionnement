@@ -1,0 +1,385 @@
+{
+  "id": "a-04",
+  "subtitulo_es": "Entre dos o entre muchos, cerca y cercano, distancias: *entre, parmi, d'entre, près de, proche de, à… de*",
+  "minutos": 35,
+  "tags": ["prépositions", "adverbes", "lieu", "distance", "entre", "parmi", "d'entre", "près", "proche", "auprès"],
+  "tachados": [
+    { "libro": "Combien de vous ?", "patrones": ["combien de vous", "combien de nous", "combien d'eux", "combien d'elles"] },
+    { "libro": "Plusieurs de nous", "patrones": ["plusieurs de nous", "plusieurs de vous", "plusieurs d'eux", "plusieurs d'elles"] },
+    { "libro": "Beaucoup d'eux", "patrones": ["beaucoup d'eux", "beaucoup d'elles", "beaucoup de nous", "beaucoup de vous", "la plupart d'eux", "trois d'eux", "trois de nous"] },
+    { "libro": "parmi qui", "patrones": ["parmi qui"] },
+    { "libro": "J'habite proche de l'école", "patrones": ["habite proche", "habitons proche", "habitez proche", "habitent proche", "travaille proche", "travailler proche", "vis proche", "vit proche", "vivent proche"] },
+    { "libro": "Je suis 30 mn de vous", "patrones": ["suis 30", "suis trente", "suis 10", "suis dix", "est 30", "est trente"] }
+  ],
+  "intro": [
+    "En español, «entre» sirve para dos ideas distintas: lo que está en medio de dos cosas («entre la cama y la ventana») y lo que forma parte de un grupo («entre los pasajeros»). El francés las separa: *entre* para la primera, *parmi* para la segunda.",
+    "Con la cercanía ocurre algo parecido: *près de* y *proche de* se parecen tanto que es fácil intercambiarlos. Además, «cercano **a**» invita a escribir ~~proche à~~, pero en francés los dos introducen su complemento con __de__."
+  ],
+  "regla": {
+    "titulo": "Las 4 preguntas que resuelven la duda",
+    "puntos": [
+      "**¿Dos límites o un grupo?** Entre dos elementos, o para elegir entre varias opciones, *entre*. Dentro de un grupo, *parmi*.",
+      "**¿Hay una cantidad delante** (*trois, plusieurs, beaucoup, combien…*)**?** Con un sustantivo, *de*: *trois de mes voisins*. Con un pronombre, *d'entre*: *trois d'entre eux*.",
+      "**¿Dónde ocurre algo o cómo es algo?** Tras un verbo de acción (vivir, trabajar, caminar), *près de* (cerca de). Para describir con un adjetivo (cercano, unido, parecido), *proche (de)*.",
+      "**¿Das una cifra?** Distancia en kilómetros o en tiempo: *à* + cifra + *de*."
+    ]
+  },
+  "contraste_raiz": {
+    "texto": "Una sola palabra española, dos francesas. Fíjate en qué cambia:",
+    "pares": [
+      { "es": "**entre** la cama y la ventana", "fr": "**entre** le lit et la fenêtre" },
+      { "es": "**entre** los pasajeros", "fr": "**parmi** les passagers" },
+      { "es": "Vivo **cerca de** la estación.", "fr": "J'habite **près de** la gare." },
+      { "es": "una lengua **cercana al** español", "fr": "une langue **proche de** l'espagnol" }
+    ]
+  },
+  "tabla": [
+    { "caso": "En medio de dos elementos", "estructura": "entre", "color": 1, "criterio": "Dos límites: A y B",
+      "fr": "Le chat dort **entre** les deux coussins.", "es": "El gato duerme entre los dos cojines." },
+    { "caso": "Elegir entre varias opciones", "estructura": "entre", "color": 1, "criterio": "Con *choisir, hésiter*…, aunque haya más de dos",
+      "fr": "J'hésite **entre** ces quatre modèles.", "es": "Dudo entre estos cuatro modelos." },
+    { "caso": "Algo que solo comparten ciertas personas", "estructura": "entre nous / entre eux", "color": 1, "criterio": "Relación recíproca: unos con otros",
+      "fr": "Ils parlent italien **entre** eux.", "es": "Entre ellos hablan italiano." },
+    { "caso": "Dentro de un grupo", "estructura": "parmi", "color": 1, "criterio": "Uno o varios elementos de un conjunto",
+      "fr": "Il y a trois musiciens **parmi** mes voisins.", "es": "Hay tres músicos entre mis vecinos." },
+    { "caso": "En medio de una multitud", "estructura": "parmi", "color": 1, "criterio": "Con un nombre colectivo (*la foule, le public*): equivale a *dans*",
+      "fr": "Elle a reconnu son frère **parmi** le public.", "es": "Reconoció a su hermano entre el público." },
+    { "caso": "Dar un ejemplo de una lista más larga", "estructura": "entre autres", "color": 1, "criterio": "= *parmi d'autres*; fórmula fija",
+      "fr": "Elle parle plusieurs langues, **entre autres** le japonais.", "es": "Habla varios idiomas, entre otros el japonés." },
+    { "caso": "Destacar un elemento de todo el grupo", "estructura": "de tous / d'entre tous", "color": 1, "criterio": "= *parmi tous*; femenino: *de toutes*",
+      "fr": "**De toutes** mes collègues, c'est Inès la plus patiente.", "es": "De todas mis compañeras, la más paciente es Inés." },
+    { "caso": "Cantidad + sustantivo", "estructura": "plusieurs de / trois de", "color": 2, "criterio": "Solo __de__",
+      "fr": "**Deux de** mes voisins travaillent la nuit.", "es": "Dos de mis vecinos trabajan de noche." },
+    { "caso": "Cantidad + pronombre (*nous, vous, eux, elles*)", "estructura": "plusieurs d'entre / beaucoup d'entre", "color": 2, "criterio": "Siempre __d'entre__",
+      "fr": "**Certains d'entre** vous connaissent déjà la réponse.", "es": "Algunos de ustedes ya conocen la respuesta." },
+    { "caso": "«Entre los cuales», «entre quienes»", "estructura": "parmi lesquels / parmi lesquelles", "color": 1, "criterio": "Relativo en plural, nunca *qui*",
+      "fr": "Elle a invité des collègues, **parmi lesquels** se trouvait son futur mari.", "es": "Invitó a unos compañeros, entre los cuales estaba su futuro marido." },
+    { "caso": "Cerca de un lugar o de alguien", "estructura": "près (de)", "color": 1, "criterio": "Distancia física; no cambia nunca",
+      "fr": "On se retrouve **près de** la fontaine ?", "es": "¿Nos vemos cerca de la fuente?" },
+    { "caso": "Lejos", "estructura": "loin (de)", "color": 1, "criterio": "Lo contrario de *près de*",
+      "fr": "Ne te gare pas trop **loin de** l'entrée.", "es": "No aparques demasiado lejos de la entrada." },
+    { "caso": "Cerca, tras un verbo de acción", "estructura": "habiter / travailler / vivre près de", "color": 1, "criterio": "Nunca *proche de*",
+      "fr": "Elle travaille **près de** l'aéroport.", "es": "Trabaja cerca del aeropuerto." },
+    { "caso": "Unido por el afecto", "estructura": "proche (de)", "color": 2, "criterio": "Adjetivo: concuerda en plural (*proches*)",
+      "fr": "Je suis très **proche de** mon grand-père.", "es": "Estoy muy unido a mi abuelo." },
+    { "caso": "Parecido, con afinidad", "estructura": "proche de", "color": 2, "criterio": "Ideas, lenguas, gustos, especies",
+      "fr": "Ses idées sont **proches des** miennes.", "es": "Sus ideas son cercanas a las mías." },
+    { "caso": "Distancia con *être, paraître, sembler*", "estructura": "être / paraître / sembler proche (de)", "color": 2, "criterio": "Verbos de estado: describen, no hay acción",
+      "fr": "Sur la carte, le lac semble **proche du** village.", "es": "En el mapa, el lago parece cercano al pueblo." },
+    { "caso": "El más cercano", "estructura": "le plus proche / la plus proche", "color": 2, "criterio": "Acompaña a un sustantivo",
+      "fr": "Quelle est la pharmacie **la plus proche** ?", "es": "¿Cuál es la farmacia más cercana?" },
+    { "caso": "Distancia exacta, en kilómetros o en tiempo", "estructura": "à … de", "audio": "à trois kilomètres de", "color": 1, "criterio": "Dos piezas obligatorias: __à__ y __de__",
+      "fr": "L'aéroport est **à** quarante minutes **du** centre.", "es": "El aeropuerto está a cuarenta minutos del centro." },
+    { "caso": "Al lado de alguien, en su entorno", "estructura": "auprès de", "color": 1, "criterio": "Presencia, compañía o cuidado",
+      "fr": "Il a passé le week-end **auprès de** ses grands-parents.", "es": "Pasó el fin de semana junto a sus abuelos." },
+    { "caso": "Preparado para algo", "estructura": "prêt à / prête à", "color": 2, "criterio": "No es un lugar: se confunde con *près* por el sonido",
+      "fr": "Êtes-vous **prêts à** commencer ?", "es": "¿Están listos para empezar?" }
+  ],
+  "modulos": [
+    {
+      "titulo": "Dos límites (*entre*) vs. Un grupo (*parmi*)",
+      "grupos": [
+        { "idea": "__Entre__: hay un punto A y un punto B, una elección o una relación recíproca.",
+          "ejemplos": [
+            { "fr": "Je déjeune **entre** midi et une heure.", "es": "Almuerzo entre las doce y la una.", "nota": "Dos límites; también sirve para el tiempo." },
+            { "fr": "Il faut choisir **entre** ces trois dates.", "es": "Hay que elegir entre estas tres fechas.", "nota": "Elección. Con *choisir* también oirás *parmi*: es correcto." },
+            { "fr": "Les deux sœurs se disputent souvent **entre** elles.", "es": "Las dos hermanas discuten a menudo entre ellas.", "nota": "Una con otra." }
+          ] },
+        { "idea": "__Parmi__: el elemento forma parte de un conjunto o está mezclado con él.",
+          "ejemplos": [
+            { "fr": "**Parmi** ces photos, deux sont floues.", "es": "Entre estas fotos, dos están borrosas.", "nota": "Dos elementos del conjunto." },
+            { "fr": "Il s'est senti seul **parmi** tous ces inconnus.", "es": "Se sintió solo entre todos aquellos desconocidos.", "nota": "Rodeado por un grupo." },
+            { "fr": "J'ai reçu dix réponses, **parmi lesquelles** une seule est négative.", "es": "Recibí diez respuestas, entre las cuales solo una es negativa.", "nota": "*Réponses* es femenino plural: *lesquelles*." }
+          ] }
+      ]
+    },
+    {
+      "titulo": "Una parte del total: *de* vs. *d'entre*",
+      "grupos": [
+        { "idea": "**Cantidad + *de* + sustantivo**: igual que en español.",
+          "ejemplos": [
+            { "fr": "**Plusieurs de** ses romans ont été traduits.", "es": "Varias de sus novelas se han traducido.", "nota": "Detrás hay un sustantivo." },
+            { "fr": "**La plupart de** mes élèves viennent à vélo.", "es": "La mayoría de mis alumnos viene en bicicleta.", "nota": "Detrás hay un sustantivo." }
+          ] },
+        { "idea": "**Cantidad + *d'entre* + pronombre**: aquí el español engaña («varios **de** nosotros»).",
+          "ejemplos": [
+            { "fr": "**La plupart d'entre** eux viennent à vélo.", "es": "La mayoría de ellos viene en bicicleta.", "nota": "Detrás hay un pronombre: *eux*." },
+            { "fr": "**Aucun d'entre** nous ne savait nager.", "es": "Ninguno de nosotros sabía nadar.", "nota": "Detrás hay un pronombre: *nous*." }
+          ] },
+        { "idea": "__De tous / d'entre tous__: comparas todo el grupo para quedarte con uno.",
+          "ejemplos": [
+            { "fr": "**De tous** ses films, c'est le premier qui m'a le plus ému.", "es": "De todas sus películas, la que más me emocionó fue la primera.", "nota": "*Films* es masculino: *tous*." },
+            { "fr": "**D'entre toutes**, cette solution est la plus simple.", "es": "De todas, esta solución es la más sencilla.", "nota": "Más formal que *de toutes*." }
+          ] }
+      ]
+    },
+    {
+      "titulo": "Cerca (*près de*) vs. Cercano (*proche de*)",
+      "grupos": [
+        { "idea": "__Près de__ dice **dónde**. No cambia nunca y es la única opción tras un verbo de acción.",
+          "ejemplos": [
+            { "fr": "Mes parents vivent **près de** la mer.", "es": "Mis padres viven cerca del mar.", "nota": "*Vivre* se construye con *près de*." },
+            { "fr": "Pose la lampe **près du** lit.", "es": "Pon la lámpara cerca de la cama.", "nota": "De + le = du." }
+          ] },
+        { "idea": "__Proche (de)__ dice **cómo es**: cercano, unido o parecido. Es un adjetivo y concuerda.",
+          "ejemplos": [
+            { "fr": "Après toutes ces années, nous sommes restés très **proches**.", "es": "Después de tantos años, seguimos muy unidos.", "nota": "Afecto; plural con *-s*." },
+            { "fr": "Le goût de ce fruit est **proche de** celui de la mangue.", "es": "El sabor de esta fruta es parecido al del mango.", "nota": "Afinidad, parecido." },
+            { "fr": "De nuit, les lumières du port paraissent toutes **proches**.", "es": "De noche, las luces del puerto parecen muy cercanas.", "nota": "Distancia, con un verbo de estado." }
+          ] },
+        { "idea": "**Con *être* y una distancia**, los dos son correctos.",
+          "ejemplos": [
+            { "fr": "L'hôtel est **près de** la plage.", "es": "El hotel está cerca de la playa.", "nota": "Dice dónde está." },
+            { "fr": "L'hôtel est **proche de** la plage.", "es": "El hotel está próximo a la playa.", "nota": "Lo describe; más propio de un anuncio." }
+          ] }
+      ]
+    },
+    {
+      "titulo": "Distancia exacta (*à… de*) vs. Compañía (*auprès de*)",
+      "grupos": [
+        { "idea": "__À__ + cifra + __de__: kilómetros, metros, minutos u horas.",
+          "ejemplos": [
+            { "fr": "La frontière est **à** douze kilomètres **d'ici**.", "es": "La frontera está a doce kilómetros de aquí.", "nota": "Distancia en kilómetros." },
+            { "fr": "Je travaille **à** cinq minutes **de** chez moi.", "es": "Trabajo a cinco minutos de mi casa.", "nota": "Distancia en tiempo." }
+          ] },
+        { "idea": "__Auprès de__: estar al lado de una persona para acompañarla o cuidarla.",
+          "ejemplos": [
+            { "fr": "Elle a trouvé du réconfort **auprès de** ses amis.", "es": "Encontró consuelo en sus amigos.", "nota": "En su entorno, con ellos." }
+          ] }
+      ]
+    }
+  ],
+  "pares": [
+    { "titulo": "En el hueco vs. Mezclado",
+      "a": { "fr": "J'ai glissé la lettre **entre** les livres.", "es": "Metí la carta entre un libro y otro.", "nota": "en el hueco que los separa" },
+      "b": { "fr": "J'ai glissé la lettre **parmi** les livres.", "es": "Metí la carta entre los libros, mezclada con ellos.", "nota": "en cualquier sitio, como un elemento más del grupo" } },
+    { "titulo": "Unos con otros vs. Dentro del grupo",
+      "a": { "fr": "Les enfants jouent **entre** eux.", "es": "Los niños juegan entre ellos.", "nota": "unos con otros; *eux* son los propios niños" },
+      "b": { "fr": "Les enfants jouent **parmi** eux.", "es": "Los niños juegan en medio de ellos.", "nota": "*eux* son otras personas, por ejemplo los adultos" } },
+    { "titulo": "Sustantivo vs. Pronombre",
+      "a": { "fr": "Trois **de** mes collègues sont absents.", "es": "Tres de mis compañeros están ausentes.", "nota": "sustantivo: *de*" },
+      "b": { "fr": "Trois **d'entre** eux sont absents.", "es": "Tres de ellos están ausentes.", "nota": "pronombre: *d'entre*" } },
+    { "titulo": "Distancia vs. Afecto",
+      "a": { "fr": "Elle est **près de** sa sœur.", "es": "Está cerca de su hermana.", "nota": "a poca distancia, en este momento" },
+      "b": { "fr": "Elle est **proche de** sa sœur.", "es": "Está muy unida a su hermana.", "nota": "se quieren, aunque vivan lejos" } },
+    { "titulo": "Cerca vs. Al lado, acompañando",
+      "a": { "fr": "Il est resté **près de** son père.", "es": "Se quedó cerca de su padre.", "nota": "solo indica la distancia" },
+      "b": { "fr": "Il est resté **auprès de** son père.", "es": "Se quedó junto a su padre.", "nota": "lo acompaña o lo cuida" } },
+    { "titulo": "A punto de vs. Listo para",
+      "a": { "fr": "Il est **près de** partir.", "es": "Está a punto de irse.", "nota": "falta muy poco; uso formal" },
+      "b": { "fr": "Il est **prêt à** partir.", "es": "Está listo para irse.", "nota": "ya se ha preparado" } }
+  ],
+  "extra": [
+    { "fr": "Renseignez-vous **auprès de** l'accueil.", "es": "Infórmese en recepción.", "nota": "trámite: *auprès de* también significa «dirigiéndose a»" },
+    { "fr": "Combien **d'entre vous** ont déjà utilisé ce logiciel ?", "es": "¿Cuántos de ustedes han usado ya este programa?", "nota": "curso de formación" },
+    { "fr": "Votre dossier a été retenu **parmi** plus de cent candidatures.", "es": "Su solicitud ha sido seleccionada entre más de cien candidaturas.", "nota": "empleo" },
+    { "fr": "Bel appartement **à** dix minutes **du** métro, **proche de** tous les commerces.", "es": "Bonito piso a diez minutos del metro, cerca de todas las tiendas.", "nota": "anuncio inmobiliario" }
+  ],
+  "alertas": [
+    { "titulo": "Usar *entre* para un grupo", "mal": ["Y a-t-il un médecin entre les passagers ?"],
+      "bien": "Y a-t-il un médecin parmi les passagers ?", "es": "¿Hay algún médico entre los pasajeros?",
+      "por_que": "El médico es uno más del grupo: *parmi*. No está en medio de dos pasajeros." },
+    { "titulo": "Decir «de nosotros» palabra por palabra",
+      "mal": ["Combien de vous viennent en voiture ?", "Plusieurs de nous viennent en voiture.", "Beaucoup d'eux viennent en voiture."],
+      "bien": "Plusieurs d'entre nous viennent en voiture.", "es": "Varios de nosotros venimos en coche.",
+      "por_que": "Cantidad + pronombre = *d'entre*: *combien d'entre vous, plusieurs d'entre nous, beaucoup d'entre eux*." },
+    { "titulo": "Traducir «entre quienes» con *qui*", "mal": ["Les collègues parmi qui je travaille sont très jeunes."],
+      "bien": "Les collègues parmi lesquels je travaille sont très jeunes.", "es": "Los compañeros entre los que trabajo son muy jóvenes.",
+      "por_que": "Tras *parmi*, el relativo es *lesquels* o *lesquelles*, también para personas." },
+    { "titulo": "Usar *proche de* tras un verbo de acción", "mal": ["J'habite proche de la gare.", "Je travaille proche de la gare."],
+      "bien": "Je travaille près de la gare.", "es": "Trabajo cerca de la estación.",
+      "por_que": "*Proche* es un adjetivo y no puede decir dónde se hace algo. Lo oirás en la lengua corriente, pero el libro lo considera incorrecto." },
+    { "titulo": "Calcar «cercano a»", "mal": ["Cette couleur est proche au bleu."],
+      "bien": "Cette couleur est proche du bleu.", "es": "Este color es cercano al azul.",
+      "por_que": "*Proche* lleva *de*, nunca *à*. Cuidado con la contracción: *de + le = du*." },
+    { "titulo": "Olvidar *à* en una distancia", "mal": ["Je suis 30 minutes de la gare."],
+      "bien": "Je suis à 30 minutes de la gare.", "es": "Estoy a 30 minutos de la estación.",
+      "por_que": "La distancia necesita dos piezas, las mismas que en español: *à* delante de la cifra y *de* detrás." },
+    { "titulo": "Confundir *près* y *prêt*", "mal": ["Nous sommes près à commencer."],
+      "bien": "Nous sommes prêts à commencer.", "es": "Estamos listos para empezar.",
+      "por_que": "Suenan igual, pero «listo para» es *prêt à* y concuerda: *prêt, prête, prêts, prêtes*." }
+  ],
+  "fonetica": {
+    "titulo": "Alerta fonética y ortográfica: *près, prêt, pré*",
+    "intro": "Tres palabras muy parecidas al oído. Ni la *s* de *près* ni la *t* de *prêt* suenan: hay que distinguirlas por el sentido y escribirlas bien.",
+    "items": [
+      { "texto": "Près", "ipa": "[pʁɛ]", "es": "cerca", "nota": "Tilde grave y *-s* fija. Vocal abierta. Le sigue *de*: *près du feu* (cerca del fuego)." },
+      { "texto": "Prêt", "ipa": "[pʁɛ]", "es": "listo, preparado", "nota": "Suena **igual que** *près*. Le sigue *à*: *prêt à sortir* (listo para salir)." },
+      { "texto": "Prête", "ipa": "[pʁɛt]", "es": "lista, preparada", "nota": "En femenino, la *t* **sí se pronuncia**." },
+      { "texto": "Pré", "ipa": "[pʁe]", "es": "prado", "nota": "Tilde aguda, vocal cerrada. El plural *prés* suena igual que el singular." },
+      { "texto": "D'entre eux", "ipa": "[dɑ̃tʁ‿ø]", "es": "de ellos", "nota": "La *r* se une a la vocal siguiente. La *x* no suena." },
+      { "texto": "Entre autres", "ipa": "[ɑ̃tʁ‿otʁ]", "es": "entre otros", "nota": "También aquí la *r* se une a la vocal." }
+    ]
+  },
+  "formulas": [
+    { "emoji": "🤫", "titulo": "Con *entre*",
+      "items": [
+        { "fr": "entre nous", "es": "entre nosotros", "nota": "anuncia una confidencia" },
+        { "fr": "entre autres", "es": "entre otros, entre otras cosas", "nota": "nunca cambia de forma" },
+        { "fr": "entre-temps", "es": "mientras tanto", "nota": "con guion" }
+      ] },
+    { "emoji": "📏", "titulo": "Con *près*",
+      "items": [
+        { "fr": "à peu près", "es": "más o menos", "nota": "aproximación" },
+        { "fr": "près de deux cents personnes", "es": "casi doscientas personas", "nota": "cantidad que casi se alcanza" },
+        { "fr": "regarder de près", "es": "mirar de cerca", "nota": "lo contrario es *de loin*" },
+        { "fr": "tout près d'ici", "es": "muy cerca de aquí", "nota": "*tout* refuerza la idea" }
+      ] },
+    { "emoji": "🤝", "titulo": "Con *proche*",
+      "items": [
+        { "fr": "mes proches", "es": "mis seres queridos", "nota": "aquí es un sustantivo: familia y amigos íntimos" },
+        { "fr": "un ami proche", "es": "un amigo íntimo", "nota": "afecto" },
+        { "fr": "dans un avenir proche", "es": "en un futuro próximo", "nota": "tiempo" }
+      ] },
+    { "emoji": "🎬", "titulo": "En el cine o en clase",
+      "items": [
+        { "fr": "au premier rang", "es": "en primera fila", "nota": "con *au*, aunque en español digamos «en»" },
+        { "fr": "au dernier rang", "es": "en la última fila", "nota": "al fondo de la sala" }
+      ] }
+  ],
+  "libro": {
+    "pagina": "17",
+    "ejercicios": [
+      {
+        "tipo": "frases", "icono": "menu_book", "titulo": "Exercice 1 : Lisez, observez",
+        "consigna": "Este ejercicio solo pide leer. Lee el texto *Cinéma* en el libro y luego, sin mirarlo, recupera las palabras en negrita.",
+        "items": [
+          { "n": "1a", "fr": "s'asseoir [[au premier rang]]", "es": "sentarse en primera fila", "por_que": "Las filas llevan *au*: *au premier rang, au dernier rang*." },
+          { "n": "1b", "fr": "[[près de]] l'écran", "es": "cerca de la pantalla", "por_que": "Distancia física: *près de*." },
+          { "n": "1c", "fr": "[[entre]] deux sièges vides", "es": "entre dos asientos vacíos", "por_que": "Dos límites, uno a cada lado: *entre*." },
+          { "n": "1d", "fr": "une menace [[parmi]] toutes ces présences", "es": "una amenaza entre todas esas presencias", "por_que": "Está dentro de un grupo: *parmi*." },
+          { "n": "1e", "fr": "[[loin de]] l'écran, tout au fond", "es": "lejos de la pantalla, al fondo del todo", "por_que": "Lo contrario de *près de*." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "rule", "titulo": "Exercice 2 : Parmi, entre, d'entre, de tous, de toutes",
+        "consigna": "Opciones del libro: *parmi, entre, d'entre, de tous, de toutes*. El número 1 (*entre*) está resuelto en el libro.",
+        "items": [
+          { "n": "2", "fr": "caché [[parmi]] les invités", "es": "escondido entre los invitados", "por_que": "Se mezcla con el grupo: *parmi*. *Entre* haría pensar en el hueco que queda de una persona a otra." },
+          { "n": "3", "fr": "[[entre]] les deux fenêtres", "es": "entre las dos ventanas", "por_que": "Dos límites: *entre*." },
+          { "n": "4", "fr": "choisir [[entre|parmi]] tous ces candidats", "es": "elegir entre todos esos candidatos", "por_que": "Para elegir, el libro prefiere *entre*, aunque haya más de dos opciones. *Parmi* también es correcto." },
+          { "n": "5", "fr": "pas de secret [[entre]] nous", "es": "ningún secreto entre nosotros", "por_que": "Relación recíproca: *entre nous*." },
+          { "n": "6", "fr": "vivre [[parmi]] eux", "es": "vivir entre ellos, en medio de ellos", "por_que": "Formar parte del grupo: *parmi*. *Vivre entre eux* sería «vivir unos con otros, sin nadie de fuera»." },
+          { "n": "7", "fr": "[[de tous|parmi]] les vins, c'est le bordeaux", "es": "de todos los vinos, el burdeos", "por_que": "Se destaca uno de todo el grupo; *vins* es masculino: *de tous*. *Parmi les vins* también es posible." },
+          { "n": "8a", "fr": "[[parmi]] mes étudiants, plusieurs Allemands", "es": "entre mis estudiantes, varios alemanes", "por_que": "Una parte de un conjunto: *parmi*." },
+          { "n": "8b", "fr": "la plupart [[d'entre]] eux", "es": "la mayoría de ellos", "por_que": "Cantidad + pronombre: *d'entre*." },
+          { "n": "9", "fr": "[[de toutes|parmi]] les matières, c'est le coton", "es": "de todas las telas, el algodón", "por_que": "Como el 7, pero *matières* es femenino: *de toutes*. *Parmi les matières* también es posible." },
+          { "n": "10", "fr": "plusieurs [[d'entre]] eux", "es": "varios de ellos", "por_que": "Cantidad + pronombre: *d'entre*. También oirás *plusieurs parmi eux*, pero la regla de la lección pide *d'entre*." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "how_to_vote", "titulo": "Exercice 3 : Élections",
+        "consigna": "Opciones del libro: *parmi, entre, d'entre*. Algún hueco admite más de una respuesta.",
+        "items": [
+          { "n": "1", "fr": "choisir [[entre|parmi]] une quinzaine de candidats", "es": "elegir entre unos quince candidatos", "por_que": "Elección múltiple: *entre* es lo más habitual; *parmi* también es correcto." },
+          { "n": "2", "fr": "on trouve, [[parmi]] eux, les grands courants", "es": "entre ellos se encuentran las grandes corrientes", "por_que": "Dentro de un grupo: *parmi eux*. No hay cantidad delante, así que no cabe *d'entre*." },
+          { "n": "3", "fr": "seulement deux [[d'entre]] eux", "es": "solo dos de ellos", "por_que": "Cantidad (*deux*) + pronombre (*eux*): *d'entre*. También oirás *deux parmi eux*, pero la regla de la lección pide *d'entre*." },
+          { "n": "4", "fr": "[[entre]] autres, un temps de parole égal", "es": "entre otras cosas, el mismo tiempo de palabra", "por_que": "Fórmula fija: *entre autres*." },
+          { "n": "5", "fr": "[[entre]] l'élection présidentielle et les législatives", "es": "entre las elecciones presidenciales y las legislativas", "por_que": "Dos límites, aquí en el tiempo: *entre… et…*" }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "near_me", "titulo": "Exercice 4 : Proche ou près",
+        "consigna": "Completa con *proche* o *près*, más *de* y el artículo si hacen falta. El número 1 (*près de la*) está resuelto en el libro.",
+        "items": [
+          { "n": "2", "fr": "me sentir [[proche de]] ma sœur", "es": "sentirme unida a mi hermana", "por_que": "Afecto: *proche de*." },
+          { "n": "3", "fr": "travailler [[près de la|près d'une]] fenêtre", "es": "trabajar cerca de la ventana", "por_que": "Verbo de acción: *près de*. Valen los dos artículos: *la* o *une*." },
+          { "n": "4", "fr": "marche [[près de]] moi", "es": "camina cerca de mí", "por_que": "Verbo de acción: *près de*. Ante un pronombre no hay artículo." },
+          { "n": "5", "fr": "un animal [[proche du]] loup", "es": "un animal cercano al lobo", "por_que": "Afinidad entre especies: *proche de*; de + le = *du*." },
+          { "n": "6", "fr": "pas trop [[près du]] bord", "es": "no demasiado cerca del borde", "por_que": "Verbo de acción (*marcher*): *près de*; de + le = *du*." },
+          { "n": "7", "fr": "t'asseoir [[près de]] moi", "es": "sentarte cerca de mí", "por_que": "Verbo de acción: *près de*." },
+          { "n": "8", "fr": "la boulangerie la plus [[proche]]", "es": "la panadería más cercana", "por_que": "Acompaña a un sustantivo, como «cercana»: el adjetivo *proche*, sin *de*." },
+          { "n": "9", "fr": "allongée [[près de]] toi", "es": "tumbada cerca de ti", "por_que": "Distancia física: *près de*. En la misma frase, *le pré* es el prado." },
+          { "n": "10", "fr": "la montagne paraît [[proche]]", "es": "la montaña parece cercana", "por_que": "Verbo de estado (*paraître*): *proche*, sin *de* porque no sigue nada." }
+        ]
+      },
+      {
+        "tipo": "redaccion", "icono": "straighten", "titulo": "Exercice 5 : À … de + distance",
+        "fr": "Continuez selon le modèle, avec une distance en kilomètres ou en temps : « J'habite… », « Mon frère habite… », « La mer est… »",
+        "es": "Continúe según el modelo, con una distancia en kilómetros o en tiempo: «Vivo…», «Mi hermano vive…», «El mar está…».",
+        "ayuda": "Rédigez ici vos trois phrases (à … kilomètres de, à … minutes de, à … heures de)...",
+        "modelo_fr": "J'habite **à** cinq cents mètres **du** métro. Mon frère habite **à** une demi-heure **de** chez moi. La mer est **à** deux cents kilomètres **de** notre ville.",
+        "modelo_es": "Vivo a quinientos metros del metro. Mi hermano vive a media hora de mi casa. El mar está a doscientos kilómetros de nuestra ciudad."
+      }
+    ]
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases", "icono": "checklist", "titulo": "Exercice 1 : Discrimination binaire simple",
+        "consigna": "Choisissez l'option correcte entre les deux propositions.",
+        "consigna_es": "Elige la opción correcta entre las dos propuestas.",
+        "items": [
+          { "fr": "La pharmacie se trouve [[entre]] la banque et la poste.", "opciones": "entre / parmi", "es": "La farmacia está entre el banco y correos.", "por_que": "Dos límites, A y B: *entre… et…*" },
+          { "fr": "Y a-t-il des végétariens [[parmi]] vous ?", "opciones": "entre / parmi", "es": "¿Hay vegetarianos entre ustedes?", "por_que": "Se buscan elementos de un grupo: *parmi*." },
+          { "fr": "Combien [[d'entre]] vous connaissent Marseille ?", "opciones": "de / d'entre", "es": "¿Cuántos de ustedes conocen Marsella?", "por_que": "Cantidad (*combien*) + pronombre (*vous*): *d'entre*." },
+          { "fr": "Quatre [[de]] mes cousins vivent au Canada.", "opciones": "de / d'entre", "es": "Cuatro de mis primos viven en Canadá.", "por_que": "Cantidad + sustantivo: basta con *de*." },
+          { "fr": "Nous habitons [[près]] de l'université.", "opciones": "près / proche", "es": "Vivimos cerca de la universidad.", "por_que": "Verbo de acción: *près de*." },
+          { "fr": "Je me sens très [[proche]] de mon père.", "opciones": "près / proche", "es": "Me siento muy unida a mi padre.", "por_que": "Afecto, no distancia: *proche*." },
+          { "fr": "Les candidats [[parmi lesquels]] nous devons choisir sont tous excellents.", "opciones": "parmi qui / parmi lesquels", "es": "Los candidatos entre los que debemos elegir son todos excelentes.", "por_que": "Tras *parmi*, relativo en plural: *lesquels*." },
+          { "fr": "Ne bouge pas, je suis [[à dix minutes]] de chez toi.", "opciones": "dix minutes / à dix minutes", "es": "No te muevas, estoy a diez minutos de tu casa.", "por_que": "Distancia en tiempo: *à* + cifra + *de*." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "forum", "titulo": "Exercice 2 : Questions et réponses",
+        "consigna": "Complétez avec : **auprès de, de toutes, entre, entre autres, parmi, près du, prête à, proches**.",
+        "consigna_es": "Completa con las expresiones propuestas. Cada una se usa una sola vez.",
+        "items": [
+          { "fr": "Quels pays avez-vous visités ? – Beaucoup, [[entre autres]] le Japon et le Pérou.", "es": "¿Qué países ha visitado? – Muchos, entre otros Japón y Perú.", "por_que": "Ejemplos de una lista más larga: *entre autres*." },
+          { "fr": "Où a-t-elle passé son enfance ? – [[Auprès de]] sa grand-mère, à la campagne.", "es": "¿Dónde pasó su infancia? – Junto a su abuela, en el campo.", "por_que": "En compañía de una persona, en su entorno: *auprès de*." },
+          { "fr": "Où est-ce que je mets la lampe ? – [[Entre]] le canapé et le fauteuil.", "es": "¿Dónde pongo la lámpara? – Entre el sofá y el sillón.", "por_que": "Dos límites: *entre… et…*" },
+          { "fr": "Combien y avait-il de femmes [[parmi]] les participants ? – Une vingtaine.", "es": "¿Cuántas mujeres había entre los participantes? – Unas veinte.", "por_que": "Una parte de un grupo: *parmi*." },
+          { "fr": "Quelle ville avez-vous préférée ? – [[De toutes|D'entre toutes]], c'est Lisbonne la plus belle.", "es": "¿Qué ciudad le gustó más? – De todas, la más bonita es Lisboa.", "por_que": "Se destaca una de todo el grupo; *ville* es femenino. *D'entre toutes* significa lo mismo." },
+          { "fr": "Où as-tu garé la voiture ? – [[Près du]] marché, sur la petite place.", "es": "¿Dónde aparcaste el coche? – Cerca del mercado, en la placita.", "por_que": "Distancia física; *de + le marché* = *du marché*." },
+          { "fr": "Tu vois souvent tes cousines ? – Oui, nous sommes très [[proches]].", "es": "¿Ves a menudo a tus primas? – Sí, estamos muy unidas.", "por_que": "Afecto; el adjetivo concuerda con *nous*: plural." },
+          { "fr": "Alors, Sofia, on part ? – Une minute, je ne suis pas encore [[prête à]] sortir.", "es": "Entonces, Sofía, ¿nos vamos? – Un minuto, todavía no estoy lista para salir.", "por_que": "«Lista para»: *prête à*, en femenino. No tiene nada que ver con *près*." }
+        ]
+      },
+      {
+        "tipo": "texto", "icono": "apartment", "titulo": "Exercice 3 : Les nouveaux bureaux",
+        "consigna": "Complétez avec : **à, auprès de, de, d'entre, entre, parmi, près de, proche**.",
+        "consigna_es": "Completa el correo con las expresiones propuestas. Cada una se usa una sola vez.",
+        "fr": "Bonjour à tous ! Nos nouveaux bureaux ouvrent en septembre. Ils sont situés [[à]] quinze minutes de la gare, dans une rue calme, [[entre]] un parc et une école de musique. Beaucoup [[d'entre]] vous viendront en train ; pour les autres, un parking est prévu tout [[près de]] l'entrée. Trois [[de]] nos collègues organisent le déménagement : pour toute question, renseignez-vous [[auprès de]] Karim. À midi, pas besoin de marcher longtemps : le restaurant le plus [[proche]] se trouve juste en face. Enfin, je cherche deux volontaires [[parmi]] les membres de l'équipe pour préparer la fête d'ouverture. À bientôt, Claire",
+        "es": "¡Hola a todos! Nuestras nuevas oficinas abren en septiembre. Están situadas a quince minutos de la estación, en una calle tranquila, entre un parque y una escuela de música. Muchos de ustedes vendrán en tren; para los demás, hay previsto un aparcamiento muy cerca de la entrada. Tres de nuestros compañeros organizan la mudanza: para cualquier pregunta, consulten a Karim. A mediodía no hará falta caminar mucho: el restaurante más cercano está justo enfrente. Por último, busco dos voluntarios entre los miembros del equipo para preparar la fiesta de inauguración. Hasta pronto, Claire",
+        "por_que": [
+          "Distancia en tiempo: *à* + *quinze minutes* + *de*.",
+          "Dos límites: el parque y la escuela.",
+          "Cantidad (*beaucoup*) + pronombre (*vous*): *d'entre*.",
+          "Distancia física, reforzada con *tout*: «muy cerca de».",
+          "Cantidad (*trois*) + sustantivo: *de*.",
+          "«Preguntar a alguien»: *se renseigner auprès de*.",
+          "Acompaña a un sustantivo: *le plus proche*.",
+          "Dos elementos de un grupo: *parmi*."
+        ]
+      },
+      {
+        "tipo": "texto", "icono": "train", "titulo": "Exercice 4 : Une nuit dans le train",
+        "consigna": "Complétez avec : **à, auprès de, de toutes, d'entre, entre, loin de, parmi, parmi lesquels, près du, prêt à, proches**.",
+        "consigna_es": "Completa el relato con las expresiones propuestas. Cada una se usa una sola vez.",
+        "fr": "Ce soir-là, notre train s'est arrêté en pleine campagne, [[à]] trente kilomètres de Grenoble. La neige bloquait la voie et, [[loin de]] toute ville, nos téléphones ne servaient plus à rien. Nous étions une soixantaine de voyageurs, [[parmi lesquels]] une classe de collégiens et leur professeur. Je n'avais pas trouvé de place assise : j'étais coincé dans le couloir, [[entre]] deux énormes valises. Vers dix heures, un vieux monsieur s'est senti mal. Heureusement, il y avait un pompier [[parmi]] nous, et il est resté [[auprès de]] lui jusqu'au matin. Plusieurs [[d'entre]] nous avaient faim ; chacun a donc partagé ce qu'il avait : du pain, du fromage, des pommes. Une vieille dame nous a raconté des histoires de fantômes ; [[de toutes|d'entre toutes]], c'est la dernière que j'ai préférée. Quand la lune est sortie, les montagnes ont soudain semblé très [[proches]]. À l'aube, un car est enfin arrivé ; il nous attendait [[près du]] passage à niveau. Tout le monde était épuisé, mais personne n'était vraiment [[prêt à]] quitter ses nouveaux amis.",
+        "es": "Aquella noche, nuestro tren se detuvo en pleno campo, a treinta kilómetros de Grenoble. La nieve bloqueaba la vía y, lejos de cualquier ciudad, los teléfonos ya no servían para nada. Éramos unos sesenta viajeros, entre los cuales había una clase de secundaria con su profesor. Yo no había encontrado asiento: estaba atrapado en el pasillo, entre dos maletas enormes. Hacia las diez, un anciano se sintió mal. Por suerte, había un bombero entre nosotros, y se quedó a su lado hasta la mañana. Varios de nosotros teníamos hambre, así que cada uno compartió lo que tenía: pan, queso, manzanas. Una anciana nos contó historias de fantasmas; de todas, la que más me gustó fue la última. Cuando salió la luna, las montañas parecieron de pronto muy cercanas. Al amanecer llegó por fin un autocar; nos esperaba cerca del paso a nivel. Todos estábamos agotados, pero nadie estaba realmente preparado para separarse de sus nuevos amigos.",
+        "por_que": [
+          "Distancia en kilómetros: *à* + cifra + *de*.",
+          "Lo contrario de *près de*: por eso no hay cobertura.",
+          "«Entre los cuales»: relativo masculino plural (*voyageurs*).",
+          "Dos límites: una maleta a cada lado.",
+          "El bombero es uno más del grupo: *parmi nous*.",
+          "Lo acompaña y lo cuida: *auprès de*.",
+          "Cantidad (*plusieurs*) + pronombre (*nous*): *d'entre*.",
+          "Se destaca una de todo el grupo; *histoires* es femenino. *D'entre toutes* significa lo mismo.",
+          "Verbo de estado (*sembler*) + adjetivo; concuerda con *montagnes*.",
+          "Distancia física; *de + le passage* = *du*.",
+          "«Listo para»: *prêt à*. Suena como *près*, pero no indica un lugar."
+        ]
+      },
+      {
+        "tipo": "redaccion", "icono": "edit_note", "titulo": "Exercice 5 : Présentez vos proches",
+        "fr": "Parlez de votre famille ou de vos amis : où habitent-ils et de qui êtes-vous le plus proche ? Utilisez au moins six expressions de la leçon.",
+        "es": "Hable de su familia o de sus amigos: ¿dónde viven y a quién está más unido? Utilice al menos seis expresiones de la lección.",
+        "ayuda": "Rédigez ici votre texte (parmi, d'entre nous, de tous, près de, proche de, à … de, auprès de...)...",
+        "modelo_fr": "Dans ma famille, nous sommes cinq frères et sœurs. Trois **d'entre nous** habitent encore à Lyon, **près de** chez nos parents ; les deux autres vivent à l'étranger. Mon appartement se trouve **entre** la gare et le marché, **à** dix minutes **du** bureau. **De tous** mes frères et sœurs, c'est de Clara que je suis le plus **proche** : nous avons les mêmes goûts, **entre autres** la cuisine et la randonnée. **Parmi** mes amis, je dois aussi parler d'Hugo. L'an dernier, quand j'étais malade, il est resté **auprès de** moi tous les soirs. Depuis, il a déménagé **à** trois cents kilomètres **de** chez moi, mais il est toujours **prêt à** m'aider.",
+        "modelo_es": "En mi familia somos cinco hermanos. Tres de nosotros vivimos todavía en Lyon, cerca de la casa de nuestros padres; los otros dos viven en el extranjero. Mi piso está entre la estación y el mercado, a diez minutos de la oficina. De todos mis hermanos, a quien estoy más unido es a Clara: tenemos los mismos gustos, entre otros la cocina y el senderismo. Entre mis amigos, también debo hablar de Hugo. El año pasado, cuando estuve enfermo, se quedó a mi lado todas las tardes. Desde entonces se ha mudado a trescientos kilómetros de mi casa, pero siempre está dispuesto a ayudarme."
+      }
+    ]
+  }
+}

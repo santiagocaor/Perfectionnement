@@ -211,31 +211,36 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 6px 14px;
+  padding: 5px 12px;
   border-radius: var(--radius-pill);
-  font-size: 0.84rem;
+  font-size: 0.82rem;
   font-weight: 600;
-  letter-spacing: 0.2px;
+  border: 1px solid transparent;
+  box-shadow: var(--shadow-subtle);
 }
 
 .chip-level {
   background-color: var(--md-sys-color-primary-container);
   color: var(--md-sys-color-on-primary-container);
+  border-color: #D0BCFF;
 }
 
 .chip-time {
-  background-color: var(--md-sys-color-secondary-container);
-  color: var(--md-sys-color-on-secondary-container);
+  background-color: var(--md-sys-color-surface-container-high);
+  color: var(--text-secondary);
+  border-color: var(--md-sys-color-outline-variant);
 }
 
 .chip-topic {
-  background-color: var(--md-sys-color-tertiary-container);
-  color: var(--md-sys-color-on-tertiary-container);
+  background-color: var(--md-sys-color-secondary-container);
+  color: var(--md-sys-color-on-secondary-container);
+  border-color: #CCC2DC;
 }
 
 .chip-exercises {
-  background-color: var(--md-sys-color-surface-container-highest);
-  color: var(--text-primary);
+  background-color: #E8F5E9;
+  color: #1B5E20;
+  border-color: #A5D6A7;
 }
 
 /* --- TARJETAS M3 BASE --- */
@@ -261,8 +266,9 @@ body {
 }
 
 .card-header-icon {
-  color: var(--md-sys-color-primary);
-  font-size: 28px;
+  font-size: 26px;
+  color: var(--text-primary);
+  font-variation-settings: 'FILL' 1;
 }
 
 .card-title {

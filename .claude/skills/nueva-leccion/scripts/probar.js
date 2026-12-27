@@ -81,6 +81,24 @@ const contraste = () => {
     ver(!r.vacias && !r.falsas, 'se rechazan respuestas vacías o inventadas');
     ver(r.progreso.startsWith(`${r.n} / ${r.n} `), 'la barra de progreso llega al total', r.progreso);
     ver(!r.js, 'los botones no tienen código roto', String(r.js));
+    const voz = await p.evaluate(() => {
+      const original = window.speakText, o = { mudos: [], sin: [] };
+      let dicho;
+      window.speakText = t => { dicho = t; };
+      for (const e of document.querySelectorAll('.fr, .word-pill, .table-pill-prep, .table-pill-adv, .audio-icon-btn, .btn-audio-full')) {
+        dicho = ''; e.click();
+        if (!/[a-zà-ÿœ]/i.test(dicho) || /[*<>\[\]_~]/.test(dicho)) o.mudos.push(e.textContent.trim().slice(0, 40) + ' → ' + dicho);
+      }
+      window.speakText = original;
+      // Toda cita en cursiva suena, salvo el español (lang="es") y las formas incorrectas (fr-wrong)
+      for (const e of document.querySelectorAll('.container em')) {
+        const junto = e.nextElementSibling;
+        if (!e.matches('.fr, [lang="es"], .fr-wrong') && !e.querySelector('.fr') && !(junto && junto.matches('.audio-icon-btn')) && !e.closest('del')) o.sin.push(e.textContent.trim().slice(0, 40));
+      }
+      o.n = document.querySelectorAll('.fr').length;
+      return o;
+    });
+    ver(voz.n && !voz.mudos.length && !voz.sin.length, `el francés citado se puede oír (${voz.n} citas)`, [...voz.mudos, ...voz.sin].join(' | '));
     ver(!r.marcas.length, 'no quedan marcas de formato a la vista', r.marcas.join(' | '));
 
     const texto = p.locator('textarea[data-essay-key]').first();
@@ -95,8 +113,9 @@ const contraste = () => {
       ver(ancho <= w, `sin desplazamiento horizontal a ${w} px`, String(ancho));
     }
     for (const modo of ['light', 'dark']) {
-      await p.evaluate(m => localStorage.setItem('french_grammar_theme', m), modo);
+      if (modo === 'dark') await p.click('#themeToggleBtn');
       await p.reload({ waitUntil: 'load' });
+      ver(await p.getAttribute('html', 'data-theme') === modo, modo === 'dark' ? 'el botón activa el modo oscuro y se recuerda' : 'la lección se abre en modo claro');
       await p.evaluate(() => document.querySelectorAll('details').forEach(d => { d.open = true; }));
       await p.waitForTimeout(400);
       const malos = await p.evaluate(contraste);
@@ -109,13 +128,34 @@ const contraste = () => {
     await p.evaluate(() => { localStorage.clear(); });
     await p.reload({ waitUntil: 'networkidle' });
     let n = 0;
-    for (const sel of ['body', '#sec-tableau', '#sec-contrastes', '#sec-alertes', '#sec-exercices-livre', '#sec-exercices-gradues', '.exercise-block .profrance-details >> nth=-1']) {
-      await p.locator(sel).first().evaluate(e => e.scrollIntoView({ block: 'start' }));
-      await p.waitForTimeout(200);
-      await p.screenshot({ path: path.join(salida, `${++n}.png`) });
-    }
+    const foto = async (nombre, sel) => {
+      const e = p.locator(sel).first();
+      if (!await e.count()) return;
+      await e.evaluate(x => x.scrollIntoView({ block: 'start' }));
+      await p.waitForTimeout(150);
+      await p.screenshot({ path: path.join(salida, `${++n}-${nombre}.png`) });
+    };
+    await foto('inicio', 'body');
+    await foto('tabla', '#sec-tableau');
+    await foto('modulos', '.concept-list');
+    await foto('pares', '#sec-contrastes');
+    await foto('alertas', '#sec-alertes');
+    await foto('fonetica', '.box-phonetics');
+    await foto('formulas', '#sec-particuliers');
+    await foto('libro', '#sec-exercices-livre');
+    await foto('graduados', '#sec-exercices-gradues');
+    await foto('texto', '.exercise-block:has(input):has(.profrance-details + .exercise-actions)');
+    await p.evaluate(() => document.querySelectorAll('details').forEach(d => { d.open = true; }));
+    await foto('soluciones', '.exercise-actions + .profrance-details');
+    await foto('redaccion', '.exercise-block:has(textarea)');
+    await p.evaluate(() => document.querySelectorAll('details').forEach(d => { d.open = false; }));
+    await p.click('#themeToggleBtn');
+    await p.evaluate(() => window.scrollTo(0, 0));
+    await p.waitForTimeout(200);
+    await p.screenshot({ path: path.join(salida, `${++n}-oscuro.png`) });
+    await p.click('#themeToggleBtn');
     await p.setViewportSize({ width: 375, height: 812 });
-    await p.locator('#sec-exercices-gradues').evaluate(e => e.scrollIntoView({ block: 'start' }));
+    await p.locator('.exercise-block').first().evaluate(e => e.scrollIntoView({ block: 'start' }));
     await p.waitForTimeout(200);
     await p.screenshot({ path: path.join(salida, `${++n}-movil.png`) });
     console.log(`\n${n} capturas en ${salida}`);
