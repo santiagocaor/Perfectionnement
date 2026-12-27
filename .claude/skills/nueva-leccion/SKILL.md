@@ -11,7 +11,7 @@ Habla con el usuario en español, sin tecnicismos.
 
 ## Reglas que no se negocian
 
-- **El PDF del libro no entra en el repositorio.** Es público, y el libro tiene derechos de autor y un permiso de uso privado. Léelo donde esté adjunto y guarda las imágenes de trabajo fuera del repositorio.
+- **Ni el PDF del libro ni el del solucionario entran en el repositorio.** Es público, y ambos tienen derechos de autor. Léelos donde estén adjuntos y guarda las imágenes de trabajo fuera del repositorio.
 - **No transcribas los ejercicios del libro.** Por cada hueco escribe una pista breve, la solución y su porqué; el alumno trabaja con el libro abierto. Explica la teoría con tus palabras y con ejemplos propios.
 - **Lo tachado en el libro es un error.** El texto extraído de un PDF pierde los tachados y ya ocurrió que una forma tachada se enseñó como correcta. Por eso se miran las páginas como imagen.
 - **No fusiones el pull request.** El usuario revisa y publica.
@@ -33,6 +33,8 @@ Abre **cada página como imagen**. Usa `pdftotext -layout` solo para copiar pala
 - la consigna exacta de cada ejercicio: qué palabras permite y si hay un ejemplo resuelto.
 
 Si algo no se lee, dilo; no lo inventes.
+
+**El solucionario.** El usuario tiene el oficial (*Corrigés*, 84 páginas escaneadas, sin texto que se pueda extraer). Búscalo entre los adjuntos de la conversación. Si no está, pídeselo una vez; si no lo tiene a mano, sigue sin él y deduce las respuestas. Va ordenado por la página de los ejercicios («EXERCICES – page 21»): convierte unas pocas páginas en imagen, localiza ese título y léelas. Incluye también las récréations y los tests. Úsalo en el paso 4, no antes: así tus respuestas y las suyas se comprueban entre sí.
 
 ### 2. Situar la lección
 
@@ -57,6 +59,12 @@ Los scripts detectan fallos de forma, no de lengua. Relee el archivo entero con 
 3. Comprueba que cada regla y cada tachado del libro aparece en la lección y que nada los contradice.
 4. Comprueba que cada traducción dice lo mismo que el francés y suena natural.
 
+5. Con el solucionario, compara hueco por hueco:
+   - Lee cada respuesta junto a la pregunta del libro: hay pequeñas diferencias entre ediciones (en la página 13 responde *en photo* donde el libro pregunta por *Internet*). Si la pregunta no es la misma, manda el libro.
+   - Acepta todas las variantes que da. La primera de tu lista, la que se muestra y se escucha, debe ser una de las suyas.
+   - Si tu respuesta no está en él, busca por qué. Consérvala solo si es correcta y respeta la regla de la lección.
+   - Es para consultar: no copies sus textos de ejemplo. Los porqués y los modelos de redacción son tuyos.
+
 Corrige lo que encuentres antes de seguir.
 
 ### 5. Generar y probar
@@ -77,10 +85,10 @@ node .claude/skills/nueva-leccion/scripts/probar.js 4 "<carpeta temporal>/captur
 
 ### 6. Entregar
 
-1. Revisa `git status`: no debe haber ningún PDF del libro ni archivos temporales.
+1. Revisa `git status`: no debe haber ningún PDF del libro o del solucionario ni archivos temporales.
 2. Commit: `feat(cours): ajout de la leçon 04 ENTRE et PARMI, PRÈS et PROCHE`.
 3. Sube la rama de trabajo. Si ya tiene un pull request abierto, la lección se suma a él: actualiza su descripción. Si no, abre uno.
-4. Resume al usuario, en pocas líneas: qué incluye, qué soluciones del libro son deducidas (normalmente el PDF no trae solucionario), qué dudas quedan y qué debe revisar. El audio solo se puede confirmar con una voz real, en su navegador.
+4. Resume al usuario, en pocas líneas: qué incluye, si las soluciones del libro están comprobadas con el solucionario o son deducidas, en qué te apartas de él, qué dudas quedan y qué debe revisar. El audio solo se puede confirmar con una voz real, en su navegador.
 
 ## Añadir una infografía o un Blueprint
 
