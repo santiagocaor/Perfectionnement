@@ -160,11 +160,11 @@ const COURS_DATA = {
           id: "b-04",
           num: "13",
           title: "AN / ANNÉE, JOUR / JOURNÉE",
-          subtitle: "Unités de temps et nuances sémantiques",
+          subtitle: "Unités de temps",
           page: "38",
-          status: "planned",
-          url: "Clases/b04-an-annee-jour-journee.html",
-          tags: ["unités", "an", "année", "jour", "journée"]
+          status: "ready",
+          url: "Clases/b-le-moment/13-an-annee-jour-journee/13-an-annee-jour-journee.html",
+          tags: ["unités", "an", "année", "jour", "journée", "matin", "matinée", "soir", "soirée", "nuit", "nuitée", "mille", "millier", "million", "quantité", "durée", "fréquence", "bonsoir", "bonne soirée", "bonne nuit", "nouvel an"]
         },
         {
           id: "b-05",

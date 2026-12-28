@@ -1,0 +1,1919 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AN / ANNÉE, JOUR / JOURNÉE - Unités de temps. Explicación en español, ejemplos con audio y ejercicios interactivos B2/C1/C2.">
+  <script src="../../../js/lecon-theme.js"></script>
+  <title>AN / ANNÉE, JOUR / JOURNÉE - Unités de temps | Grammaire Progressive</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+
+  <link rel="stylesheet" href="../../../css/lecon.css">
+  <link rel="stylesheet" href="../../../css/lecon-dark.css">
+</head>
+<body data-lecon="b-04">
+
+  <!-- BARRA SUPERIOR DE PROGRESO DE LECTURA (SCROLL PROGRESS) -->
+  <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+
+  <div class="container">
+    
+    <!-- BARRA DE NAVEGACIÓN SUPERIOR -->
+    <div class="top-nav">
+      <a href="../../../index.html" class="nav-back-btn">
+        <span class="material-symbols-outlined">arrow_back</span>
+        <span>Sommaire</span>
+      </a>
+
+      <div class="top-nav-actions">
+        <div class="voice-control-pill">
+          <span class="material-symbols-outlined" style="color: var(--md-sys-color-primary);">graphic_eq</span>
+          <span id="voiceNameDisplay">Voix : Naturelle</span>
+          <button id="speedToggleBtn" class="speed-btn" onclick="toggleAudioSpeed()">1.0x</button>
+        </div>
+        <button id="themeToggleBtn" class="theme-toggle-btn" type="button" title="Passer en mode sombre" aria-label="Passer en mode sombre">
+          <span class="material-symbols-outlined">dark_mode</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- ENCABEZADO DE LA LECCIÓN -->
+    <header class="lesson-header">
+      <h1 class="header-title">AN / ANNÉE, JOUR / JOURNÉE <button class="audio-icon-btn" onclick="speakText('AN / ANNÉE, JOUR / JOURNÉE')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></h1>
+      <p class="header-subtitle"><em><span class="fr" lang="fr">Unités de temps</span> — Cuándo usar la forma corta (<em class="fr" lang="fr">an, jour, matin, soir</em>) y cuándo la larga (<em class="fr" lang="fr">année, journée, matinée, soirée</em>)</em></p>
+      <div class="header-chips-row">
+        <span class="header-chip chip-level">
+          <span class="material-symbols-outlined" style="font-size: 16px;">school</span>
+          Niveau B2 / C1 / C2
+        </span>
+        <span class="header-chip chip-time">
+          <span class="material-symbols-outlined" style="font-size: 16px;">schedule</span>
+          ~45 min d'étude
+        </span>
+        <span class="header-chip chip-topic">
+          <span class="material-symbols-outlined" style="font-size: 16px;">category</span>
+          Unité 2 : Le moment
+        </span>
+        <span class="header-chip chip-exercises">
+          <span class="material-symbols-outlined" style="font-size: 16px;">edit_note</span>
+          10 Exercices
+        </span>
+      </div>
+      <p class="audio-hint"><span class="material-symbols-outlined">touch_app</span> Toca el francés para oírlo: las palabras subrayadas con puntos, las pastillas y los altavoces.</p>
+    </header>
+
+    <!-- ================================================================= -->
+    <!-- PASO 1 Y 2 : TEORÍA                                               -->
+    <!-- ================================================================= -->
+    <main class="m3-card" id="sec-theorie">
+      <div class="card-header">
+        <span class="material-symbols-outlined card-header-icon">psychology</span>
+        <h2 class="card-title">Paso 1: Comprensión Lógica Rápida</h2>
+      </div>
+      <hr class="card-divider">
+
+      <h3 class="section-topic-title" style="margin-top: 0px;">1. Deconstrucción del error raíz</h3>
+      <p style="font-size: 1.02rem; margin-bottom: 14px;">«Año, día, mañana, noche». El español tiene una sola palabra para cada cosa. El francés tiene dos: <em class="fr" lang="fr">an</em> y <em class="fr" lang="fr">année</em>, <em class="fr" lang="fr">jour</em> y <em class="fr" lang="fr">journée</em>, <em class="fr" lang="fr">matin</em> y <em class="fr" lang="fr">matinée</em>, <em class="fr" lang="fr">soir</em> y <em class="fr" lang="fr">soirée</em>. La corta cuenta o pone una fecha. La larga, con <em class="fr" lang="fr" data-speak="ée">-ée</em>, muestra el tiempo por dentro: lo que dura y cómo se vive.</p>
+      <p style="font-size: 1.02rem; margin-bottom: 14px;">Hay una trampa más: las dos parejas principales no se comportan igual. Se dice <em class="fr" lang="fr">quelques années</em>, pero <em class="fr" lang="fr">quelques jours</em>.</p>
+
+      <div class="profrance-box box-info" style="margin-bottom: 20px;">
+        <div class="box-title"><span class="material-symbols-outlined">lightbulb</span><span>Las 4 preguntas que resuelven la duda</span></div>
+        <ol style="padding-left: 20px; display: flex; flex-direction: column; gap: 8px;">
+          <li><strong>¿Años con un número exacto?</strong> <em class="fr" lang="fr">An</em>: <em class="fr" lang="fr">trois ans, mille ans</em>.</li>
+          <li><strong>¿Años con otra cantidad?</strong> <em class="fr" lang="fr">Année</em>: <em class="fr" lang="fr">quelques années, une dizaine d'années, un million d'années</em>.</li>
+          <li><strong>¿Días que se cuentan?</strong> Siempre <em class="fr" lang="fr">jour</em>: <em class="fr" lang="fr">dix jours, quelques jours</em>. Única excepción: <em class="fr" lang="fr">une demi-journée</em>.</li>
+          <li><strong>¿Hay un adjetivo o piensas en la duración?</strong> La forma con <em class="fr" lang="fr" data-speak="ée">-ée</em>: <em class="fr" lang="fr">une longue journée, trois belles années</em>.</li>
+        </ol>
+      </div>
+
+      <p style="font-size: 1.02rem; margin-bottom: 14px;">El mismo «año» del español, cuatro soluciones en francés:</p>
+      <ul class="example-sentences-list">
+        <li class="example-sentence-row"><span class="bullet-square">▪</span><span><strong>Español:</strong> Tiene tres <strong>años</strong>. → <strong>Francés:</strong></span><div class="word-pills-group"><span class="word-pill">Il</span><span class="word-pill">a</span><span class="word-pill">trois</span><span class="word-pill target-word">ans.</span></div><button class="audio-icon-btn" onclick="speakText('Il a trois ans.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></li>
+        <li class="example-sentence-row"><span class="bullet-square">▪</span><span><strong>Español:</strong> Hace unos <strong>años</strong>. → <strong>Francés:</strong></span><div class="word-pills-group"><span class="word-pill">Il</span><span class="word-pill">y</span><span class="word-pill">a</span><span class="word-pill">quelques</span><span class="word-pill target-word">années.</span></div><button class="audio-icon-btn" onclick="speakText('Il y a quelques années.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></li>
+        <li class="example-sentence-row"><span class="bullet-square">▪</span><span><strong>Español:</strong> Una vez al <strong>año</strong>. → <strong>Francés:</strong></span><div class="word-pills-group"><span class="word-pill">Une</span><span class="word-pill">fois</span><span class="word-pill">par</span><span class="word-pill target-word">an.</span></div><button class="audio-icon-btn" onclick="speakText('Une fois par an.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></li>
+        <li class="example-sentence-row"><span class="bullet-square">▪</span><span><strong>Español:</strong> Cada <strong>año</strong>. → <strong>Francés:</strong></span><div class="word-pills-group"><span class="word-pill">Chaque</span><span class="word-pill target-word">année.</span></div><button class="audio-icon-btn" onclick="speakText('Chaque année.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></li>
+      </ul>
+
+      <h3 class="section-topic-title" id="sec-tableau" style="margin-top: 28px;">2. Tabla de decisión conceptual</h3>
+      <div class="table-container">
+        <table class="profrance-table">
+          <thead>
+            <tr>
+              <th>Caso o contexto de uso</th>
+              <th>Estructura</th>
+              <th>Criterio mental rápido</th>
+              <th>Ejemplo en francés y traducción</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Años con un número</strong></td>
+              <td><span class="table-pill-prep" onclick="speakText('trois ans, mille ans')">ans</span></td>
+              <td>Hasta un millón, sin incluirlo: <em class="fr" lang="fr">cent mille ans</em></td>
+              <td>
+                <em>Cette église a neuf cents <strong>ans</strong>.</em>
+                <button class="audio-icon-btn" onclick="speakText('Cette église a neuf cents ans.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+                <div class="translation-text">Esta iglesia tiene novecientos años.</div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Años con <em class="fr" lang="fr">mille</em></strong></td>
+              <td><span class="table-pill-prep" onclick="speakText('mille ans')">mille ans</span></td>
+              <td><em class="fr" lang="fr">Mille</em> es un número y no cambia nunca</td>
+              <td>
+                <em>Le village existe depuis deux mille <strong>ans</strong>.</em>
+                <button class="audio-icon-btn" onclick="speakText('Le village existe depuis deux mille ans.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+                <div class="translation-text">El pueblo existe desde hace dos mil años.</div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Años con <em class="fr" lang="fr">millier, million</em></strong></td>
+              <td><span class="table-pill-adv" onclick="speakText('un million d\'années')">un million d'années</span></td>
+              <td>Son nombres: necesitan <em class="fr" lang="fr">de</em> o <em class="fr" lang="fr">d'</em></td>
+              <td>
+                <em>Ces roches ont des millions <strong>d'années</strong>.</em>
+                <button class="audio-icon-btn" onclick="speakText('Ces roches ont des millions d\'années.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+                <div class="translation-text">Estas rocas tienen millones de años.</div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Años con otra cantidad</strong></td>
+              <td><span class="table-pill-adv" onclick="speakText('quelques années')">quelques années</span></td>
+              <td><em class="fr" lang="fr">Plusieurs années, chaque année, une dizaine d'années</em>. Y la pregunta: <em class="fr" lang="fr">combien d'années</em></td>
+              <td>
+                <em>Il a enseigné pendant plusieurs <strong>années</strong>.</em>
+                <button class="audio-icon-btn" onclick="speakText('Il a enseigné pendant plusieurs années.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+                <div class="translation-text">Dio clases durante varios años.</div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Días con cualquier cantidad</strong></td>
+              <td><span class="table-pill-prep" onclick="speakText('jours')">jours</span></td>
+              <td><em class="fr" lang="fr">Dix jours, quelques jours, une dizaine de jours</em></td>
+              <td>
+                <em>Il me faut encore quelques <strong>jours</strong>.</em>
+                <button class="audio-icon-btn" onclick="speakText('Il me faut encore quelques jours.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+                <div class="translation-text">Necesito unos días más.</div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Media jornada</strong></td>
+              <td><span class="table-pill-adv" onclick="speakText('une demi-journée')">une demi-journée</span></td>
+              <td>La única cantidad con <em class="fr" lang="fr">journée</em></td>
+              <td>
+                <em>L'atelier dure une <strong>demi-journée</strong>.</em>
+                <button class="audio-icon-btn" onclick="speakText('L\'atelier dure une demi-journée.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+                <div class="translation-text">El taller dura media jornada.</div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Frecuencia con <em class="fr" lang="fr">chaque</em></strong></td>
+              <td><span class="table-pill-adv" onclick="speakText('chaque année')">chaque année</span></td>
+              <td>Pero <em class="fr" lang="fr">tous les ans</em></td>
+              <td>
+                <em><strong>Chaque année</strong>, nous repeignons la clôture.</em>
+                <button class="audio-icon-btn" onclick="speakText('Chaque année, nous repeignons la clôture.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+                <div class="translation-text">Cada año volvemos a pintar la valla.</div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Frecuencia con <em class="fr" lang="fr">fois par</em></strong></td>
+              <td><span class="table-pill-prep" onclick="speakText('une fois par an')">une fois par an</span></td>
+              <td>Siempre la forma corta</td>
+              <td>
+                <em>La chaudière est contrôlée une fois <strong>par an</strong>.</em>
+                <button class="audio-icon-btn" onclick="speakText('La chaudière est contrôlée une fois par an.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+                <div class="translation-text">La caldera se revisa una vez al año.</div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Uno de cada dos años</strong></td>
+              <td><span class="table-pill-prep" onclick="speakText('un an sur deux')">un an sur deux</span></td>
+              <td>También <em class="fr" lang="fr">une année sur deux</em></td>
+              <td>
+                <em>Ils viennent un <strong>an</strong> sur deux.</em>
+                <button class="audio-icon-btn" onclick="speakText('Ils viennent un an sur deux.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+                <div class="translation-text">Vienen uno de cada dos años.</div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Dos de cada tres años</strong></td>
+              <td><span class="table-pill-adv" onclick="speakText('deux années sur trois')">deux années sur trois</span></td>
+              <td>A partir de aquí, solo <em class="fr" lang="fr">années</em></td>
+              <td>
+                <em>Il gèle trois <strong>années</strong> sur quatre.</em>
+                <button class="audio-icon-btn" onclick="speakText('Il gèle trois années sur quatre.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+                <div class="translation-text">Hiela tres de cada cuatro años.</div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Efecto de lentitud</strong></td>
+              <td><span class="table-pill-adv" onclick="speakText('dix années passèrent')">dix années passèrent</span></td>
+              <td>Con un número también se puede usar <em class="fr" lang="fr">années</em> para que el tiempo parezca más largo. Tono literario</td>
+              <td>
+                <em>Vingt <strong>années</strong> passèrent sans une lettre.</em>
+                <button class="audio-icon-btn" onclick="speakText('Vingt années passèrent sans une lettre.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+                <div class="translation-text">Pasaron veinte años sin una sola carta.</div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Con un adjetivo</strong></td>
+              <td><span class="table-pill-adv" onclick="speakText('une belle journée')">une belle journée</span></td>
+              <td><em class="fr" lang="fr">Une bonne année, une longue matinée, une charmante soirée</em></td>
+              <td>
+                <em>Nous avons passé une excellente <strong>soirée</strong>.</em>
+                <button class="audio-icon-btn" onclick="speakText('Nous avons passé une excellente soirée.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+                <div class="translation-text">Pasamos una velada excelente.</div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Número + adjetivo</strong></td>
+              <td><span class="table-pill-adv" onclick="speakText('trois longues années')">trois longues années</span></td>
+              <td>El adjetivo gana al número. También <em class="fr" lang="fr">la troisième année</em></td>
+              <td>
+                <em>Il a attendu cinq longues <strong>années</strong>.</em>
+                <button class="audio-icon-btn" onclick="speakText('Il a attendu cinq longues années.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+                <div class="translation-text">Esperó cinco largos años.</div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Adjetivo que indica una fecha</strong></td>
+              <td><span class="table-pill-prep" onclick="speakText('un beau jour')">un beau jour</span></td>
+              <td>Excepción: <em class="fr" lang="fr">le nouvel an, un triste soir</em>. Se piensa en un momento, no en una duración</td>
+              <td>
+                <em><strong>Un beau jour</strong>, elle a vendu sa voiture.</em>
+                <button class="audio-icon-btn" onclick="speakText('Un beau jour, elle a vendu sa voiture.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+                <div class="translation-text">Un buen día vendió su coche.</div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Después de ciertas preposiciones</strong></td>
+              <td><span class="table-pill-adv" onclick="speakText('dans la journée')">dans la journée</span></td>
+              <td><em class="fr" lang="fr">En début de soirée, en fin de matinée, en cours d'année</em></td>
+              <td>
+                <em>Il a changé d'école <strong>en cours d'année</strong>.</em>
+                <button class="audio-icon-btn" onclick="speakText('Il a changé d\'école en cours d\'année.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+                <div class="translation-text">Cambió de colegio a mitad de curso.</div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Saludar</strong></td>
+              <td><span class="table-pill-prep" onclick="speakText('bonjour, bonsoir')">bonjour, bonsoir</span></td>
+              <td><em class="fr" lang="fr">Bonsoir</em> desde el final de la tarde</td>
+              <td>
+                <em><strong>Bonsoir</strong>, vous avez réservé ?</em>
+                <button class="audio-icon-btn" onclick="speakText('Bonsoir, vous avez réservé ?')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+                <div class="translation-text">Buenas noches, ¿han reservado?</div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Despedirse con un deseo</strong></td>
+              <td><span class="table-pill-adv" onclick="speakText('bonne journée, bonne soirée')">bonne journée, bonne soirée</span></td>
+              <td><em class="fr" lang="fr">Bonne soirée</em> a partir de las seis de la tarde, más o menos</td>
+              <td>
+                <em>Merci et <strong>bonne journée</strong> !</em>
+                <button class="audio-icon-btn" onclick="speakText('Merci et bonne journée !')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+                <div class="translation-text">¡Gracias y que tenga un buen día!</div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Antes de dormir</strong></td>
+              <td><span class="table-pill-prep" onclick="speakText('bonne nuit')">bonne nuit</span></td>
+              <td>Solo cuando alguien se va a la cama</td>
+              <td>
+                <em><strong>Bonne nuit</strong>, les enfants !</em>
+                <button class="audio-icon-btn" onclick="speakText('Bonne nuit, les enfants !')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+                <div class="translation-text">¡Buenas noches, niños!</div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Una noche de hotel</strong></td>
+              <td><span class="table-pill-adv" onclick="speakText('une nuitée')">une nuitée</span></td>
+              <td>Vocabulario de la hostelería</td>
+              <td>
+                <em>Le prix comprend deux <strong>nuitées</strong>.</em>
+                <button class="audio-icon-btn" onclick="speakText('Le prix comprend deux nuitées.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+                <div class="translation-text">El precio incluye dos noches.</div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Una función de teatro</strong></td>
+              <td><span class="table-pill-adv" onclick="speakText('en matinée')">en matinée</span></td>
+              <td>¡Es por la tarde! <em class="fr" lang="fr">En soirée</em> es por la noche</td>
+              <td>
+                <em>La pièce se joue <strong>en matinée</strong> le dimanche.</em>
+                <button class="audio-icon-btn" onclick="speakText('La pièce se joue en matinée le dimanche.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+                <div class="translation-text">Los domingos la obra se representa por la tarde.</div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>En pleno día, en plena noche</strong></td>
+              <td><span class="table-pill-prep" onclick="speakText('en plein jour, en pleine nuit')">en plein jour</span></td>
+              <td>Y <em class="fr" lang="fr">en pleine nuit</em></td>
+              <td>
+                <em>On l'a volé <strong>en plein jour</strong>.</em>
+                <button class="audio-icon-btn" onclick="speakText('On l\'a volé en plein jour.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+                <div class="translation-text">Le robaron a plena luz del día.</div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="card-title" style="margin-top: 36px;">Paso 2: Teoría por Módulos Contrastados</h2>
+      <hr class="card-divider">
+      <h3 class="section-topic-title" style="margin-top: 28px;">Módulo 1: <em class="fr" lang="fr">An</em> vs. <em class="fr" lang="fr">Année</em></h3>
+      <ul class="concept-list">
+        <li>
+          <strong class="fr" lang="fr">An</strong>: un número exacto.
+          <ul class="example-sentences-list">
+            <li class="example-sentence-row">
+              <span class="bullet-square">▪</span>
+              <div class="word-pills-group"><span class="word-pill">Mon</span><span class="word-pill">chat</span><span class="word-pill">a</span><span class="word-pill">onze</span><span class="word-pill target-word">ans.</span></div>
+              <button class="audio-icon-btn" onclick="speakText('Mon chat a onze ans.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+              <span class="translation-text">(Mi gato tiene once años. → También para la edad.)</span>
+            </li>
+            <li class="example-sentence-row">
+              <span class="bullet-square">▪</span>
+              <div class="word-pills-group"><span class="word-pill">Elle</span><span class="word-pill">a</span><span class="word-pill">vécu</span><span class="word-pill">dix</span><span class="word-pill target-word">ans</span><span class="word-pill">à</span><span class="word-pill">Dakar.</span></div>
+              <button class="audio-icon-btn" onclick="speakText('Elle a vécu dix ans à Dakar.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+              <span class="translation-text">(Vivió diez años en Dakar. → Duración con número.)</span>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <strong class="fr" lang="fr">Année</strong>: cualquier otra cantidad.
+          <ul class="example-sentences-list">
+            <li class="example-sentence-row">
+              <span class="bullet-square">▪</span>
+              <div class="word-pills-group"><span class="word-pill">Mon</span><span class="word-pill">chat</span><span class="word-pill">a</span><span class="word-pill">une</span><span class="word-pill">dizaine</span><span class="word-pill target-word">d'années.</span></div>
+              <button class="audio-icon-btn" onclick="speakText('Mon chat a une dizaine d\'années.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+              <span class="translation-text">(Mi gato tiene unos diez años. → <em class="fr" lang="fr">Dizaine</em> es un nombre: <em class="fr" lang="fr">d'années</em>.)</span>
+            </li>
+            <li class="example-sentence-row">
+              <span class="bullet-square">▪</span>
+              <div class="word-pills-group"><span class="word-pill">Combien</span><span class="word-pill target-word">d'années</span><span class="word-pill">as-tu</span><span class="word-pill">vécu</span><span class="word-pill">à</span><span class="word-pill">Dakar ?</span></div>
+              <button class="audio-icon-btn" onclick="speakText('Combien d\'années as-tu vécu à Dakar ?')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+              <span class="translation-text">(¿Cuántos años viviste en Dakar? → Pregunta por la cantidad.)</span>
+            </li>
+          </ul>
+        </li>
+      </ul>
+
+      <h3 class="section-topic-title" style="margin-top: 28px;">Módulo 2: <em class="fr" lang="fr">Quelques années</em> vs. <em class="fr" lang="fr">Quelques jours</em></h3>
+      <ul class="concept-list">
+        <li>
+          <strong>Con años</strong>, la forma larga.
+          <ul class="example-sentences-list">
+            <li class="example-sentence-row">
+              <span class="bullet-square">▪</span>
+              <div class="word-pills-group"><span class="word-pill">Il</span><span class="word-pill">est</span><span class="word-pill">parti</span><span class="word-pill">il</span><span class="word-pill">y</span><span class="word-pill">a</span><span class="word-pill">quelques</span><span class="word-pill target-word">années.</span></div>
+              <button class="audio-icon-btn" onclick="speakText('Il est parti il y a quelques années.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+              <span class="translation-text">(Se fue hace unos años. → Cantidad imprecisa.)</span>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <strong>Con días</strong>, la forma corta.
+          <ul class="example-sentences-list">
+            <li class="example-sentence-row">
+              <span class="bullet-square">▪</span>
+              <div class="word-pills-group"><span class="word-pill">Il</span><span class="word-pill">est</span><span class="word-pill">parti</span><span class="word-pill">il</span><span class="word-pill">y</span><span class="word-pill">a</span><span class="word-pill">quelques</span><span class="word-pill target-word">jours.</span></div>
+              <button class="audio-icon-btn" onclick="speakText('Il est parti il y a quelques jours.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+              <span class="translation-text">(Se fue hace unos días. → <em class="fr" lang="fr">Jour</em> sirve para todas las cantidades.)</span>
+            </li>
+            <li class="example-sentence-row">
+              <span class="bullet-square">▪</span>
+              <div class="word-pills-group"><span class="word-pill">Le</span><span class="word-pill">médecin</span><span class="word-pill">m'a</span><span class="word-pill">donné</span><span class="word-pill">trois</span><span class="word-pill target-word">jours</span><span class="word-pill">de</span><span class="word-pill">repos.</span></div>
+              <button class="audio-icon-btn" onclick="speakText('Le médecin m\'a donné trois jours de repos.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+              <span class="translation-text">(El médico me dio tres días de reposo. → Con número, igual.)</span>
+            </li>
+          </ul>
+        </li>
+      </ul>
+
+      <h3 class="section-topic-title" style="margin-top: 28px;">Módulo 3: <em class="fr" lang="fr">Mille</em> vs. <em class="fr" lang="fr">Un millier de</em></h3>
+      <ul class="concept-list">
+        <li>
+          <strong class="fr" lang="fr">Mille</strong>: un número.
+          <ul class="example-sentences-list">
+            <li class="example-sentence-row">
+              <span class="bullet-square">▪</span>
+              <div class="word-pills-group"><span class="word-pill">Ce</span><span class="word-pill">pont</span><span class="word-pill">a</span><span class="word-pill">presque</span><span class="word-pill target-word">mille</span><span class="word-pill target-word">ans.</span></div>
+              <button class="audio-icon-btn" onclick="speakText('Ce pont a presque mille ans.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+              <span class="translation-text">(Este puente tiene casi mil años. → Sin <em class="fr" lang="fr">de</em>, sin <em class="fr" lang="fr" data-speak="s">-s</em>.)</span>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <strong class="fr" lang="fr">Un millier, un million</strong>: nombres.
+          <ul class="example-sentences-list">
+            <li class="example-sentence-row">
+              <span class="bullet-square">▪</span>
+              <div class="word-pills-group"><span class="word-pill">Cet</span><span class="word-pill">arbre</span><span class="word-pill">a</span><span class="word-pill target-word">un</span><span class="word-pill target-word">millier</span><span class="word-pill target-word">d'années.</span></div>
+              <button class="audio-icon-btn" onclick="speakText('Cet arbre a un millier d\'années.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+              <span class="translation-text">(Este árbol tiene unos mil años. → Con <em class="fr" lang="fr">d'années</em>.)</span>
+            </li>
+            <li class="example-sentence-row">
+              <span class="bullet-square">▪</span>
+              <div class="word-pills-group"><span class="word-pill">La</span><span class="word-pill">Terre</span><span class="word-pill">a</span><span class="word-pill">quatre</span><span class="word-pill target-word">milliards</span><span class="word-pill">et</span><span class="word-pill">demi</span><span class="word-pill target-word">d'années.</span></div>
+              <button class="audio-icon-btn" onclick="speakText('La Terre a quatre milliards et demi d\'années.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+              <span class="translation-text">(La Tierra tiene cuatro mil quinientos millones de años. → <em class="fr" lang="fr">Milliard</em> funciona igual.)</span>
+            </li>
+          </ul>
+        </li>
+      </ul>
+
+      <h3 class="section-topic-title" style="margin-top: 28px;">Módulo 4: <em class="fr" lang="fr">Jour</em> vs. <em class="fr" lang="fr">Journée</em></h3>
+      <ul class="concept-list">
+        <li>
+          <strong class="fr" lang="fr">Jour</strong>: una fecha, una unidad del calendario.
+          <ul class="example-sentences-list">
+            <li class="example-sentence-row">
+              <span class="bullet-square">▪</span>
+              <div class="word-pills-group"><span class="word-pill">Quel</span><span class="word-pill target-word">jour</span><span class="word-pill">passe</span><span class="word-pill">le</span><span class="word-pill">camion ?</span></div>
+              <button class="audio-icon-btn" onclick="speakText('Quel jour passe le camion ?')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+              <span class="translation-text">(¿Qué día pasa el camión? → Una fecha.)</span>
+            </li>
+            <li class="example-sentence-row">
+              <span class="bullet-square">▪</span>
+              <div class="word-pills-group"><span class="word-pill">Le</span><span class="word-pill target-word">jour</span><span class="word-pill">de</span><span class="word-pill">mon</span><span class="word-pill">départ,</span><span class="word-pill">il</span><span class="word-pill">neigeait.</span></div>
+              <button class="audio-icon-btn" onclick="speakText('Le jour de mon départ, il neigeait.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+              <span class="translation-text">(El día que me fui nevaba. → Un momento preciso.)</span>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <strong class="fr" lang="fr">Journée</strong>: el tiempo entre la mañana y la noche.
+          <ul class="example-sentences-list">
+            <li class="example-sentence-row">
+              <span class="bullet-square">▪</span>
+              <div class="word-pills-group"><span class="word-pill">J'ai</span><span class="word-pill">dormi</span><span class="word-pill">toute</span><span class="word-pill">la</span><span class="word-pill target-word">journée.</span></div>
+              <button class="audio-icon-btn" onclick="speakText('J\'ai dormi toute la journée.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+              <span class="translation-text">(Dormí todo el día. → De principio a fin.)</span>
+            </li>
+            <li class="example-sentence-row">
+              <span class="bullet-square">▪</span>
+              <div class="word-pills-group"><span class="word-pill">Quelle</span><span class="word-pill target-word">journée !</span></div>
+              <button class="audio-icon-btn" onclick="speakText('Quelle journée !')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+              <span class="translation-text">(¡Qué día! → Todo lo que ha pasado en ella.)</span>
+            </li>
+          </ul>
+        </li>
+      </ul>
+
+      <h3 class="section-topic-title" style="margin-top: 28px;">Módulo 5: <em class="fr" lang="fr">Bonsoir</em> vs. <em class="fr" lang="fr">Bonne soirée</em> vs. <em class="fr" lang="fr">Bonne nuit</em></h3>
+      <ul class="concept-list">
+        <li>
+          <strong class="fr" lang="fr">Bonsoir</strong>: al llegar.
+          <ul class="example-sentences-list">
+            <li class="example-sentence-row">
+              <span class="bullet-square">▪</span>
+              <div class="word-pills-group"><span class="word-pill target-word">Bonsoir,</span><span class="word-pill">je</span><span class="word-pill">cherche</span><span class="word-pill">la</span><span class="word-pill">chambre</span><span class="word-pill">12.</span></div>
+              <button class="audio-icon-btn" onclick="speakText('Bonsoir, je cherche la chambre 12.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+              <span class="translation-text">(Buenas noches, busco la habitación 12. → Saludo.)</span>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <strong class="fr" lang="fr">Bonne soirée</strong> y <strong class="fr" lang="fr">bonne nuit</strong>: al irse.
+          <ul class="example-sentences-list">
+            <li class="example-sentence-row">
+              <span class="bullet-square">▪</span>
+              <div class="word-pills-group"><span class="word-pill">Je</span><span class="word-pill">rentre</span><span class="word-pill">chez</span><span class="word-pill">moi,</span><span class="word-pill target-word">bonne</span><span class="word-pill target-word">soirée !</span></div>
+              <button class="audio-icon-btn" onclick="speakText('Je rentre chez moi, bonne soirée !')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+              <span class="translation-text">(Me voy a casa, ¡que tengas buena noche! → La otra persona aún no se acuesta.)</span>
+            </li>
+            <li class="example-sentence-row">
+              <span class="bullet-square">▪</span>
+              <div class="word-pills-group"><span class="word-pill">Je</span><span class="word-pill">monte</span><span class="word-pill">me</span><span class="word-pill">coucher,</span><span class="word-pill target-word">bonne</span><span class="word-pill target-word">nuit !</span></div>
+              <button class="audio-icon-btn" onclick="speakText('Je monte me coucher, bonne nuit !')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+              <span class="translation-text">(Subo a acostarme, ¡buenas noches! → Alguien se va a dormir.)</span>
+            </li>
+          </ul>
+        </li>
+      </ul>
+
+      <h3 class="section-topic-title" id="sec-contrastes" style="margin-top: 28px;">Pares Mínimos y Contrastes</h3>
+      <div class="exercise-items-list">
+        <div class="exercise-row-item">
+          <div style="font-weight: 700; color: var(--md-sys-color-primary);">Par Mínimo 1 : Fecha vs. Duración</div>
+          <div class="example-sentence-row">
+            <strong>Phrase A :</strong>
+            <div class="word-pills-group"><span class="word-pill target-word">Un</span><span class="word-pill target-word">beau</span><span class="word-pill target-word">jour,</span><span class="word-pill">il</span><span class="word-pill">est</span><span class="word-pill">revenu.</span></div>
+            <button class="audio-icon-btn" onclick="speakText('Un beau jour, il est revenu.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            <span class="translation-text">(Un buen día volvió. → una fecha sin precisar)</span>
+          </div>
+          <div class="example-sentence-row">
+            <strong>Phrase B :</strong>
+            <div class="word-pills-group"><span class="word-pill target-word">Une</span><span class="word-pill target-word">belle</span><span class="word-pill target-word">journée</span><span class="word-pill">commence.</span></div>
+            <button class="audio-icon-btn" onclick="speakText('Une belle journée commence.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            <span class="translation-text">(Empieza un día precioso. → de la mañana a la noche)</span>
+          </div>
+        </div>
+        <div class="exercise-row-item">
+          <div style="font-weight: 700; color: var(--md-sys-color-primary);">Par Mínimo 2 : Contar vs. Vivir</div>
+          <div class="example-sentence-row">
+            <strong>Phrase A :</strong>
+            <div class="word-pills-group"><span class="word-pill">Nous</span><span class="word-pill">avons</span><span class="word-pill">marché</span><span class="word-pill">trois</span><span class="word-pill target-word">jours.</span></div>
+            <button class="audio-icon-btn" onclick="speakText('Nous avons marché trois jours.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            <span class="translation-text">(Caminamos tres días. → cuento)</span>
+          </div>
+          <div class="example-sentence-row">
+            <strong>Phrase B :</strong>
+            <div class="word-pills-group"><span class="word-pill">Nous</span><span class="word-pill">avons</span><span class="word-pill">marché</span><span class="word-pill">toute</span><span class="word-pill">la</span><span class="word-pill target-word">journée.</span></div>
+            <button class="audio-icon-btn" onclick="speakText('Nous avons marché toute la journée.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            <span class="translation-text">(Caminamos todo el día. → muestro la duración)</span>
+          </div>
+        </div>
+        <div class="exercise-row-item">
+          <div style="font-weight: 700; color: var(--md-sys-color-primary);">Par Mínimo 3 : Número solo vs. Número y adjetivo</div>
+          <div class="example-sentence-row">
+            <strong>Phrase A :</strong>
+            <div class="word-pills-group"><span class="word-pill">Elle</span><span class="word-pill">a</span><span class="word-pill">étudié</span><span class="word-pill">trois</span><span class="word-pill target-word">ans.</span></div>
+            <button class="audio-icon-btn" onclick="speakText('Elle a étudié trois ans.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            <span class="translation-text">(Estudió tres años. → solo el número)</span>
+          </div>
+          <div class="example-sentence-row">
+            <strong>Phrase B :</strong>
+            <div class="word-pills-group"><span class="word-pill">Elle</span><span class="word-pill">a</span><span class="word-pill">étudié</span><span class="word-pill">trois</span><span class="word-pill">longues</span><span class="word-pill target-word">années.</span></div>
+            <button class="audio-icon-btn" onclick="speakText('Elle a étudié trois longues années.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            <span class="translation-text">(Estudió tres largos años. → un adjetivo cambia la palabra)</span>
+          </div>
+        </div>
+        <div class="exercise-row-item">
+          <div style="font-weight: 700; color: var(--md-sys-color-primary);">Par Mínimo 4 : Fiesta vs. Año que empieza</div>
+          <div class="example-sentence-row">
+            <strong>Phrase A :</strong>
+            <div class="word-pills-group"><span class="word-pill">On</span><span class="word-pill">fête</span><span class="word-pill target-word">le</span><span class="word-pill target-word">nouvel</span><span class="word-pill target-word">an</span><span class="word-pill">en</span><span class="word-pill">famille.</span></div>
+            <button class="audio-icon-btn" onclick="speakText('On fête le nouvel an en famille.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            <span class="translation-text">(Celebramos el Año Nuevo en familia. → la fecha: 1 de enero)</span>
+          </div>
+          <div class="example-sentence-row">
+            <strong>Phrase B :</strong>
+            <div class="word-pills-group"><span class="word-pill target-word">La</span><span class="word-pill target-word">nouvelle</span><span class="word-pill target-word">année</span><span class="word-pill">sera</span><span class="word-pill">difficile.</span></div>
+            <button class="audio-icon-btn" onclick="speakText('La nouvelle année sera difficile.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            <span class="translation-text">(El nuevo año será difícil. → los doce meses)</span>
+          </div>
+        </div>
+        <div class="exercise-row-item">
+          <div style="font-weight: 700; color: var(--md-sys-color-primary);">Par Mínimo 5 : Función de tarde vs. Final de la mañana</div>
+          <div class="example-sentence-row">
+            <strong>Phrase A :</strong>
+            <div class="word-pills-group"><span class="word-pill">Le</span><span class="word-pill">spectacle</span><span class="word-pill">a</span><span class="word-pill">lieu</span><span class="word-pill target-word">en</span><span class="word-pill target-word">matinée.</span></div>
+            <button class="audio-icon-btn" onclick="speakText('Le spectacle a lieu en matinée.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            <span class="translation-text">(La función es por la tarde. → teatro, hacia las tres)</span>
+          </div>
+          <div class="example-sentence-row">
+            <strong>Phrase B :</strong>
+            <div class="word-pills-group"><span class="word-pill">Le</span><span class="word-pill">spectacle</span><span class="word-pill">finit</span><span class="word-pill target-word">en</span><span class="word-pill target-word">fin</span><span class="word-pill target-word">de</span><span class="word-pill target-word">matinée.</span></div>
+            <button class="audio-icon-btn" onclick="speakText('Le spectacle finit en fin de matinée.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            <span class="translation-text">(La función acaba al final de la mañana. → antes de mediodía)</span>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="section-topic-title" style="margin-top: 28px;">Ejemplos de la vida diaria y profesional</h3>
+      <ul class="example-sentences-list">
+        <li class="example-sentence-row">
+          <span class="bullet-square">▪</span>
+          <div class="word-pills-group"><span class="word-pill">J'ai</span><span class="word-pill">pris</span><span class="word-pill">une</span><span class="word-pill target-word">demi-journée</span><span class="word-pill">pour</span><span class="word-pill">déménager.</span></div>
+          <button class="audio-icon-btn" onclick="speakText('J\'ai pris une demi-journée pour déménager.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+          <span class="translation-text">(Me tomé media jornada para mudarme. → trabajo)</span>
+        </li>
+        <li class="example-sentence-row">
+          <span class="bullet-square">▪</span>
+          <div class="word-pills-group"><span class="word-pill">Le</span><span class="word-pill">devis</span><span class="word-pill">est</span><span class="word-pill">valable</span><span class="word-pill">trente</span><span class="word-pill target-word">jours.</span></div>
+          <button class="audio-icon-btn" onclick="speakText('Le devis est valable trente jours.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+          <span class="translation-text">(El presupuesto es válido durante treinta días. → plazo)</span>
+        </li>
+        <li class="example-sentence-row">
+          <span class="bullet-square">▪</span>
+          <div class="word-pills-group"><span class="word-pill">Je</span><span class="word-pill">vous</span><span class="word-pill">souhaite</span><span class="word-pill">une</span><span class="word-pill">excellente</span><span class="word-pill target-word">fin</span><span class="word-pill target-word">de</span><span class="word-pill target-word">journée.</span></div>
+          <button class="audio-icon-btn" onclick="speakText('Je vous souhaite une excellente fin de journée.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+          <span class="translation-text">(Le deseo un excelente final de día. → final de un correo por la tarde)</span>
+        </li>
+        <li class="example-sentence-row">
+          <span class="bullet-square">▪</span>
+          <div class="word-pills-group"><span class="word-pill target-word">Bonne</span><span class="word-pill target-word">année</span><span class="word-pill">et</span><span class="word-pill">bonne</span><span class="word-pill">santé !</span></div>
+          <button class="audio-icon-btn" onclick="speakText('Bonne année et bonne santé !')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+          <span class="translation-text">(¡Feliz año y mucha salud! → saludo de enero)</span>
+        </li>
+      </ul>
+
+      <h3 class="section-topic-title" id="sec-alertes" style="margin-top: 28px;">Alertas para Hispanohablantes</h3>
+      <div class="profrance-box box-warning">
+        <div class="box-title"><span class="material-symbols-outlined">warning</span><span>¡Cuidado con estos 7 errores frecuentes!</span></div>
+        <ul>
+          <li>
+            <strong>1. Usar <em class="fr" lang="fr">années</em> con un número exacto</strong><br>
+            ✗ <del>Ça s'est passé il y a mille années.</del><br>
+            ✗ <del>Il y a cinquante années, j'étais jeune.</del><br>
+            ✓ <strong>Ça s'est passé il y a mille ans.</strong> <button class="audio-icon-btn" onclick="speakText('Ça s\'est passé il y a mille ans.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button> <span class="translation-text">(Eso pasó hace mil años.)</span><br>
+            Con un número, <em class="fr" lang="fr">ans</em>. <em class="fr" lang="fr">Années</em> solo es posible para alargar el tiempo en un relato: <em class="fr" lang="fr">dix années passèrent</em>.
+          </li>
+          <li>
+            <strong>2. Usar <em class="fr" lang="fr">ans</em> con <em class="fr" lang="fr">millier</em> o <em class="fr" lang="fr">million</em></strong><br>
+            ✗ <del>un millier d'ans</del><br>
+            ✗ <del>des millions d'ans</del><br>
+            ✓ <strong>un millier d'années, des millions d'années</strong> <button class="audio-icon-btn" onclick="speakText('un millier d\'années, des millions d\'années')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button> <span class="translation-text">(un millar de años, millones de años)</span><br>
+            <em class="fr" lang="fr">Millier, million, dizaine, centaine</em> son nombres: piden <em class="fr" lang="fr">d'années</em>.
+          </li>
+          <li>
+            <strong>3. Decir <em class="fr" lang="fr">par année</em></strong><br>
+            ✗ <del>Je le vois une fois par année.</del><br>
+            ✓ <strong>Je le vois une fois par an.</strong> <button class="audio-icon-btn" onclick="speakText('Je le vois une fois par an.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button> <span class="translation-text">(Lo veo una vez al año.)</span><br>
+            Con <em class="fr" lang="fr">par</em>, la forma corta. <em class="fr" lang="fr">Par année</em> se oye en Quebec, pero el libro lo tacha.
+          </li>
+          <li>
+            <strong>4. Usar <em class="fr" lang="fr">ans</em> con <em class="fr" lang="fr">quelques</em> o <em class="fr" lang="fr">plusieurs</em></strong><br>
+            ✗ <del>J'ai vécu ici quelques ans.</del><br>
+            ✓ <strong>J'ai vécu ici quelques années.</strong> <button class="audio-icon-btn" onclick="speakText('J\'ai vécu ici quelques années.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button> <span class="translation-text">(Viví aquí unos años.)</span><br>
+            Sin un número exacto, <em class="fr" lang="fr">années</em>. Lo mismo con <em class="fr" lang="fr">plusieurs, combien de, beaucoup de</em>.
+          </li>
+          <li>
+            <strong>5. Desear un buen día con <em class="fr" lang="fr">jour</em></strong><br>
+            ✗ <del>Passez un bon jour !</del><br>
+            ✓ <strong>Passez une bonne journée !</strong> <button class="audio-icon-btn" onclick="speakText('Passez une bonne journée !')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button> <span class="translation-text">(¡Que pase un buen día!)</span><br>
+            Deseas que vaya bien todo el día: forma larga.
+          </li>
+          <li>
+            <strong>6. Saludar con <em class="fr" lang="fr">bonne nuit</em></strong><br>
+            ✗ <del>Bonne nuit, une table pour deux ?</del><br>
+            ✓ <strong>Bonsoir, une table pour deux ?</strong> <button class="audio-icon-btn" onclick="speakText('Bonsoir, une table pour deux ?')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button> <span class="translation-text">(Buenas noches, ¿una mesa para dos?)</span><br>
+            «Buenas noches» sirve en español para saludar y para acostarse. En francés, <em class="fr" lang="fr">bonne nuit</em> solo se dice antes de dormir.
+          </li>
+          <li>
+            <strong>7. Traducir «todo el día» con <em class="fr" lang="fr">jour</em></strong><br>
+            ✗ <del>J'ai travaillé tout le jour.</del><br>
+            ✓ <strong>J'ai travaillé toute la journée.</strong> <button class="audio-icon-btn" onclick="speakText('J\'ai travaillé toute la journée.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button> <span class="translation-text">(Trabajé todo el día.)</span><br>
+            La duración completa pide <em class="fr" lang="fr" data-speak="ée">-ée</em>: <em class="fr" lang="fr">toute la journée, toute la soirée, toute l'année</em>.
+          </li>
+        </ul>
+      </div>
+
+      <div class="profrance-box box-phonetics">
+        <div class="box-title"><span class="material-symbols-outlined">record_voice_over</span><span>Alerta fonética: <em class="fr" lang="fr">an</em> y sus números</span></div>
+        <p style="font-size: 0.95rem; margin-bottom: 8px;"><em class="fr" lang="fr">An</em> es una vocal nasal; en <em class="fr" lang="fr">année</em> la vocal ya no es nasal. Y los números se unen siempre a <em class="fr" lang="fr">ans</em>.</p>
+        <ul style="padding-left: 20px;">
+          <li><strong><span class="fr" lang="fr">Un an</span> [ɛ̃‿nɑ̃]</strong> (un año): Vocal nasal: la <em class="fr" lang="fr">n</em> final no se pronuncia. <button class="audio-icon-btn" onclick="speakText('Un an')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></li>
+          <li><strong><span class="fr" lang="fr">Une année</span> [y‿nane]</strong> (un año): Aquí la <em class="fr" lang="fr">a</em> no es nasal y la <em class="fr" lang="fr">n</em> suena. <button class="audio-icon-btn" onclick="speakText('Une année')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></li>
+          <li><strong><span class="fr" lang="fr">Neuf ans</span> [nœ‿vɑ̃]</strong> (nueve años): La <em class="fr" lang="fr">f</em> suena [v], igual que en <em class="fr" lang="fr">neuf heures</em>. <button class="audio-icon-btn" onclick="speakText('Neuf ans')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></li>
+          <li><strong><span class="fr" lang="fr">Vingt ans</span> [vɛ̃‿tɑ̃]</strong> (veinte años): La <em class="fr" lang="fr">t</em> suena delante de vocal. <button class="audio-icon-btn" onclick="speakText('Vingt ans')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></li>
+          <li><strong><span class="fr" lang="fr">Trois cents ans</span> [tʁwa sɑ̃‿zɑ̃]</strong> (trescientos años): La <em class="fr" lang="fr">s</em> de <em class="fr" lang="fr">cents</em> suena [z]. <button class="audio-icon-btn" onclick="speakText('Trois cents ans')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></li>
+          <li><strong><span class="fr" lang="fr">Mille ans</span> [mi‿lɑ̃]</strong> (mil años): <em class="fr" lang="fr">Mille</em> se lee con [l], como «mil». <button class="audio-icon-btn" onclick="speakText('Mille ans')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></li>
+          <li><strong><span class="fr" lang="fr">Le nouvel an</span> [lə nuvɛ‿lɑ̃]</strong> (el Año Nuevo): <em class="fr" lang="fr">Nouvel</em> delante de vocal, no <em class="fr" lang="fr">nouveau</em>. <button class="audio-icon-btn" onclick="speakText('Le nouvel an')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></li>
+        </ul>
+      </div>
+
+      <h3 class="section-topic-title" id="sec-particuliers" style="margin-top: 28px;">Casos Particulares y Fórmulas Fijas</h3>
+      <div class="exercise-items-list">
+        <div class="exercise-row-item">
+          <strong>🎆 Con <em class="fr" lang="fr">an</em> y <em class="fr" lang="fr">année</em></strong>
+          <div>• <em><strong>le jour de l'An</strong></em> <button class="audio-icon-btn" onclick="speakText('le jour de l\'An')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button> (el día de Año Nuevo) → 1 de enero.</div>
+          <div>• <em><strong>l'an dernier, l'année dernière</strong></em> <button class="audio-icon-btn" onclick="speakText('l\'an dernier, l\'année dernière')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button> (el año pasado) → las dos formas valen.</div>
+          <div>• <em><strong>bon an mal an</strong></em> <button class="audio-icon-btn" onclick="speakText('bon an mal an')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button> (un año con otro, de media) → expresión fija.</div>
+        </div>
+        <div class="exercise-row-item">
+          <strong>☀️ Con <em class="fr" lang="fr">jour</em></strong>
+          <div>• <em><strong>du jour au lendemain</strong></em> <button class="audio-icon-btn" onclick="speakText('du jour au lendemain')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button> (de la noche a la mañana) → de repente.</div>
+          <div>• <em><strong>vivre au jour le jour</strong></em> <button class="audio-icon-btn" onclick="speakText('vivre au jour le jour')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button> (vivir al día) → sin pensar en el futuro.</div>
+          <div>• <em><strong>un de ces jours</strong></em> <button class="audio-icon-btn" onclick="speakText('un de ces jours')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button> (un día de estos) → fecha sin precisar.</div>
+        </div>
+        <div class="exercise-row-item">
+          <strong>🛋️ Con las formas en <em class="fr" lang="fr" data-speak="ée">-ée</em></strong>
+          <div>• <em><strong>faire la grasse matinée</strong></em> <button class="audio-icon-btn" onclick="speakText('faire la grasse matinée')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button> (dormir hasta tarde, quedarse en la cama) → muy frecuente.</div>
+          <div>• <em><strong>à longueur de journée</strong></em> <button class="audio-icon-btn" onclick="speakText('à longueur de journée')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button> (todo el santo día, sin parar) → a menudo, con crítica.</div>
+          <div>• <em><strong>une soirée</strong></em> <button class="audio-icon-btn" onclick="speakText('une soirée')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button> (una fiesta, una velada) → <em class="fr" lang="fr">une soirée entre amis</em>.</div>
+        </div>
+        <div class="exercise-row-item">
+          <strong>🌙 Con <em class="fr" lang="fr">nuit</em></strong>
+          <div>• <em><strong>une nuit blanche</strong></em> <button class="audio-icon-btn" onclick="speakText('une nuit blanche')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button> (una noche en vela) → <em class="fr" lang="fr">passer une nuit blanche</em>.</div>
+          <div>• <em><strong>la nuit porte conseil</strong></em> <button class="audio-icon-btn" onclick="speakText('la nuit porte conseil')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button> (hay que consultarlo con la almohada) → refrán.</div>
+          <div>• <em><strong>de nuit</strong></em> <button class="audio-icon-btn" onclick="speakText('de nuit')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button> (de noche, nocturno) → <em class="fr" lang="fr">un train de nuit</em>.</div>
+        </div>
+      </div>
+    </main>
+
+    <!-- ================================================================= -->
+    <!-- PROGRESO DE LOS EJERCICIOS                                        -->
+    <!-- ================================================================= -->
+    <div class="progress-tracker-card" id="sec-exercices">
+      <div class="progress-header">
+        <span class="progress-title">Progression des exercices interactifs</span>
+        <span class="progress-score-badge" id="globalProgressScore">0 / 86 complétés (0%)</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="globalProgressBar" style="width: 0%;"></div>
+      </div>
+    </div>
+
+    <!-- ================================================================= -->
+    <!-- EJERCICIOS DEL LIBRO (PISTAS Y CORRECCIÓN)                        -->
+    <!-- ================================================================= -->
+    <section class="m3-card" id="sec-exercices-livre">
+      <div class="card-header">
+        <span class="material-symbols-outlined card-header-icon">auto_stories</span>
+        <h2 class="card-title"><span class="fr" lang="fr" data-speak="Exercices du Livre Manuel de Référence, p. 39">Exercices du Livre (Manuel de Référence, p. 39)</span></h2>
+      </div>
+      <hr class="card-divider">
+
+      <div class="profrance-box box-info" style="margin-bottom: 20px;">
+        <div class="box-title"><span class="material-symbols-outlined">menu_book</span><span>Cómo usar esta sección</span></div>
+        <p style="font-size: 0.96rem;">Abre tu manual en la <strong>página 39</strong>. Aquí tienes el número de cada hueco y una pista breve; escribe tu respuesta y compruébala. Los enunciados completos están en el libro.</p>
+      </div>
+
+      <div class="exercise-block" id="ex-livre-1">
+        <div class="exercise-title-bar">
+          <div class="exercise-main-title">
+            <span class="material-symbols-outlined">menu_book</span> <span class="fr" lang="fr">Exercice 1 : Lisez, observez</span>
+          </div>
+        </div>
+
+        <div class="exercise-consigna">
+          <span>Lee el texto <em class="fr" lang="fr">Couple</em> en el libro. Luego, sin mirarlo, recupera las palabras en negrita.</span>
+        </div>
+
+        <div class="exercise-items-list">
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">1a.</span>
+              <span>neuf</span>
+              <input type="text" class="input-profrance" data-answers="ans" placeholder="..." aria-label="Réponse 1a" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('neuf ans')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(nueve años)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">1b.</span>
+              <span>trois cent soixante-quatre</span>
+              <input type="text" class="input-profrance" data-answers="jours" placeholder="..." aria-label="Réponse 1b" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('trois cent soixante-quatre jours')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(trescientos sesenta y cuatro días)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">1c.</span>
+              <span>dix merveilleuses</span>
+              <input type="text" class="input-profrance" data-answers="années" placeholder="..." aria-label="Réponse 1c" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('dix merveilleuses années')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(diez años maravillosos)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">1d.</span>
+              <span>d'intenses</span>
+              <input type="text" class="input-profrance" data-answers="journées" placeholder="..." aria-label="Réponse 1d" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 106px; max-width: 100%;">
+              <span>de travail</span>
+              <button class="audio-icon-btn" onclick="speakText('d\'intenses journées de travail')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(intensas jornadas de trabajo)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">1e.</span>
+              <span>des</span>
+              <input type="text" class="input-profrance" data-answers="matinées" placeholder="..." aria-label="Réponse 1e" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 106px; max-width: 100%;">
+              <span>tendres</span>
+              <button class="audio-icon-btn" onclick="speakText('des matinées tendres')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(mañanas tiernas)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">1f.</span>
+              <span>de délicieuses</span>
+              <input type="text" class="input-profrance" data-answers="soirées" placeholder="..." aria-label="Réponse 1f" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 97px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('de délicieuses soirées')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(veladas deliciosas)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">1g.</span>
+              <span>des jours et des</span>
+              <input type="text" class="input-profrance" data-answers="jours" placeholder="..." aria-label="Réponse 1g" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('des jours et des jours')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(días y días)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">1h.</span>
+              <span>des années et des</span>
+              <input type="text" class="input-profrance" data-answers="années" placeholder="..." aria-label="Réponse 1h" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('des années et des années')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(años y años)</div>
+          </div>
+        </div>
+
+        <div class="exercise-actions">
+          <button class="btn-verify-m3" onclick="checkExercise('ex-livre-1')">
+            <span class="material-symbols-outlined">check_circle</span> Vérifier mes réponses
+          </button>
+          <button class="btn-reset-m3" onclick="resetExercise('ex-livre-1')">
+            <span class="material-symbols-outlined">refresh</span> Recommencer
+          </button>
+          <span class="feedback-badge" id="ex-livre-1-score" style="display: none;"></span>
+        </div>
+
+        <details class="profrance-details">
+          <summary class="profrance-summary">
+            <span class="material-symbols-outlined">lightbulb</span> Voir les solutions détaillées &amp; explications
+          </summary>
+          <div class="profrance-details-content">
+            <div class="solution-item-row"><strong>1a. <span class="fr" lang="fr">ans</span> :</strong> Número exacto: <em class="fr" lang="fr">ans</em>.</div>
+            <div class="solution-item-row"><strong>1b. <span class="fr" lang="fr">jours</span> :</strong> Los días que se cuentan son <em class="fr" lang="fr">jours</em>.</div>
+            <div class="solution-item-row"><strong>1c. <span class="fr" lang="fr">années</span> :</strong> El adjetivo gana al número: <em class="fr" lang="fr">années</em>.</div>
+            <div class="solution-item-row"><strong>1d. <span class="fr" lang="fr">journées</span> :</strong> Un adjetivo y una duración: <em class="fr" lang="fr">journées</em>.</div>
+            <div class="solution-item-row"><strong>1e. <span class="fr" lang="fr">matinées</span> :</strong> Con un adjetivo, <em class="fr" lang="fr" data-speak="ée">-ée</em>.</div>
+            <div class="solution-item-row"><strong>1f. <span class="fr" lang="fr">soirées</span> :</strong> Con un adjetivo, <em class="fr" lang="fr" data-speak="ée">-ée</em>.</div>
+            <div class="solution-item-row"><strong>1g. <span class="fr" lang="fr">jours</span> :</strong> Una cantidad: <em class="fr" lang="fr">jours</em>, sin <em class="fr" lang="fr" data-speak="ée">-ée</em>.</div>
+            <div class="solution-item-row"><strong>1h. <span class="fr" lang="fr">années</span> :</strong> Cantidad sin número exacto: <em class="fr" lang="fr">années</em>.</div>
+          </div>
+        </details>
+      </div>
+
+      <div class="exercise-block" id="ex-livre-2">
+        <div class="exercise-title-bar">
+          <div class="exercise-main-title">
+            <span class="material-symbols-outlined">calendar_month</span> <span class="fr" lang="fr">Exercice 2 : An ou année</span>
+          </div>
+        </div>
+
+        <div class="exercise-consigna">
+          <span>Completa con <em class="fr" lang="fr" data-speak="an s">an(s)</em> o <em class="fr" lang="fr" data-speak="année s">année(s)</em> y añade <em class="fr" lang="fr">d'</em> cuando haga falta. El primero (<em class="fr" lang="fr">cinquante ans</em>) está resuelto en el libro.</span>
+        </div>
+
+        <div class="exercise-items-list">
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">a.</span>
+              <span>plusieurs</span>
+              <input type="text" class="input-profrance" data-answers="années" placeholder="..." aria-label="Réponse a" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('plusieurs années')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(varios años)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">b.</span>
+              <span>une vingtaine</span>
+              <input type="text" class="input-profrance" data-answers="d&#x27;années" placeholder="..." aria-label="Réponse b" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 106px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('une vingtaine d\'années')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(una veintena de años)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">c.</span>
+              <span>un million</span>
+              <input type="text" class="input-profrance" data-answers="d&#x27;années" placeholder="..." aria-label="Réponse c" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 106px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('un million d\'années')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(un millón de años)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">d.</span>
+              <span>environ quinze</span>
+              <input type="text" class="input-profrance" data-answers="ans" placeholder="..." aria-label="Réponse d" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('environ quinze ans')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(unos quince años)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">e.</span>
+              <span>trois cents</span>
+              <input type="text" class="input-profrance" data-answers="ans" placeholder="..." aria-label="Réponse e" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('trois cents ans')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(trescientos años)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">f.</span>
+              <span>quelques</span>
+              <input type="text" class="input-profrance" data-answers="années" placeholder="..." aria-label="Réponse f" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('quelques années')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(unos años)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">g.</span>
+              <span>huit</span>
+              <input type="text" class="input-profrance" data-answers="ans" placeholder="..." aria-label="Réponse g" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('huit ans')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(ocho años)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">h.</span>
+              <span>un grand nombre</span>
+              <input type="text" class="input-profrance" data-answers="d&#x27;années" placeholder="..." aria-label="Réponse h" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 106px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('un grand nombre d\'années')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(un gran número de años)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">i.</span>
+              <span>plus de cinquante</span>
+              <input type="text" class="input-profrance" data-answers="ans" placeholder="..." aria-label="Réponse i" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('plus de cinquante ans')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(más de cincuenta años)</div>
+          </div>
+        </div>
+
+        <div class="exercise-actions">
+          <button class="btn-verify-m3" onclick="checkExercise('ex-livre-2')">
+            <span class="material-symbols-outlined">check_circle</span> Vérifier mes réponses
+          </button>
+          <button class="btn-reset-m3" onclick="resetExercise('ex-livre-2')">
+            <span class="material-symbols-outlined">refresh</span> Recommencer
+          </button>
+          <span class="feedback-badge" id="ex-livre-2-score" style="display: none;"></span>
+        </div>
+
+        <details class="profrance-details">
+          <summary class="profrance-summary">
+            <span class="material-symbols-outlined">lightbulb</span> Voir les solutions détaillées &amp; explications
+          </summary>
+          <div class="profrance-details-content">
+            <div class="solution-item-row"><strong>a. <span class="fr" lang="fr">années</span> :</strong> Cantidad sin número: <em class="fr" lang="fr">années</em>.</div>
+            <div class="solution-item-row"><strong>b. <span class="fr" lang="fr">d'années</span> :</strong> <em class="fr" lang="fr">Vingtaine</em> es un nombre: <em class="fr" lang="fr">d'années</em>.</div>
+            <div class="solution-item-row"><strong>c. <span class="fr" lang="fr">d'années</span> :</strong> <em class="fr" lang="fr">Million</em> es un nombre: <em class="fr" lang="fr">d'années</em>.</div>
+            <div class="solution-item-row"><strong>d. <span class="fr" lang="fr">ans</span> :</strong> <em class="fr" lang="fr">Environ</em> no cambia nada: hay un número.</div>
+            <div class="solution-item-row"><strong>e. <span class="fr" lang="fr">ans</span> :</strong> Número exacto.</div>
+            <div class="solution-item-row"><strong>f. <span class="fr" lang="fr">années</span> :</strong> Cantidad sin número.</div>
+            <div class="solution-item-row"><strong>g. <span class="fr" lang="fr">ans</span> :</strong> Número exacto.</div>
+            <div class="solution-item-row"><strong>h. <span class="fr" lang="fr">d'années</span> :</strong> <em class="fr" lang="fr">Nombre</em> es un nombre, no un número.</div>
+            <div class="solution-item-row"><strong>i. <span class="fr" lang="fr">ans</span> :</strong> Cuenta el número: <em class="fr" lang="fr">cinquante</em>.</div>
+          </div>
+        </details>
+      </div>
+
+      <div class="exercise-block" id="ex-livre-3">
+        <div class="exercise-title-bar">
+          <div class="exercise-main-title">
+            <span class="material-symbols-outlined">quiz</span> <span class="fr" lang="fr">Exercice 3 : Petit quiz</span>
+          </div>
+        </div>
+
+        <div class="exercise-consigna">
+          <span>Completa las preguntas con <em class="fr" lang="fr">an, année, jour</em> o <em class="fr" lang="fr">journée</em> y responde. El número 1 está resuelto en el libro. Puedes escribir los números con cifras o con letras.</span>
+        </div>
+
+        <div class="exercise-items-list">
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">2a.</span>
+              <span>le Déluge : 40 ou 50</span>
+              <input type="text" class="input-profrance" data-answers="jours" placeholder="..." aria-label="Réponse 2a" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+              <span>?</span>
+              <button class="audio-icon-btn" onclick="speakText('le Déluge : 40 ou 50 jours ?')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(el Diluvio: ¿40 o 50 días?)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">2b.</span>
+              <span>– Il a plu</span>
+              <input type="text" class="input-profrance" data-answers="40 jours|quarante jours|pendant 40 jours|pendant quarante jours" placeholder="..." aria-label="Réponse 2b" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 232px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('– Il a plu 40 jours')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(– Llovió…)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">3a.</span>
+              <span>l'homme sur terre : 300 000</span>
+              <input type="text" class="input-profrance" data-answers="ans" placeholder="..." aria-label="Réponse 3a" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+              <span>…</span>
+              <button class="audio-icon-btn" onclick="speakText('l\'homme sur terre : 300 000 ans…')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(el hombre en la Tierra: 300 000 años…)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">3b.</span>
+              <span>… ou 3 millions d'</span>
+              <input type="text" class="input-profrance" data-answers="années" placeholder="..." aria-label="Réponse 3b" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+              <span>?</span>
+              <button class="audio-icon-btn" onclick="speakText('… ou 3 millions d\'années ?')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(… ¿o 3 millones de años?)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">3c.</span>
+              <span>– depuis</span>
+              <input type="text" class="input-profrance" data-answers="300 000 ans|300000 ans|trois cent mille ans" placeholder="..." aria-label="Réponse 3c" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 214px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('– depuis 300 000 ans')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(– desde hace…)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">4a.</span>
+              <span>en début ou en fin de</span>
+              <input type="text" class="input-profrance" data-answers="journée" placeholder="..." aria-label="Réponse 4a" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 97px; max-width: 100%;">
+              <span>?</span>
+              <button class="audio-icon-btn" onclick="speakText('en début ou en fin de journée ?')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(¿al principio o al final del día?)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">4b.</span>
+              <span>– L'aube : en</span>
+              <input type="text" class="input-profrance" data-answers="début de journée" placeholder="..." aria-label="Réponse 4b" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 178px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('– L\'aube : en début de journée')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(– El alba: …)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">5a.</span>
+              <span>en fin ou en début d'</span>
+              <input type="text" class="input-profrance" data-answers="année" placeholder="..." aria-label="Réponse 5a" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+              <span>?</span>
+              <button class="audio-icon-btn" onclick="speakText('en fin ou en début d\'année ?')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(¿al final o al principio del año?)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">5b.</span>
+              <span>– La Saint-Sylvestre : en</span>
+              <input type="text" class="input-profrance" data-answers="fin d&#x27;année" placeholder="..." aria-label="Réponse 5b" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 133px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('– La Saint-Sylvestre : en fin d\'année')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(– San Silvestre: …)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">6a.</span>
+              <input type="text" class="input-profrance" data-answers="une année" placeholder="..." aria-label="Réponse 6a" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 115px; max-width: 100%;">
+              <span>bissextile</span>
+              <button class="audio-icon-btn" onclick="speakText('une année bissextile')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(un año bisiesto)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">6b.</span>
+              <span>364 ou 366</span>
+              <input type="text" class="input-profrance" data-answers="jours" placeholder="..." aria-label="Réponse 6b" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+              <span>?</span>
+              <button class="audio-icon-btn" onclick="speakText('364 ou 366 jours ?')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(¿364 o 366 días?)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">6c.</span>
+              <span>– Elle contient</span>
+              <input type="text" class="input-profrance" data-answers="366 jours|trois cent soixante-six jours" placeholder="..." aria-label="Réponse 6c" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 295px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('– Elle contient 366 jours')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(– Contiene…)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">7a.</span>
+              <span>une ou deux fois par</span>
+              <input type="text" class="input-profrance" data-answers="an" placeholder="..." aria-label="Réponse 7a" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+              <span>?</span>
+              <button class="audio-icon-btn" onclick="speakText('une ou deux fois par an ?')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(¿una o dos veces al año?)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">7b.</span>
+              <span>– Le Tour de France :</span>
+              <input type="text" class="input-profrance" data-answers="une fois par an|1 fois par an" placeholder="..." aria-label="Réponse 7b" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 169px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('– Le Tour de France : une fois par an')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(– El Tour de Francia: …)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">8a.</span>
+              <span>passé 40</span>
+              <input type="text" class="input-profrance" data-answers="ans" placeholder="..." aria-label="Réponse 8a" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('passé 40 ans')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(pasados los 40 años)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">8b.</span>
+              <span>– la phrase est de</span>
+              <input type="text" class="input-profrance" data-answers="Léonard de Vinci" placeholder="..." aria-label="Réponse 8b" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 178px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('– la phrase est de Léonard de Vinci')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(– la frase es de…)</div>
+          </div>
+        </div>
+
+        <div class="exercise-actions">
+          <button class="btn-verify-m3" onclick="checkExercise('ex-livre-3')">
+            <span class="material-symbols-outlined">check_circle</span> Vérifier mes réponses
+          </button>
+          <button class="btn-reset-m3" onclick="resetExercise('ex-livre-3')">
+            <span class="material-symbols-outlined">refresh</span> Recommencer
+          </button>
+          <span class="feedback-badge" id="ex-livre-3-score" style="display: none;"></span>
+        </div>
+
+        <details class="profrance-details">
+          <summary class="profrance-summary">
+            <span class="material-symbols-outlined">lightbulb</span> Voir les solutions détaillées &amp; explications
+          </summary>
+          <div class="profrance-details-content">
+            <div class="solution-item-row"><strong>2a. <span class="fr" lang="fr">jours</span> :</strong> Días que se cuentan: <em class="fr" lang="fr">jours</em>.</div>
+            <div class="solution-item-row"><strong>2b. <span class="fr" lang="fr" data-speak="40 jours, quarante jours, pendant 40 jours, pendant quarante jours">40 jours / quarante jours / pendant 40 jours / pendant quarante jours</span> :</strong> Cuarenta, según la Biblia.</div>
+            <div class="solution-item-row"><strong>3a. <span class="fr" lang="fr">ans</span> :</strong> Un número por debajo del millón: <em class="fr" lang="fr">ans</em>.</div>
+            <div class="solution-item-row"><strong>3b. <span class="fr" lang="fr">années</span> :</strong> Con <em class="fr" lang="fr">million</em>: <em class="fr" lang="fr">d'années</em>.</div>
+            <div class="solution-item-row"><strong>3c. <span class="fr" lang="fr" data-speak="300 000 ans, 300000 ans, trois cent mille ans">300 000 ans / 300000 ans / trois cent mille ans</span> :</strong> Es la edad aproximada del <em class="fr" lang="fr">Homo sapiens</em>.</div>
+            <div class="solution-item-row"><strong>4a. <span class="fr" lang="fr">journée</span> :</strong> Después de <em class="fr" lang="fr">en début de</em> y <em class="fr" lang="fr">en fin de</em>, <em class="fr" lang="fr" data-speak="ée">-ée</em>.</div>
+            <div class="solution-item-row"><strong>4b. <span class="fr" lang="fr">début de journée</span> :</strong> El alba es el amanecer.</div>
+            <div class="solution-item-row"><strong>5a. <span class="fr" lang="fr">année</span> :</strong> La misma regla: <em class="fr" lang="fr">en fin d'année</em>.</div>
+            <div class="solution-item-row"><strong>5b. <span class="fr" lang="fr">fin d'année</span> :</strong> Es el 31 de diciembre.</div>
+            <div class="solution-item-row"><strong>6a. <span class="fr" lang="fr">une année</span> :</strong> Con un adjetivo: <em class="fr" lang="fr">année</em>.</div>
+            <div class="solution-item-row"><strong>6b. <span class="fr" lang="fr">jours</span> :</strong> Días que se cuentan: <em class="fr" lang="fr">jours</em>.</div>
+            <div class="solution-item-row"><strong>6c. <span class="fr" lang="fr" data-speak="366 jours, trois cent soixante-six jours">366 jours / trois cent soixante-six jours</span> :</strong> Uno más que un año normal.</div>
+            <div class="solution-item-row"><strong>7a. <span class="fr" lang="fr">an</span> :</strong> Con <em class="fr" lang="fr">fois par</em>, la forma corta.</div>
+            <div class="solution-item-row"><strong>7b. <span class="fr" lang="fr" data-speak="une fois par an, 1 fois par an">une fois par an / 1 fois par an</span> :</strong> Se corre cada verano.</div>
+            <div class="solution-item-row"><strong>8a. <span class="fr" lang="fr">ans</span> :</strong> La edad: <em class="fr" lang="fr">ans</em>.</div>
+            <div class="solution-item-row"><strong>8b. <span class="fr" lang="fr">Léonard de Vinci</span> :</strong> Es la respuesta del libro, entre los dos nombres que propone.</div>
+          </div>
+        </details>
+      </div>
+
+      <div class="exercise-block" id="ex-livre-4">
+        <div class="exercise-title-bar">
+          <div class="exercise-main-title">
+            <span class="material-symbols-outlined">rule</span> <span class="fr" lang="fr">Exercice 4 : Heureuse jeunesse</span>
+          </div>
+        </div>
+
+        <div class="exercise-consigna">
+          <span>Elige la forma correcta. La primera (<em class="fr" lang="fr">cinquante ans</em>) está resuelta en el libro.</span>
+        </div>
+
+        <div class="exercise-items-list">
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">a.</span>
+              <span>deux mois et demi par</span>
+              <input type="text" class="input-profrance" data-answers="an" placeholder="(an / année)" aria-label="Réponse a" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 138px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('deux mois et demi par an')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(dos meses y medio al año)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">b.</span>
+              <span>soixante-dix-sept</span>
+              <input type="text" class="input-profrance" data-answers="jours" placeholder="(jours / journées)" aria-label="Réponse b" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 192px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('soixante-dix-sept jours')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(setenta y siete días)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">c.</span>
+              <span>de magnifiques</span>
+              <input type="text" class="input-profrance" data-answers="journées" placeholder="(jours / journées)" aria-label="Réponse c" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 192px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('de magnifiques journées')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(días magníficos)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">d.</span>
+              <span>de formidables</span>
+              <input type="text" class="input-profrance" data-answers="soirées" placeholder="(soirs / soirées)" aria-label="Réponse d" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 183px; max-width: 100%;">
+              <button class="audio-icon-btn" onclick="speakText('de formidables soirées')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(veladas formidables)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">e.</span>
+              <span>des</span>
+              <input type="text" class="input-profrance" data-answers="années" placeholder="(ans / années)" aria-label="Réponse e" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 156px; max-width: 100%;">
+              <span>magiques</span>
+              <button class="audio-icon-btn" onclick="speakText('des années magiques')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(años mágicos)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">f.</span>
+              <input type="text" class="input-profrance" data-answers="le soir" placeholder="(le soir / la soirée)" aria-label="Réponse f" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 219px; max-width: 100%;">
+              <span>du 14 juillet</span>
+              <button class="audio-icon-btn" onclick="speakText('le soir du 14 juillet')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(la noche del 14 de julio)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">g.</span>
+              <input type="text" class="input-profrance" data-answers="le jour" placeholder="(le jour / la journée)" aria-label="Réponse g" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 228px; max-width: 100%;">
+              <span>de la rentrée</span>
+              <button class="audio-icon-btn" onclick="speakText('le jour de la rentrée')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(el día de la vuelta a clase)</div>
+          </div>
+        </div>
+
+        <div class="exercise-actions">
+          <button class="btn-verify-m3" onclick="checkExercise('ex-livre-4')">
+            <span class="material-symbols-outlined">check_circle</span> Vérifier mes réponses
+          </button>
+          <button class="btn-reset-m3" onclick="resetExercise('ex-livre-4')">
+            <span class="material-symbols-outlined">refresh</span> Recommencer
+          </button>
+          <span class="feedback-badge" id="ex-livre-4-score" style="display: none;"></span>
+        </div>
+
+        <details class="profrance-details">
+          <summary class="profrance-summary">
+            <span class="material-symbols-outlined">lightbulb</span> Voir les solutions détaillées &amp; explications
+          </summary>
+          <div class="profrance-details-content">
+            <div class="solution-item-row"><strong>a. <span class="fr" lang="fr">an</span> :</strong> Con <em class="fr" lang="fr">par</em>, la forma corta.</div>
+            <div class="solution-item-row"><strong>b. <span class="fr" lang="fr">jours</span> :</strong> Días que se cuentan.</div>
+            <div class="solution-item-row"><strong>c. <span class="fr" lang="fr">journées</span> :</strong> Con un adjetivo y una duración.</div>
+            <div class="solution-item-row"><strong>d. <span class="fr" lang="fr">soirées</span> :</strong> Con un adjetivo y una duración.</div>
+            <div class="solution-item-row"><strong>e. <span class="fr" lang="fr">années</span> :</strong> Sin número y con un adjetivo.</div>
+            <div class="solution-item-row"><strong>f. <span class="fr" lang="fr">le soir</span> :</strong> Una fecha: forma corta.</div>
+            <div class="solution-item-row"><strong>g. <span class="fr" lang="fr">le jour</span> :</strong> Una fecha: forma corta.</div>
+          </div>
+        </details>
+      </div>
+
+      <div class="exercise-block" id="ex-livre-5">
+        <div class="exercise-title-bar">
+          <div class="exercise-main-title">
+            <span class="material-symbols-outlined">draw</span> <span class="fr" lang="fr">Exercice 5 : Souvenirs de vacances</span>
+          </div>
+        </div>
+
+        <div class="exercise-consigna">
+          <span><strong>Racontez des souvenirs de vacances, sur le modèle de l'exercice 4 du livre.</strong></span>
+          <button class="audio-icon-btn" onclick="speakText('Racontez des souvenirs de vacances, sur le modèle de l\'exercice 4 du livre.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+        </div>
+        <p style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 12px;">(Cuente recuerdos de vacaciones, según el modelo del ejercicio 4 del libro.)</p>
+
+        <textarea id="ex-livre-5-input" data-essay-key="french_grammar_b-04_ex-livre-5" data-word-count="ex-livre-5-count" aria-label="Exercice 5 : Souvenirs de vacances" class="input-profrance" style="width: 100%; min-height: 120px; padding: 12px; line-height: 1.6; border-radius: 14px; text-align: left;" placeholder="Rédigez ici vos souvenirs (ans, années, jours, journées, matinée, soir, soirées)..."></textarea>
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 8px; font-size: 0.84rem; color: var(--text-secondary);">
+          <span id="ex-livre-5-count">0 mots rédigés</span>
+          <button class="btn-reset-m3" style="padding: 4px 14px; font-size: 0.82rem;" onclick="saveEssay('ex-livre-5-input', 'french_grammar_b-04_ex-livre-5')">
+            <span class="material-symbols-outlined" style="font-size: 18px;">save</span> Sauvegarder
+          </button>
+        </div>
+
+        <details class="profrance-details">
+          <summary class="profrance-summary">
+            <span class="material-symbols-outlined">lightbulb</span> Voir un modèle de réponse et sa traduction
+          </summary>
+          <div class="profrance-details-content">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+              <strong>Modèle de réponse :</strong>
+              <button class="btn-audio-full" onclick="speakText('Il y a trente ans, je passais tous mes étés chez ma tante, à la montagne. J\'y restais une soixantaine de jours. Le matin, je dormais tard ; en fin de matinée, mes cousins venaient me chercher. Nous passions nos journées au bord du lac et rentrions affamés. Je me souviens surtout des longues soirées autour du feu. Un beau jour, ma tante a vendu la maison. J\'y suis retourné l\'année dernière : le lac est toujours là, et il m\'a suffi d\'une demi-journée pour redevenir un enfant.')"><span class="material-symbols-outlined">volume_up</span> Écouter</button>
+            </div>
+            <p style="line-height: 1.8; color: var(--text-primary);"><span class="fr fr-phrase" lang="fr">Il y a trente <strong>ans</strong>, je passais tous mes étés chez ma tante, à la montagne.</span> <span class="fr fr-phrase" lang="fr">J'y restais une soixantaine de <strong>jours</strong>.</span> <span class="fr fr-phrase" lang="fr"><strong>Le matin</strong>, je dormais tard ; en fin de <strong>matinée</strong>, mes cousins venaient me chercher.</span> <span class="fr fr-phrase" lang="fr">Nous passions nos <strong>journées</strong> au bord du lac et rentrions affamés.</span> <span class="fr fr-phrase" lang="fr">Je me souviens surtout des longues <strong>soirées</strong> autour du feu.</span> <span class="fr fr-phrase" lang="fr"><strong>Un beau jour</strong>, ma tante a vendu la maison.</span> <span class="fr fr-phrase" lang="fr">J'y suis retourné l'<strong>année</strong> dernière : le lac est toujours là, et il m'a suffi d'une <strong>demi-journée</strong> pour redevenir un enfant.</span></p>
+            <div style="font-size: 0.9rem; color: var(--text-secondary); border-top: 1px dashed var(--md-sys-color-outline-variant); padding-top: 10px; line-height: 1.7;">
+              <strong>Traducción del modelo :</strong><br>
+              Hace treinta años pasaba todos los veranos en casa de mi tía, en la montaña. Me quedaba unos sesenta días. Por la mañana dormía hasta tarde; al final de la mañana, mis primos venían a buscarme. Pasábamos los días a la orilla del lago y volvíamos muertos de hambre. Recuerdo sobre todo las largas veladas alrededor del fuego. Un buen día, mi tía vendió la casa. Volví el año pasado: el lago sigue allí, y me bastó media jornada para volver a ser niño.
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ================================================================= -->
+    <!-- EJERCICIOS GRADUADOS ADICIONALES                                  -->
+    <!-- ================================================================= -->
+    <section class="m3-card" id="sec-exercices-gradues">
+      <div class="card-header">
+        <span class="material-symbols-outlined card-header-icon">fitness_center</span>
+        <h2 class="card-title">Paso 3: <span class="fr" lang="fr">Exercices d'Entraînement Gradués</span></h2>
+      </div>
+      <hr class="card-divider">
+
+
+      <div class="exercise-block" id="ex-grad-1">
+        <div class="exercise-title-bar">
+          <div class="exercise-main-title">
+            <span class="material-symbols-outlined">checklist</span> <span class="fr" lang="fr">Exercice 1 : Discrimination binaire simple</span>
+          </div>
+          <button class="btn-audio-full" onclick="speakText('Ma fille a huit ans. Ils vivent à l\'étranger depuis quelques années. Ces fossiles ont plusieurs millions d\'années. Ce chêne a plus de mille ans. Je vais chez l\'ophtalmologue une fois par an. Passez une bonne journée ! Il a neigé pendant une dizaine de jours. Rappelez-moi en fin de matinée. Un beau jour, il a tout quitté pour ouvrir une librairie. J\'ai pris une demi-journée de congé. Nous avons passé trois belles années au Chili. Bonsoir, avez-vous une table pour deux ?')"><span class="material-symbols-outlined">volume_up</span> Écouter les solutions</button>
+        </div>
+
+        <div class="exercise-consigna">
+          <span>Choisissez l'option correcte entre les deux propositions. <button class="audio-icon-btn" onclick="speakText('Choisissez l\'option correcte entre les deux propositions.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></span>
+          <span style="font-size: 0.85rem; color: var(--text-muted);">Elige la opción correcta entre las dos propuestas.</span>
+        </div>
+
+        <div class="exercise-items-list">
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">1.</span>
+              <span>Ma fille a huit</span>
+              <input type="text" class="input-profrance" data-answers="ans" placeholder="(années / ans)" aria-label="Réponse 1" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 156px; max-width: 100%;">
+              <span>.</span>
+              <button class="audio-icon-btn" onclick="speakText('Ma fille a huit ans.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(Mi hija tiene ocho años.)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">2.</span>
+              <span>Ils vivent à l'étranger depuis quelques</span>
+              <input type="text" class="input-profrance" data-answers="années" placeholder="(ans / années)" aria-label="Réponse 2" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 156px; max-width: 100%;">
+              <span>.</span>
+              <button class="audio-icon-btn" onclick="speakText('Ils vivent à l\'étranger depuis quelques années.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(Viven en el extranjero desde hace unos años.)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">3.</span>
+              <span>Ces fossiles ont plusieurs millions</span>
+              <input type="text" class="input-profrance" data-answers="d&#x27;années" placeholder="(d&#x27;ans / d&#x27;années)" aria-label="Réponse 3" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 192px; max-width: 100%;">
+              <span>.</span>
+              <button class="audio-icon-btn" onclick="speakText('Ces fossiles ont plusieurs millions d\'années.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(Estos fósiles tienen varios millones de años.)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">4.</span>
+              <span>Ce chêne a plus de mille</span>
+              <input type="text" class="input-profrance" data-answers="ans" placeholder="(années / ans)" aria-label="Réponse 4" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 156px; max-width: 100%;">
+              <span>.</span>
+              <button class="audio-icon-btn" onclick="speakText('Ce chêne a plus de mille ans.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(Este roble tiene más de mil años.)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">5.</span>
+              <span>Je vais chez l'ophtalmologue une fois par</span>
+              <input type="text" class="input-profrance" data-answers="an" placeholder="(année / an)" aria-label="Réponse 5" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 138px; max-width: 100%;">
+              <span>.</span>
+              <button class="audio-icon-btn" onclick="speakText('Je vais chez l\'ophtalmologue une fois par an.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(Voy al oftalmólogo una vez al año.)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">6.</span>
+              <span>Passez une bonne</span>
+              <input type="text" class="input-profrance" data-answers="journée" placeholder="(jour / journée)" aria-label="Réponse 6" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 174px; max-width: 100%;">
+              <span>!</span>
+              <button class="audio-icon-btn" onclick="speakText('Passez une bonne journée !')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(¡Que pase un buen día!)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">7.</span>
+              <span>Il a neigé pendant une dizaine de</span>
+              <input type="text" class="input-profrance" data-answers="jours" placeholder="(journées / jours)" aria-label="Réponse 7" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 192px; max-width: 100%;">
+              <span>.</span>
+              <button class="audio-icon-btn" onclick="speakText('Il a neigé pendant une dizaine de jours.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(Nevó durante unos diez días.)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">8.</span>
+              <span>Rappelez-moi en fin de</span>
+              <input type="text" class="input-profrance" data-answers="matinée" placeholder="(matin / matinée)" aria-label="Réponse 8" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 183px; max-width: 100%;">
+              <span>.</span>
+              <button class="audio-icon-btn" onclick="speakText('Rappelez-moi en fin de matinée.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(Vuelva a llamarme al final de la mañana.)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">9.</span>
+              <input type="text" class="input-profrance" data-answers="Un beau jour" placeholder="(Une belle journée / Un beau jour)" aria-label="Réponse 9" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 336px; max-width: 100%;">
+              <span>, il a tout quitté pour ouvrir une librairie.</span>
+              <button class="audio-icon-btn" onclick="speakText('Un beau jour, il a tout quitté pour ouvrir une librairie.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(Un buen día lo dejó todo para abrir una librería.)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">10.</span>
+              <span>J'ai pris une</span>
+              <input type="text" class="input-profrance" data-answers="demi-journée" placeholder="(demi-jour / demi-journée)" aria-label="Réponse 10" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 264px; max-width: 100%;">
+              <span>de congé.</span>
+              <button class="audio-icon-btn" onclick="speakText('J\'ai pris une demi-journée de congé.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(Me tomé media jornada libre.)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">11.</span>
+              <span>Nous avons passé trois</span>
+              <input type="text" class="input-profrance" data-answers="belles années" placeholder="(beaux ans / belles années)" aria-label="Réponse 11" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 273px; max-width: 100%;">
+              <span>au Chili.</span>
+              <button class="audio-icon-btn" onclick="speakText('Nous avons passé trois belles années au Chili.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(Pasamos tres años preciosos en Chile.)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">12.</span>
+              <input type="text" class="input-profrance" data-answers="Bonsoir" placeholder="(Bonne nuit / Bonsoir)" aria-label="Réponse 12" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 228px; max-width: 100%;">
+              <span>, avez-vous une table pour deux ?</span>
+              <button class="audio-icon-btn" onclick="speakText('Bonsoir, avez-vous une table pour deux ?')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(Buenas noches, ¿tienen una mesa para dos?)</div>
+          </div>
+        </div>
+
+        <div class="exercise-actions">
+          <button class="btn-verify-m3" onclick="checkExercise('ex-grad-1')">
+            <span class="material-symbols-outlined">check_circle</span> Vérifier mes réponses
+          </button>
+          <button class="btn-reset-m3" onclick="resetExercise('ex-grad-1')">
+            <span class="material-symbols-outlined">refresh</span> Recommencer
+          </button>
+          <span class="feedback-badge" id="ex-grad-1-score" style="display: none;"></span>
+        </div>
+
+        <details class="profrance-details">
+          <summary class="profrance-summary">
+            <span class="material-symbols-outlined">lightbulb</span> Voir les solutions détaillées &amp; explications
+          </summary>
+          <div class="profrance-details-content">
+            <div class="solution-item-row"><strong>1. <span class="fr" lang="fr">ans</span> :</strong> Un número: <em class="fr" lang="fr">ans</em>.</div>
+            <div class="solution-item-row"><strong>2. <span class="fr" lang="fr">années</span> :</strong> Sin número exacto: <em class="fr" lang="fr">années</em>.</div>
+            <div class="solution-item-row"><strong>3. <span class="fr" lang="fr">d'années</span> :</strong> <em class="fr" lang="fr">Million</em> es un nombre: <em class="fr" lang="fr">d'années</em>.</div>
+            <div class="solution-item-row"><strong>4. <span class="fr" lang="fr">ans</span> :</strong> <em class="fr" lang="fr">Mille</em> es un número: <em class="fr" lang="fr">ans</em>.</div>
+            <div class="solution-item-row"><strong>5. <span class="fr" lang="fr">an</span> :</strong> Con <em class="fr" lang="fr">par</em>, la forma corta.</div>
+            <div class="solution-item-row"><strong>6. <span class="fr" lang="fr">journée</span> :</strong> Un deseo para todo el día.</div>
+            <div class="solution-item-row"><strong>7. <span class="fr" lang="fr">jours</span> :</strong> <em class="fr" lang="fr">Jour</em> sirve para todas las cantidades.</div>
+            <div class="solution-item-row"><strong>8. <span class="fr" lang="fr">matinée</span> :</strong> Después de <em class="fr" lang="fr">en fin de</em>, <em class="fr" lang="fr" data-speak="ée">-ée</em>.</div>
+            <div class="solution-item-row"><strong>9. <span class="fr" lang="fr">Un beau jour</span> :</strong> Una fecha sin precisar, no una duración.</div>
+            <div class="solution-item-row"><strong>10. <span class="fr" lang="fr">demi-journée</span> :</strong> La única cantidad con <em class="fr" lang="fr">journée</em>.</div>
+            <div class="solution-item-row"><strong>11. <span class="fr" lang="fr">belles années</span> :</strong> El adjetivo gana al número.</div>
+            <div class="solution-item-row"><strong>12. <span class="fr" lang="fr">Bonsoir</span> :</strong> Es un saludo: nadie se va a dormir.</div>
+          </div>
+        </details>
+      </div>
+
+      <div class="exercise-block" id="ex-grad-2">
+        <div class="exercise-title-bar">
+          <div class="exercise-main-title">
+            <span class="material-symbols-outlined">forum</span> <span class="fr" lang="fr">Exercice 2 : Questions et réponses</span>
+          </div>
+          <button class="btn-audio-full" onclick="speakText('Quel âge a votre fils ? – Il a quinze ans. Vous habitez ici depuis longtemps ? – Depuis une vingtaine d\'années. Combien de fois par an voyagez-vous ? – Une ou deux fois. En quelle année êtes-vous né ? – En 1988. Combien de jours dure la formation ? – Cinq, du lundi au vendredi. Quand le technicien viendra-t-il ? – En fin de matinée, vers onze heures. Tu as bien travaillé ? – Oui, mais quelle longue journée ! Je monte me coucher. – Bonne nuit, dors bien ! Nous allons au théâtre, à demain ! – Bonne soirée, amusez-vous bien ! Que fais-tu pour le nouvel an ? – Je reste chez moi. Quel jour sommes-nous ? – Le 12. Tu sors ce soir ? – Non, je suis trop fatigué.')"><span class="material-symbols-outlined">volume_up</span> Écouter les solutions</button>
+        </div>
+
+        <div class="exercise-consigna">
+          <span>Complétez avec : <strong class="fr" lang="fr">an</strong>, <strong class="fr" lang="fr">année</strong>, <strong class="fr" lang="fr">années</strong>, <strong class="fr" lang="fr">ans</strong>, <strong class="fr" lang="fr">bonne nuit</strong>, <strong class="fr" lang="fr">bonne soirée</strong>, <strong class="fr" lang="fr">jour</strong>, <strong class="fr" lang="fr">journée</strong>, <strong class="fr" lang="fr">jours</strong>, <strong class="fr" lang="fr">matinée</strong>, <strong class="fr" lang="fr">nouvel an</strong>, <strong class="fr" lang="fr">soir</strong>. <button class="audio-icon-btn" onclick="speakText('Complétez avec : an, année, années, ans, bonne nuit, bonne soirée, jour, journée, jours, matinée, nouvel an, soir.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></span>
+          <span style="font-size: 0.85rem; color: var(--text-muted);">Completa con las expresiones propuestas. Cada una se usa una sola vez.</span>
+        </div>
+
+        <div class="exercise-items-list">
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">1.</span>
+              <span>Quel âge a votre fils ? – Il a quinze</span>
+              <input type="text" class="input-profrance" data-answers="ans" placeholder="..." aria-label="Réponse 1" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+              <span>.</span>
+              <button class="audio-icon-btn" onclick="speakText('Quel âge a votre fils ? – Il a quinze ans.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(¿Qué edad tiene su hijo? – Tiene quince años.)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">2.</span>
+              <span>Vous habitez ici depuis longtemps ? – Depuis une vingtaine d'</span>
+              <input type="text" class="input-profrance" data-answers="années" placeholder="..." aria-label="Réponse 2" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+              <span>.</span>
+              <button class="audio-icon-btn" onclick="speakText('Vous habitez ici depuis longtemps ? – Depuis une vingtaine d\'années.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(¿Viven aquí desde hace mucho? – Desde hace unos veinte años.)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">3.</span>
+              <span>Combien de fois par</span>
+              <input type="text" class="input-profrance" data-answers="an" placeholder="..." aria-label="Réponse 3" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+              <span>voyagez-vous ? – Une ou deux fois.</span>
+              <button class="audio-icon-btn" onclick="speakText('Combien de fois par an voyagez-vous ? – Une ou deux fois.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(¿Cuántas veces al año viaja? – Una o dos.)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">4.</span>
+              <span>En quelle</span>
+              <input type="text" class="input-profrance" data-answers="année" placeholder="..." aria-label="Réponse 4" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+              <span>êtes-vous né ? – En 1988.</span>
+              <button class="audio-icon-btn" onclick="speakText('En quelle année êtes-vous né ? – En 1988.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(¿En qué año nació? – En 1988.)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">5.</span>
+              <span>Combien de</span>
+              <input type="text" class="input-profrance" data-answers="jours" placeholder="..." aria-label="Réponse 5" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+              <span>dure la formation ? – Cinq, du lundi au vendredi.</span>
+              <button class="audio-icon-btn" onclick="speakText('Combien de jours dure la formation ? – Cinq, du lundi au vendredi.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(¿Cuántos días dura el curso? – Cinco, de lunes a viernes.)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">6.</span>
+              <span>Quand le technicien viendra-t-il ? – En fin de</span>
+              <input type="text" class="input-profrance" data-answers="matinée" placeholder="..." aria-label="Réponse 6" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 97px; max-width: 100%;">
+              <span>, vers onze heures.</span>
+              <button class="audio-icon-btn" onclick="speakText('Quand le technicien viendra-t-il ? – En fin de matinée, vers onze heures.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(¿Cuándo vendrá el técnico? – Al final de la mañana, hacia las once.)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">7.</span>
+              <span>Tu as bien travaillé ? – Oui, mais quelle longue</span>
+              <input type="text" class="input-profrance" data-answers="journée" placeholder="..." aria-label="Réponse 7" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 97px; max-width: 100%;">
+              <span>!</span>
+              <button class="audio-icon-btn" onclick="speakText('Tu as bien travaillé ? – Oui, mais quelle longue journée !')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(¿Has trabajado bien? – Sí, pero ¡qué día tan largo!)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">8.</span>
+              <span>Je monte me coucher. –</span>
+              <input type="text" class="input-profrance" data-answers="Bonne nuit" placeholder="..." aria-label="Réponse 8" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 124px; max-width: 100%;">
+              <span>, dors bien !</span>
+              <button class="audio-icon-btn" onclick="speakText('Je monte me coucher. – Bonne nuit, dors bien !')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(Subo a acostarme. – ¡Buenas noches, que duermas bien!)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">9.</span>
+              <span>Nous allons au théâtre, à demain ! –</span>
+              <input type="text" class="input-profrance" data-answers="Bonne soirée" placeholder="..." aria-label="Réponse 9" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 142px; max-width: 100%;">
+              <span>, amusez-vous bien !</span>
+              <button class="audio-icon-btn" onclick="speakText('Nous allons au théâtre, à demain ! – Bonne soirée, amusez-vous bien !')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(Nos vamos al teatro, ¡hasta mañana! – ¡Buena velada, que se diviertan!)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">10.</span>
+              <span>Que fais-tu pour le</span>
+              <input type="text" class="input-profrance" data-answers="nouvel an" placeholder="..." aria-label="Réponse 10" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 115px; max-width: 100%;">
+              <span>? – Je reste chez moi.</span>
+              <button class="audio-icon-btn" onclick="speakText('Que fais-tu pour le nouvel an ? – Je reste chez moi.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(¿Qué haces en Año Nuevo? – Me quedo en casa.)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">11.</span>
+              <span>Quel</span>
+              <input type="text" class="input-profrance" data-answers="jour" placeholder="..." aria-label="Réponse 11" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+              <span>sommes-nous ? – Le 12.</span>
+              <button class="audio-icon-btn" onclick="speakText('Quel jour sommes-nous ? – Le 12.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(¿A qué día estamos? – A 12.)</div>
+          </div>
+          <div class="exercise-row-item">
+            <div class="exercise-row-q">
+              <span class="item-num">12.</span>
+              <span>Tu sors ce</span>
+              <input type="text" class="input-profrance" data-answers="soir" placeholder="..." aria-label="Réponse 12" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+              <span>? – Non, je suis trop fatigué.</span>
+              <button class="audio-icon-btn" onclick="speakText('Tu sors ce soir ? – Non, je suis trop fatigué.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+            </div>
+            <div class="translation-text">(¿Sales esta noche? – No, estoy demasiado cansado.)</div>
+          </div>
+        </div>
+
+        <div class="exercise-actions">
+          <button class="btn-verify-m3" onclick="checkExercise('ex-grad-2')">
+            <span class="material-symbols-outlined">check_circle</span> Vérifier mes réponses
+          </button>
+          <button class="btn-reset-m3" onclick="resetExercise('ex-grad-2')">
+            <span class="material-symbols-outlined">refresh</span> Recommencer
+          </button>
+          <span class="feedback-badge" id="ex-grad-2-score" style="display: none;"></span>
+        </div>
+
+        <details class="profrance-details">
+          <summary class="profrance-summary">
+            <span class="material-symbols-outlined">lightbulb</span> Voir les solutions détaillées &amp; explications
+          </summary>
+          <div class="profrance-details-content">
+            <div class="solution-item-row"><strong>1. <span class="fr" lang="fr">ans</span> :</strong> La edad, con un número: <em class="fr" lang="fr">ans</em>.</div>
+            <div class="solution-item-row"><strong>2. <span class="fr" lang="fr">années</span> :</strong> <em class="fr" lang="fr">Vingtaine</em> es un nombre: <em class="fr" lang="fr">d'années</em>.</div>
+            <div class="solution-item-row"><strong>3. <span class="fr" lang="fr">an</span> :</strong> Con <em class="fr" lang="fr">par</em>, la forma corta.</div>
+            <div class="solution-item-row"><strong>4. <span class="fr" lang="fr">année</span> :</strong> <em class="fr" lang="fr">Quelle</em> es femenino: <em class="fr" lang="fr">année</em>.</div>
+            <div class="solution-item-row"><strong>5. <span class="fr" lang="fr">jours</span> :</strong> Con cualquier cantidad: <em class="fr" lang="fr">jours</em>.</div>
+            <div class="solution-item-row"><strong>6. <span class="fr" lang="fr">matinée</span> :</strong> Después de <em class="fr" lang="fr">en fin de</em>, <em class="fr" lang="fr" data-speak="ée">-ée</em>.</div>
+            <div class="solution-item-row"><strong>7. <span class="fr" lang="fr">journée</span> :</strong> Con un adjetivo y una duración: <em class="fr" lang="fr">journée</em>.</div>
+            <div class="solution-item-row"><strong>8. <span class="fr" lang="fr">Bonne nuit</span> :</strong> Alguien se va a dormir.</div>
+            <div class="solution-item-row"><strong>9. <span class="fr" lang="fr">Bonne soirée</span> :</strong> Un deseo para las horas que siguen.</div>
+            <div class="solution-item-row"><strong>10. <span class="fr" lang="fr">nouvel an</span> :</strong> Una fecha: forma corta.</div>
+            <div class="solution-item-row"><strong>11. <span class="fr" lang="fr">jour</span> :</strong> Una fecha: <em class="fr" lang="fr">jour</em>.</div>
+            <div class="solution-item-row"><strong>12. <span class="fr" lang="fr">soir</span> :</strong> Un momento preciso: <em class="fr" lang="fr">ce soir</em>.</div>
+          </div>
+        </details>
+      </div>
+
+      <div class="exercise-block" id="ex-grad-3">
+        <div class="exercise-title-bar">
+          <div class="exercise-main-title">
+            <span class="material-symbols-outlined">bakery_dining</span> <span class="fr" lang="fr">Exercice 3 : La boulangerie des Martin</span>
+          </div>
+          <button class="btn-audio-full" onclick="speakText('Monsieur et madame Martin tiennent une boulangerie à Tours depuis trente ans. Pendant toutes ces années, ils n\'ont pris que deux semaines de vacances par an. Leur journée commence à trois heures du matin. Monsieur Martin prépare le pain et sa femme ouvre le magasin six jours sur sept. En fin de matinée, juste avant midi, il ne reste plus un seul croissant. « Nous avons connu quelques années difficiles, de 2008 à 2012, raconte madame Martin, mais aussi de joyeuses soirées, parfois jusqu\'à minuit, avec les gens du quartier. » La semaine prochaine, ils fermeront pour la dernière fois. Il ne leur reste que cinq jours de travail ! Leur four, lui, a presque cent ans. Un jeune boulanger le rallumera en septembre, le jour de la rentrée.')"><span class="material-symbols-outlined">volume_up</span> Écouter le texte</button>
+        </div>
+
+        <div class="exercise-consigna">
+          <span>Complétez avec : <strong class="fr" lang="fr">an</strong>, <strong class="fr" lang="fr">années</strong>, <strong class="fr" lang="fr">ans</strong>, <strong class="fr" lang="fr">jour</strong>, <strong class="fr" lang="fr">journée</strong>, <strong class="fr" lang="fr">jours</strong>, <strong class="fr" lang="fr">matinée</strong>, <strong class="fr" lang="fr">soirées</strong>. Certains mots servent plusieurs fois. <button class="audio-icon-btn" onclick="speakText('Complétez avec : an, années, ans, jour, journée, jours, matinée, soirées. Certains mots servent plusieurs fois.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></span>
+          <span style="font-size: 0.85rem; color: var(--text-muted);">Completa el texto con las palabras propuestas. Algunas se usan varias veces.</span>
+        </div>
+
+        <div style="background-color: var(--md-sys-color-surface-container-low); padding: 20px; border-radius: 14px; line-height: 2.2; font-size: 1rem; border: 1px solid var(--md-sys-color-surface-variant); margin-bottom: 18px;">
+          Monsieur et madame Martin tiennent une boulangerie à Tours depuis trente 
+          <input type="text" class="input-profrance" data-answers="ans" placeholder="1..." aria-label="Réponse 1" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">. Pendant toutes ces 
+          <input type="text" class="input-profrance" data-answers="années" placeholder="2..." aria-label="Réponse 2" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">, ils n'ont pris que deux semaines de vacances par 
+          <input type="text" class="input-profrance" data-answers="an" placeholder="3..." aria-label="Réponse 3" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">. Leur 
+          <input type="text" class="input-profrance" data-answers="journée" placeholder="4..." aria-label="Réponse 4" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 97px; max-width: 100%;">
+           commence à trois heures du matin. Monsieur Martin prépare le pain et sa femme ouvre le magasin six 
+          <input type="text" class="input-profrance" data-answers="jours" placeholder="5..." aria-label="Réponse 5" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+           sur sept. En fin de 
+          <input type="text" class="input-profrance" data-answers="matinée" placeholder="6..." aria-label="Réponse 6" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 97px; max-width: 100%;">, juste avant midi, il ne reste plus un seul croissant. « Nous avons connu quelques 
+          <input type="text" class="input-profrance" data-answers="années" placeholder="7..." aria-label="Réponse 7" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+           difficiles, de 2008 à 2012, raconte madame Martin, mais aussi de joyeuses 
+          <input type="text" class="input-profrance" data-answers="soirées" placeholder="8..." aria-label="Réponse 8" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 97px; max-width: 100%;">, parfois jusqu'à minuit, avec les gens du quartier. » La semaine prochaine, ils fermeront pour la dernière fois. Il ne leur reste que cinq 
+          <input type="text" class="input-profrance" data-answers="jours" placeholder="9..." aria-label="Réponse 9" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+           de travail ! Leur four, lui, a presque cent 
+          <input type="text" class="input-profrance" data-answers="ans" placeholder="10..." aria-label="Réponse 10" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">. Un jeune boulanger le rallumera en septembre, le 
+          <input type="text" class="input-profrance" data-answers="jour" placeholder="11..." aria-label="Réponse 11" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+           de la rentrée.
+        </div>
+        <details class="profrance-details" style="margin-bottom: 18px;">
+          <summary class="profrance-summary"><span class="material-symbols-outlined">translate</span> Ver la traducción de apoyo</summary>
+          <div class="profrance-details-content"><p style="line-height: 1.7;">El señor y la señora Martin llevan una panadería en Tours desde hace treinta años. En todos estos años solo se han tomado dos semanas de vacaciones al año. Su jornada empieza a las tres de la madrugada. El señor Martin prepara el pan y su mujer abre la tienda seis de cada siete días. Al final de la mañana, justo antes de mediodía, ya no queda ni un cruasán. «Hemos tenido algunos años difíciles, de 2008 a 2012 —cuenta la señora Martin—, pero también veladas alegres, a veces hasta medianoche, con la gente del barrio». La semana que viene cerrarán por última vez. ¡Solo les quedan cinco días de trabajo! Su horno tiene casi cien años. Un joven panadero lo volverá a encender en septiembre, el día de la vuelta a clase.</p></div>
+        </details>
+
+        <div class="exercise-actions">
+          <button class="btn-verify-m3" onclick="checkExercise('ex-grad-3')">
+            <span class="material-symbols-outlined">check_circle</span> Vérifier mes réponses
+          </button>
+          <button class="btn-reset-m3" onclick="resetExercise('ex-grad-3')">
+            <span class="material-symbols-outlined">refresh</span> Recommencer
+          </button>
+          <span class="feedback-badge" id="ex-grad-3-score" style="display: none;"></span>
+        </div>
+
+        <details class="profrance-details">
+          <summary class="profrance-summary">
+            <span class="material-symbols-outlined">lightbulb</span> Voir les solutions détaillées &amp; explications
+          </summary>
+          <div class="profrance-details-content">
+            <div class="solution-item-row"><strong>1. <span class="fr" lang="fr">ans</span> :</strong> Un número: <em class="fr" lang="fr">ans</em>.</div>
+            <div class="solution-item-row"><strong>2. <span class="fr" lang="fr">années</span> :</strong> Sin número: <em class="fr" lang="fr">années</em>.</div>
+            <div class="solution-item-row"><strong>3. <span class="fr" lang="fr">an</span> :</strong> Con <em class="fr" lang="fr">par</em>, la forma corta.</div>
+            <div class="solution-item-row"><strong>4. <span class="fr" lang="fr">journée</span> :</strong> El tiempo de la mañana a la noche: <em class="fr" lang="fr">journée</em>.</div>
+            <div class="solution-item-row"><strong>5. <span class="fr" lang="fr">jours</span> :</strong> Días que se cuentan: <em class="fr" lang="fr">jours</em>.</div>
+            <div class="solution-item-row"><strong>6. <span class="fr" lang="fr">matinée</span> :</strong> Después de <em class="fr" lang="fr">en fin de</em>: <em class="fr" lang="fr">matinée</em>.</div>
+            <div class="solution-item-row"><strong>7. <span class="fr" lang="fr">années</span> :</strong> Con <em class="fr" lang="fr">quelques</em>: <em class="fr" lang="fr">années</em>.</div>
+            <div class="solution-item-row"><strong>8. <span class="fr" lang="fr">soirées</span> :</strong> Con un adjetivo: <em class="fr" lang="fr">soirées</em>.</div>
+            <div class="solution-item-row"><strong>9. <span class="fr" lang="fr">jours</span> :</strong> Un número de días: <em class="fr" lang="fr">jours</em>.</div>
+            <div class="solution-item-row"><strong>10. <span class="fr" lang="fr">ans</span> :</strong> Un número: <em class="fr" lang="fr">ans</em>.</div>
+            <div class="solution-item-row"><strong>11. <span class="fr" lang="fr">jour</span> :</strong> Una fecha: <em class="fr" lang="fr">jour</em>.</div>
+          </div>
+        </details>
+      </div>
+
+      <div class="exercise-block" id="ex-grad-4">
+        <div class="exercise-title-bar">
+          <div class="exercise-main-title">
+            <span class="material-symbols-outlined">lightbulb</span> <span class="fr" lang="fr">Exercice 4 : Le gardien de phare</span>
+          </div>
+          <button class="btn-audio-full" onclick="speakText('Mon arrière-grand-père a gardé un phare breton pendant quarante ans. Un bateau lui apportait du pain et des journaux tous les dix jours. Chaque soir, au coucher du soleil, il montait allumer la lampe. Un beau jour de mai, une jeune femme est arrivée avec le courrier : elle écrivait un livre sur les phares. Elle ne devait rester qu\'une demi-journée, juste le temps de poser quelques questions. Mais une tempête s\'est levée en fin de matinée, un peu avant midi, et le bateau n\'a pas pu repartir. Ils ont passé la soirée à parler, à la lumière d\'une bougie. L\'année suivante, ils étaient mariés. Ils ont vécu là-haut de longues années, avec trois enfants et un chat. Aujourd\'hui, le phare fonctionne tout seul. Toute la famille y retourne une fois par an, en juin, quand la météo annonce une belle journée.')"><span class="material-symbols-outlined">volume_up</span> Écouter le texte</button>
+        </div>
+
+        <div class="exercise-consigna">
+          <span>Complétez avec : <strong class="fr" lang="fr">an</strong>, <strong class="fr" lang="fr">année</strong>, <strong class="fr" lang="fr">années</strong>, <strong class="fr" lang="fr">ans</strong>, <strong class="fr" lang="fr">beau jour</strong>, <strong class="fr" lang="fr">belle journée</strong>, <strong class="fr" lang="fr">demi-journée</strong>, <strong class="fr" lang="fr">jours</strong>, <strong class="fr" lang="fr">matinée</strong>, <strong class="fr" lang="fr">soir</strong>, <strong class="fr" lang="fr">soirée</strong>. <button class="audio-icon-btn" onclick="speakText('Complétez avec : an, année, années, ans, beau jour, belle journée, demi-journée, jours, matinée, soir, soirée.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button></span>
+          <span style="font-size: 0.85rem; color: var(--text-muted);">Completa el relato con las expresiones propuestas. Cada una se usa una sola vez.</span>
+        </div>
+
+        <div style="background-color: var(--md-sys-color-surface-container-low); padding: 20px; border-radius: 14px; line-height: 2.2; font-size: 1rem; border: 1px solid var(--md-sys-color-surface-variant); margin-bottom: 18px;">
+          Mon arrière-grand-père a gardé un phare breton pendant quarante 
+          <input type="text" class="input-profrance" data-answers="ans" placeholder="1..." aria-label="Réponse 1" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">. Un bateau lui apportait du pain et des journaux tous les dix 
+          <input type="text" class="input-profrance" data-answers="jours" placeholder="2..." aria-label="Réponse 2" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">. Chaque 
+          <input type="text" class="input-profrance" data-answers="soir" placeholder="3..." aria-label="Réponse 3" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">, au coucher du soleil, il montait allumer la lampe. Un 
+          <input type="text" class="input-profrance" data-answers="beau jour" placeholder="4..." aria-label="Réponse 4" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 115px; max-width: 100%;">
+           de mai, une jeune femme est arrivée avec le courrier : elle écrivait un livre sur les phares. Elle ne devait rester qu'une 
+          <input type="text" class="input-profrance" data-answers="demi-journée" placeholder="5..." aria-label="Réponse 5" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 142px; max-width: 100%;">, juste le temps de poser quelques questions. Mais une tempête s'est levée en fin de 
+          <input type="text" class="input-profrance" data-answers="matinée" placeholder="6..." aria-label="Réponse 6" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 97px; max-width: 100%;">, un peu avant midi, et le bateau n'a pas pu repartir. Ils ont passé la 
+          <input type="text" class="input-profrance" data-answers="soirée" placeholder="7..." aria-label="Réponse 7" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+           à parler, à la lumière d'une bougie. L'
+          <input type="text" class="input-profrance" data-answers="année" placeholder="8..." aria-label="Réponse 8" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">
+           suivante, ils étaient mariés. Ils ont vécu là-haut de longues 
+          <input type="text" class="input-profrance" data-answers="années" placeholder="9..." aria-label="Réponse 9" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">, avec trois enfants et un chat. Aujourd'hui, le phare fonctionne tout seul. Toute la famille y retourne une fois par 
+          <input type="text" class="input-profrance" data-answers="an" placeholder="10..." aria-label="Réponse 10" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 90px; max-width: 100%;">, en juin, quand la météo annonce une 
+          <input type="text" class="input-profrance" data-answers="belle journée" placeholder="11..." aria-label="Réponse 11" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-width: 0; width: 151px; max-width: 100%;">.
+        </div>
+        <details class="profrance-details" style="margin-bottom: 18px;">
+          <summary class="profrance-summary"><span class="material-symbols-outlined">translate</span> Ver la traducción de apoyo</summary>
+          <div class="profrance-details-content"><p style="line-height: 1.7;">Mi bisabuelo cuidó un faro bretón durante cuarenta años. Un barco le llevaba pan y periódicos cada diez días. Cada noche, al ponerse el sol, subía a encender la lámpara. Un buen día de mayo, una joven llegó con el correo: estaba escribiendo un libro sobre los faros. Solo iba a quedarse media jornada, lo justo para hacer unas preguntas. Pero al final de la mañana, un poco antes de mediodía, se levantó una tormenta y el barco no pudo volver a salir. Pasaron la velada hablando, a la luz de una vela. Al año siguiente ya estaban casados. Vivieron allí arriba largos años, con tres hijos y un gato. Hoy el faro funciona solo. Toda la familia vuelve una vez al año, en junio, cuando el pronóstico anuncia un día bonito.</p></div>
+        </details>
+
+        <div class="exercise-actions">
+          <button class="btn-verify-m3" onclick="checkExercise('ex-grad-4')">
+            <span class="material-symbols-outlined">check_circle</span> Vérifier mes réponses
+          </button>
+          <button class="btn-reset-m3" onclick="resetExercise('ex-grad-4')">
+            <span class="material-symbols-outlined">refresh</span> Recommencer
+          </button>
+          <span class="feedback-badge" id="ex-grad-4-score" style="display: none;"></span>
+        </div>
+
+        <details class="profrance-details">
+          <summary class="profrance-summary">
+            <span class="material-symbols-outlined">lightbulb</span> Voir les solutions détaillées &amp; explications
+          </summary>
+          <div class="profrance-details-content">
+            <div class="solution-item-row"><strong>1. <span class="fr" lang="fr">ans</span> :</strong> Un número: <em class="fr" lang="fr">ans</em>.</div>
+            <div class="solution-item-row"><strong>2. <span class="fr" lang="fr">jours</span> :</strong> Días que se cuentan: <em class="fr" lang="fr">jours</em>.</div>
+            <div class="solution-item-row"><strong>3. <span class="fr" lang="fr">soir</span> :</strong> Un momento preciso, a la puesta del sol: <em class="fr" lang="fr">soir</em>.</div>
+            <div class="solution-item-row"><strong>4. <span class="fr" lang="fr">beau jour</span> :</strong> Una fecha sin precisar: <em class="fr" lang="fr">un beau jour</em>.</div>
+            <div class="solution-item-row"><strong>5. <span class="fr" lang="fr">demi-journée</span> :</strong> La única cantidad con <em class="fr" lang="fr">journée</em>.</div>
+            <div class="solution-item-row"><strong>6. <span class="fr" lang="fr">matinée</span> :</strong> Después de <em class="fr" lang="fr">en fin de</em>: <em class="fr" lang="fr">matinée</em>.</div>
+            <div class="solution-item-row"><strong>7. <span class="fr" lang="fr">soirée</span> :</strong> Una duración: <em class="fr" lang="fr">la soirée</em>.</div>
+            <div class="solution-item-row"><strong>8. <span class="fr" lang="fr">année</span> :</strong> <em class="fr" lang="fr">L'année suivante</em>. Con <em class="fr" lang="fr">an</em> sería <em class="fr" lang="fr">l'an suivant</em>, en masculino.</div>
+            <div class="solution-item-row"><strong>9. <span class="fr" lang="fr">années</span> :</strong> Con un adjetivo: <em class="fr" lang="fr">de longues années</em>.</div>
+            <div class="solution-item-row"><strong>10. <span class="fr" lang="fr">an</span> :</strong> Con <em class="fr" lang="fr">par</em>, la forma corta.</div>
+            <div class="solution-item-row"><strong>11. <span class="fr" lang="fr">belle journée</span> :</strong> Una duración con un adjetivo: <em class="fr" lang="fr">une belle journée</em>.</div>
+          </div>
+        </details>
+      </div>
+
+      <div class="exercise-block" id="ex-grad-5">
+        <div class="exercise-title-bar">
+          <div class="exercise-main-title">
+            <span class="material-symbols-outlined">draw</span> <span class="fr" lang="fr">Exercice 5 : Une carte de vœux</span>
+          </div>
+        </div>
+
+        <div class="exercise-consigna">
+          <span><strong>C'est le nouvel an. Écrivez à une personne que vous ne voyez pas souvent : résumez votre année, évoquez un souvenir commun et présentez vos vœux.</strong></span>
+          <button class="audio-icon-btn" onclick="speakText('C\'est le nouvel an. Écrivez à une personne que vous ne voyez pas souvent : résumez votre année, évoquez un souvenir commun et présentez vos vœux.')" title="Écouter" aria-label="Écouter"><span class="material-symbols-outlined">volume_up</span></button>
+        </div>
+        <p style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 12px;">(Es Año Nuevo. Escriba a una persona a la que no ve a menudo: resuma su año, evoque un recuerdo común y felicítela.)</p>
+
+        <textarea id="ex-grad-5-input" data-essay-key="french_grammar_b-04_ex-grad-5" data-word-count="ex-grad-5-count" aria-label="Exercice 5 : Une carte de vœux" class="input-profrance" style="width: 100%; min-height: 120px; padding: 12px; line-height: 1.6; border-radius: 14px; text-align: left;" placeholder="Rédigez ici votre carte (année, ans, jours, journée, soirée, par an, bonne année)..."></textarea>
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 8px; font-size: 0.84rem; color: var(--text-secondary);">
+          <span id="ex-grad-5-count">0 mots rédigés</span>
+          <button class="btn-reset-m3" style="padding: 4px 14px; font-size: 0.82rem;" onclick="saveEssay('ex-grad-5-input', 'french_grammar_b-04_ex-grad-5')">
+            <span class="material-symbols-outlined" style="font-size: 18px;">save</span> Sauvegarder
+          </button>
+        </div>
+
+        <details class="profrance-details">
+          <summary class="profrance-summary">
+            <span class="material-symbols-outlined">lightbulb</span> Voir un modèle de réponse et sa traduction
+          </summary>
+          <div class="profrance-details-content">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+              <strong>Modèle de réponse :</strong>
+              <button class="btn-audio-full" onclick="speakText('Chère Inès, déjà deux ans que nous ne nous sommes pas vues ! Mon année a été bien remplie : j\'ai changé de travail et, depuis quelques jours, j\'habite tout près de la mer. Le soir, je marche sur la plage ; c\'est le meilleur moment de la journée. Je repense souvent à notre soirée à Séville et à cette longue matinée passée à chercher ton passeport. Voyons-nous au moins une fois par an ! Viens au printemps, même pour une demi-journée. Je te souhaite une très bonne année.')"><span class="material-symbols-outlined">volume_up</span> Écouter</button>
+            </div>
+            <p style="line-height: 1.8; color: var(--text-primary);"><span class="fr fr-phrase" lang="fr">Chère Inès, déjà deux <strong>ans</strong> que nous ne nous sommes pas vues !</span> <span class="fr fr-phrase" lang="fr">Mon <strong>année</strong> a été bien remplie : j'ai changé de travail et, depuis quelques <strong>jours</strong>, j'habite tout près de la mer.</span> <span class="fr fr-phrase" lang="fr"><strong>Le soir</strong>, je marche sur la plage ; c'est le meilleur moment de la <strong>journée</strong>.</span> <span class="fr fr-phrase" lang="fr">Je repense souvent à notre <strong>soirée</strong> à Séville et à cette longue <strong>matinée</strong> passée à chercher ton passeport.</span> <span class="fr fr-phrase" lang="fr">Voyons-nous au moins une fois <strong>par an</strong> !</span> <span class="fr fr-phrase" lang="fr">Viens au printemps, même pour une <strong>demi-journée</strong>.</span> <span class="fr fr-phrase" lang="fr">Je te souhaite une très <strong>bonne année</strong>.</span></p>
+            <div style="font-size: 0.9rem; color: var(--text-secondary); border-top: 1px dashed var(--md-sys-color-outline-variant); padding-top: 10px; line-height: 1.7;">
+              <strong>Traducción del modelo :</strong><br>
+              Querida Inès: ¡ya hace dos años que no nos vemos! Mi año ha estado lleno de cosas: he cambiado de trabajo y desde hace unos días vivo muy cerca del mar. Por la noche camino por la playa; es el mejor momento del día. Pienso a menudo en nuestra velada en Sevilla y en aquella larga mañana que pasamos buscando tu pasaporte. ¡Veámonos al menos una vez al año! Ven en primavera, aunque solo sea medio día. Te deseo un muy feliz año.
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <nav class="bottom-lesson-nav" aria-label="Navigation entre leçons">
+      <a href="../12-chaque-jour-tous-les-jours-tous-les-trois-jours/12-chaque-jour-tous-les-jours-tous-les-trois-jours.html" class="bottom-nav-card" title="Retourner à la leçon précédente">
+        <div class="bottom-nav-icon">
+          <span class="material-symbols-outlined">arrow_back</span>
+        </div>
+        <div class="bottom-nav-text">
+          <span class="bottom-nav-tag">Leçon précédente</span>
+          <span class="bottom-nav-title">12. CHAQUE jour, TOUS les jours, TOUS les trois jours</span>
+        </div>
+      </a>
+
+      <div class="bottom-nav-status">
+        <span class="material-symbols-outlined" style="font-size: 18px; color: var(--md-sys-color-primary);">school</span>
+        <span>Leçon 13 / 85</span>
+      </div>
+
+      <div class="bottom-nav-card disabled" title="Leçon à venir">
+        <div class="bottom-nav-text" style="text-align: right;">
+          <span class="bottom-nav-tag">Leçon suivante · À venir</span>
+          <span class="bottom-nav-title">14. Ce JOUR-LÀ, la VEILLE, le LENDEMAIN</span>
+        </div>
+        <div class="bottom-nav-icon">
+          <span class="material-symbols-outlined">arrow_forward</span>
+        </div>
+      </div>
+    </nav>
+
+  </div>
+
+  <!-- CONTROL FLOTANTE DE AUDIO (PARA AUDIOS LARGOS O ÉCOUTER TOUT) -->
+  <div class="floating-audio-bar" id="floatingAudioPlayer" style="display: none;">
+    <div class="audio-bar-info">
+      <span class="material-symbols-outlined audio-pulse-icon">graphic_eq</span>
+      <div>
+        <div class="audio-bar-title" id="audioBarTitle" style="font-size: 0.88rem; font-weight: 700;">Lecture audio</div>
+        <div class="audio-bar-sub" style="font-size: 0.76rem; color: #CAC4D0;">Voix française naturelle</div>
+      </div>
+    </div>
+    <div class="audio-bar-controls">
+      <button class="audio-ctrl-btn" id="audioPlayPauseBtn" onclick="togglePauseResumeAudio()" title="Mettre en pause">
+        <span class="material-symbols-outlined" id="audioPlayPauseIcon" style="font-size: 20px;">pause</span>
+      </button>
+      <button class="audio-ctrl-btn" onclick="stopAudioPlayback()" title="Arrêter">
+        <span class="material-symbols-outlined" style="font-size: 20px;">stop</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- MINI-SOMMAIRE FLOTANT LATÉRAL -->
+  <div class="mini-sommaire-wrapper" id="miniSommaireWrapper">
+    <div class="mini-sommaire-menu" id="miniSommaireMenu">
+      <div class="mini-sommaire-header">
+        <span class="material-symbols-outlined">menu_book</span>
+        <span>Navigation rapide</span>
+      </div>
+      <a href="#sec-theorie" class="mini-sommaire-link" onclick="closeMiniSommaire()">
+        <span class="material-symbols-outlined">psychology</span>
+        <span>1. Regla y error raíz</span>
+      </a>
+      <a href="#sec-tableau" class="mini-sommaire-link" onclick="closeMiniSommaire()">
+        <span class="material-symbols-outlined">table_chart</span>
+        <span>2. Tabla de decisión</span>
+      </a>
+      <a href="#sec-contrastes" class="mini-sommaire-link" onclick="closeMiniSommaire()">
+        <span class="material-symbols-outlined">compare_arrows</span>
+        <span>3. Pares mínimos</span>
+      </a>
+      <a href="#sec-alertes" class="mini-sommaire-link" onclick="closeMiniSommaire()">
+        <span class="material-symbols-outlined">warning</span>
+        <span>4. Alertas y fonética</span>
+      </a>
+      <a href="#sec-particuliers" class="mini-sommaire-link" onclick="closeMiniSommaire()">
+        <span class="material-symbols-outlined">forum</span>
+        <span>5. Fórmulas fijas</span>
+      </a>
+      <a href="#sec-exercices-livre" class="mini-sommaire-link" onclick="closeMiniSommaire()">
+        <span class="material-symbols-outlined">auto_stories</span>
+        <span>6. Exercices du Livre</span>
+      </a>
+      <a href="#sec-exercices-gradues" class="mini-sommaire-link" onclick="closeMiniSommaire()">
+        <span class="material-symbols-outlined">fitness_center</span>
+        <span>7. Exercices Gradués</span>
+      </a>
+    </div>
+    <button class="mini-sommaire-fab" id="miniSommaireFab" onclick="toggleMiniSommaire()" title="Sommaire rapide de la leçon">
+      <span class="material-symbols-outlined" id="miniSommaireIcon">menu_book</span>
+    </button>
+  </div>
+
+  <script src="../../../js/lecon-commun.js"></script>
+  <script src="../../../js/lecon.js"></script>
+</body>
+</html>
