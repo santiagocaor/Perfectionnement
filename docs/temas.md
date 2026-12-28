@@ -66,7 +66,7 @@
 
 25\. **LE ciel, LE soleil, LA mer** - Le genre du nom
 
-26\. **HAUSSE de la température, BAISSE des prix...** - Nominalisations
+26\. **HAUSSE de la température, BAISSE des prix** - Nominalisations
 
 27\. **LES YEUX NOIRS, DES YEUX MAGNIFIQUES...** - L'article et les parties du corps
 

@@ -1,0 +1,791 @@
+{
+  "id": "c-09",
+  "subtitulo_es": "Nominalizaciones: convertir un verbo o un adjetivo en nombre",
+  "minutos": 50,
+  "tags": ["nominalisation", "nom", "verbe", "adjectif", "suffixes", "-tion", "-ment", "-age", "-ure", "-té", "-esse", "presse", "titres de journaux", "style", "hausse", "baisse", "faire du", "faire un"],
+  "tachados": [],
+  "intro": [
+    "Nominalizar es convertir un verbo o un adjetivo en nombre: «cerrar» → «el cierre», «amable» → «la amabilidad». El francés lo hace muchísimo en los titulares, en los informes y en el trabajo: *la fermeture du magasin, la hausse des prix*.",
+    "El error del hispanohablante es fabricar el nombre a partir del español. «El aumento» no es ~~l'augment~~, sino *l'augmentation*; «la seriedad» no es ~~la sériosité~~, sino *le sérieux*. A veces la palabra se parece, pero cambia de género: «la calma» es *le calme*. No hay una regla única, pero sí familias de terminaciones que se aprenden rápido."
+  ],
+  "regla": {
+    "titulo": "Las 5 preguntas que resuelven la duda",
+    "puntos": [
+      "**¿Sale de un verbo o de un adjetivo?** Un verbo da una acción o su resultado (*-tion, -ment, -age, -ure*). Un adjetivo da una cualidad o un defecto (*-té, -ence, -ie, -esse, -ise*).",
+      "**¿Tiene un nombre especial?** Los verbos más frecuentes no siguen el modelo: *partir* → *le départ*, *tomber* → *la chute*, *vaincre* → *la victoire*. Son los primeros que hay que memorizar.",
+      "**¿Qué género tiene?** Lo dice la terminación. *-ment* y *-age* → masculino. *-tion, -sion, -ure, -té, -ence, -ie, -esse, -ude, -ise* → femenino.",
+      "**¿Qué va detrás?** Casi siempre *de*, con sus contracciones: *le prix augmente* → *l'augmentation **du** prix*.",
+      "**¿Es un titular?** Entonces se quita el artículo inicial: *Hausse des prix*. En una frase normal, el artículo vuelve: *La hausse des prix inquiète tout le monde*."
+    ]
+  },
+  "contraste_raiz": {
+    "texto": "Cinco nombres diarios en los que copiar del español no funciona:",
+    "pares": [
+      { "es": "**el** aumento", "fr": "**l'**augmentation, **une** augmentation" },
+      { "es": "**el** cierre", "fr": "**la** fermeture" },
+      { "es": "**el** descubrimiento", "fr": "**la** découverte" },
+      { "es": "**la** calma", "fr": "**le** calme" },
+      { "es": "**la** seriedad", "fr": "**le** sérieux" }
+    ]
+  },
+  "tabla": [
+    { "caso": "Verbos en -uire", "estructura": "‑uire → ‑uction", "audio": "construire, la construction", "color": 1, "criterio": "Femenino. *La construction, la destruction, la réduction*", "fr": "**La réduction** du temps de travail est votée.", "es": "Se ha aprobado la reducción del tiempo de trabajo." },
+    { "caso": "Verbo → -ation", "estructura": "‑er → ‑ation", "audio": "évacuer, l'évacuation", "color": 1, "criterio": "Femenino. *L'arrestation, la condamnation, l'évacuation, l'installation, la manifestation, la libération*", "fr": "**L'installation** du logiciel prend dix minutes.", "es": "La instalación del programa tarda diez minutos." },
+    { "caso": "Verbo → -tion o -sion", "estructura": "… → ‑tion, ‑sion", "audio": "élire, l'élection ; exploser, l'explosion", "color": 1, "criterio": "Femenino. *La démolition, la disparition, l'élection, l'explosion, l'opposition, la protection, la sélection*", "fr": "**L'élection** du maire aura lieu dimanche.", "es": "La elección del alcalde será el domingo." },
+    { "caso": "Verbo → -ure", "estructura": "… → ‑ure", "audio": "fermer, la fermeture", "color": 1, "criterio": "Femenino. *La blessure, la fermeture, la lecture, l'ouverture, la rupture, la signature*", "fr": "**L'ouverture** des portes est à 20 heures.", "es": "La apertura de puertas es a las ocho de la tarde." },
+    { "caso": "Verbo → -ment", "estructura": "… → ‑ment", "audio": "changer, le changement", "color": 1, "criterio": "**Masculino**. *L'acquittement, le changement, le développement, le licenciement, l'effondrement, l'accroissement*", "fr": "**Le changement** d'horaire commence lundi.", "es": "El cambio de horario empieza el lunes." },
+    { "caso": "Verbo → -age", "estructura": "‑er → ‑age", "audio": "tourner, le tournage", "color": 1, "criterio": "**Masculino**. *Le passage, le tournage, le voyage*", "fr": "**Le tournage** de la série a lieu à Lille.", "es": "El rodaje de la serie tiene lugar en Lille." },
+    { "caso": "Verbo → nombre corto", "estructura": "le départ, le retour, le vote", "color": 1, "criterio": "Sin sufijo. *Le départ, le retour, le vote, le retrait* son masculinos; *la baisse* es femenino", "fr": "**Le départ** du car est à six heures.", "es": "La salida del autocar es a las seis." },
+    { "caso": "Verbo → forma parecida al participio", "estructura": "l'arrivée, la découverte, la mort", "color": 1, "criterio": "Femenino: *arrivé* → *l'arrivée*, *découvert* → *la découverte*, *mort* → *la mort*. También femenino, pero irregular: *perdre* → *la perte*", "fr": "**L'arrivée** du train est annoncée.", "es": "Se anuncia la llegada del tren." },
+    { "caso": "Verbo → -ance", "estructura": "naître → la naissance", "audio": "naître, la naissance", "color": 1, "criterio": "Femenino. *Naître* → *la naissance*", "fr": "Ils fêtent **la naissance** de leur fils.", "es": "Celebran el nacimiento de su hijo." },
+    { "caso": "Verbo → nombre de otra raíz", "estructura": "tomber → la chute", "audio": "tomber, la chute", "color": 1, "criterio": "*La chute, la victoire, la défaite, la collision, la hausse, le décès, le meurtre, le crime*. Poco previsibles: *la reddition, l'assassinat*", "fr": "**La chute** du mur a fait trois blessés.", "es": "La caída del muro causó tres heridos." },
+    { "caso": "Adjetivo → -té", "estructura": "‑té", "audio": "rapide, la rapidité", "color": 2, "criterio": "Femenino. *La beauté, la bonté, la curiosité, l'efficacité, la facilité, la fidélité, la gaieté, la générosité, l'honnêteté, la méchanceté, la ponctualité, la rapidité, la responsabilité, la sensualité, la sobriété, l'amabilité*", "fr": "**La ponctualité** est importante pour elle.", "es": "La puntualidad es importante para ella." },
+    { "caso": "Adjetivo en -ant o -ent", "estructura": "‑ant → ‑ance, ‑ent → ‑ence", "audio": "élégant, l'élégance ; absent, l'absence", "color": 2, "criterio": "Femenino. La vocal del adjetivo se conserva: *l'élégance, la tolérance*; *l'absence, l'intelligence, la présence, la violence*", "fr": "Votre **présence** est indispensable.", "es": "Su presencia es indispensable." },
+    { "caso": "Adjetivo → -ie", "estructura": "‑ie", "audio": "jaloux, la jalousie", "color": 2, "criterio": "Femenino. *La diplomatie, l'étourderie, la folie, la jalousie, l'hypocrisie, la mesquinerie*", "fr": "Sa **jalousie** devient fatigante.", "es": "Sus celos empiezan a cansar." },
+    { "caso": "Adjetivo → -esse", "estructura": "‑esse", "audio": "poli, la politesse", "color": 2, "criterio": "Femenino. *L'adresse, la gentillesse, la paresse, la politesse, la richesse, la tendresse*", "fr": "**La politesse** ne coûte rien.", "es": "La cortesía no cuesta nada." },
+    { "caso": "Adjetivo → -ude", "estructura": "‑ude", "audio": "seul, la solitude", "color": 2, "criterio": "Femenino, como «-tud» o «-dumbre». *La certitude, l'incertitude, la solitude*", "fr": "Je n'ai aucune **certitude**.", "es": "No tengo ninguna certeza." },
+    { "caso": "Adjetivo → -ise", "estructura": "‑ise", "audio": "franc, la franchise", "color": 2, "criterio": "Femenino. *La bêtise, la franchise, la gourmandise*", "fr": "Merci de votre **franchise**.", "es": "Gracias por su franqueza." },
+    { "caso": "Adjetivo → nombre masculino", "estructura": "le courage, le calme, le respect", "color": 2, "criterio": "**Masculino**. *Le courage, le calme, le respect, le sérieux, l'humour*", "fr": "Il a perdu **son calme** devant les clients.", "es": "Perdió la calma delante de los clientes." },
+    { "caso": "Adjetivo → otros femeninos", "estructura": "la douceur, la force, la précision", "color": 2, "criterio": "Femenino. *La douceur, la chaleur, la force, la discrétion, la précision, la trahison*", "fr": "Merci de votre **discrétion**.", "es": "Gracias por su discreción." }
+  ],
+  "modulos": [
+    {
+      "titulo": "Terminación masculina vs. Terminación femenina",
+      "grupos": [
+        {
+          "idea": "__-ment__ y __-age__: masculino. Expresan una acción o su resultado, como «-miento» y «-aje».",
+          "ejemplos": [
+            { "fr": "**Le licenciement** de Paul a surpris l'équipe.", "es": "El despido de Paul sorprendió al equipo.", "nota": "*Licencier* → *le licenciement*." },
+            { "fr": "**Le voyage** a duré neuf heures.", "es": "El viaje duró nueve horas.", "nota": "*Voyager* → *le voyage*." }
+          ]
+        },
+        {
+          "idea": "__-tion__, __-sion__ y __-ure__: femenino. Cuidado cuando el español usa un masculino.",
+          "ejemplos": [
+            { "fr": "J'ai demandé **une augmentation** à mon chef.", "es": "Le pedí un aumento a mi jefe.", "nota": "«Un aumento» → *une augmentation*." },
+            { "fr": "**La fermeture** du musée est à 18 heures.", "es": "El cierre del museo es a las seis de la tarde.", "nota": "«El cierre» → *la fermeture*." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "El nombre previsible vs. El nombre sorpresa",
+      "grupos": [
+        {
+          "idea": "**Previsible**: se reconoce el verbo dentro del nombre.",
+          "ejemplos": [
+            { "fr": "Le chat a **disparu**. **Sa disparition** m'inquiète.", "es": "El gato ha desaparecido. Su desaparición me preocupa.", "nota": "*Disparaître* → *la disparition*." },
+            { "fr": "On va **développer** le site. **Le développement** prendra un an.", "es": "Vamos a desarrollar el sitio web. El desarrollo llevará un año.", "nota": "*Développer* → *le développement*." }
+          ]
+        },
+        {
+          "idea": "**Sorpresa**: el nombre viene de otra raíz. Conviene aprenderlo junto al verbo.",
+          "ejemplos": [
+            { "fr": "Elle est **tombée** de vélo. **Sa chute** n'est pas grave.", "es": "Se cayó de la bicicleta. Su caída no es grave.", "nota": "*Tomber* → *la chute*." },
+            { "fr": "Un bus a **percuté** un tram. **La collision** a bloqué la rue.", "es": "Un autobús chocó contra un tranvía. La colisión bloqueó la calle.", "nota": "*Percuter* → *la collision*." },
+            { "fr": "Les soldats se sont **rendus**. **Leur reddition** met fin au siège.", "es": "Los soldados se rindieron. Su rendición pone fin al asedio.", "nota": "*Se rendre* → *la reddition*." }
+          ]
+        },
+        {
+          "idea": "**Dos nombres casi iguales**: *augmenter* da *l'augmentation* o *la hausse*; *diminuer* y *baisser* dan *la diminution* o *la baisse*.",
+          "ejemplos": [
+            { "fr": "**La hausse** des loyers continue.", "es": "La subida de los alquileres continúa.", "nota": "*Hausse* y *baisse* se usan sobre todo con precios, cifras y temperaturas." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Un verbo, dos nombres",
+      "grupos": [
+        {
+          "idea": "__Perdre__: *la perte* si pierdes algo o a alguien; *la défaite* si pierdes un partido, una batalla o unas elecciones.",
+          "ejemplos": [
+            { "fr": "Il faut déclarer **la perte** de votre carte.", "es": "Tiene que declarar la pérdida de su tarjeta.", "nota": "Ya no la tienes." },
+            { "fr": "**La défaite** de Lens a déçu les supporters.", "es": "La derrota del Lens decepcionó a la afición.", "nota": "El otro equipo ganó." }
+          ]
+        },
+        {
+          "idea": "__Mourir__: *la mort* es la palabra general; *le décès* es más formal y solo se usa con personas.",
+          "ejemplos": [
+            { "fr": "**La mort** de son chien l'a beaucoup touchée.", "es": "La muerte de su perro la afectó mucho.", "nota": "Lengua corriente." },
+            { "fr": "Joignez l'acte de **décès** au dossier.", "es": "Adjunte el certificado de defunción al expediente.", "nota": "Lengua administrativa." }
+          ]
+        },
+        {
+          "idea": "__Tuer__: *le meurtre* y *le crime*. *Assassiner* da *l'assassinat*, el asesinato preparado de antemano.",
+          "ejemplos": [
+            { "fr": "La police enquête sur **un meurtre**.", "es": "La policía investiga un homicidio.", "nota": "Matar voluntariamente." },
+            { "fr": "Le roman commence par **l'assassinat** d'un juge.", "es": "La novela empieza con el asesinato de un juez.", "nota": "Hubo un plan." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "«-dad» vs. «-ez, -eza, -ura»",
+      "grupos": [
+        {
+          "idea": "**Si el español termina en «-dad»**, prueba con *-té*. Casi siempre acierta.",
+          "ejemplos": [
+            { "fr": "Sa **curiosité** est sans limites.", "es": "Su curiosidad no tiene límites.", "nota": "«-dad» → *-té*." },
+            { "fr": "J'admire sa **générosité**.", "es": "Admiro su generosidad.", "nota": "*Généreux* → *la générosité*." }
+          ]
+        },
+        {
+          "idea": "**Si termina en «-ez», «-eza» o «-ura»**, no te fíes: el francés reparte entre *-esse, -té* e *-ise*.",
+          "ejemplos": [
+            { "fr": "**La paresse** m'empêche d'aller courir.", "es": "La pereza me impide salir a correr.", "nota": "«La riqueza» y «la ternura» también: *la richesse, la tendresse*." },
+            { "fr": "Quelle **beauté**, ce lac !", "es": "¡Qué belleza de lago!", "nota": "«La belleza» → *la beauté*. «La rapidez» → *la rapidité*." },
+            { "fr": "Sa **franchise** plaît à tout le monde.", "es": "Su franqueza le gusta a todo el mundo.", "nota": "«La franqueza» → *la franchise*." }
+          ]
+        },
+        {
+          "idea": "**Cinco masculinos** rompen la costumbre: *le courage, le calme, le respect, le sérieux, l'humour*.",
+          "ejemplos": [
+            { "fr": "On apprécie **le sérieux** de cette entreprise.", "es": "Se valora la seriedad de esta empresa.", "nota": "El adjetivo se convierte en nombre sin cambiar de forma." },
+            { "fr": "Ma tante est très drôle : j'adore **son humour**.", "es": "Mi tía es muy graciosa: me encanta su humor.", "nota": "*Drôle* y *amusant* → *l'humour*." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "La frase vs. El titular",
+      "grupos": [
+        {
+          "idea": "**En la frase**, el nombre lleva artículo y sirve para resumir una acción completa.",
+          "ejemplos": [
+            { "fr": "**La signature** du contrat a rassuré les clients.", "es": "La firma del contrato tranquilizó a los clientes.", "nota": "Más breve que *on a signé le contrat, ce qui a rassuré les clients*." }
+          ]
+        },
+        {
+          "idea": "**En el titular**, desaparecen el artículo inicial y el verbo. El orden es: acción + *de* + persona o cosa + lugar o momento.",
+          "ejemplos": [
+            { "fr": "**Découverte** d'une grotte en Ardèche", "es": "Descubierta una cueva en Ardèche", "nota": "*Une* no desaparece: *d'une grotte*." },
+            { "fr": "**Libération** des otages ce matin", "es": "Liberados los rehenes esta mañana", "nota": "*De + les* = *des*." }
+          ]
+        },
+        {
+          "idea": "**Quién lo hace**: si ya hay un complemento con *de*, el autor de la acción se introduce con *par*.",
+          "ejemplos": [
+            { "fr": "Évacuation de l'hôtel **par** les pompiers", "es": "Evacuación del hotel por los bomberos", "nota": "*De*: lo evacuado. *Par*: quien evacúa." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Faire du* vs. *Faire un*",
+      "grupos": [
+        {
+          "idea": "__Faire du, de la, de l'__ + nombre: una actividad, sin contar.",
+          "ejemplos": [
+            { "fr": "Mon père **fait du jardinage** le dimanche.", "es": "Mi padre trabaja en el jardín los domingos.", "nota": "*Jardiner* → *faire du jardinage*." },
+            { "fr": "Nous **faisons de la marche** en montagne.", "es": "Hacemos senderismo en la montaña.", "nota": "*Marcher* → *faire de la marche*." }
+          ]
+        },
+        {
+          "idea": "__Faire un, une, des__ + nombre: un acto concreto, que se puede contar.",
+          "ejemplos": [
+            { "fr": "Tu dois **faire un choix**.", "es": "Tienes que elegir.", "nota": "*Choisir* → *faire un choix*." },
+            { "fr": "Elle a **fait une demande** de visa.", "es": "Ha solicitado un visado.", "nota": "*Demander* → *faire une demande*." }
+          ]
+        }
+      ]
+    }
+  ],
+  "pares": [
+    {
+      "titulo": "Detener una máquina vs. Detener a una persona",
+      "a": { "fr": "**L'arrêt** de la machine est automatique.", "es": "La parada de la máquina es automática.", "nota": "deja de moverse o de funcionar" },
+      "b": { "fr": "**L'arrestation** du voleur a été rapide.", "es": "La detención del ladrón fue rápida.", "nota": "lo hace la policía" }
+    },
+    {
+      "titulo": "Perder algo vs. Perder un partido",
+      "a": { "fr": "**La perte** du ballon l'a énervé.", "es": "La pérdida del balón lo enfadó.", "nota": "ya no tiene el balón" },
+      "b": { "fr": "**La défaite** de son équipe l'a énervé.", "es": "La derrota de su equipo lo enfadó.", "nota": "ganó el rival" }
+    },
+    {
+      "titulo": "Algunas escuelas vs. Las escuelas",
+      "a": { "fr": "On annonce la fermeture **d'**écoles.", "es": "Se anuncia el cierre de escuelas.", "nota": "algunas, no se sabe cuáles: *des écoles* → *d'écoles*" },
+      "b": { "fr": "On annonce la fermeture **des** écoles.", "es": "Se anuncia el cierre de las escuelas.", "nota": "todas, o unas ya conocidas: *les écoles* → *des écoles*" }
+    },
+    {
+      "titulo": "La cualidad vs. El acto",
+      "a": { "fr": "**Sa bêtise** me fatigue.", "es": "Su estupidez me cansa.", "nota": "un defecto" },
+      "b": { "fr": "Il a encore fait **une bêtise**.", "es": "Ha vuelto a hacer una tontería.", "nota": "un acto concreto, que se puede contar" }
+    },
+    {
+      "titulo": "Transformación vs. Moneda",
+      "a": { "fr": "**Le changement** nous fait peur.", "es": "El cambio nos da miedo.", "nota": "algo será distinto" },
+      "b": { "fr": "Le bureau de **change** est fermé.", "es": "La oficina de cambio está cerrada.", "nota": "euros por dólares, por ejemplo" }
+    }
+  ],
+  "extra": [
+    { "fr": "Je vous confirme **la réception** de votre dossier.", "es": "Le confirmo la recepción de su expediente.", "nota": "correo profesional: *recevoir* → *la réception*" },
+    { "fr": "En cas d'**absence**, prévenez l'accueil.", "es": "En caso de ausencia, avise a la recepción.", "nota": "aviso en una consulta" },
+    { "fr": "**Le retrait** des colis se fait au guichet 3.", "es": "La recogida de paquetes se hace en la ventanilla 3.", "nota": "*retirer un colis* → *le retrait*" },
+    { "fr": "Nous sommes désolés pour le retard de **livraison**.", "es": "Sentimos el retraso en la entrega.", "nota": "*livrer* → *la livraison*" },
+    { "fr": "Attention à **la fermeture** des portes !", "es": "¡Atención al cierre de puertas!", "nota": "en el metro" }
+  ],
+  "alertas": [
+    {
+      "titulo": "Fabricar ~~augment~~ a partir de «aumento»",
+      "mal": ["L'augment du prix du pain inquiète les familles."],
+      "bien": "L'augmentation du prix du pain inquiète les familles.",
+      "es": "El aumento del precio del pan preocupa a las familias.",
+      "por_que": "*Augmenter* da *une augmentation*, femenino, o *la hausse*."
+    },
+    {
+      "titulo": "Traducir «la salida del tren» por *la sortie*",
+      "mal": ["La sortie du train est à huit heures."],
+      "bien": "Le départ du train est à huit heures.",
+      "es": "La salida del tren es a las ocho.",
+      "por_que": "*Partir* → *le départ*. *La sortie* es la puerta o el hecho de salir de un lugar cerrado."
+    },
+    {
+      "titulo": "Copiar el femenino de «la calma»",
+      "mal": ["J'admire la calme de ce médecin."],
+      "bien": "J'admire le calme de ce médecin.",
+      "es": "Admiro la calma de este médico.",
+      "por_que": "*Le calme* es masculino, como *le courage, le respect, le sérieux* y *l'humour*."
+    },
+    {
+      "titulo": "Inventar un nombre para «seriedad»",
+      "mal": ["Sa sériosité plaît aux clients."],
+      "bien": "Son sérieux plaît aux clients.",
+      "es": "Su seriedad gusta a los clientes.",
+      "por_que": "El nombre es igual que el adjetivo: *sérieux* → *le sérieux*."
+    },
+    {
+      "titulo": "Poner «los celos» en plural",
+      "mal": ["Ses jalousies ont détruit leur couple."],
+      "bien": "Sa jalousie a détruit leur couple.",
+      "es": "Sus celos destruyeron su relación.",
+      "por_que": "«Los celos» son plural en español; el sentimiento, en francés, es singular: *la jalousie*."
+    },
+    {
+      "titulo": "Confundir *la défaite* con *la perte*",
+      "mal": ["La défaite de mes clés m'a coûté cher."],
+      "bien": "La perte de mes clés m'a coûté cher.",
+      "es": "La pérdida de mis llaves me costó cara.",
+      "por_que": "*La défaite* es perder una competición. Los objetos y las personas: *la perte*."
+    },
+    {
+      "titulo": "Decir ~~rendition~~ por «rendición»",
+      "mal": ["La rendition des rebelles est confirmée."],
+      "bien": "La reddition des rebelles est confirmée.",
+      "es": "La rendición de los rebeldes está confirmada.",
+      "por_que": "*Se rendre* → *la reddition*, con dos *d*."
+    },
+    {
+      "titulo": "Comerse una sílaba de *honnêteté*",
+      "mal": ["Je compte sur votre honnêté."],
+      "bien": "Je compte sur votre honnêteté.",
+      "es": "Cuento con su honradez.",
+      "por_que": "El adjetivo completo *honnête* más *-té*. Lo mismo ocurre con *propre* → *la propreté*."
+    },
+    {
+      "titulo": "Juntar *de* y *des*",
+      "mal": ["Le maire annonce la construction de des logements."],
+      "bien": "Le maire annonce la construction de logements.",
+      "es": "El alcalde anuncia la construcción de viviendas.",
+      "por_que": "*De + des* (indefinido) se reduce a *de*. *Construire des logements* → *la construction de logements*."
+    },
+    {
+      "titulo": "Olvidar el partitivo después de *faire*",
+      "mal": ["Je fais la natation deux fois par semaine."],
+      "bien": "Je fais de la natation deux fois par semaine.",
+      "es": "Practico natación dos veces por semana.",
+      "por_que": "Actividad: *faire du, de la, de l'* + nombre."
+    }
+  ],
+  "fonetica": {
+    "titulo": "Alerta fonética: la *h*, *-tion* y *-sion*",
+    "intro": "La *h* nunca suena, pero en __hausse__ impide la elisión: se dice *la hausse*, nunca ~~l'hausse~~. En *humour, honnêteté* e *hypocrisie* sí hay elisión. Además, __-tion__ suena [sjɔ̃], pero __-sion__ entre vocales suena [zjɔ̃], con vibración.",
+    "items": [
+      { "texto": "la hausse", "ipa": "[la os]", "es": "la subida", "nota": "**Sin elisión ni liaison**: *une // hausse*." },
+      { "texto": "la baisse", "ipa": "[la bɛs]", "es": "la bajada", "nota": "La *-e* final no suena." },
+      { "texto": "l'humour", "ipa": "[lymuʁ]", "es": "el humor", "nota": "**Con elisión**. Labios redondos: [y]." },
+      { "texto": "l'honnêteté", "ipa": "[lɔnɛtte]", "es": "la honradez", "nota": "Se oyen dos [t] seguidas." },
+      { "texto": "la gaieté", "ipa": "[la ɡete]", "es": "la alegría", "nota": "Solo dos sílabas: la *-e-* central no suena." },
+      { "texto": "la démolition", "ipa": "[la demɔlisjɔ̃]", "es": "la demolición", "nota": "*-tion* = [sjɔ̃]." },
+      { "texto": "la collision", "ipa": "[la kɔlizjɔ̃]", "es": "la colisión", "nota": "*-sion* entre vocales = [zjɔ̃]. Igual en *explosion*." },
+      { "texto": "le changement", "ipa": "[lə ʃɑ̃ʒmɑ̃]", "es": "el cambio", "nota": "*-ment* es una vocal nasal: no se pronuncia la *-t*." },
+      { "texto": "l'assassinat", "ipa": "[lasasina]", "es": "el asesinato", "nota": "La *-t* no suena. Tampoco en *le retrait, le départ*." }
+    ]
+  },
+  "formulas": [
+    {
+      "emoji": "📰",
+      "titulo": "Nombres de verbos que despistan",
+      "items": [
+        { "fr": "l'acquittement", "es": "la absolución", "nota": "de *acquitter*, declarar inocente" },
+        { "fr": "la condamnation", "es": "la condena", "nota": "de *condamner*. Las letras *-mn-* suenan [n]" },
+        { "fr": "l'effondrement", "es": "el derrumbe, el hundimiento", "nota": "de *s'effondrer*" },
+        { "fr": "l'accroissement", "es": "el incremento", "nota": "de *accroître* y *s'accroître*" },
+        { "fr": "la blessure", "es": "la herida, la lesión", "nota": "de *blesser*" },
+        { "fr": "le tournage", "es": "el rodaje", "nota": "de *tourner un film*" },
+        { "fr": "le retrait", "es": "la retirada", "nota": "de *retirer*. *Un retrait d'argent* es sacar dinero" },
+        { "fr": "la manifestation", "es": "la manifestación; el evento", "nota": "de *manifester*. *Une manifestation sportive* es un evento deportivo" }
+      ]
+    },
+    {
+      "emoji": "🎭",
+      "titulo": "Cualidades y defectos que despistan",
+      "items": [
+        { "fr": "l'adresse", "es": "la destreza", "nota": "de *adroit*. También significa «la dirección»" },
+        { "fr": "la franchise", "es": "la franqueza", "nota": "de *franc*. También significa «la franquicia»" },
+        { "fr": "l'étourderie", "es": "el despiste", "nota": "de *étourdi*" },
+        { "fr": "la mesquinerie", "es": "la mezquindad", "nota": "de *mesquin*" },
+        { "fr": "la méchanceté", "es": "la maldad", "nota": "de *méchant*" },
+        { "fr": "la gourmandise", "es": "la glotonería, el gusto por comer", "nota": "de *gourmand*; a menudo simpático, no siempre un defecto" },
+        { "fr": "la trahison", "es": "la traición", "nota": "de *traître*" },
+        { "fr": "la bonté", "es": "la bondad", "nota": "de *bon*" }
+      ]
+    },
+    {
+      "emoji": "📈",
+      "titulo": "*Hausse* y *baisse* en las noticias",
+      "items": [
+        { "fr": "Les ventes sont en hausse.", "es": "Las ventas están subiendo.", "nota": "lo contrario: *en baisse*" },
+        { "fr": "une hausse de 3 %", "es": "una subida del 3 %", "nota": "en francés, *de* sin artículo delante de la cifra" },
+        { "fr": "revoir les prévisions à la baisse", "es": "revisar las previsiones a la baja", "nota": "economía" }
+      ]
+    },
+    {
+      "emoji": "🛠️",
+      "titulo": "*Faire* + nombre en la vida diaria",
+      "items": [
+        { "fr": "faire du bricolage", "es": "hacer bricolaje", "nota": "de *bricoler*" },
+        { "fr": "faire de la course à pied", "es": "correr, como deporte", "nota": "de *courir*" },
+        { "fr": "faire une pause", "es": "hacer una pausa", "nota": "un acto concreto" },
+        { "fr": "faire des progrès", "es": "progresar, mejorar", "nota": "de *progresser*" }
+      ]
+    },
+    {
+      "emoji": "💬",
+      "titulo": "Expresiones con nombres de esta lección",
+      "items": [
+        { "fr": "garder son calme", "es": "mantener la calma", "nota": "masculino: *le calme*" },
+        { "fr": "avoir le sens de l'humour", "es": "tener sentido del humor", "nota": "con *le* en francés" },
+        { "fr": "faire preuve de courage", "es": "demostrar valor", "nota": "sin artículo después de *de*" },
+        { "fr": "La curiosité est un vilain défaut.", "es": "La curiosidad mató al gato.", "nota": "literalmente, «es un defecto feo»" }
+      ]
+    }
+  ],
+  "libro": {
+    "pagina": "71-73",
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "newspaper",
+        "titulo": "Page 71 – Exercice 1 : Titres de journaux",
+        "consigna": "Convierte el verbo subrayado en un nombre y añade *de, du, des* o *d'un(e)*. Como en el modelo, sin artículo inicial. El número 1 está resuelto en el libro.",
+        "items": [
+          { "n": "2", "fr": "évacuer → [[Évacuation des]] villages inondés", "audio": "Évacuation des villages inondés", "es": "evacuación de los pueblos inundados", "por_que": "*Les villages* → *des villages*." },
+          { "n": "3", "fr": "arrêter → [[Arrestation de]] Martin X", "audio": "Arrestation de Martin X", "es": "detención de Martin X", "por_que": "Una persona detenida por la policía: *arrestation*, no *arrêt*. Un nombre propio va sin artículo." },
+          { "n": "4", "fr": "naître → [[Création d'un|Naissance d'un]] nouveau parti", "audio": "Création d'un nouveau parti", "es": "creación (o nacimiento) de un nuevo partido", "por_que": "*Naître* da *la naissance*, que es correcto. El solucionario propone *création*: un partido lo crea alguien." },
+          { "n": "5", "fr": "augmenter → [[Augmentation du|Hausse du]] prix du gaz", "audio": "Augmentation du prix du gaz", "es": "aumento del precio del gas", "por_que": "*Le prix* → *du prix*. *Hausse du* también vale." },
+          { "n": "6", "fr": "changer → [[Changement de la|Changement de]] direction du journal", "audio": "Changement de la direction du journal", "es": "cambio de la dirección del periódico", "por_que": "*La direction* → *de la direction*. *Changement de direction*, sin artículo, también es correcto." },
+          { "n": "7", "fr": "s'ouvrir → [[Ouverture du]] procès", "audio": "Ouverture du procès", "es": "apertura del juicio", "por_que": "*Ouvrir* → *ouverture*. *Le procès* → *du procès*." },
+          { "n": "8", "fr": "disparaître → [[Disparition d'une]] joggeuse", "audio": "Disparition d'une joggeuse", "es": "desaparición de una corredora", "por_que": "*Une* se conserva en el titular: *d'une*." },
+          { "n": "9", "fr": "ouvrir → [[Ouverture du]] nouveau musée", "audio": "Ouverture du nouveau musée", "es": "apertura del nuevo museo", "por_que": "*Le nouveau musée* → *du nouveau musée*." },
+          { "n": "10", "fr": "acquitter → [[Acquittement de]] Martin X", "audio": "Acquittement de Martin X", "es": "absolución de Martin X", "por_que": "*Acquitter* → *acquittement*: el tribunal lo declara inocente." },
+          { "n": "11", "fr": "se rendre → [[Reddition des]] groupes rebelles", "audio": "Reddition des groupes rebelles", "es": "rendición de los grupos rebeldes", "por_que": "Nombre irregular: *la reddition*." },
+          { "n": "12", "fr": "baisser → [[Baisse de la|Diminution de la]] température", "audio": "Baisse de la température", "es": "bajada de la temperatura", "por_que": "*Baisser* → *baisse*. *Diminution* también es posible." }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "sync_alt",
+        "titulo": "Page 71 – Exercice 2 : Transformez",
+        "consigna": "El nombre es ahora el sujeto de la frase: necesita artículo. El número 1 está resuelto en el libro.",
+        "items": [
+          { "n": "2", "fr": "partir → [[Le départ des]] cyclistes a attiré…", "audio": "Le départ des cyclistes", "es": "la salida de los ciclistas atrajo…", "por_que": "*Partir* → *le départ*." },
+          { "n": "3", "fr": "blesser → [[La blessure du]] capitaine l'empêchera…", "audio": "La blessure du capitaine", "es": "la lesión del capitán le impedirá…", "por_que": "*Blesser* → *la blessure*. *Le capitaine* → *du capitaine*." },
+          { "n": "4", "fr": "tomber → [[La chute du]] gouvernement a entraîné…", "audio": "La chute du gouvernement", "es": "la caída del gobierno provocó…", "por_que": "*Tomber* → *la chute*." },
+          { "n": "5", "fr": "percuter → [[La collision entre]] le camion et la voiture", "audio": "La collision entre le camion et la voiture", "es": "la colisión entre el camión y el coche", "por_que": "Dos vehículos: *entre… et…*. También se puede decir *la collision d'un camion avec une voiture*." },
+          { "n": "6", "fr": "vaincre → [[La victoire de]] l'équipe de Barcelone", "audio": "La victoire de l'équipe de Barcelone", "es": "la victoria del equipo de Barcelona", "por_que": "*Vaincre* → *la victoire*. El rival se introduce con *contre* o con *sur*: *contre celle de Manchester*." },
+          { "n": "7", "fr": "perdre → [[La défaite de]] Lyon face à Cavaillon", "audio": "La défaite de Lyon face à Cavaillon", "es": "la derrota del Lyon ante el Cavaillon", "por_que": "Perder un partido: *la défaite*, no *la perte*." }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "man",
+        "titulo": "Page 71 – Exercice 3 : Qualités de l'homme idéal",
+        "consigna": "Después de leer la entrevista, da el nombre de cada cualidad con *le, la* o *l'*. La primera (*l'intelligence*) está resuelta en el libro.",
+        "items": [
+          { "fr": "tendre → [[la tendresse]]", "audio": "la tendresse", "es": "tierno → la ternura", "por_que": "*-esse*: femenino." },
+          { "fr": "beau → [[la beauté]]", "audio": "la beauté", "es": "guapo → la belleza", "por_que": "*-té*, a partir de *beau*." },
+          { "fr": "simple → [[la simplicité]]", "audio": "la simplicité", "es": "sencillo → la sencillez", "por_que": "*-té*, con *-ic-* en medio, como en «simplicidad»." },
+          { "fr": "doux → [[la douceur]]", "audio": "la douceur", "es": "dulce → la dulzura", "por_que": "Cualidad en *-eur*: femenino." },
+          { "fr": "amusant → [[l'humour]]", "audio": "l'humour", "es": "divertido → el humor", "por_que": "Otra raíz. *L'amusement* existe, pero es la diversión, no una cualidad." },
+          { "fr": "compréhensif → [[la compréhension]]", "audio": "la compréhension", "es": "comprensivo → la comprensión", "por_que": "*-sion*: femenino." },
+          { "fr": "généreux → [[la générosité]]", "audio": "la générosité", "es": "generoso → la generosidad", "por_que": "*-eux* → *-osité*." },
+          { "fr": "élégant → [[l'élégance]]", "audio": "l'élégance", "es": "elegante → la elegancia", "por_que": "*-ant* → *-ance*." },
+          { "fr": "sensuel → [[la sensualité]]", "audio": "la sensualité", "es": "sensual → la sensualidad", "por_que": "*-uel* → *-ualité*, con *a*." },
+          { "fr": "sobre → [[la sobriété]]", "audio": "la sobriété", "es": "sobrio → la sobriedad", "por_que": "*-té*, con una *i* antes: *sobriété*." }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "school",
+        "titulo": "Page 71 – Exercice 3 (suite) : Qualités de l'élève idéal",
+        "consigna": "La misma transformación, con *le, la* o *l'*.",
+        "items": [
+          { "fr": "sérieux → [[le sérieux]]", "audio": "le sérieux", "es": "serio → la seriedad", "por_que": "Masculino, igual que el adjetivo." },
+          { "fr": "gentil → [[la gentillesse]]", "audio": "la gentillesse", "es": "amable → la amabilidad", "por_que": "*-esse*, con dos *l*." },
+          { "fr": "gai → [[la gaieté|la gaîté]]", "audio": "la gaieté", "es": "alegre → la alegría", "por_que": "*-té*. También se escribe *gaîté*. El solucionario se salta este adjetivo." },
+          { "fr": "poli → [[la politesse]]", "audio": "la politesse", "es": "educado → la buena educación", "por_que": "*-esse*: femenino." },
+          { "fr": "sociable → [[la sociabilité]]", "audio": "la sociabilité", "es": "sociable → la sociabilidad", "por_que": "*-able* → *-abilité*." },
+          { "fr": "franc → [[la franchise]]", "audio": "la franchise", "es": "franco → la franqueza", "por_que": "*-ise*: femenino." },
+          { "fr": "curieux → [[la curiosité]]", "audio": "la curiosité", "es": "curioso → la curiosidad", "por_que": "*-eux* → *-osité*." },
+          { "fr": "autonome → [[l'autonomie]]", "audio": "l'autonomie", "es": "autónomo → la autonomía", "por_que": "*-ie*: femenino." },
+          { "fr": "de bonne humeur → [[la bonne humeur]]", "audio": "la bonne humeur", "es": "de buen humor → el buen humor", "por_que": "*L'humeur* (el estado de ánimo) es femenino. No la confundas con *l'humour* (la gracia), masculino." }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "handyman",
+        "titulo": "Page 71 – Exercice 3 (suite) : Qualités de l'artisan",
+        "consigna": "La misma transformación, con *le, la* o *l'*.",
+        "items": [
+          { "fr": "efficace → [[l'efficacité]]", "audio": "l'efficacité", "es": "eficaz → la eficacia", "por_que": "*-ace* → *-acité*. En español es «eficacia»; en francés, *-té*." },
+          { "fr": "adroit → [[l'adresse]]", "audio": "l'adresse", "es": "hábil → la destreza", "por_que": "*-esse*. Se escribe igual que *l'adresse*, «la dirección»." },
+          { "fr": "propre → [[la propreté]]", "audio": "la propreté", "es": "limpio → la limpieza", "por_que": "El adjetivo completo más *-té*. *La propriété* es otra cosa: «la propiedad»." },
+          { "fr": "précis → [[la précision]]", "audio": "la précision", "es": "preciso → la precisión", "por_que": "*-sion*: femenino." },
+          { "fr": "rapide → [[la rapidité]]", "audio": "la rapidité", "es": "rápido → la rapidez", "por_que": "*-té*: femenino." },
+          { "fr": "honnête → [[l'honnêteté]]", "audio": "l'honnêteté", "es": "honrado → la honradez", "por_que": "El adjetivo completo más *-té*." }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "account_balance",
+        "titulo": "Page 71 – Exercice 3 (fin) : Qualités du président",
+        "consigna": "La misma transformación, con *le, la* o *l'*. Algunas cualidades se repiten: así las memorizas.",
+        "items": [
+          { "fr": "intelligent → [[l'intelligence]]", "audio": "l'intelligence", "es": "inteligente → la inteligencia", "por_que": "*-ent* → *-ence*." },
+          { "fr": "diplomate → [[la diplomatie]]", "audio": "la diplomatie", "es": "diplomático → la diplomacia", "por_que": "*-ie*. La *t* suena [s]: [diplɔmasi]." },
+          { "fr": "honnête → [[l'honnêteté]]", "audio": "l'honnêteté", "es": "honrado → la honradez", "por_que": "El adjetivo completo más *-té*." },
+          { "fr": "responsable → [[la responsabilité]]", "audio": "la responsabilité", "es": "responsable → la responsabilidad", "por_que": "*-able* → *-abilité*." },
+          { "fr": "sérieux → [[le sérieux]]", "audio": "le sérieux", "es": "serio → la seriedad", "por_que": "Masculino, igual que el adjetivo." },
+          { "fr": "tolérant → [[la tolérance]]", "audio": "la tolérance", "es": "tolerante → la tolerancia", "por_que": "*-ant* → *-ance*." },
+          { "fr": "courageux → [[le courage]]", "audio": "le courage", "es": "valiente → el valor", "por_que": "Masculino, en *-age*." }
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "history_edu",
+        "titulo": "Page 71 – Exercice 4 : La femme idéale, le professeur idéal",
+        "fr": "Imaginez la femme idéale, le professeur idéal.",
+        "es": "Imagine a la mujer ideal y al profesor ideal.",
+        "ayuda": "Rédigez ici votre texte (la curiosité, l'humour, la patience, le calme...)...",
+        "modelo_fr": "La femme idéale existe-t-elle ? Je l'ignore, mais j'imagine une personne d'une grande **curiosité** et d'une **franchise** totale. J'admire **l'humour**, **le courage** et **la générosité** ; je supporte mal **la jalousie**. Le professeur idéal, lui, garde toujours **son calme**. **Sa ponctualité** et **son sérieux** donnent l'exemple, et **sa gaieté** donne envie d'apprendre. Surtout, il sait que **la précision** d'un bon exemple vaut mieux qu'un long discours.",
+        "modelo_es": "¿Existe la mujer ideal? Lo ignoro, pero imagino a una persona de una gran curiosidad y de una franqueza total. Admiro el humor, el valor y la generosidad; soporto mal los celos. El profesor ideal, por su parte, mantiene siempre la calma. Su puntualidad y su seriedad dan ejemplo, y su alegría da ganas de aprender. Sobre todo, sabe que la precisión de un buen ejemplo vale más que un largo discurso."
+      },
+      {
+        "tipo": "frases",
+        "icono": "psychology",
+        "titulo": "Page 72 – Exercice 1 : Transformez",
+        "consigna": "Escribe solo la palabra o las palabras que faltan. El número 1 está resuelto en el libro.",
+        "items": [
+          { "n": "2a", "fr": "mesquin → horreur de la [[mesquinerie]]", "audio": "J'ai horreur de la mesquinerie.", "es": "mezquino → horror a la mezquindad", "por_que": "*-erie*: femenino." },
+          { "n": "2b", "fr": "hypocrite → et de [[l'hypocrisie]]", "audio": "l'hypocrisie", "es": "hipócrita → y a la hipocresía", "por_que": "La *h* de *hypocrisie* permite la elisión: *l'*." },
+          { "n": "3a", "fr": "chaud → souffrir de la [[chaleur]]", "audio": "souffrir de la chaleur", "es": "caluroso → sufrir por el calor", "por_que": "Femenino, al contrario que «el calor»." },
+          { "n": "3b", "fr": "humide → et de [[l'humidité]]", "audio": "l'humidité", "es": "húmedo → y por la humedad", "por_que": "*-té*. Con elisión: *l'humidité*." },
+          { "n": "4a", "fr": "gentil → c'est rare, la [[gentillesse]]", "audio": "C'est rare, la gentillesse.", "es": "amable → es rara, la amabilidad", "por_que": "*-esse*, con dos *l*." },
+          { "n": "4b", "fr": "poli → et la [[politesse]]", "audio": "la politesse", "es": "educado → y la buena educación", "por_que": "*-esse*: femenino." },
+          { "n": "5a", "fr": "paresseux → la [[paresse]]", "audio": "la paresse", "es": "perezoso → la pereza", "por_que": "Aquí el nombre es más corto que el adjetivo." },
+          { "n": "5b", "fr": "gourmand → et la [[gourmandise]]", "audio": "la gourmandise", "es": "goloso → y la glotonería", "por_que": "*-ise*: femenino." },
+          { "n": "6a", "fr": "jaloux → craindre sa [[jalousie]]", "audio": "craindre sa jalousie", "es": "celoso → temer sus celos", "por_que": "Singular en francés. El solucionario se salta este adjetivo." },
+          { "n": "6b", "fr": "violent → sa [[violence]]", "audio": "sa violence", "es": "violento → su violencia", "por_que": "*-ent* → *-ence*." },
+          { "n": "6c", "fr": "méchant → et sa [[méchanceté]]", "audio": "sa méchanceté", "es": "malo → y su maldad", "por_que": "*Méchant* no da *-ance*, sino *-té*: *la méchanceté*." },
+          { "n": "7a", "fr": "calme → apprécier son [[calme]]", "audio": "apprécier son calme", "es": "tranquilo → valorar su calma", "por_que": "Masculino, igual que el adjetivo." },
+          { "n": "7b", "fr": "sérieux → son [[sérieux]]", "audio": "son sérieux", "es": "serio → su seriedad", "por_que": "Masculino, igual que el adjetivo." },
+          { "n": "7c", "fr": "courageux → et son [[courage]]", "audio": "son courage", "es": "valiente → y su valor", "por_que": "Masculino." },
+          { "n": "8a", "fr": "intelligent → adorer son [[intelligence]]", "audio": "adorer son intelligence", "es": "inteligente → adorar su inteligencia", "por_que": "Es femenino, pero delante de vocal se usa *son*." },
+          { "n": "8b", "fr": "amusant → et son [[humour]]", "audio": "son humour", "es": "divertido → y su humor", "por_que": "Otra raíz: *l'humour*, masculino." },
+          { "n": "9a", "fr": "belle → admirer [[sa beauté]]", "audio": "admirer sa beauté", "es": "guapa → admirar su belleza", "por_que": "Aquí el posesivo no está en el libro: hay que añadirlo." },
+          { "n": "9b", "fr": "fine → [[sa finesse]]", "audio": "sa finesse", "es": "fina → su finura", "por_que": "*-esse*: femenino." },
+          { "n": "9c", "fr": "élégante → et [[son élégance]]", "audio": "son élégance", "es": "elegante → y su elegancia", "por_que": "Femenino, pero delante de vocal: *son*, no *sa*." }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "breaking_news",
+        "titulo": "Page 72 – Exercice 2 : Titres avec un lieu ou un moment",
+        "consigna": "En *a*, el nombre con *de, du, des* o *d'un(e)*. En *b*, el lugar o el momento con su preposición o su artículo. El número 1 está resuelto en el libro.",
+        "items": [
+          { "n": "2a", "fr": "s'effondrer → [[Effondrement du]] plafond", "audio": "Effondrement du plafond", "es": "derrumbe del techo", "por_que": "*-ment*: *l'effondrement*." },
+          { "n": "2b", "fr": "Moscou → [[à Moscou]]", "audio": "à Moscou", "es": "en Moscú", "por_que": "Ciudad: *à*." },
+          { "n": "3a", "fr": "diminuer → [[Diminution du|Baisse du]] chômage", "audio": "Diminution du chômage", "es": "disminución del desempleo", "por_que": "*Diminuer* → *diminution*. *Baisse du* también vale." },
+          { "n": "3b", "fr": "printemps → [[au printemps]]", "audio": "au printemps", "es": "en primavera", "por_que": "Única estación con *au*." },
+          { "n": "4a", "fr": "assassiner → [[Assassinat d'un]] boss", "audio": "Assassinat d'un boss", "es": "asesinato de un capo", "por_que": "*Assassiner* → *assassinat*, con *-t* muda." },
+          { "n": "4b", "fr": "Marseille → [[à Marseille]]", "audio": "à Marseille", "es": "en Marsella", "por_que": "Ciudad: *à*." },
+          { "n": "5a", "fr": "augmenter → [[Augmentation des|Hausse des]] accidents", "audio": "Augmentation des accidents", "es": "aumento de los accidentes", "por_que": "*Les accidents* → *des accidents*." },
+          { "n": "5b", "fr": "été → [[en été|l'été|cet été|pendant l'été]]", "audio": "en été", "es": "en verano", "por_que": "Estación que empieza por vocal: *en*." },
+          { "n": "6a", "fr": "se développer → [[Développement du]] commerce", "audio": "Développement du commerce", "es": "desarrollo del comercio", "por_que": "*-ment*: *le développement*." },
+          { "n": "6b", "fr": "Chine → [[en Chine]]", "audio": "en Chine", "es": "en China", "por_que": "País femenino: *en*." },
+          { "n": "7a", "fr": "s'accroître → [[Accroissement de la]] tension", "audio": "Accroissement de la tension", "es": "incremento de la tensión", "por_que": "*S'accroître* → *accroissement*." },
+          { "n": "7b", "fr": "Proche-Orient → [[au Proche-Orient]]", "audio": "au Proche-Orient", "es": "en Oriente Próximo", "por_que": "*Le Proche-Orient*, masculino: *au*." },
+          { "n": "8a", "fr": "passer → [[Passage à]] l'heure d'été", "audio": "Passage à l'heure d'été", "es": "cambio al horario de verano", "por_que": "Se conserva la preposición del verbo: *passer à* → *le passage à*." },
+          { "n": "8b", "fr": "21 mars, minuit → le 21 mars, [[à minuit]]", "audio": "le 21 mars, à minuit", "es": "el 21 de marzo, a medianoche", "por_que": "La fecha lleva *le*; la hora, *à*." },
+          { "n": "9a", "fr": "installer → [[Installation d'un]] parc d'éoliennes", "audio": "Installation d'un parc d'éoliennes", "es": "instalación de un parque eólico", "por_que": "*Un parc* → *d'un parc*." },
+          { "n": "9b", "fr": "mer du Nord → [[en mer du Nord]]", "audio": "en mer du Nord", "es": "en el mar del Norte", "por_que": "*En mer*, sin artículo." },
+          { "n": "10a", "fr": "s'ouvrir → [[Ouverture du]] Salon de l'auto", "audio": "Ouverture du Salon de l'auto", "es": "apertura del Salón del Automóvil", "por_que": "*Le Salon* → *du Salon*." },
+          { "n": "10b", "fr": "15 septembre → [[le 15 septembre]]", "audio": "le 15 septembre", "es": "el 15 de septiembre", "por_que": "Las fechas llevan *le*, sin preposición." },
+          { "n": "11a", "fr": "découvrir → [[Découverte d'un]] œuf géant", "audio": "Découverte d'un œuf géant", "es": "descubrimiento de un huevo gigante", "por_que": "*Découvrir* → *la découverte*." },
+          { "n": "11b", "fr": "Alpes → [[dans les Alpes]]", "audio": "dans les Alpes", "es": "en los Alpes", "por_que": "Cadena de montañas: *dans les*." },
+          { "n": "12a", "fr": "revenir → [[Retour du]] navigateur", "audio": "Retour du navigateur", "es": "regreso del navegante", "por_que": "*Revenir* → *le retour*." },
+          { "n": "12b", "fr": "Bretagne → [[en Bretagne]]", "audio": "en Bretagne", "es": "en Bretaña", "por_que": "Región femenina: *en*." },
+          { "n": "13a", "fr": "signer → [[Signature d'une]] charte", "audio": "Signature d'une charte", "es": "firma de una carta de compromiso", "por_que": "*Une charte* → *d'une charte*." },
+          { "n": "13b", "fr": "Oslo → [[à Oslo]]", "audio": "à Oslo", "es": "en Oslo", "por_que": "Ciudad: *à*." },
+          { "n": "14a", "fr": "se rompre → [[Rupture d'un]] barrage", "audio": "Rupture d'un barrage", "es": "rotura de una presa", "por_que": "*Rompre* → *la rupture*." },
+          { "n": "14b", "fr": "Centre → [[dans le Centre]]", "audio": "dans le Centre", "es": "en la región Centro", "por_que": "Zona de Francia de género masculino: *dans le*." },
+          { "n": "15a", "fr": "licencier → [[Licenciement de]] 10 000 ouvriers", "audio": "Licenciement de 10 000 ouvriers", "es": "despido de 10 000 obreros", "por_que": "Delante de un número no hay artículo: *de*." },
+          { "n": "15b", "fr": "Nord → [[dans le Nord]]", "audio": "dans le Nord", "es": "en el Norte de Francia", "por_que": "*Le Nord*, con mayúscula: *dans le*." },
+          { "n": "16a", "fr": "tomber → [[Chute d'un|Chute de l']] athlète", "audio": "Chute d'un athlète", "es": "caída de un atleta", "por_que": "*Tomber* → *la chute*. *Chute de l'athlète* también vale: el libro dice *l'athlète*." },
+          { "n": "16b", "fr": "Jeux olympiques → [[aux Jeux olympiques]]", "audio": "aux Jeux olympiques", "es": "en los Juegos Olímpicos", "por_que": "*À + les* = *aux*." }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "campaign",
+        "titulo": "Page 72 – Exercice 3 : Nous réclamons…",
+        "consigna": "Convierte cada petición en un nombre, con su artículo y *de, du, des* o *d'un*. La primera (*pénaliser*) está resuelta en el libro.",
+        "items": [
+          { "n": "2", "fr": "construire → [[la construction des|la construction de]] crèches", "audio": "la construction des crèches", "es": "la construcción de guarderías", "por_que": "El solucionario da *des crèches*. Como el libro dice *construire des crèches* (unas cualesquiera), *la construction de crèches* es lo más lógico." },
+          { "n": "3", "fr": "interdire → [[l'interdiction des]] heures supplémentaires", "audio": "l'interdiction des heures supplémentaires", "es": "la prohibición de las horas extras", "por_que": "*-tion*: *l'interdiction*. *Les heures* → *des heures*." },
+          { "n": "4", "fr": "développer → [[le développement de la]] formation", "audio": "le développement de la formation", "es": "el desarrollo de la formación", "por_que": "*-ment*: masculino." },
+          { "n": "5", "fr": "retirer → [[le retrait de la]] réforme", "audio": "le retrait de la réforme", "es": "la retirada de la reforma", "por_que": "*Retirer* → *le retrait*." },
+          { "n": "6", "fr": "allonger → [[l'allongement des]] congés", "audio": "l'allongement des congés", "es": "la ampliación de los permisos", "por_que": "*-ment*: *l'allongement*." },
+          { "n": "7", "fr": "créer → [[la création d'un]] service public", "audio": "la création d'un service public", "es": "la creación de un servicio público", "por_que": "*-ation*: femenino. *Un service* → *d'un service*." }
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "sentiment_dissatisfied",
+        "titulo": "Page 72 – Exercice 4 : Défauts insupportables, défauts excusables",
+        "fr": "Quels sont d'après vous les défauts qui sont insupportables et ceux qui sont excusables ?",
+        "es": "¿Qué defectos son, en su opinión, insoportables y cuáles son excusables?",
+        "ayuda": "Je trouve insupportables... Je trouve excusables...",
+        "modelo_fr": "Je trouve insupportables **la violence** et **la cruauté**, parce qu'elles laissent des traces. **Le mépris** me blesse aussi : je préfère **la franchise** d'une critique à un sourire froid. En revanche, je trouve excusables **la gourmandise** et **la paresse** ; elles ne font de mal à personne, surtout le dimanche. **L'étourderie** me fait même rire, car j'oublie toujours mes clés.",
+        "modelo_es": "Me parecen insoportables la violencia y la crueldad, porque dejan huella. El desprecio también me hiere: prefiero la franqueza de una crítica a una sonrisa fría. En cambio, me parecen excusables la glotonería y la pereza; no hacen daño a nadie, sobre todo los domingos. El despiste incluso me hace reír, porque siempre olvido las llaves."
+      },
+      {
+        "tipo": "frases",
+        "icono": "palette",
+        "titulo": "Page 73 – Exercice 1 : *Faire de la / du* + nom",
+        "consigna": "Escribe el artículo y el nombre que siguen a *faire*. El número 1 (*peindre*) está resuelto en el libro.",
+        "items": [
+          { "n": "2", "fr": "repasser → faire [[du repassage]]", "audio": "faire du repassage", "es": "planchar", "por_que": "*-age*: masculino." },
+          { "n": "3", "fr": "dessiner → faire [[du dessin|des dessins]]", "audio": "faire du dessin", "es": "dibujar", "por_que": "La actividad: *du dessin*. *Des dessins* son las hojas dibujadas; el solucionario también lo acepta." },
+          { "n": "4", "fr": "coudre → faire [[de la couture]]", "audio": "faire de la couture", "es": "coser", "por_que": "*-ure*: femenino." },
+          { "n": "5", "fr": "ranger → faire [[du rangement]]", "audio": "faire du rangement", "es": "ordenar", "por_que": "*-ment*: masculino." },
+          { "n": "6", "fr": "nettoyer → faire [[du nettoyage|du ménage|le ménage]]", "audio": "faire du nettoyage", "es": "limpiar", "por_que": "*-age*: masculino. En casa se dice sobre todo *faire le ménage*." },
+          { "n": "7", "fr": "chanter → faire [[du chant]]", "audio": "faire du chant", "es": "cantar, estudiar canto", "por_que": "Nombre corto, masculino. *Une chanson* es una canción." },
+          { "n": "8", "fr": "nager → faire [[de la natation]]", "audio": "faire de la natation", "es": "practicar natación", "por_que": "Otra raíz: *la natation*, femenino." }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "format_list_bulleted",
+        "titulo": "Page 73 – Exercice 2 : *Faire un / une / des* + nom",
+        "consigna": "Escribe el artículo y el nombre que siguen a *faire*. El número 1 (*commenter*) está resuelto en el libro.",
+        "items": [
+          { "n": "2", "fr": "se promener → faire [[une promenade]]", "audio": "faire une promenade", "es": "dar un paseo", "por_que": "*-ade*: femenino." },
+          { "n": "3", "fr": "acheter → faire [[des achats|des courses|un achat]]", "audio": "faire des achats", "es": "hacer compras", "por_que": "*Acheter* → *un achat*, casi siempre en plural. *Faire des courses*: comprar, sobre todo comida." },
+          { "n": "4", "fr": "calculer → faire [[des calculs|des comptes|un calcul]]", "audio": "faire des calculs", "es": "hacer cálculos", "por_que": "*Calculer* → *un calcul*, masculino. *Des comptes* son las cuentas." },
+          { "n": "5", "fr": "se tromper → faire [[des fautes|des erreurs|une erreur|une faute]]", "audio": "faire des fautes", "es": "cometer errores", "por_que": "Otra raíz. *Une erreur* y *une faute* son femeninos." },
+          { "n": "6", "fr": "étudier → faire [[des études|une étude]]", "audio": "faire des études", "es": "estudiar, hacer una carrera", "por_que": "*Des études*: en la universidad. *Une étude*: una investigación. Femenino." },
+          { "n": "7", "fr": "avouer → faire [[des aveux|un aveu]]", "audio": "faire des aveux", "es": "confesar", "por_que": "*Un aveu*, plural en *-x*: *des aveux*." },
+          { "n": "8", "fr": "s'excuser → faire [[des excuses]]", "audio": "faire des excuses", "es": "disculparse", "por_que": "Para pedir perdón se usa el plural. En singular, *une excuse* suele ser un pretexto." }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "menu_book",
+        "titulo": "Page 73 – Exercice 3 : La violence à l'école (premier paragraphe)",
+        "consigna": "Repaso de artículos y preposiciones. Haz la elisión si es necesaria. Los dos primeros huecos (*le, au*) están resueltos en el libro.",
+        "items": [
+          { "fr": "le casse-tête [[de la]] violence", "es": "el quebradero de cabeza de la violencia", "por_que": "La violencia en general: *la*." },
+          { "fr": "la violence [[à l']]école", "es": "la violencia en la escuela", "por_que": "Lugar, con elisión: *à l'*." },
+          { "fr": "dans [[les|des|certains]] quartiers", "es": "en los barrios", "por_que": "El solucionario da *les*; *des* significa «algunos»." },
+          { "fr": "quartiers [[de]] banlieue", "es": "barrios de la periferia", "por_que": "*De* sin artículo: dice qué tipo de barrios son." },
+          { "fr": "[[les]] gouvernements annoncent", "es": "los gobiernos anuncian", "por_que": "Los gobiernos en general." },
+          { "fr": "dans [[la]] précipitation", "es": "con precipitación, a toda prisa", "por_que": "Nominalización: *précipité* → *la précipitation*." },
+          { "fr": "[[des]] plans", "es": "unos planes", "por_que": "Cantidad indefinida." },
+          { "fr": "endiguer [[le|ce]] phénomène", "es": "contener el fenómeno", "por_que": "La violencia de la que ya se habla." },
+          { "fr": "après [[les]] coups de couteau que…", "es": "tras las puñaladas que…", "por_que": "La frase con *que* precisa cuáles son." },
+          { "fr": "[[une|la]] jeune enseignante d'Étampes", "es": "una joven profesora de Étampes", "por_que": "El solucionario da *une*. *La* también es posible si el lector ya conoce el caso." },
+          { "fr": "reçus de → reçus [[d'un]] élève", "audio": "reçus d'un élève", "es": "recibidas de un alumno", "por_que": "*De + un* = *d'un*. El libro imprime *de*; al añadir *un*, hay elisión, como pide la consigna." },
+          { "fr": "[[le]] ministre", "es": "el ministro", "por_que": "Solo hay uno." },
+          { "fr": "le ministre [[de l']]Éducation nationale", "es": "el ministro de Educación", "por_que": "Nombre de un ministerio, con artículo." },
+          { "fr": "instaurer [[des]] permanences", "es": "establecer turnos de guardia", "por_que": "Cantidad indefinida." },
+          { "fr": "permanences [[de]] policiers", "es": "guardias de policías", "por_que": "*De + des* se reduce a *de*." },
+          { "fr": "dans [[les|des|certains]] établissements scolaires", "es": "en los centros escolares", "por_que": "Los centros en general." }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "menu_book",
+        "titulo": "Page 73 – Exercice 3 (suite) : deuxième paragraphe",
+        "consigna": "Artículos y preposiciones. Haz la elisión si es necesaria.",
+        "items": [
+          { "fr": "accréditer [[l']]idée selon laquelle…", "es": "dar crédito a la idea según la cual…", "por_que": "La frase que sigue precisa qué idea es." },
+          { "fr": "[[l']]ennemi viendrait…", "es": "el enemigo vendría…", "por_que": "Elisión delante de vocal." },
+          { "fr": "venir [[de l']]extérieur", "es": "venir del exterior", "por_que": "Origen: *de*. *L'extérieur* lleva artículo." },
+          { "fr": "toutes [[les]] études", "es": "todos los estudios", "por_que": "*Tous* y *toutes* van seguidos de *les*." },
+          { "fr": "[[la]] violence est d'abord…", "es": "la violencia es ante todo…", "por_que": "Nombre abstracto en general." },
+          { "fr": "être [[un]] phénomène interne", "es": "ser un fenómeno interno", "por_que": "*Phénomène* es masculino, aunque termine en *-e*." },
+          { "fr": "se développer dans [[les]] établissements", "es": "desarrollarse en los centros", "por_que": "Los centros escolares en general." },
+          { "fr": "[[les]] équipes pédagogiques", "es": "los equipos docentes", "por_que": "Femenino en francés: *une équipe*." },
+          { "fr": "équipes [[des|de]] zones sensibles", "es": "equipos de las zonas conflictivas", "por_que": "*De + les* = *des*. Con *de* se indica solo el tipo de equipo." },
+          { "fr": "[[le]] ministère nomme…", "es": "el ministerio nombra…", "por_que": "El de Educación, ya mencionado." },
+          { "fr": "nommer [[de]] jeunes professeurs", "es": "nombrar a profesores jóvenes", "por_que": "Adjetivo delante del nombre en plural: *des* → *de*. En la lengua corriente se oye *des jeunes professeurs*." },
+          { "fr": "d'après [[des|les]] recherches menées…", "es": "según investigaciones realizadas…", "por_que": "Algunas investigaciones: *des*." },
+          { "fr": "[[la|une]] mobilité trop importante", "es": "la movilidad excesiva", "por_que": "Nominalización: *mobile* → *la mobilité*. El solucionario da *la*." },
+          { "fr": "la mobilité [[des]] enseignants", "es": "la movilidad de los docentes", "por_que": "*De + les* = *des*." },
+          { "fr": "associée [[à la]] violence", "es": "asociada a la violencia", "por_que": "*Associer à* + *la violence*." },
+          { "fr": "davantage que [[les]] difficultés…", "es": "más que las dificultades…", "por_que": "Se comparan dos sujetos: *la mobilité* y *les difficultés*." },
+          { "fr": "les difficultés [[des]] familles", "es": "las dificultades de las familias", "por_que": "*De + les* = *des*." }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "menu_book",
+        "titulo": "Page 73 – Exercice 3 (fin) : troisième paragraphe",
+        "consigna": "Artículos y preposiciones. Haz la elisión si es necesaria.",
+        "items": [
+          { "fr": "[[les]] professeurs auraient pour mission…", "es": "los profesores tendrían como misión…", "por_que": "Los profesores en general." },
+          { "fr": "[[la]] transmission", "es": "la transmisión", "por_que": "Nominalización: *transmettre* → *la transmission*." },
+          { "fr": "la transmission [[des|de]] savoirs", "es": "la transmisión de los conocimientos", "por_que": "*De + les* = *des*. Con *de*, unos conocimientos cualesquiera." },
+          { "fr": "ancrée [[en]] France", "es": "arraigada en Francia", "por_que": "País femenino: *en*." },
+          { "fr": "être [[une]] illusion", "es": "ser una ilusión", "por_que": "Identifica con *est* + *une*." },
+          { "fr": "[[la]] France est le seul pays", "es": "Francia es el único país", "por_que": "Los países llevan artículo como sujeto, al contrario que en español." },
+          { "fr": "avoir [[des]] conseillers principaux", "es": "tener consejeros principales", "por_que": "Cantidad indefinida." },
+          { "fr": "chargés [[de la]] discipline", "es": "encargados de la disciplina", "por_que": "*Chargé de* + *la discipline*." },
+          { "fr": "[[les]] futurs enseignants", "es": "los futuros docentes", "por_que": "Todos los futuros docentes." },
+          { "fr": "ne rien apprendre sur [[la]] gestion", "es": "no aprender nada sobre la gestión", "por_que": "Nominalización: *gérer* → *la gestion*." },
+          { "fr": "la gestion [[des|de]] classes difficiles", "es": "la gestión de las clases difíciles", "por_que": "*De + les* = *des*. Con *de*, clases difíciles cualesquiera." },
+          { "fr": "[[la]] répression n'empêche pas…", "es": "la represión no impide…", "por_que": "Nominalización: *réprimer* → *la répression*." },
+          { "fr": "empêcher [[la]] violence", "es": "impedir la violencia", "por_que": "Nombre abstracto en general." },
+          { "fr": "de [[la]] part de…", "es": "por parte de…", "por_que": "Expresión fija: *de la part de*, con artículo." },
+          { "fr": "de la part [[des|d']] élèves", "audio": "de la part des élèves", "es": "por parte de los alumnos", "por_que": "*De + les* = *des*. *D'élèves* significa «de algunos alumnos»." },
+          { "fr": "[[l']]efficacité", "es": "la eficacia", "por_que": "Nominalización: *efficace* → *l'efficacité*, con elisión." },
+          { "fr": "établir [[une]] « routine de prévention »", "es": "establecer una «rutina de prevención»", "por_que": "Aparece por primera vez. *Routine* es femenino." },
+          { "fr": "selon [[la]] formule", "es": "según la fórmula", "por_que": "Una fórmula concreta: la de ese sociólogo." },
+          { "fr": "la formule [[du]] sociologue", "es": "la fórmula del sociólogo", "por_que": "*De + le* = *du*." }
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "history_edu",
+        "titulo": "Page 73 – Exercice 4 : Votre opinion",
+        "fr": "Que pensez-vous de la violence à l'école ? Est-ce, selon vous, un phénomène récent ? Quelles solutions apporter ?",
+        "es": "¿Qué piensa de la violencia en la escuela? ¿Es, en su opinión, un fenómeno reciente? ¿Qué soluciones se pueden aportar?",
+        "ayuda": "Rédigez ici votre opinion (la violence, le développement, la présence, le respect...)...",
+        "modelo_fr": "À mon avis, **la violence** à l'école n'est pas un phénomène récent : les bagarres ont toujours existé. Ce qui est nouveau, c'est **le développement** du harcèlement en ligne, qui continue après **la fermeture** des classes. Je vois trois solutions : **la formation** des enseignants, **la présence** d'adultes dans la cour et **la protection** des victimes. **La punition** est parfois nécessaire, mais elle ne suffit pas. Il faut aussi apprendre aux élèves **le respect** et **la tolérance**, dès le plus jeune âge.",
+        "modelo_es": "En mi opinión, la violencia en la escuela no es un fenómeno reciente: las peleas han existido siempre. Lo nuevo es el desarrollo del acoso en línea, que continúa después del cierre de las clases. Veo tres soluciones: la formación de los docentes, la presencia de adultos en el patio y la protección de las víctimas. El castigo es a veces necesario, pero no basta. También hay que enseñar a los alumnos el respeto y la tolerancia, desde muy pequeños."
+      }
+    ]
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "checklist",
+        "titulo": "Exercice 1 : Discrimination binaire simple",
+        "consigna": "Choisissez l'option correcte entre les deux propositions.",
+        "consigna_es": "Elige la opción correcta entre las dos propuestas.",
+        "items": [
+          { "fr": "Les locataires refusent [[l'augmentation]] des loyers.", "opciones": "l'augment / l'augmentation", "es": "Los inquilinos rechazan el aumento de los alquileres.", "por_que": "*Augmenter* → *une augmentation*. ~~Augment~~ no existe." },
+          { "fr": "[[Le départ]] du bateau est retardé d'une heure.", "opciones": "La sortie / Le départ", "es": "La salida del barco se retrasa una hora.", "por_que": "*Partir* → *le départ*." },
+          { "fr": "Dans l'urgence, elle garde [[son calme]].", "opciones": "sa calme / son calme", "es": "En una emergencia, mantiene la calma.", "por_que": "*Le calme* es masculino, al contrario que en español." },
+          { "fr": "Merci pour votre [[gentillesse]].", "opciones": "gentilesse / gentillesse", "es": "Gracias por su amabilidad.", "por_que": "Se escribe con dos *l*, como el femenino *gentille*." },
+          { "fr": "[[La perte]] de mon passeport a gâché le voyage.", "opciones": "La perte / La défaite", "es": "La pérdida de mi pasaporte arruinó el viaje.", "por_que": "Un objeto que ya no tienes: *la perte*." },
+          { "fr": "La police annonce [[l'arrestation]] de deux cambrioleurs.", "opciones": "l'arrêt / l'arrestation", "es": "La policía anuncia la detención de dos ladrones.", "por_que": "La policía detiene a una persona: *l'arrestation*." },
+          { "fr": "Attendez [[l'arrêt]] complet du train avant de descendre.", "opciones": "l'arrêt / l'arrestation", "es": "Espere a que el tren se detenga por completo antes de bajar.", "por_que": "El tren deja de moverse: *l'arrêt*." },
+          { "fr": "Personne ne doute de son [[honnêteté]].", "opciones": "honnêté / honnêteté", "es": "Nadie duda de su honradez.", "por_que": "*Honnête* + *-té*." },
+          { "fr": "[[La hausse]] du prix du pain fait débat.", "opciones": "L'hausse / La hausse", "es": "La subida del precio del pan genera debate.", "por_que": "La *h* de *hausse* impide la elisión." },
+          { "fr": "Le samedi, ma fille fait [[de la natation]].", "opciones": "la natation / de la natation", "es": "Los sábados, mi hija practica natación.", "por_que": "Una actividad: *faire de la* + nombre." },
+          { "fr": "La région finance la construction [[de]] logements étudiants.", "opciones": "de / de des", "es": "La región financia la construcción de viviendas para estudiantes.", "por_que": "*De + des* (indefinido) se reduce a *de*." },
+          { "fr": "Les clients apprécient [[le sérieux]] de ce garagiste.", "opciones": "la sériosité / le sérieux", "es": "Los clientes valoran la seriedad de este mecánico.", "por_que": "*Sérieux* → *le sérieux*." },
+          { "fr": "Après trois jours de siège, [[la reddition]] des soldats était inévitable.", "opciones": "la rendition / la reddition", "es": "Tras tres días de asedio, la rendición de los soldados era inevitable.", "por_que": "*Se rendre* → *la reddition*." }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "edit",
+        "titulo": "Exercice 2 : Du verbe ou de l'adjectif au nom",
+        "consigna": "Remplacez le mot entre parenthèses par le nom correspondant, avec *le, la* ou *l'*.",
+        "consigna_es": "Sustituye la palabra entre paréntesis por el nombre correspondiente, con *le, la* o *l'*.",
+        "items": [
+          { "fr": "[[La signature]] (signer) du bail aura lieu lundi.", "audio": "La signature du bail aura lieu lundi.", "es": "La firma del contrato de alquiler será el lunes.", "por_que": "*-ure*: femenino." },
+          { "fr": "[[Le tournage]] (tourner) du film a duré trois mois.", "audio": "Le tournage du film a duré trois mois.", "es": "El rodaje de la película duró tres meses.", "por_que": "*-age*: masculino." },
+          { "fr": "[[Le retour]] (revenir) des hirondelles annonce le printemps.", "audio": "Le retour des hirondelles annonce le printemps.", "es": "El regreso de las golondrinas anuncia la primavera.", "por_que": "*Revenir* → *le retour*, masculino." },
+          { "fr": "[[L'effondrement]] (s'effondrer) du pont n'a fait aucune victime.", "audio": "L'effondrement du pont n'a fait aucune victime.", "es": "El derrumbe del puente no causó ninguna víctima.", "por_que": "*-ment*: masculino, con elisión." },
+          { "fr": "[[La disparition]] (disparaître) des abeilles inquiète les agriculteurs.", "audio": "La disparition des abeilles inquiète les agriculteurs.", "es": "La desaparición de las abejas preocupa a los agricultores.", "por_que": "*-tion*: femenino." },
+          { "fr": "[[La lecture]] (lire) de ce roman m'a pris deux jours.", "audio": "La lecture de ce roman m'a pris deux jours.", "es": "La lectura de esta novela me llevó dos días.", "por_que": "*-ure*: femenino." },
+          { "fr": "[[La destruction]] (détruire) du vieux stade commence demain.", "audio": "La destruction du vieux stade commence demain.", "es": "La destrucción del viejo estadio empieza mañana.", "por_que": "*-uire* → *-uction*. Recupera la *s*: *détruire*, pero *destruction*." },
+          { "fr": "[[La curiosité]] (curieux) de cet enfant m'amuse.", "audio": "La curiosité de cet enfant m'amuse.", "es": "La curiosidad de este niño me divierte.", "por_que": "*-eux* → *-osité*." },
+          { "fr": "[[La solitude]] (seul) pèse parfois aux personnes âgées.", "audio": "La solitude pèse parfois aux personnes âgées.", "es": "La soledad pesa a veces a las personas mayores.", "por_que": "*-ude*: femenino." },
+          { "fr": "J'aime [[la franchise]] (franc) de ma collègue.", "audio": "J'aime la franchise de ma collègue.", "es": "Me gusta la franqueza de mi compañera.", "por_que": "*-ise*: femenino." },
+          { "fr": "[[La paresse]] (paresseux) est mon pire défaut.", "audio": "La paresse est mon pire défaut.", "es": "La pereza es mi peor defecto.", "por_que": "*-esse*: femenino." },
+          { "fr": "[[L'élégance]] (élégant) de ce costume me plaît.", "audio": "L'élégance de ce costume me plaît.", "es": "La elegancia de este traje me gusta.", "por_que": "*-ant* → *-ance*." },
+          { "fr": "[[Le respect]] (respectueux) des autres s'apprend tôt.", "audio": "Le respect des autres s'apprend tôt.", "es": "El respeto a los demás se aprende pronto.", "por_que": "Masculino. Cuidado: *le respect **de** quelqu'un*." }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "radio",
+        "titulo": "Exercice 3 : Le journal de huit heures",
+        "consigna": "Complétez avec : **l'arrestation, la baisse, la découverte, la défaite, le départ, la hausse, le licenciement, l'ouverture, le vote**.",
+        "consigna_es": "Completa el boletín de radio con las expresiones propuestas. Cada una se usa una sola vez.",
+        "fr": "Bonjour, voici les titres. À Lyon, [[l'arrestation]] de deux voleurs met fin à une longue enquête : la police les cherchait depuis six mois. À l'Assemblée, [[le vote]] du budget est reporté à jeudi, car trop de députés étaient absents. À Roubaix, la direction d'une usine confirme [[le licenciement]] de quarante employés ; les syndicats appellent à la grève. Mauvaise nouvelle pour les automobilistes : avec [[la hausse]] du prix de l'essence, un plein coûte désormais dix euros de plus. Dans les Alpes, [[l'ouverture]] des pistes de ski est avancée à samedi, grâce aux premières neiges. Côté culture, [[la découverte]] d'une lettre inconnue de Colette, au fond d'un vieux piano, passionne les chercheurs. En football, [[la défaite]] de Nice face à Lens, trois buts à zéro, fait perdre au club sa première place. Dimanche, à dix heures, un coup de canon donnera [[le départ]] de la grande course à la voile. Enfin, la météo : [[la baisse]] de la température se confirme, avec deux degrés seulement demain matin. Couvrez-vous !",
+        "es": "Buenos días, estos son los titulares. En Lyon, la detención de dos ladrones pone fin a una larga investigación: la policía los buscaba desde hacía seis meses. En la Asamblea, la votación del presupuesto se aplaza al jueves, porque había demasiados diputados ausentes. En Roubaix, la dirección de una fábrica confirma el despido de cuarenta empleados; los sindicatos convocan una huelga. Mala noticia para los automovilistas: con la subida del precio de la gasolina, llenar el depósito cuesta ahora diez euros más. En los Alpes, la apertura de las pistas de esquí se adelanta al sábado gracias a las primeras nieves. En cultura, el descubrimiento de una carta desconocida de Colette, en el fondo de un viejo piano, apasiona a los investigadores. En fútbol, la derrota del Niza ante el Lens, por tres goles a cero, hace que el club pierda el primer puesto. El domingo, a las diez, un cañonazo dará la salida de la gran regata. Por último, el tiempo: se confirma la bajada de la temperatura, con solo dos grados mañana por la mañana. ¡Abríguense!",
+        "por_que": [
+          "La policía detiene a personas: *arrêter* → *l'arrestation*.",
+          "Los diputados votan un presupuesto: *voter* → *le vote*.",
+          "La empresa despide: *licencier* → *le licenciement*.",
+          "Cuesta diez euros más: *la hausse*, sin elisión.",
+          "Las pistas abren: *ouvrir* → *l'ouverture*.",
+          "Nadie conocía la carta: *découvrir* → *la découverte*.",
+          "Perder un partido: *la défaite*.",
+          "*Donner le départ* = «dar la salida» de una carrera.",
+          "Solo dos grados: *baisser* → *la baisse*."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "auto_stories",
+        "titulo": "Exercice 4 : Le cahier de la librairie",
+        "consigna": "Complétez avec les noms formés à partir de ces mots : **changer, courageux, découvrir, doux, fermer, fou, généreux, lire, mourir, partir, seul**.",
+        "consigna_es": "Completa el relato con los nombres que corresponden a estas palabras. Cada una se usa una sola vez y el artículo ya está en el texto.",
+        "fr": "Rose a tenu la librairie de la rue Basse pendant quarante ans. Demain, c'est la [[fermeture]] définitive, et personne n'est venu lui dire au revoir. Depuis la [[mort]] de son mari, elle vit au-dessus du magasin avec un vieux chat, et la [[solitude]] lui pèse. Ce soir-là, en vidant les rayons, elle fait une [[découverte]] étonnante : un cahier rempli de petits mots. Pendant des années, des clients y ont écrit en cachette. La [[lecture]] du cahier lui prend toute la nuit. « Vous m'avez offert un roman quand je n'avais pas un sou : je n'ai jamais oublié votre [[générosité]]. » « Après mon divorce, vous me parliez avec une telle [[douceur]] que je revenais chaque samedi. » « Il faut du [[courage]] pour vendre de la poésie ! » Rose rit et pleure en même temps. Elle devait prendre le train le lendemain pour aller vivre chez sa sœur, mais elle retarde son [[départ]] d'une semaine. Elle recopie les messages en grandes lettres et les colle sur la vitrine. Les passants s'arrêtent, lisent, cherchent leur écriture. Le samedi, ils sont trente devant la porte. « On reprend la librairie, annonce une jeune femme. Tous ensemble. C'est une [[folie]], je sais. » Rose lui tend les clés. Aujourd'hui, la boutique est restée la même. Un seul [[changement]] : sur la façade, sous le mot « Librairie », on peut lire « Chez Rose ».",
+        "es": "Rose ha llevado la librería de la rue Basse durante cuarenta años. Mañana es el cierre definitivo y nadie ha venido a decirle adiós. Desde la muerte de su marido vive encima de la tienda con un gato viejo, y la soledad le pesa. Esa noche, al vaciar los estantes, hace un descubrimiento sorprendente: un cuaderno lleno de notitas. Durante años, los clientes han escrito en él a escondidas. La lectura del cuaderno le lleva toda la noche. «Usted me regaló una novela cuando yo no tenía un céntimo: nunca he olvidado su generosidad». «Después de mi divorcio, me hablaba con tanta dulzura que volvía cada sábado». «¡Hace falta valor para vender poesía!». Rose ríe y llora al mismo tiempo. Tenía que tomar el tren al día siguiente para irse a vivir con su hermana, pero retrasa su partida una semana. Copia los mensajes en letras grandes y los pega en el escaparate. Los transeúntes se paran, leen, buscan su propia letra. El sábado son treinta delante de la puerta. «Nos quedamos con la librería», anuncia una joven. «Todos juntos. Es una locura, lo sé». Rose le tiende las llaves. Hoy la tienda sigue igual. Un solo cambio: en la fachada, bajo la palabra «Librairie», se puede leer «Chez Rose».",
+        "por_que": [
+          "*Fermer* → *la fermeture*: la tienda cierra para siempre.",
+          "*Mourir* → *la mort*. *Le décès* no encaja con *la*.",
+          "*Seul* → *la solitude*, en *-ude*.",
+          "*Découvrir* → *une découverte*: encuentra algo inesperado.",
+          "*Lire* → *la lecture*, en *-ure*.",
+          "*Généreux* → *la générosité*: le regaló un libro.",
+          "*Doux* → *la douceur*, femenino en *-eur*.",
+          "*Courageux* → *le courage*, masculino: *du courage*.",
+          "*Partir* → *le départ*, masculino: *son départ*.",
+          "*Fou* → *une folie*: aquí, un acto loco.",
+          "*Changer* → *un changement*, masculino en *-ment*."
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "edit_note",
+        "titulo": "Exercice 5 : Le journal de mon quartier",
+        "fr": "Imaginez quatre titres de journal sur votre quartier, puis racontez l'une de ces nouvelles. Employez au moins huit noms formés à partir d'un verbe ou d'un adjectif.",
+        "es": "Imagine cuatro titulares de periódico sobre su barrio y luego cuente una de esas noticias. Use al menos ocho nombres formados a partir de un verbo o de un adjetivo.",
+        "ayuda": "Rédigez ici vos titres et votre récit (ouverture de, disparition de, hausse de, la gentillesse, le retour...)...",
+        "modelo_fr": "**Ouverture** d'une piscine rue des Lilas. **Hausse** du prix du café au bar du marché. **Départ** à la retraite de la boulangère. **Disparition** d'un chat très aimé des commerçants. Cette dernière nouvelle a touché tout le quartier. Les enfants ont collé des affiches partout, et **la gentillesse** des voisins m'a fait chaud au cœur. Au bout de trois jours, **la découverte** de l'animal dans la cave de l'école a mis fin à **l'incertitude**. C'est **sa gourmandise** qui l'avait perdu : il avait suivi l'odeur de la cantine. On a fêté **son retour** avec des croissants. La boulangère a même annoncé **un changement** de programme : elle reste un mois de plus.",
+        "modelo_es": "Abre una piscina en la rue des Lilas. Sube el precio del café en el bar del mercado. Se jubila la panadera. Desaparece un gato muy querido por los comerciantes. Esta última noticia conmovió a todo el barrio. Los niños pegaron carteles por todas partes, y la amabilidad de los vecinos me llegó al corazón. Al cabo de tres días, el descubrimiento del animal en el sótano de la escuela puso fin a la incertidumbre. Fue su glotonería lo que lo perdió: había seguido el olor del comedor. Celebramos su regreso con cruasanes. La panadera incluso anunció un cambio de planes: se queda un mes más."
+      }
+    ]
+  }
+}

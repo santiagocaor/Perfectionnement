@@ -12,7 +12,7 @@ Leçons interactives sur les articles, nominalisations, quantification et adject
 | **23** | **Un kilo DE sucre, 200 g DE sucre, PAS DE sucre** | [`23-un-kilo-de-sucre-200-g-de-sucre-pas-de-sucre.html`](23-un-kilo-de-sucre-200-g-de-sucre-pas-de-sucre/23-un-kilo-de-sucre-200-g-de-sucre-pas-de-sucre.html) | — | ✅ Prêt |
 | **24** | **Faire DU judo, avoir LA grippe, être fou DE joie** | [`24-faire-du-judo-avoir-la-grippe-etre-fou-de-joie.html`](24-faire-du-judo-avoir-la-grippe-etre-fou-de-joie/24-faire-du-judo-avoir-la-grippe-etre-fou-de-joie.html) | — | ✅ Prêt |
 | **25** | **LE ciel, LE soleil, LA mer** | [`25-le-ciel-le-soleil-la-mer.html`](25-le-ciel-le-soleil-la-mer/25-le-ciel-le-soleil-la-mer.html) | — | ✅ Prêt |
-| **26** | HAUSSE de la température, BAISSE des prix... | *À venir* | — | ⏳ Planifié |
+| **26** | **HAUSSE de la température, BAISSE des prix** | [`26-hausse-de-la-temperature-baisse-des-prix.html`](26-hausse-de-la-temperature-baisse-des-prix/26-hausse-de-la-temperature-baisse-des-prix.html) | — | ✅ Prêt |
 | **27** | LES YEUX NOIRS, DES YEUX MAGNIFIQUES... | *À venir* | — | ⏳ Planifié |
 | **28** | UN PETIT commerçant, un commerçant PETIT... | *À venir* | — | ⏳ Planifié |
 | **✦** | Récréation n° 3 & Sondage-test n° 3 | *À venir* | — | ⏳ Planifié |
