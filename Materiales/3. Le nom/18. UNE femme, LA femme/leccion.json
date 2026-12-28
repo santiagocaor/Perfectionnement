@@ -1,0 +1,1338 @@
+{
+  "id": "c-01",
+  "subtitulo_es": "Uno entre otros o el único (*un, une, le, la*), hablar en general y las palabras que no admiten *l'*",
+  "minutos": 45,
+  "tags": [
+    "article défini",
+    "article indéfini",
+    "un",
+    "une",
+    "le",
+    "la",
+    "les",
+    "l'",
+    "élision",
+    "liaison",
+    "h aspiré",
+    "h muet",
+    "valeur générale",
+    "déterminants"
+  ],
+  "tachados": [
+    {
+      "libro": "C'est le tout petit garçon.",
+      "patrones": [
+        "c'est le tout petit garçon"
+      ]
+    },
+    {
+      "libro": "Il cherche le travail de serveur.",
+      "patrones": [
+        "le travail de serveur"
+      ]
+    },
+    {
+      "libro": "Des chiens détestent les chats.",
+      "patrones": [
+        "des chiens détestent"
+      ]
+    }
+  ],
+  "intro": [
+    "*Un* y *le* funcionan casi como «un» y «el»: presentas algo con *un* y, cuando ya se sabe de qué hablas, pasas a *le*. El problema aparece cuando el español **no pone artículo**: «¿tienes coche?», «busco trabajo», «otro café», «media hora», «Francia». En francés, todos esos nombres llevan uno.",
+    "La segunda dificultad se oye: *le* y *la* pierden la vocal en *l'arbre* y *l'hôtel*, pero no en *le héros* ni en *la honte*. La *h* nunca suena, y aun así hay dos clases de *h*."
+  ],
+  "regla": {
+    "titulo": "Las 4 preguntas que resuelven la duda",
+    "puntos": [
+      "**¿Es uno entre otros, o lo menciono por primera vez?** *Un, une*: *un voisin m'a aidé*.",
+      "**¿Es el único, o ya se sabe cuál es?** *Le, la*: *le voisin du dessous*.",
+      "**¿Hablo de todos en general?** *Un* o *le* en singular; en plural, solo *les*: *les chats dorment beaucoup*.",
+      "**¿Empieza por vocal o por *h* muda?** *L'*: *l'école, l'hôtel*. Con *h* aspirada, no: *le héros*."
+    ]
+  },
+  "contraste_raiz": {
+    "texto": "El artículo que el español se calla, y la *h* que cambia de comportamiento:",
+    "pares": [
+      {
+        "es": "¿Tienes coche?",
+        "fr": "Tu as **une** voiture ?"
+      },
+      {
+        "es": "Quiero otro café.",
+        "fr": "Je voudrais **un autre** café."
+      },
+      {
+        "es": "Francia tiene tres mares.",
+        "fr": "**La** France a trois mers."
+      },
+      {
+        "es": "El héroe y la heroína",
+        "fr": "**le** héros et **l'**héroïne"
+      }
+    ]
+  },
+  "tabla": [
+    {
+      "caso": "Uno entre otros",
+      "estructura": "un, une",
+      "color": 1,
+      "criterio": "No digo cuál",
+      "fr": "**Un** voisin m'a aidé.",
+      "es": "Un vecino me ayudó."
+    },
+    {
+      "caso": "Uno identificado",
+      "estructura": "le, la",
+      "color": 2,
+      "criterio": "El nombre lleva detrás lo que lo identifica",
+      "fr": "**Le** voisin du dessous joue du violon.",
+      "es": "El vecino de abajo toca el violín."
+    },
+    {
+      "caso": "Algo ya mencionado",
+      "estructura": "un, puis le",
+      "color": 2,
+      "criterio": "*Le* equivale aquí a *ce*",
+      "fr": "J'ai vu **un** renard. **Le** renard m'a regardé.",
+      "es": "Vi un zorro. El zorro me miró."
+    },
+    {
+      "caso": "Algo conocido por el contexto",
+      "estructura": "le, la",
+      "color": 2,
+      "criterio": "Todos saben de cuál se trata: el del barrio, el de casa",
+      "fr": "Les clés sont chez **la** gardienne.",
+      "es": "Las llaves las tiene la portera."
+    },
+    {
+      "caso": "Algo único o célebre",
+      "estructura": "le soleil",
+      "color": 2,
+      "criterio": "*Le soleil, la lune, le pape, la tour Eiffel*",
+      "fr": "**La** lune se lève.",
+      "es": "Sale la luna."
+    },
+    {
+      "caso": "Países, lenguas, pueblos, estaciones",
+      "estructura": "la France",
+      "color": 2,
+      "criterio": "También con los países, que en español van casi siempre sin artículo",
+      "fr": "**Les** Grecs aiment **l'**été.",
+      "es": "A los griegos les gusta el verano.",
+      "audio": "la France, le français, les Français, l'été"
+    },
+    {
+      "caso": "Materias, cualidades, colores",
+      "estructura": "le pain, la joie",
+      "color": 2,
+      "criterio": "La materia o la idea en general",
+      "fr": "**Le** bois est plus chaud que **le** métal.",
+      "es": "La madera es más cálida que el metal.",
+      "audio": "le pain, la joie, le bleu"
+    },
+    {
+      "caso": "Algo descrito, pero no identificado",
+      "estructura": "c'est un…",
+      "color": 1,
+      "criterio": "Un adjetivo describe; no basta para identificar",
+      "fr": "C'est **un** très vieux pont.",
+      "es": "Es un puente muy viejo.",
+      "audio": "c'est un, c'est une"
+    },
+    {
+      "caso": "Todos, a través de uno",
+      "estructura": "un, une",
+      "color": 1,
+      "criterio": "Un ejemplar cualquiera de carne y hueso",
+      "fr": "**Un** enfant a besoin de jouer.",
+      "es": "Un niño necesita jugar."
+    },
+    {
+      "caso": "Todos, como idea",
+      "estructura": "le, la",
+      "color": 2,
+      "criterio": "La especie, el concepto",
+      "fr": "**Le** loup vit en groupe.",
+      "es": "El lobo vive en grupo."
+    },
+    {
+      "caso": "Todos, a grandes rasgos",
+      "estructura": "les",
+      "color": 2,
+      "criterio": "El plural de *un* en sentido general es *les*, nunca *des*",
+      "fr": "**Les** chats dorment beaucoup.",
+      "es": "Los gatos duermen mucho."
+    },
+    {
+      "caso": "Delante de vocal o *h* muda",
+      "estructura": "l'",
+      "color": 2,
+      "criterio": "*Le* y *la* pierden la vocal",
+      "fr": "**L'**hôtel est en face de **l'**école.",
+      "es": "El hotel está enfrente de la escuela.",
+      "audio": "l'enfant, l'école, l'homme"
+    },
+    {
+      "caso": "Delante de *h* aspirada",
+      "estructura": "le héros",
+      "color": 2,
+      "criterio": "Ni *l'* ni enlace",
+      "fr": "**La** haie est trop haute.",
+      "es": "El seto está demasiado alto."
+    },
+    {
+      "caso": "Delante de *un, onze, oui* e *y*",
+      "estructura": "le onze",
+      "color": 2,
+      "criterio": "Sin *l'*: *le un, le onze, le oui, le yaourt, le yen*",
+      "fr": "Nous partons **le** onze avril.",
+      "es": "Nos vamos el once de abril.",
+      "audio": "le un, le onze, le oui, le yaourt, le yen"
+    },
+    {
+      "caso": "«Otro», «medio», «cierto»",
+      "estructura": "un autre",
+      "color": 1,
+      "criterio": "En francés llevan *un, une*: *une demi-heure, un certain temps*",
+      "fr": "Donnez-moi **une autre** idée.",
+      "es": "Deme otra idea.",
+      "audio": "un autre, une demi-heure, un certain temps"
+    }
+  ],
+  "modulos": [
+    {
+      "titulo": "*Un* vs. *Le*",
+      "grupos": [
+        {
+          "idea": "__Un, une__: uno entre varios.",
+          "ejemplos": [
+            {
+              "fr": "Elle a posé **une** question.",
+              "es": "Hizo una pregunta.",
+              "nota": "Una de tantas."
+            }
+          ]
+        },
+        {
+          "idea": "__Le, la__: el único posible.",
+          "ejemplos": [
+            {
+              "fr": "Elle a posé **la** question essentielle.",
+              "es": "Hizo la pregunta esencial.",
+              "nota": "Solo hay una."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Primera mención vs. Ya conocido",
+      "grupos": [
+        {
+          "idea": "**Primera mención**: lo presento.",
+          "ejemplos": [
+            {
+              "fr": "**Un** homme et **un** chien attendent le bus.",
+              "es": "Un hombre y un perro esperan el autobús.",
+              "nota": "Todavía no los conoces."
+            }
+          ]
+        },
+        {
+          "idea": "**Ya conocido**: lo retomo.",
+          "ejemplos": [
+            {
+              "fr": "Le bus arrive et **le** chien monte tout seul.",
+              "es": "Llega el autobús y el perro sube solo.",
+              "nota": "*Le chien* = *ce chien*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Describir vs. Identificar",
+      "grupos": [
+        {
+          "idea": "**El complemento describe**: qué clase de cosa es.",
+          "ejemplos": [
+            {
+              "fr": "Il cherche **un** livre de cuisine.",
+              "es": "Busca un libro de cocina.",
+              "nota": "Hay miles."
+            },
+            {
+              "fr": "C'est **un** tout petit village.",
+              "es": "Es un pueblo pequeñísimo.",
+              "nota": "Un adjetivo no lo hace único."
+            }
+          ]
+        },
+        {
+          "idea": "**El complemento identifica**: cuál es.",
+          "ejemplos": [
+            {
+              "fr": "Il cherche **le** livre de sa sœur.",
+              "es": "Busca el libro de su hermana.",
+              "nota": "Uno en concreto."
+            },
+            {
+              "fr": "C'est **le** plus petit village du pays.",
+              "es": "Es el pueblo más pequeño del país.",
+              "nota": "Solo puede haber uno."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Tres maneras de generalizar",
+      "grupos": [
+        {
+          "idea": "__Un__: un ejemplar vivo.",
+          "ejemplos": [
+            {
+              "fr": "**Un** éléphant mange cent kilos d'herbe par jour.",
+              "es": "Un elefante come cien kilos de hierba al día.",
+              "nota": "Cualquiera de ellos."
+            }
+          ]
+        },
+        {
+          "idea": "__Le__: la idea de la especie.",
+          "ejemplos": [
+            {
+              "fr": "**L'**éléphant est le symbole de la Côte d'Ivoire.",
+              "es": "El elefante es el símbolo de Costa de Marfil.",
+              "nota": "No es ningún animal concreto."
+            }
+          ]
+        },
+        {
+          "idea": "__Les__: en general, con excepciones.",
+          "ejemplos": [
+            {
+              "fr": "**Les** éléphants ont peur des abeilles.",
+              "es": "Los elefantes tienen miedo de las abejas.",
+              "nota": "Casi todos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*H* muda vs. *H* aspirada",
+      "grupos": [
+        {
+          "idea": "**Muda**: como si no estuviera.",
+          "ejemplos": [
+            {
+              "fr": "**L'**histoire est vraie.",
+              "es": "La historia es verdadera.",
+              "nota": "Elisión."
+            },
+            {
+              "fr": "**Les** hommes préhistoriques chassaient.",
+              "es": "Los hombres prehistóricos cazaban.",
+              "nota": "Enlace: *les hommes*."
+            }
+          ]
+        },
+        {
+          "idea": "**Aspirada**: tampoco suena, pero separa.",
+          "ejemplos": [
+            {
+              "fr": "**Le** hasard fait bien les choses.",
+              "es": "El azar hace bien las cosas.",
+              "nota": "Sin elisión."
+            },
+            {
+              "fr": "**Les** haricots sont cuits.",
+              "es": "Las judías están cocidas.",
+              "nota": "Sin enlace."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Los artículos que faltan en español",
+      "grupos": [
+        {
+          "idea": "**Objeto en singular**.",
+          "ejemplos": [
+            {
+              "fr": "Il porte **une** cravate.",
+              "es": "Lleva corbata.",
+              "nota": "Se cuenta: es una."
+            }
+          ]
+        },
+        {
+          "idea": "**Tres palabras**: *autre, demi, certain*.",
+          "ejemplos": [
+            {
+              "fr": "J'ai attendu **une** demi-heure.",
+              "es": "Esperé media hora.",
+              "nota": "*Demi* no varía delante del nombre."
+            },
+            {
+              "fr": "Il a **un** certain charme.",
+              "es": "Tiene cierto encanto.",
+              "nota": "Con artículo."
+            }
+          ]
+        },
+        {
+          "idea": "**Países**.",
+          "ejemplos": [
+            {
+              "fr": "**L'**Espagne exporte des oranges.",
+              "es": "España exporta naranjas.",
+              "nota": "Casi todos llevan artículo."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pares": [
+    {
+      "titulo": "Uno entre varios vs. Uno identificado",
+      "a": {
+        "fr": "C'est **un** ami de Paul.",
+        "es": "Es un amigo de Paul.",
+        "nota": "Paul tiene varios"
+      },
+      "b": {
+        "fr": "C'est **l'**ami de Paul.",
+        "es": "Es el amigo de Paul.",
+        "nota": "ese del que hablamos, o su pareja"
+      }
+    },
+    {
+      "titulo": "Desconocido vs. Conocido",
+      "a": {
+        "fr": "**Un** homme a téléphoné.",
+        "es": "Llamó un hombre.",
+        "nota": "no sé quién es"
+      },
+      "b": {
+        "fr": "**L'**homme a retéléphoné.",
+        "es": "El hombre volvió a llamar.",
+        "nota": "ya hablamos de él"
+      }
+    },
+    {
+      "titulo": "Una palabra vs. Un número",
+      "a": {
+        "fr": "**L'**un des deux ment.",
+        "es": "Uno de los dos miente.",
+        "nota": "pronombre: con *l'*"
+      },
+      "b": {
+        "fr": "J'ai joué **le** un et **le** six.",
+        "es": "Jugué al uno y al seis.",
+        "nota": "la cifra: sin *l'*"
+      }
+    },
+    {
+      "titulo": "Sin enlace vs. Con [z]",
+      "a": {
+        "fr": "J'ai compté **les** héros.",
+        "es": "Conté los héroes.",
+        "nota": "sin enlace"
+      },
+      "b": {
+        "fr": "J'ai compté **les** zéros.",
+        "es": "Conté los ceros.",
+        "nota": "con [z]"
+      }
+    }
+  ],
+  "extra": [
+    {
+      "fr": "**Le** onze est en réunion, prenez **le** douze.",
+      "es": "El once está en una reunión; use el doce.",
+      "nota": "despachos numerados"
+    },
+    {
+      "fr": "Vous avez **un** rendez-vous ?",
+      "es": "¿Tiene cita?",
+      "nota": "en la recepción"
+    },
+    {
+      "fr": "**L'**addition, s'il vous plaît !",
+      "es": "¡La cuenta, por favor!",
+      "nota": "restaurante"
+    },
+    {
+      "fr": "Vous voulez **un autre** oreiller ?",
+      "es": "¿Quiere otra almohada?",
+      "nota": "hotel"
+    }
+  ],
+  "alertas": [
+    {
+      "titulo": "Usar *le* con algo que solo se describe",
+      "mal": [
+        "Un garçon passe. C'est le tout petit garçon."
+      ],
+      "bien": "Un garçon passe. C'est un tout petit garçon.",
+      "es": "Pasa un niño. Es un niño muy pequeño.",
+      "por_que": "*Tout petit* lo describe, pero no lo hace único."
+    },
+    {
+      "titulo": "Usar *le* con un tipo de trabajo",
+      "mal": [
+        "Il cherche le travail de serveur."
+      ],
+      "bien": "Il cherche un travail de serveur.",
+      "es": "Busca trabajo de camarero.",
+      "por_que": "*De serveur* dice qué clase de trabajo, no cuál. Y sin artículo tampoco vale."
+    },
+    {
+      "titulo": "Generalizar con *des*",
+      "mal": [
+        "Des chiens détestent les chats."
+      ],
+      "bien": "Les chiens détestent les chats.",
+      "es": "Los perros odian a los gatos.",
+      "por_que": "Para hablar de todos, el plural es *les*. *Des* solo hablaría de algunos."
+    },
+    {
+      "titulo": "Olvidar el artículo con un objeto",
+      "mal": [
+        "Tu as voiture ?"
+      ],
+      "bien": "Tu as une voiture ?",
+      "es": "¿Tienes coche?",
+      "por_que": "Un objeto que se cuenta necesita *un* o *une*."
+    },
+    {
+      "titulo": "Decir *autre* sin *un*",
+      "mal": [
+        "Je voudrais autre café."
+      ],
+      "bien": "Je voudrais un autre café.",
+      "es": "Quisiera otro café.",
+      "por_que": "Igual con *demi*: *une demi-heure*."
+    },
+    {
+      "titulo": "Dejar un país sin artículo",
+      "mal": [
+        "Espagne est un grand pays."
+      ],
+      "bien": "L'Espagne est un grand pays.",
+      "es": "España es un país grande.",
+      "por_que": "Casi todos los países llevan artículo. *Cuba* y algunas islas, no."
+    },
+    {
+      "titulo": "Poner *l'* delante de *h* aspirada",
+      "mal": [
+        "L'héros du film est un enfant."
+      ],
+      "bien": "Le héros du film est un enfant.",
+      "es": "El héroe de la película es un niño.",
+      "por_que": "*Héros* tiene *h* aspirada. En cambio, *l'héroïne* la tiene muda."
+    }
+  ],
+  "fonetica": {
+    "titulo": "Alerta fonética: enlazar o separar",
+    "intro": "La *h* no suena nunca. La diferencia está en lo que pasa justo antes.",
+    "items": [
+      {
+        "texto": "Un enfant",
+        "ipa": "[œ̃‿nɑ̃fɑ̃]",
+        "es": "un niño",
+        "nota": "Enlace con [n]."
+      },
+      {
+        "texto": "Les hommes",
+        "ipa": "[le‿zɔm]",
+        "es": "los hombres",
+        "nota": "*H* muda: enlace con [z]."
+      },
+      {
+        "texto": "Les héros",
+        "ipa": "[le eʁo]",
+        "es": "los héroes",
+        "nota": "*H* aspirada: sin enlace. Con [z] se oiría *les zéros*."
+      },
+      {
+        "texto": "Les haricots",
+        "ipa": "[le aʁiko]",
+        "es": "las judías",
+        "nota": "*H* aspirada: sin enlace, aunque a algunos franceses también se les escapa."
+      },
+      {
+        "texto": "Le onze",
+        "ipa": "[lə ɔ̃z]",
+        "es": "el once",
+        "nota": "Sin elisión y sin enlace: *les onze joueurs*, tampoco."
+      },
+      {
+        "texto": "Les yeux",
+        "ipa": "[le‿zjø]",
+        "es": "los ojos",
+        "nota": "Excepción: aquí sí hay enlace, a diferencia de *les yaourts*."
+      }
+    ]
+  },
+  "formulas": [
+    {
+      "emoji": "🍽️",
+      "titulo": "*H* aspirada en la mesa",
+      "items": [
+        {
+          "fr": "le homard",
+          "es": "el bogavante",
+          "nota": "*les homards*, sin enlace"
+        },
+        {
+          "fr": "le hareng",
+          "es": "el arenque",
+          "nota": "*les harengs*"
+        },
+        {
+          "fr": "le hamburger",
+          "es": "la hamburguesa",
+          "nota": "masculino en francés"
+        },
+        {
+          "fr": "le haricot",
+          "es": "la judía, el frijol",
+          "nota": "masculino en francés"
+        },
+        {
+          "fr": "le hors-d'œuvre",
+          "es": "el entremés",
+          "nota": "invariable: *les hors-d'œuvre*"
+        }
+      ]
+    },
+    {
+      "emoji": "❤️‍🔥",
+      "titulo": "*H* aspirada en los sentimientos",
+      "items": [
+        {
+          "fr": "la honte",
+          "es": "la vergüenza",
+          "nota": "*avoir honte*"
+        },
+        {
+          "fr": "la haine",
+          "es": "el odio",
+          "nota": "verbo *haïr*"
+        },
+        {
+          "fr": "la hargne",
+          "es": "la agresividad, la rabia",
+          "nota": "menos corriente"
+        },
+        {
+          "fr": "la hâte",
+          "es": "la prisa",
+          "nota": "*avoir hâte de*: tener ganas de"
+        },
+        {
+          "fr": "le hurlement",
+          "es": "el alarido",
+          "nota": "verbo *hurler*"
+        }
+      ]
+    },
+    {
+      "emoji": "🏘️",
+      "titulo": "*H* aspirada en la calle",
+      "items": [
+        {
+          "fr": "la haie",
+          "es": "el seto",
+          "nota": "*tailler la haie*"
+        },
+        {
+          "fr": "la hache",
+          "es": "el hacha",
+          "nota": "femenino"
+        },
+        {
+          "fr": "le hangar",
+          "es": "el hangar, el cobertizo",
+          "nota": "para aviones o máquinas"
+        },
+        {
+          "fr": "les halles",
+          "es": "el mercado cubierto",
+          "nota": "*Les Halles*, barrio de París"
+        },
+        {
+          "fr": "la hausse",
+          "es": "la subida",
+          "nota": "*la hausse des prix*"
+        },
+        {
+          "fr": "la houille",
+          "es": "la hulla",
+          "nota": "tipo de carbón"
+        },
+        {
+          "fr": "le Hollandais",
+          "es": "el holandés",
+          "nota": "con mayúscula, la persona"
+        }
+      ]
+    },
+    {
+      "emoji": "📜",
+      "titulo": "Refranes con artículo",
+      "items": [
+        {
+          "fr": "l'habit ne fait pas le moine",
+          "es": "el hábito no hace al monje",
+          "nota": "las apariencias engañan"
+        },
+        {
+          "fr": "un homme averti en vaut deux",
+          "es": "hombre prevenido vale por dos",
+          "nota": "*un* = cualquiera"
+        },
+        {
+          "fr": "les murs ont des oreilles",
+          "es": "las paredes oyen",
+          "nota": "*les* = todas"
+        }
+      ]
+    },
+    {
+      "emoji": "🗣️",
+      "titulo": "Expresiones con *un* y *le*",
+      "items": [
+        {
+          "fr": "un jour ou l'autre",
+          "es": "tarde o temprano",
+          "nota": "neutro"
+        },
+        {
+          "fr": "un de ces jours",
+          "es": "un día de estos",
+          "nota": "corriente"
+        },
+        {
+          "fr": "à la une",
+          "es": "en primera plana",
+          "nota": "sin *l'*: es la página número uno"
+        },
+        {
+          "fr": "au hasard",
+          "es": "al azar",
+          "nota": "*à + le* = *au*"
+        }
+      ]
+    }
+  ],
+  "libro": {
+    "pagina": "55",
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "menu_book",
+        "titulo": "Exercice 1 : Lisez, observez",
+        "consigna": "Lee el texto *Le mystère de la Femme* en el libro. Luego, sin mirarlo, recupera los artículos en negrita.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "« Cherchez [[la]] femme »",
+            "es": "«Busquen a la mujer»",
+            "por_que": "La de esta historia, la única que lo explica todo."
+          },
+          {
+            "n": "b",
+            "fr": "le policier face à [[un]] crime",
+            "es": "el policía ante un crimen",
+            "por_que": "Un crimen cualquiera."
+          },
+          {
+            "n": "c",
+            "fr": "le psychanalyste face à [[une]] névrose",
+            "es": "el psicoanalista ante una neurosis",
+            "por_que": "Una neurosis cualquiera."
+          },
+          {
+            "n": "d",
+            "fr": "avec [[un]] grand F",
+            "es": "con una F mayúscula",
+            "por_que": "Las letras son masculinas: *un grand F*."
+          },
+          {
+            "n": "e",
+            "fr": "ah, [[les]] femmes !",
+            "es": "¡ah, las mujeres!",
+            "por_que": "En general, en plural: *les*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "work",
+        "titulo": "Exercice 2 : Un, le, l'",
+        "consigna": "Continúa la frase del libro. El primer hueco (*un emploi*) está resuelto.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "[[un]] bon emploi",
+            "es": "un buen empleo",
+            "por_que": "*Bon* lo describe, no lo identifica."
+          },
+          {
+            "n": "b",
+            "fr": "[[un]] emploi de guide",
+            "es": "un empleo de guía",
+            "por_que": "*De guide* dice qué clase de empleo es."
+          },
+          {
+            "n": "c",
+            "fr": "[[l']]emploi que je cherchais",
+            "es": "el empleo que buscaba",
+            "por_que": "La frase con *que* lo identifica. Delante de vocal, *l'*."
+          },
+          {
+            "n": "d",
+            "fr": "[[un]] emploi à durée indéterminée",
+            "es": "un empleo indefinido",
+            "por_que": "Otra vez, una clase de empleo."
+          },
+          {
+            "n": "e",
+            "fr": "dans [[un]] musée de Bruxelles",
+            "es": "en un museo de Bruselas",
+            "por_que": "Uno de los museos de la ciudad."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "search",
+        "titulo": "Exercice 3 : Un, une ou le, la",
+        "consigna": "Completa con el artículo. El primer hueco (*un vélo d'enfant*) está resuelto en el libro.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "[[un]] roman pour l'été",
+            "es": "una novela para el verano",
+            "por_que": "Cualquier novela."
+          },
+          {
+            "n": "b",
+            "fr": "[[le]] dernier livre de Roth",
+            "es": "el último libro de Roth",
+            "por_que": "Solo hay un último."
+          },
+          {
+            "n": "c",
+            "fr": "[[la]] route de Dijon",
+            "es": "la carretera de Dijon",
+            "por_que": "La que lleva a Dijon: identificada."
+          },
+          {
+            "n": "d",
+            "fr": "[[un]] stylo noir",
+            "es": "un bolígrafo negro",
+            "por_que": "El color describe, no identifica."
+          },
+          {
+            "n": "e",
+            "fr": "[[le]] passeport de mon fils",
+            "es": "el pasaporte de mi hijo",
+            "por_que": "Solo tiene uno."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "pets",
+        "titulo": "Exercice 4 : Onyx",
+        "consigna": "Completa el texto del libro con un nombre de la lista y su artículo. El primer hueco (*la fenêtre*) está resuelto. Cada pista indica el lugar del hueco.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "donner sur [[une]] petite…",
+            "es": "dar a una pequeña…",
+            "por_que": "Primera mención."
+          },
+          {
+            "n": "b",
+            "fr": "… petite [[rue]] calme",
+            "es": "… calle tranquila",
+            "por_que": "*Petite* y *calme* acompañan a un nombre femenino: *rue*."
+          },
+          {
+            "n": "c",
+            "fr": "dehors, [[le soleil]] brillait",
+            "es": "fuera brillaba el sol",
+            "por_que": "Es único: *le*."
+          },
+          {
+            "n": "d",
+            "fr": "et [[l'air]] était doux",
+            "es": "y el aire era suave",
+            "por_que": "El aire que nos rodea: conocido por todos."
+          },
+          {
+            "n": "e",
+            "fr": "allumer [[la radio]]",
+            "es": "encender la radio",
+            "por_que": "La de mi despacho: conocida por el contexto."
+          },
+          {
+            "n": "f",
+            "fr": "fredonner [[une chanson]] joyeuse",
+            "es": "tararear una canción alegre",
+            "por_que": "Una entre las muchas de Trenet. *Joyeuse* es femenino."
+          },
+          {
+            "n": "g",
+            "fr": "c'était [[un moment]] de détente",
+            "es": "era un momento de descanso",
+            "por_que": "*De détente* dice qué clase de momento."
+          },
+          {
+            "n": "h",
+            "fr": "voir [[le chien]] du voisin",
+            "es": "ver al perro del vecino",
+            "por_que": "*Du voisin* lo identifica."
+          },
+          {
+            "n": "i",
+            "fr": "traverser [[la rue]]",
+            "es": "cruzar la calle",
+            "por_que": "Ya mencionada al principio: *la*."
+          },
+          {
+            "n": "j",
+            "fr": "Onyx est [[un chien]] noir",
+            "es": "Onyx es un perro negro",
+            "por_que": "Se describe: *c'est un…*"
+          },
+          {
+            "n": "k",
+            "fr": "son maître, [[un homme]] âgé",
+            "es": "su dueño, un hombre mayor",
+            "por_que": "Se presenta por primera vez."
+          },
+          {
+            "n": "l",
+            "fr": "vivre dans [[un appartement]] immense",
+            "es": "vivir en un piso inmenso",
+            "por_que": "Primera mención."
+          },
+          {
+            "n": "m",
+            "fr": "porter [[un panier]] plein de tulipes",
+            "es": "llevar una cesta llena de tulipanes",
+            "por_que": "Primera mención."
+          },
+          {
+            "n": "n",
+            "fr": "[[le panier]] se balançait",
+            "es": "la cesta se balanceaba",
+            "por_que": "Ya mencionada: *le*. *Panier* es masculino."
+          },
+          {
+            "n": "o",
+            "fr": "au rythme de [[la chanson]]",
+            "es": "al ritmo de la canción",
+            "por_que": "Ya mencionada: *la*."
+          },
+          {
+            "n": "p",
+            "fr": "dans ses yeux, [[un sourire|un air]] de tendresse",
+            "es": "en sus ojos, una sonrisa de ternura",
+            "por_que": "*De tendresse* dice de qué clase. También *un air*, una expresión."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "format_quote",
+        "titulo": "Exercice 5 : L'homme, un homme",
+        "consigna": "Completa las citas del libro con *l'homme* o *un homme*. El primer hueco del número 1 está resuelto.",
+        "items": [
+          {
+            "n": "1",
+            "fr": "Plaute : un loup pour [[l'homme]]",
+            "es": "Plauto: un lobo para el hombre",
+            "por_que": "La humanidad en general: *l'homme*."
+          },
+          {
+            "n": "2",
+            "fr": "le grand-père : [[un homme]] ne pleure pas",
+            "es": "el abuelo: un hombre no llora",
+            "por_que": "Un representante cualquiera: la frase dicta cómo «debe» ser."
+          },
+          {
+            "n": "3",
+            "fr": "Hugo : je suis [[un homme]] qui pense",
+            "es": "Hugo: soy un hombre que piensa",
+            "por_que": "Uno entre otros."
+          },
+          {
+            "n": "4",
+            "fr": "Lennon et Ono : la femme, dominée par [[l'homme]]",
+            "es": "Lennon y Ono: la mujer, dominada por el hombre",
+            "por_que": "Dos ideas generales: *la femme* y *l'homme*."
+          },
+          {
+            "n": "5",
+            "fr": "Gorki : le métier d'être [[un homme]]",
+            "es": "Gorki: el oficio de ser un hombre",
+            "por_que": "Un ser humano, uno entre todos."
+          },
+          {
+            "n": "6",
+            "fr": "Blondin : [[l'homme]] descend du songe",
+            "es": "Blondin: el hombre desciende del sueño",
+            "por_que": "La especie. Juego con *l'homme descend du singe*: el hombre desciende del mono."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "hearing",
+        "titulo": "Exercice 6 : Le, la ou l'",
+        "consigna": "Escribe el artículo. El primero (*l'enfant*) está resuelto. Después toca el plural de cada solución y repítelo, con enlace o sin él.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "[[le]] héros",
+            "es": "héroe",
+            "por_que": "*H* aspirada: sin elisión. En plural, *les héros*, sin enlace."
+          },
+          {
+            "n": "b",
+            "fr": "[[l']]arbre",
+            "es": "árbol",
+            "por_que": "Vocal: elisión. En plural, *les arbres*, con enlace [z]."
+          },
+          {
+            "n": "c",
+            "fr": "[[l']]écran",
+            "es": "pantalla",
+            "por_que": "Vocal: elisión. En plural, *les écrans*, con enlace."
+          },
+          {
+            "n": "d",
+            "fr": "[[l']]habitant",
+            "es": "habitante",
+            "por_que": "*H* muda: elisión. En plural, *les habitants*, con enlace."
+          },
+          {
+            "n": "e",
+            "fr": "[[le]] yaourt",
+            "es": "yogur",
+            "por_que": "*Y* + vocal: sin elisión. En plural, *les yaourts*, sin enlace."
+          },
+          {
+            "n": "f",
+            "fr": "[[l']]hôpital",
+            "es": "hospital",
+            "por_que": "*H* muda: elisión. El plural es irregular: *les hôpitaux*, con enlace."
+          },
+          {
+            "n": "g",
+            "fr": "[[la]] hache",
+            "es": "hacha",
+            "por_que": "*H* aspirada: sin elisión. En plural, *les haches*, sin enlace."
+          },
+          {
+            "n": "h",
+            "fr": "[[le]] Hollandais",
+            "es": "holandés",
+            "por_que": "*H* aspirada: sin elisión. En plural, *les Hollandais*, sin enlace."
+          },
+          {
+            "n": "i",
+            "fr": "[[le]] hareng",
+            "es": "arenque",
+            "por_que": "*H* aspirada: sin elisión. En plural, *les harengs*, sin enlace."
+          },
+          {
+            "n": "j",
+            "fr": "[[l']]horloge",
+            "es": "reloj de pared o de torre",
+            "por_que": "*H* muda: elisión. En plural, *les horloges*, con enlace."
+          },
+          {
+            "n": "k",
+            "fr": "[[l']]agence",
+            "es": "agencia",
+            "por_que": "Vocal: elisión. En plural, *les agences*, con enlace."
+          },
+          {
+            "n": "l",
+            "fr": "[[le]] hangar",
+            "es": "hangar, cobertizo",
+            "por_que": "*H* aspirada: sin elisión. En plural, *les hangars*, sin enlace."
+          },
+          {
+            "n": "m",
+            "fr": "[[l']]outil",
+            "es": "herramienta",
+            "por_que": "Vocal: elisión. En plural, *les outils*, con enlace."
+          },
+          {
+            "n": "n",
+            "fr": "[[la]] haie",
+            "es": "seto",
+            "por_que": "*H* aspirada: sin elisión. En plural, *les haies*, sin enlace."
+          },
+          {
+            "n": "o",
+            "fr": "[[l']]hôtel",
+            "es": "hotel",
+            "por_que": "*H* muda: elisión. En plural, *les hôtels*, con enlace."
+          },
+          {
+            "n": "p",
+            "fr": "[[le]] hasard",
+            "es": "azar, casualidad",
+            "por_que": "*H* aspirada: sin elisión. En plural, *les hasards*, sin enlace."
+          },
+          {
+            "n": "q",
+            "fr": "[[le]] homard",
+            "es": "bogavante",
+            "por_que": "*H* aspirada: sin elisión. En plural, *les homards*, sin enlace."
+          },
+          {
+            "n": "r",
+            "fr": "[[l']]urgence",
+            "es": "urgencia",
+            "por_que": "Vocal: elisión. En plural, *les urgences*, con enlace."
+          },
+          {
+            "n": "s",
+            "fr": "[[le]] hurlement",
+            "es": "alarido",
+            "por_que": "*H* aspirada: sin elisión. En plural, *les hurlements*, sin enlace."
+          },
+          {
+            "n": "t",
+            "fr": "l'hôpital, au pluriel : les [[hôpitaux]]",
+            "es": "los hospitales",
+            "por_que": "Los nombres en *-al* forman casi siempre el plural en *-aux*."
+          }
+        ]
+      }
+    ]
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "checklist",
+        "titulo": "Exercice 1 : Discrimination binaire simple",
+        "consigna": "Choisissez l'option correcte entre les deux propositions.",
+        "consigna_es": "Elige la opción correcta entre las dos propuestas.",
+        "items": [
+          {
+            "fr": "Il y a [[un]] monsieur à la porte. Tu le connais ?",
+            "es": "Hay un señor en la puerta. ¿Lo conoces?",
+            "por_que": "Primera mención, después de *il y a*.",
+            "opciones": "le / un"
+          },
+          {
+            "fr": "En hiver, [[le]] soleil se couche tôt.",
+            "es": "En invierno, el sol se pone temprano.",
+            "por_que": "Es único.",
+            "opciones": "un / le"
+          },
+          {
+            "fr": "J'ai vu un film hier. [[Le]] film durait trois heures.",
+            "es": "Ayer vi una película. La película duraba tres horas.",
+            "por_que": "Ya mencionado. *Film* es masculino.",
+            "opciones": "Un / Le"
+          },
+          {
+            "fr": "C'est [[une]] très jolie maison, avec un jardin.",
+            "es": "Es una casa muy bonita, con jardín.",
+            "por_que": "Se describe, no se identifica.",
+            "opciones": "la / une"
+          },
+          {
+            "fr": "C'est [[la]] plus belle plage de l'île.",
+            "es": "Es la playa más bonita de la isla.",
+            "por_que": "Con *la plus*, solo puede haber una.",
+            "opciones": "une / la"
+          },
+          {
+            "fr": "Elle cherche [[un]] travail de traductrice.",
+            "es": "Busca trabajo de traductora.",
+            "por_que": "Una clase de trabajo.",
+            "opciones": "le / un"
+          },
+          {
+            "fr": "[[Les]] abeilles produisent du miel.",
+            "es": "Las abejas producen miel.",
+            "por_que": "En general, en plural: *les*.",
+            "opciones": "Des / Les"
+          },
+          {
+            "fr": "Je prendrai [[un autre]] thé, s'il vous plaît.",
+            "es": "Tomaré otro té, por favor.",
+            "por_que": "*Autre* necesita *un*.",
+            "opciones": "autre / un autre"
+          },
+          {
+            "fr": "Le train a [[une demi-heure]] de retard.",
+            "es": "El tren lleva media hora de retraso.",
+            "por_que": "*Demi-heure* necesita *une*.",
+            "opciones": "demi-heure / une demi-heure"
+          },
+          {
+            "fr": "[[L'Italie]] a la forme d'une botte.",
+            "es": "Italia tiene forma de bota.",
+            "por_que": "Los países llevan artículo.",
+            "opciones": "Italie / L'Italie"
+          },
+          {
+            "fr": "[[Le héros]] du roman a douze ans.",
+            "es": "El héroe de la novela tiene doce años.",
+            "por_que": "*H* aspirada: sin elisión.",
+            "opciones": "L'héros / Le héros"
+          },
+          {
+            "fr": "[[L'hôpital]] est ouvert jour et nuit.",
+            "es": "El hospital está abierto día y noche.",
+            "por_que": "*H* muda: elisión.",
+            "opciones": "Le hôpital / L'hôpital"
+          },
+          {
+            "fr": "Le magasin ouvrira [[le onze]] juillet.",
+            "es": "La tienda abrirá el once de julio.",
+            "por_que": "*Onze* no admite *l'*.",
+            "opciones": "l'onze / le onze"
+          },
+          {
+            "fr": "[[L'homme]] est apparu en Afrique.",
+            "es": "El hombre apareció en África.",
+            "por_que": "La especie: *l'homme*.",
+            "opciones": "Un homme / L'homme"
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "visibility",
+        "titulo": "Exercice 2 : L'article caché",
+        "consigna": "Complétez avec : **un, une, le, la, l'**. Attention : l'espagnol n'en met pas toujours !",
+        "consigna_es": "Completa con las palabras propuestas. Cuidado: ¡el español no siempre pone artículo!",
+        "items": [
+          {
+            "fr": "Elle a [[une]] voiture, mais elle préfère marcher.",
+            "es": "Tiene coche, pero prefiere andar.",
+            "por_que": "Un objeto que se cuenta."
+          },
+          {
+            "fr": "Mon frère cherche [[un]] emploi de cuisinier.",
+            "es": "Mi hermano busca empleo de cocinero.",
+            "por_que": "Una clase de empleo: ni sin artículo, ni con *l'*."
+          },
+          {
+            "fr": "[[Le]] Portugal a gagné trois à zéro.",
+            "es": "Portugal ganó tres a cero.",
+            "por_que": "País masculino."
+          },
+          {
+            "fr": "Il est parti sans dire [[un]] mot.",
+            "es": "Se fue sin decir palabra.",
+            "por_que": "*Mot* es masculino."
+          },
+          {
+            "fr": "[[L']]eau de la piscine est trop froide.",
+            "es": "El agua de la piscina está demasiado fría.",
+            "por_que": "*Eau* es femenino, como muestra *froide*, y empieza por vocal."
+          },
+          {
+            "fr": "[[Le]] yaourt est dans le réfrigérateur.",
+            "es": "El yogur está en la nevera.",
+            "por_que": "*Y* + vocal: sin elisión."
+          },
+          {
+            "fr": "[[La]] hache du bûcheron est très lourde.",
+            "es": "El hacha del leñador pesa mucho.",
+            "por_que": "*H* aspirada, y femenino en francés."
+          },
+          {
+            "fr": "Nous avons passé [[une]] autre nuit à l'hôtel.",
+            "es": "Pasamos otra noche en el hotel.",
+            "por_que": "*Autre* necesita artículo. *Nuit* es femenino."
+          },
+          {
+            "fr": "Il faut [[un]] certain courage pour parler en public.",
+            "es": "Hace falta cierto valor para hablar en público.",
+            "por_que": "*Certain* necesita artículo."
+          },
+          {
+            "fr": "[[L']]horloge de la gare retarde de cinq minutes.",
+            "es": "El reloj de la estación atrasa cinco minutos.",
+            "por_que": "*H* muda: elisión."
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "styler",
+        "titulo": "Exercice 3 : Un chapeau sur un banc",
+        "consigna": "Complétez avec : **un, une, le, la, l', les**. Certains mots servent plusieurs fois.",
+        "consigna_es": "Completa el texto con los artículos propuestos. Algunos se usan varias veces.",
+        "fr": "Ce matin, au parc, j'ai trouvé [[un]] chapeau sur un banc. [[Le]] chapeau était noir, élégant et encore tiède. J'ai regardé autour de moi : [[une]] vieille dame nourrissait des canards et un homme courait vers la sortie. Je me suis approché de [[la]] vieille dame. « Il est à vous, ce chapeau ? – Non, c'est celui de [[l']]homme qui court ! » J'ai couru aussi. Devant la grille, l'homme s'est retourné : il avait déjà [[un]] autre chapeau sur la tête ! « Gardez-le, a-t-il dit en riant. Je suis chapelier, et [[les]] gens honnêtes méritent [[un]] cadeau. » Il y avait [[une]] carte au fond du chapeau, avec une adresse. C'était [[la]] meilleure publicité du quartier !",
+        "es": "Esta mañana, en el parque, encontré un sombrero en un banco. El sombrero era negro, elegante y todavía estaba tibio. Miré a mi alrededor: una anciana daba de comer a unos patos y un hombre corría hacia la salida. Me acerqué a la anciana. «¿Es suyo este sombrero? —No, ¡es del hombre que corre!». Yo también corrí. Delante de la verja, el hombre se volvió: ¡ya llevaba otro sombrero en la cabeza! «Quédeselo —dijo, riendo—. Soy sombrerero, y la gente honrada merece un regalo». Había una tarjeta en el fondo del sombrero, con una dirección. ¡Era la mejor publicidad del barrio!",
+        "por_que": [
+          "Primera mención.",
+          "Ya mencionado: *le*.",
+          "Primera mención. *Dame* es femenino.",
+          "Ya mencionada: *la*.",
+          "*Qui court* lo identifica, y *homme* tiene *h* muda.",
+          "*Autre* necesita *un*.",
+          "En general, en plural: *les*. Con este adjetivo detrás, *gens* es masculino plural.",
+          "Un regalo cualquiera.",
+          "Primera mención, después de *il y avait*.",
+          "Con *meilleure*, solo puede haber una."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "restaurant",
+        "titulo": "Exercice 4 : Le dîner de Cancale",
+        "consigna": "Complétez avec : **la honte, la une, le hasard, le homard, le onze, l'heure, l'hôtel, un autre, un hamburger, un vieil ami**.",
+        "consigna_es": "Completa el relato con las expresiones propuestas. Cada una se usa una sola vez.",
+        "fr": "Victor est arrivé à Cancale [[le onze]] août, avec une seule idée en tête : goûter [[le homard]] breton. [[L'hôtel]] était complet, mais [[le hasard]] fait bien les choses : à la réception, il a reconnu [[un vieil ami]] d'enfance, Bruno, devenu cuisinier. Bruno l'a invité chez lui et a promis un festin. À [[l'heure]] du dîner, Victor a mis une cravate. Au milieu de la table, il n'y avait pourtant qu'[[un hamburger]], énorme et un peu brûlé. « [[La honte]] ! a murmuré Bruno. Notre repas s'est échappé par la fenêtre. » À cet instant, la voisine a poussé un cri : elle avait trouvé un crustacé dans sa baignoire. Le lendemain, Victor a lu [[la une]] du journal local : « Il pince et il prend des bains ». Il a ri, puis il est retourné chez Bruno et il a demandé [[un autre]] hamburger.",
+        "es": "Victor llegó a Cancale el once de agosto con una sola idea en la cabeza: probar el bogavante bretón. El hotel estaba completo, pero el azar hace bien las cosas: en la recepción reconoció a un viejo amigo de la infancia, Bruno, que se había hecho cocinero. Bruno lo invitó a su casa y prometió un festín. A la hora de la cena, Victor se puso corbata. En medio de la mesa, sin embargo, solo había una hamburguesa, enorme y un poco quemada. «¡Qué vergüenza! —murmuró Bruno—. Nuestra cena se ha escapado por la ventana». En ese instante, la vecina soltó un grito: había encontrado un crustáceo en su bañera. Al día siguiente, Victor leyó la primera plana del periódico local: «Pellizca y se da baños». Se rio; luego volvió a casa de Bruno y pidió otra hamburguesa.",
+        "por_que": [
+          "Una fecha. *Onze* no admite *l'*.",
+          "Una especialidad, en general. *H* aspirada.",
+          "El de la localidad, conocido por el contexto. *H* muda.",
+          "Refrán: *le hasard fait bien les choses*. *H* aspirada.",
+          "Se presenta por primera vez.",
+          "*Du dîner* la identifica. *H* muda.",
+          "Primera mención. *Hamburger* tiene *h* aspirada.",
+          "Exclamación familiar: ¡qué vergüenza! *H* aspirada.",
+          "La primera página de un periódico: *la une*, sin *l'*.",
+          "*Autre* necesita *un*."
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "draw",
+        "titulo": "Exercice 5 : Une trouvaille",
+        "fr": "Racontez une trouvaille ou une rencontre : présentez les personnes et les objets (un, une), puis parlez-en (le, la). Terminez par une vérité générale (un, le, les).",
+        "es": "Cuente un hallazgo o un encuentro: presente a las personas y los objetos (*un, une*), y después hable de ellos (*le, la*). Termine con una verdad general (*un, le, les*).",
+        "ayuda": "Rédigez ici votre texte (un, une, le, la, l', les, un autre)...",
+        "modelo_fr": "Un soir, dans **un** taxi, j'ai trouvé **un** carnet rouge. **Le** carnet appartenait à **une** violoniste : sur **la** première page, il y avait **un** nom et **une** adresse. **Le** hasard a voulu que **la** violoniste habite dans ma rue. Je lui ai rapporté son carnet, et elle m'a offert **une** place de concert. Depuis, nous prenons **un** café ensemble **le** onze de chaque mois, le jour de notre rencontre. **L'**amitié commence parfois par **un** oubli.",
+        "modelo_es": "Una noche, en un taxi, encontré un cuaderno rojo. El cuaderno pertenecía a una violinista: en la primera página había un nombre y una dirección. El azar quiso que la violinista viviera en mi calle. Le devolví su cuaderno y me regaló una entrada para un concierto. Desde entonces tomamos un café juntos el once de cada mes, el día de nuestro encuentro. La amistad empieza a veces con un olvido."
+      }
+    ]
+  }
+}
