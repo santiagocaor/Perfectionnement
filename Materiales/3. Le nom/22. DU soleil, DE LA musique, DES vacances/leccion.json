@@ -1,0 +1,495 @@
+{
+  "id": "c-05",
+  "subtitulo_es": "El artículo partitivo: cuándo decir *du pain*, *le pain* o *un pain* donde el español dice solo «pan»",
+  "minutos": 45,
+  "tags": ["article partitif", "partitif", "article défini", "article indéfini", "du", "de la", "de l'", "des", "un", "le", "quantité indéfinie", "matière", "sentiments", "qualités", "météo", "musique", "couleurs", "retirer de l'argent"],
+  "tachados": [
+    { "libro": "retirer l'argent", "patrones": ["retirer l'argent"], "nota": "tachado cuando no es todo el dinero" },
+    { "libro": "ressentir la joie", "patrones": ["ressentir la", "ressens la", "ressent la", "ressenti la"] },
+    { "libro": "éprouver le chagrin", "patrones": ["éprouver le", "éprouve le", "éprouvé le"] }
+  ],
+  "intro": [
+    "En español, muchas veces no ponemos nada delante del nombre: «como pan», «tengo fiebre», «escucho jazz». En francés ese hueco casi nunca queda vacío: *je mange du pain, j'ai de la fièvre, j'écoute du jazz*. Es el artículo partitivo, y no tiene equivalente directo en español. Olvidarlo lleva a decir ~~je mange pain~~.",
+    "El segundo error es llenar el hueco con *le* o *la*. *Le pain* es el pan en general, o un pan ya conocido. *Du pain* es una parte, sin decir cuánta. Por eso, en el banco, ~~retirer l'argent~~ suena a llevarse todo el dinero."
+  ],
+  "regla": {
+    "titulo": "Las 4 preguntas que resuelven la duda, y la forma",
+    "puntos": [
+      "**¿Hablo de algo en general, o de algo que ya conocemos?** Artículo definido: *le, la, l', les*. Es lo normal con *aimer, adorer, préférer, détester*.",
+      "**¿Hablo de una cantidad que no preciso?** Si en español puedes añadir «algo de» o «un poco de», usa el partitivo: *du, de la, de l', des*.",
+      "**¿Puedo contarlo: uno, dos, tres?** Una unidad o una pieza entera: *un, une*.",
+      "**¿Añado un detalle que lo hace especial?** *Un, une*: *de la patience*, pero *une patience incroyable*.",
+      "**Forma:** *du* + masculino, *de la* + femenino, *de l'* + vocal o *h* muda, *des* + plural. En frases negativas cambia: lo verás en la lección 23."
+    ]
+  },
+  "contraste_raiz": {
+    "texto": "Donde el español no pone artículo, el francés pone el partitivo:",
+    "pares": [
+      { "es": "Compro arroz.", "fr": "J'achète **du** riz." },
+      { "es": "Tienes suerte.", "fr": "Tu as **de la** chance." },
+      { "es": "Hace viento.", "fr": "Il y a **du** vent." },
+      { "es": "Necesito sacar dinero.", "fr": "Je dois retirer **de l'**argent." },
+      { "es": "Siempre viste de negro.", "fr": "Il porte toujours **du** noir." }
+    ]
+  },
+  "tabla": [
+    { "caso": "Un todo", "estructura": "le, la, les", "color": 1, "criterio": "La cosa en general; gustos y opiniones", "fr": "J'adore **le** chocolat.", "es": "Me encanta el chocolate." },
+    { "caso": "Una parte, masculino", "estructura": "du", "color": 2, "criterio": "Una cantidad sin precisar", "fr": "Je prends **du** chocolat.", "es": "Tomo chocolate." },
+    { "caso": "Una parte, femenino", "estructura": "de la", "color": 2, "criterio": "Una cantidad sin precisar", "fr": "Elle mange **de la** soupe.", "es": "Come sopa." },
+    { "caso": "Una parte, ante vocal", "estructura": "de l'", "color": 2, "criterio": "Masculino o femenino; también ante *h* muda", "fr": "Ajoute **de l'**ail et **de l'**huile.", "es": "Añade ajo y aceite.", "audio": "de l'ail, de l'huile" },
+    { "caso": "Una parte, plural", "estructura": "des", "color": 2, "criterio": "Algunos, no todos", "fr": "Je mange **des** lentilles.", "es": "Como lentejas." },
+    { "caso": "Una idea", "estructura": "le, la, l'", "color": 1, "criterio": "El concepto, fuera de una situación", "fr": "**Le** silence aide à réfléchir.", "es": "El silencio ayuda a pensar." },
+    { "caso": "Su manifestación concreta", "estructura": "du, de la, de l'", "color": 2, "criterio": "La misma idea, en una situación real", "fr": "Il me faut **du** silence pour travailler.", "es": "Necesito silencio para trabajar." },
+    { "caso": "Materias", "estructura": "du, de la, de l'", "color": 2, "criterio": "Todo lo que se mide y no se cuenta", "fr": "Cette région produit **du** coton.", "es": "Esta región produce algodón." },
+    { "caso": "Tiempo atmosférico", "estructura": "il y a du", "color": 2, "criterio": "Sol, viento, niebla, nieve", "fr": "Il y a **du** brouillard et **de la** neige.", "es": "Hay niebla y nieve." },
+    { "caso": "Síntomas", "estructura": "avoir de la, des", "color": 2, "criterio": "Puede haber más o menos", "fr": "Il a **de la** tension et **des** vertiges.", "es": "Tiene la tensión alta y mareos." },
+    { "caso": "Cualidades", "estructura": "avoir du, de la", "color": 2, "criterio": "Se tienen en cierta cantidad", "fr": "Tu as **du** talent.", "es": "Tienes talento." },
+    { "caso": "Sentimientos", "estructura": "ressentir, éprouver + de la", "color": 2, "criterio": "Lo que alguien siente de verdad", "fr": "Elle éprouve **de la** fierté.", "es": "Siente orgullo.", "audio": "éprouver de la fierté" },
+    { "caso": "Sacar dinero", "estructura": "retirer de l'argent", "color": 2, "criterio": "Una parte del dinero de la cuenta", "fr": "Il a retiré **de l'**argent hier.", "es": "Sacó dinero ayer." },
+    { "caso": "Identificar una materia", "estructura": "c'est du, c'est de la", "color": 2, "criterio": "Reconoces algo a partir de una muestra", "fr": "Goûte : c'est **du** miel.", "es": "Prueba: es miel." },
+    { "caso": "Identificar una obra", "estructura": "du + artista", "color": 2, "criterio": "Un fragmento de su obra", "fr": "Écoute, c'est **du** Debussy.", "es": "Escucha, es de Debussy.", "audio": "c'est du Debussy" },
+    { "caso": "Una unidad cualquiera", "estructura": "un, une", "color": 1, "criterio": "Una pieza, sin decir cuál", "fr": "Prends **un** poulet pour dimanche.", "es": "Compra un pollo para el domingo." },
+    { "caso": "Una unidad conocida", "estructura": "le, la, l'", "color": 1, "criterio": "Los dos sabemos cuál es", "fr": "Sors **le** poulet du four.", "es": "Saca el pollo del horno." },
+    { "caso": "Una forma en la materia", "estructura": "du → un", "color": 1, "criterio": "Una pieza con forma propia: ya se puede contar", "fr": "Il a acheté **un** gâteau, et il m'a donné **du** gâteau.", "es": "Compró una tarta y me dio tarta.", "audio": "du gâteau, un gâteau" },
+    { "caso": "Con una precisión", "estructura": "un, une + adjetivo", "color": 1, "criterio": "Un adjetivo o un complemento lo hace único", "fr": "Elle a **une** énergie étonnante.", "es": "Tiene una energía asombrosa.", "audio": "une énergie étonnante" },
+    { "caso": "*Des* que se cuenta", "estructura": "des", "color": 1, "criterio": "Plural de *un*: uno, dos, tres…", "fr": "J'ai reçu **des** lettres.", "es": "Recibí unas cartas." },
+    { "caso": "*Des* que no se cuenta", "estructura": "des", "color": 2, "criterio": "Cierta cantidad", "fr": "Il a fait **des** économies.", "es": "Ahorró dinero." },
+    { "caso": "Una parte y la totalidad", "estructura": "des ≠ les", "color": 2, "criterio": "*Des*: algunos. *Les*: todos", "fr": "**Des** voisins protestent, mais pas tous.", "es": "Hay vecinos que protestan, pero no todos.", "audio": "des voisins, les voisins" }
+  ],
+  "modulos": [
+    {
+      "titulo": "El todo vs. Una parte",
+      "grupos": [
+        {
+          "idea": "**Definido**: la cosa en general, entera. Es lo normal con los verbos de gusto.",
+          "ejemplos": [
+            { "fr": "Je déteste **la** bière.", "es": "Odio la cerveza.", "nota": "Toda la cerveza, en general. Igual que en español." },
+            { "fr": "**Le** poisson est bon pour la santé.", "es": "El pescado es bueno para la salud.", "nota": "Una afirmación general." }
+          ]
+        },
+        {
+          "idea": "**Partitivo**: lo que comes, bebes, compras o haces en una situación.",
+          "ejemplos": [
+            { "fr": "Ils boivent **de la** bière.", "es": "Beben cerveza.", "nota": "Una cantidad, sin decir cuánta. En español, nada." },
+            { "fr": "Ce soir, on mange **du** poisson.", "es": "Esta noche comemos pescado.", "nota": "Una parte de esa materia." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "La idea vs. La experiencia concreta",
+      "grupos": [
+        {
+          "idea": "**Definido**: hablas del concepto.",
+          "ejemplos": [
+            { "fr": "**La** patience s'apprend.", "es": "La paciencia se aprende.", "nota": "La paciencia como idea." },
+            { "fr": "**L'**amour rend aveugle.", "es": "El amor es ciego.", "nota": "Una verdad general." }
+          ]
+        },
+        {
+          "idea": "**Partitivo**: alguien lo tiene, lo siente o lo necesita ahora.",
+          "ejemplos": [
+            { "fr": "Avec lui, il faut **de la** patience.", "es": "Con él hace falta paciencia.", "nota": "Cierta cantidad, en un caso real." },
+            { "fr": "Il ressent **de la** colère.", "es": "Siente ira.", "nota": "Con *ressentir* y *éprouver*, el sentimiento es concreto." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "La materia vs. La pieza",
+      "grupos": [
+        {
+          "idea": "**Partitivo**: una materia sin forma ni límites.",
+          "ejemplos": [
+            { "fr": "Il y a **du** melon au dessert.", "es": "De postre hay melón.", "nota": "Trozos, no una pieza entera." },
+            { "fr": "Cette table, c'est **du** verre.", "es": "Esta mesa es de vidrio.", "nota": "*Du verre*: el material." }
+          ]
+        },
+        {
+          "idea": "**Indefinido**: la materia tiene forma y se puede contar.",
+          "ejemplos": [
+            { "fr": "J'ai acheté **un** melon.", "es": "Compré un melón.", "nota": "La fruta entera." },
+            { "fr": "Il a cassé **un** verre.", "es": "Rompió un vaso.", "nota": "*Un verre*: el objeto. Cambia hasta la traducción." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Sin detalle vs. Con un detalle",
+      "grupos": [
+        {
+          "idea": "**Partitivo**: el nombre va solo.",
+          "ejemplos": [
+            { "fr": "Il y a **du** vent.", "es": "Hace viento.", "nota": "Solo dices que lo hay." }
+          ]
+        },
+        {
+          "idea": "**Indefinido**: un adjetivo o un complemento describe cómo es.",
+          "ejemplos": [
+            { "fr": "Il y a **un** vent terrible.", "es": "Hace un viento terrible.", "nota": "Igual que en español." },
+            { "fr": "Il fait **un** froid de canard.", "es": "Hace un frío que pela.", "nota": "El complemento *de canard* da la intensidad." }
+          ]
+        },
+        {
+          "idea": "**Atención**: si el detalle solo indica el tipo de producto, el partitivo se queda.",
+          "ejemplos": [
+            { "fr": "J'achète **du** pain complet.", "es": "Compro pan integral.", "nota": "Una clase de pan, no una descripción." },
+            { "fr": "Nous buvons **de l'**eau gazeuse.", "es": "Bebemos agua con gas.", "nota": "Una clase de agua. El libro no lo explica, pero lo practica en el ejercicio 2." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Des* vs. *Les*",
+      "grupos": [
+        {
+          "idea": "**Des**: algunos, cierta cantidad.",
+          "ejemplos": [
+            { "fr": "J'ai croisé **des** collègues au marché.", "es": "Me encontré con unos compañeros en el mercado.", "nota": "Algunos de ellos." }
+          ]
+        },
+        {
+          "idea": "**Les**: todos, o un grupo ya conocido.",
+          "ejemplos": [
+            { "fr": "J'ai invité **les** collègues du bureau.", "es": "Invité a los compañeros de la oficina.", "nota": "El grupo entero." }
+          ]
+        }
+      ]
+    }
+  ],
+  "pares": [
+    {
+      "titulo": "Una parte del dinero vs. El dinero conocido",
+      "a": { "fr": "J'ai pris **de l'**argent dans le tiroir.", "es": "Tomé dinero del cajón.", "nota": "una parte" },
+      "b": { "fr": "J'ai pris **l'**argent dans le tiroir.", "es": "Tomé el dinero del cajón.", "nota": "todo lo que había" }
+    },
+    {
+      "titulo": "Un poco de tarta vs. La tarta entera",
+      "a": { "fr": "Il a mangé **du** gâteau.", "es": "Comió tarta.", "nota": "un trozo o varios" },
+      "b": { "fr": "Il a mangé **un** gâteau.", "es": "Se comió una tarta.", "nota": "una pieza entera" }
+    },
+    {
+      "titulo": "El color que gusta vs. El color que se lleva",
+      "a": { "fr": "Elle aime **le** rouge.", "es": "Le gusta el rojo.", "nota": "el color en general" },
+      "b": { "fr": "Elle porte **du** rouge.", "es": "Va vestida de rojo.", "nota": "algo de rojo en la ropa" }
+    },
+    {
+      "titulo": "Tener tiempo vs. Tener tiempo para algo",
+      "a": { "fr": "J'ai **du** temps ce soir.", "es": "Tengo tiempo esta noche.", "nota": "cierta cantidad de tiempo libre" },
+      "b": { "fr": "J'ai **le** temps de lire ce soir.", "es": "Tengo tiempo de leer esta noche.", "nota": "*avoir le temps de* + infinitivo: el tiempo necesario" }
+    },
+    {
+      "titulo": "*Du* partitivo vs. *Du* = *de + le*",
+      "a": { "fr": "Je veux **du** beurre.", "es": "Quiero mantequilla.", "nota": "partitivo: en español, nada" },
+      "b": { "fr": "Le prix **du** beurre augmente.", "es": "El precio de la mantequilla sube.", "nota": "contracción: en español, «de la»" }
+    }
+  ],
+  "extra": [
+    { "fr": "Ce poste demande **de la** rigueur et **de l'**autonomie.", "es": "Este puesto exige rigor y autonomía.", "nota": "en una oferta de trabajo" },
+    { "fr": "Vous avez **de l'**expérience dans ce domaine ?", "es": "¿Tiene experiencia en este campo?", "nota": "en una entrevista" },
+    { "fr": "Il y a **du** monde sur l'autoroute.", "es": "Hay mucha gente en la autopista.", "nota": "*du monde* = bastante gente" },
+    { "fr": "Vous avez **de la** monnaie, s'il vous plaît ?", "es": "¿Tiene cambio, por favor?", "nota": "en una tienda" }
+  ],
+  "alertas": [
+    {
+      "titulo": "Sacar «el dinero» del banco",
+      "mal": ["Je vais retirer l'argent à la banque."],
+      "bien": "Je vais retirer de l'argent à la banque.",
+      "es": "Voy a sacar dinero del banco.",
+      "por_que": "No sacas todo tu dinero, solo una parte. El definido sirve si es una suma ya conocida."
+    },
+    {
+      "titulo": "Usar *la* con *ressentir*",
+      "mal": ["Je voudrais ressentir la joie."],
+      "bien": "Je voudrais ressentir de la joie.",
+      "es": "Quisiera sentir alegría.",
+      "por_que": "No es la idea de alegría, sino la que alguien vive: una manifestación concreta."
+    },
+    {
+      "titulo": "Usar *le* con *éprouver*",
+      "mal": ["On peut éprouver le chagrin sans pleurer."],
+      "bien": "On peut éprouver du chagrin sans pleurer.",
+      "es": "Se puede sentir pena sin llorar.",
+      "por_que": "La misma razón: un sentimiento vivido pide partitivo."
+    },
+    {
+      "titulo": "No poner nada, como en español",
+      "mal": ["Je mange riz tous les jours.", "J'ai fièvre."],
+      "bien": "Je mange du riz tous les jours.",
+      "es": "Como arroz todos los días.",
+      "por_que": "En español el nombre puede ir solo; en francés necesita artículo. También: *j'ai de la fièvre*."
+    },
+    {
+      "titulo": "Usar el partitivo con los gustos",
+      "mal": ["J'aime du café."],
+      "bien": "J'aime le café.",
+      "es": "Me gusta el café.",
+      "por_que": "Un gusto se refiere a la cosa en general. Aquí el español ayuda: pone artículo."
+    },
+    {
+      "titulo": "Traducir «escucho a Bach» palabra por palabra",
+      "mal": ["J'écoute à Bach."],
+      "bien": "J'écoute du Bach.",
+      "es": "Escucho a Bach.",
+      "por_que": "Es una parte de su obra: partitivo delante del nombre. *Écouter* no lleva *à*."
+    },
+    {
+      "titulo": "Dejar el partitivo cuando hay un detalle",
+      "mal": ["Il a de la patience incroyable."],
+      "bien": "Il a une patience incroyable.",
+      "es": "Tiene una paciencia increíble.",
+      "por_que": "El adjetivo describe esa paciencia: pasa a *une*, como en español."
+    },
+    {
+      "titulo": "Separar *de* y *le*",
+      "mal": ["Je prends de le fromage."],
+      "bien": "Je prends du fromage.",
+      "es": "Tomo queso.",
+      "por_que": "La forma masculina es *du*. Delante de vocal, *de l'*: *de l'ail*."
+    }
+  ],
+  "fonetica": {
+    "titulo": "Alerta fonética: *du*, *de*, *des*, *deux*",
+    "intro": "Una sola vocal cambia el sentido, y algunas de ellas no existen en español.",
+    "items": [
+      { "texto": "Du vin", "ipa": "[dy vɛ̃]", "es": "vino", "nota": "[y]: pon la lengua para decir «i» y los labios para decir «u»." },
+      { "texto": "Deux vins", "ipa": "[dø vɛ̃]", "es": "dos vinos", "nota": "[ø]: lengua de «e», labios de «o»." },
+      { "texto": "Des vins", "ipa": "[de vɛ̃]", "es": "unos vinos", "nota": "[e]: como la «e» española." },
+      { "texto": "De l'eau", "ipa": "[də lo]", "es": "agua", "nota": "La *e* de *de* es muy breve; al hablar rápido casi desaparece." },
+      { "texto": "Des huîtres", "ipa": "[de‿zɥitʁ]", "es": "ostras", "nota": "Enlace con [z]: la *h* es muda." }
+    ]
+  },
+  "formulas": [
+    {
+      "emoji": "🌦️",
+      "titulo": "El tiempo: *il y a* + partitivo",
+      "items": [
+        { "fr": "il y a du soleil", "es": "hace sol", "nota": "en español, «hacer» sin artículo" },
+        { "fr": "il y a de l'orage", "es": "hay tormenta", "nota": "también *il y a un orage*: una tormenta concreta" },
+        { "fr": "il y a du verglas", "es": "hay hielo en la carretera", "nota": "en invierno" }
+      ]
+    },
+    {
+      "emoji": "💪",
+      "titulo": "Cualidades: *avoir* + partitivo",
+      "items": [
+        { "fr": "avoir de l'humour", "es": "tener sentido del humor", "nota": "*h* muda: *de l'*" },
+        { "fr": "avoir du goût", "es": "tener buen gusto", "nota": "se sobrentiende «bueno»" },
+        { "fr": "avoir du caractère", "es": "tener carácter", "nota": "personalidad fuerte" },
+        { "fr": "avoir du culot", "es": "tener cara dura", "nota": "familiar" }
+      ]
+    },
+    {
+      "emoji": "❤️",
+      "titulo": "Sentimientos: *ressentir, éprouver* + partitivo",
+      "items": [
+        { "fr": "éprouver de la tendresse", "es": "sentir ternura", "nota": "hacia alguien: *pour*" },
+        { "fr": "ressentir de la fatigue", "es": "sentir cansancio", "nota": "también sensaciones físicas" },
+        { "fr": "éprouver du plaisir", "es": "sentir placer", "nota": "*à* + infinitivo: *à lire*" }
+      ]
+    },
+    {
+      "emoji": "🎨",
+      "titulo": "Colores, materias y artistas",
+      "items": [
+        { "fr": "porter du bleu", "es": "vestir de azul", "nota": "nombre del color" },
+        { "fr": "porter de la soie", "es": "llevar ropa de seda", "nota": "la materia de la ropa" },
+        { "fr": "lire du Balzac", "es": "leer a Balzac", "nota": "una parte de su obra" },
+        { "fr": "c'est de l'or", "es": "es oro", "nota": "identificas la materia" }
+      ]
+    }
+  ],
+  "libro": {
+    "pagina": "63",
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "restaurant",
+        "titulo": "Exercice 1 : Carnivores",
+        "consigna": "Lee el diálogo en el libro y completa con un artículo definido, indefinido o partitivo.",
+        "items": [
+          { "n": "a", "fr": "manger [[un]] bon steak", "es": "comer un buen filete", "por_que": "Hay un adjetivo, *bon*, y es una pieza: indefinido." },
+          { "n": "b", "fr": "acheter [[de l']]autruche", "es": "comprar carne de avestruz", "por_que": "Carne, no el animal entero: *une autruche* sería el ave." },
+          { "n": "c", "fr": "plus tendre que [[le|du]] bœuf", "es": "más tierno que la carne de vaca", "por_que": "Compara con esa carne en general. *Du bœuf* también se dice; el solucionario da *le*." },
+          { "n": "d", "fr": "masser [[la]] viande", "es": "masajear la carne", "por_que": "La carne ya conocida: la que acaba de comprar." },
+          { "n": "e", "fr": "avec [[de l']]huile d'olive", "es": "con aceite de oliva", "por_que": "Una cantidad sin precisar. *D'olive* solo indica el tipo." },
+          { "n": "f", "fr": "c'est [[du]] Mozart ?", "es": "¿es de Mozart?", "por_que": "Identifica una obra a partir de un fragmento." },
+          { "n": "g", "fr": "écouter [[du]] Wagner", "es": "escuchar a Wagner", "por_que": "Una parte de su obra." },
+          { "n": "h", "fr": "quand je cuisine [[de la|la]] viande", "es": "cuando cocino carne", "por_que": "Cualquier carne, cada vez que cocina: partitivo, como el solucionario. *La viande* también es posible, si habla de la carne en general." }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "diamond",
+        "titulo": "Exercice 2 : Le luxe",
+        "consigna": "Lee las respuestas en el libro y completa con un artículo definido, indefinido o partitivo. La pregunta del periodista está resuelta.",
+        "items": [
+          { "n": "Erik a", "fr": "[[le|du]] soleil…", "es": "el sol…", "por_que": "El sol como idea de lujo. *Du soleil* también es natural; el solucionario da *le*." },
+          { "n": "Erik b", "fr": "… [[la|de la]] chaleur", "es": "… el calor", "por_que": "La misma serie: la idea en general." },
+          { "n": "Erik c", "fr": "c'est ça, [[le]] luxe", "es": "eso es el lujo", "por_que": "El lujo como concepto." },
+          { "n": "Erik d", "fr": "il y a [[du]] soleil", "es": "hace sol", "por_que": "Ahora es el tiempo que hace: manifestación concreta." },
+          { "n": "Erik e", "fr": "avoir [[de l']]argent", "es": "tener dinero", "por_que": "Una cantidad, no todo el dinero." },
+          { "n": "Erik f", "fr": "avoir [[un]] toit", "es": "tener un techo", "por_que": "Una unidad." },
+          { "n": "Erik g", "fr": "avoir [[de la]] nourriture", "es": "tener comida", "por_que": "Una materia que no se cuenta." },
+          { "n": "Erik h", "fr": "avoir [[des]] livres", "es": "tener libros", "por_que": "Cierta cantidad, no todos." },
+          { "n": "Jean a", "fr": "pour moi, [[le]] luxe…", "es": "para mí, el lujo…", "por_que": "El concepto." },
+          { "n": "Jean b", "fr": "manger [[du]] caviar", "es": "comer caviar", "por_que": "Una parte de esa materia." },
+          { "n": "Jean c", "fr": "boire [[du]] champagne", "es": "beber champán", "por_que": "Una cantidad sin precisar." },
+          { "n": "Jean d", "fr": "dormir dans [[du|le]] satin", "es": "dormir entre sábanas de satén", "por_que": "La materia de las sábanas. *Dans le satin* también se dice; el solucionario da *du*." },
+          { "n": "Malika a", "fr": "vivre dans [[la]] nature", "es": "vivir en la naturaleza", "por_que": "La naturaleza como un todo." },
+          { "n": "Malika b", "fr": "manger [[des]] fruits frais", "es": "comer fruta fresca", "por_que": "Cierta cantidad. El adjetivo va detrás, así que *des* no cambia." },
+          { "n": "Malika c", "fr": "boire [[de l']]eau de source", "es": "beber agua de manantial", "por_que": "*De source* solo indica el tipo de agua: el partitivo se queda." },
+          { "n": "Malika d", "fr": "faire [[du|un]] feu de bois", "es": "hacer fuego de leña", "por_que": "El solucionario da *du*: un tipo de fuego. *Faire un feu de bois* también es muy frecuente: una hoguera." },
+          { "n": "Malika e", "fr": "allumer [[un]] beau feu de bois", "es": "encender un buen fuego de leña", "por_que": "Con el adjetivo *beau*, indefinido." },
+          { "n": "Bill a", "fr": "avoir [[de l']]espace", "es": "tener espacio", "por_que": "Una cantidad sin precisar." },
+          { "n": "Bill b", "fr": "[[un]] espace assez grand", "es": "un espacio bastante grande", "por_que": "El adjetivo *grand* lo describe: indefinido." },
+          { "n": "Bill c", "fr": "recevoir [[des]] amis", "es": "recibir a amigos", "por_que": "Algunos amigos, no todos." },
+          { "n": "Bill d", "fr": "faire [[de la]] musique", "es": "tocar música", "por_que": "Una actividad concreta, en cierta cantidad." },
+          { "n": "Bill e", "fr": "écouter [[du]] rock", "es": "escuchar rock", "por_que": "Una parte de esa música." },
+          { "n": "Bill f", "fr": "écouter [[du]] Bach", "es": "escuchar a Bach", "por_que": "Una parte de su obra." },
+          { "n": "Bill g", "fr": "écouter [[de la]] salsa", "es": "escuchar salsa", "por_que": "*La salsa*: femenino." }
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "chat",
+        "titulo": "Exercice 2 : Le luxe (suite)",
+        "fr": "Et pour vous, qu'est-ce que le luxe ? Répondez en quelques phrases.",
+        "es": "Y para usted, ¿qué es el lujo? Responda en unas frases.",
+        "ayuda": "Pour moi, le luxe, c'est…",
+        "modelo_fr": "Pour moi, **le** luxe, c'est **le** temps. Je voudrais avoir **du** temps chaque matin pour boire **du** thé et écouter **du** jazz. Je n'ai pas envie d'une grande maison : **un** petit balcon, **des** plantes et **de la** lumière me suffisent.",
+        "modelo_es": "Para mí, el lujo es el tiempo. Me gustaría tener tiempo cada mañana para beber té y escuchar jazz. No quiero una casa grande: me bastan un balcón pequeño, unas plantas y luz."
+      },
+      {
+        "tipo": "frases",
+        "icono": "poll",
+        "titulo": "Exercice 3 : Répondez au sondage",
+        "consigna": "Lee las preguntas en el libro. Aquí tienes respuestas posibles: escribe el artículo. Fíjate en las parejas 3 y 4, y 5 y 6.",
+        "items": [
+          { "n": "1", "fr": "On mange [[des]] tartines.", "es": "Se comen tostadas.", "por_que": "Cierta cantidad. *Du café* está resuelto en el libro." },
+          { "n": "2", "fr": "On mange [[de la]] viande en sauce.", "es": "Se come carne en salsa.", "por_que": "Una parte. *En sauce* solo indica el tipo de plato." },
+          { "n": "3", "fr": "J'aime [[le]] violet.", "es": "Me gusta el violeta.", "por_que": "Un gusto: el color en general." },
+          { "n": "4", "fr": "Aujourd'hui, je porte [[du]] gris.", "es": "Hoy voy de gris.", "por_que": "Algo de gris en la ropa: manifestación concreta." },
+          { "n": "5", "fr": "deux matières utiles : [[le]] verre et l'acier", "es": "dos materias útiles: el vidrio y el acero", "por_que": "Se nombra la materia en general. Con el verbo cambia: *j'utilise du verre*." },
+          { "n": "6", "fr": "Je porte [[du]] lin.", "es": "Llevo ropa de lino.", "por_que": "La materia concreta de la ropa." },
+          { "n": "7", "fr": "J'écoute surtout [[du]] reggae.", "es": "Escucho sobre todo reggae.", "por_que": "Una parte de esa música." },
+          { "n": "8", "fr": "Il doit avoir [[de la]] rigueur.", "es": "Debe tener rigor.", "por_que": "Una cualidad que se tiene en cierta cantidad." },
+          { "n": "9", "fr": "Je ressens [[de l']]indignation.", "es": "Siento indignación.", "por_que": "Un sentimiento vivido, delante de vocal." }
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "edit_note",
+        "titulo": "Exercice 3 : Répondez au sondage (suite)",
+        "fr": "Répondez maintenant aux questions du livre avec vos propres réponses.",
+        "es": "Responda ahora a las preguntas del libro con sus propias respuestas.",
+        "ayuda": "Dans mon pays, le matin, on boit…",
+        "modelo_fr": "Dans mon pays, le matin, on boit **du** chocolat chaud et on mange **des** œufs. À un mariage, il y a **du** poulet, **du** riz et **un** énorme gâteau. J'aime **le** jaune, mais aujourd'hui je porte **du** marron. J'utilise souvent **du** papier, **du** plastique, **du** bois et **de l'**aluminium. Je porte **du** coton et **du** cuir. J'écoute **de la** cumbia et **du** Ravel. Un bon professeur doit avoir **de la** curiosité et **du** calme. Face à l'injustice, j'éprouve **de la** révolte.",
+        "modelo_es": "En mi país, por la mañana se bebe chocolate caliente y se comen huevos. En una boda hay pollo, arroz y una tarta enorme. Me gusta el amarillo, pero hoy voy de marrón. Uso a menudo papel, plástico, madera y aluminio. Llevo ropa de algodón y de cuero. Escucho cumbia y a Ravel. Un buen profesor debe tener curiosidad y calma. Ante la injusticia, siento indignación."
+      }
+    ]
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "checklist",
+        "titulo": "Exercice 1 : Discrimination binaire simple",
+        "consigna": "Choisissez l'option correcte entre les deux propositions.",
+        "consigna_es": "Elige la opción correcta entre las dos propuestas.",
+        "items": [
+          { "fr": "Attends-moi, je vais retirer [[de l']]argent au distributeur.", "es": "Espérame, voy a sacar dinero del cajero.", "por_que": "Una parte de tu dinero, no todo.", "opciones": "l' / de l'" },
+          { "fr": "Mon frère adore [[le]] chocolat noir.", "es": "A mi hermano le encanta el chocolate negro.", "por_que": "Un gusto: la cosa en general.", "opciones": "du / le" },
+          { "fr": "Roulez doucement, il y a [[du]] brouillard.", "es": "Conduzca despacio, hay niebla.", "por_que": "El tiempo que hace: partitivo.", "opciones": "le / du" },
+          { "fr": "En voyant ces photos, je ressens [[de la]] tendresse.", "es": "Al ver estas fotos, siento ternura.", "por_que": "Un sentimiento vivido, con *ressentir*.", "opciones": "la / de la" },
+          { "fr": "Quand son chien est mort, il a éprouvé [[du]] chagrin.", "es": "Cuando murió su perro, sintió pena.", "por_que": "Un sentimiento vivido, con *éprouver*.", "opciones": "le / du" },
+          { "fr": "Cette tache rouge, c'est [[de la]] confiture.", "es": "Esta mancha roja es mermelada.", "por_que": "Identificas una materia a partir de una muestra.", "opciones": "une / de la" },
+          { "fr": "Cette infirmière a [[une]] patience extraordinaire.", "es": "Esta enfermera tiene una paciencia extraordinaria.", "por_que": "El adjetivo describe esa paciencia: indefinido.", "opciones": "de la / une" },
+          { "fr": "Écoute, ce morceau, c'est [[du]] Ravel.", "es": "Escucha, esta pieza es de Ravel.", "por_que": "Un fragmento de su obra.", "opciones": "le / du" },
+          { "fr": "[[Le]] silence est parfois la meilleure réponse.", "es": "A veces el silencio es la mejor respuesta.", "por_que": "El silencio como idea.", "opciones": "Du / Le" },
+          { "fr": "Où est [[le]] fromage que j'ai acheté hier ?", "es": "¿Dónde está el queso que compré ayer?", "por_que": "Un queso ya identificado.", "opciones": "du / le" },
+          { "fr": "Il a mangé [[un]] gâteau entier à lui tout seul !", "es": "¡Se comió una tarta entera él solo!", "por_que": "Una pieza completa: se cuenta.", "opciones": "du / un" },
+          { "fr": "Le bébé a [[de la]] fièvre depuis hier soir.", "es": "El bebé tiene fiebre desde anoche.", "por_que": "Un síntoma, sin decir cuánta fiebre.", "opciones": "une / de la" },
+          { "fr": "En parlant chaque jour, tu feras [[des]] progrès.", "es": "Si hablas todos los días, harás progresos.", "por_que": "Cierta cantidad, no la totalidad.", "opciones": "les / des" },
+          { "fr": "Pour la sauce, il faut [[du]] vin rouge : un demi-litre environ.", "es": "Para la salsa hace falta vino tinto: medio litro, más o menos.", "por_que": "*Rouge* solo indica el tipo: el partitivo se queda.", "opciones": "un / du" }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "edit",
+        "titulo": "Exercice 2 : L'article juste",
+        "consigna": "Complétez avec : **le, la, les, un, une, du, de la, de l'**.",
+        "consigna_es": "Completa con los artículos propuestos. Algunos se usan varias veces.",
+        "items": [
+          { "fr": "Chut, le bébé dort et tu fais [[du]] bruit !", "es": "¡Shh, el bebé duerme y estás haciendo ruido!", "por_que": "Ruido real, en cierta cantidad." },
+          { "fr": "Pour une vinaigrette, il faut [[de l']]huile et du vinaigre.", "es": "Para una vinagreta hacen falta aceite y vinagre.", "por_que": "Una materia, delante de *h* muda." },
+          { "fr": "[[La]] patience est une qualité rare.", "es": "La paciencia es una cualidad poco común.", "por_que": "La paciencia como idea." },
+          { "fr": "Pour garder trois enfants, il faut avoir [[de la]] patience.", "es": "Para cuidar a tres niños hay que tener paciencia.", "por_que": "La misma cualidad, en una situación concreta." },
+          { "fr": "Tu as gagné deux fois ? Tu as [[de la]] chance !", "es": "¿Has ganado dos veces? ¡Qué suerte tienes!", "por_que": "*Avoir de la chance*: el español no pone artículo." },
+          { "fr": "Au bureau, elle porte toujours [[du]] noir.", "es": "En la oficina siempre va de negro.", "por_que": "Algo de negro en la ropa." },
+          { "fr": "Ma couleur préférée, c'est [[le]] bleu.", "es": "Mi color preferido es el azul.", "por_que": "El color en general." },
+          { "fr": "En voiture, nous écoutons souvent [[du]] Chopin.", "es": "En el coche escuchamos a menudo a Chopin.", "por_que": "Una parte de su obra." },
+          { "fr": "Au dessert, il a pris [[une]] orange et deux kiwis.", "es": "De postre tomó una naranja y dos kiwis.", "por_que": "Una pieza de fruta: se cuenta, como los dos kiwis." },
+          { "fr": "Il fait [[un]] soleil magnifique ce matin.", "es": "Esta mañana hace un sol magnífico.", "por_que": "El adjetivo *magnifique* pide indefinido." },
+          { "fr": "En général, [[les]] enfants dorment plus que les adultes.", "es": "En general, los niños duermen más que los adultos.", "por_que": "Todos los niños: la totalidad." },
+          { "fr": "J'ai commandé un café et une eau. [[Le]] café était froid.", "es": "Pedí un café y un agua. El café estaba frío.", "por_que": "Ya sabemos de qué café se trata." },
+          { "fr": "Cette bague est très chère : c'est [[de l']]or massif.", "es": "Este anillo es muy caro: es oro macizo.", "por_que": "Identificas la materia. *Massif* solo indica el tipo." },
+          { "fr": "Elle a [[du]] courage : elle dit toujours la vérité.", "es": "Tiene valor: siempre dice la verdad.", "por_que": "Una cualidad que se tiene en cierta cantidad." }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "outdoor_grill",
+        "titulo": "Exercice 3 : Le pique-nique",
+        "consigna": "Complétez le message avec : **le, la, un, une, du, de la, de l', des**. Certains mots servent plusieurs fois.",
+        "consigna_es": "Completa el mensaje con las palabras propuestas. Algunas se usan varias veces.",
+        "fr": "Salut Karim ! Bonne nouvelle pour notre pique-nique : demain, il y aura [[du]] soleil. Il nous faudra [[de l']]eau pour tout le monde et [[du]] sel pour les tomates ; tu peux t'en occuper ? Moi, je prépare [[une]] énorme salade et [[un]] gâteau aux pommes. Sophie adore [[le]] fromage : elle apportera donc [[du]] comté, avec [[des]] raisins. Paul viendra avec sa guitare, alors nous aurons [[de la]] musique. Je dois encore retirer [[de l']]argent, parce que [[la]] boulangerie de ma rue ne prend pas la carte. À demain !",
+        "es": "¡Hola, Karim! Buenas noticias para nuestro pícnic: mañana hará sol. Necesitaremos agua para todos y sal para los tomates; ¿puedes encargarte tú? Yo preparo una ensalada enorme y una tarta de manzana. A Sophie le encanta el queso, así que traerá comté y uvas. Paul vendrá con su guitarra, así que tendremos música. Todavía tengo que sacar dinero, porque la panadería de mi calle no acepta tarjeta. ¡Hasta mañana!",
+        "por_que": [
+          "El tiempo que hará: partitivo.",
+          "Una cantidad sin precisar, delante de vocal.",
+          "Una materia que no se cuenta.",
+          "Una ensalada, descrita con *énorme*: indefinido.",
+          "Una pieza entera.",
+          "Un gusto: el queso en general.",
+          "Una parte de ese queso.",
+          "Cierta cantidad de uvas.",
+          "Música real, en una situación concreta.",
+          "Una parte del dinero, no todo.",
+          "Una panadería identificada: la de su calle."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "landscape",
+        "titulo": "Exercice 4 : Une nuit en montagne",
+        "consigna": "Complétez avec : **la peur, de la peur, une peur, le courage, du courage, un courage, l'espoir, de l'espoir, du fromage, un fromage**.",
+        "consigna_es": "Completa el relato con las palabras propuestas. Cada una se usa una sola vez.",
+        "fr": "Je suis secouriste en montagne depuis vingt ans. On me demande souvent si [[la peur]] disparaît avec l'expérience. Non : avant chaque sortie, je ressens encore [[de la peur]], comme tout le monde. Mais une nuit d'hiver, j'ai eu [[une peur]] terrible. Un skieur était tombé dans une crevasse et notre radio ne marchait plus. Ma collègue Inès a montré [[un courage]] exceptionnel : elle est descendue seule jusqu'à lui. Moi, il m'a fallu [[du courage]] pour tenir la corde pendant trois heures. Tant que le blessé répondait, il y avait [[de l'espoir]]. On dit que [[l'espoir]] fait vivre ; cette nuit-là, je l'ai compris. À l'aube, nous étions tous au refuge. Le gardien a mis [[du fromage]] râpé dans notre soupe, puis il m'a donné [[un fromage]] entier pour ma famille. Depuis, je sais que [[le courage]] n'est pas l'absence de peur : c'est la décision d'avancer.",
+        "es": "Soy rescatista de montaña desde hace veinte años. A menudo me preguntan si el miedo desaparece con la experiencia. No: antes de cada salida todavía siento miedo, como todo el mundo. Pero una noche de invierno pasé un miedo terrible. Un esquiador había caído en una grieta y nuestra radio ya no funcionaba. Mi compañera Inès mostró un valor excepcional: bajó sola hasta él. A mí me hizo falta valor para sujetar la cuerda durante tres horas. Mientras el herido respondía, había esperanza. Dicen que la esperanza da vida; aquella noche lo entendí. Al amanecer estábamos todos en el refugio. El guarda puso queso rallado en nuestra sopa y luego me dio un queso entero para mi familia. Desde entonces sé que el valor no es la ausencia de miedo: es la decisión de avanzar.",
+        "por_que": [
+          "El miedo como idea.",
+          "Un sentimiento vivido, con *ressentir*.",
+          "Con el adjetivo *terrible*: indefinido.",
+          "Con el adjetivo *exceptionnel*: indefinido.",
+          "Cierta cantidad de valor, en una situación concreta.",
+          "Una esperanza real, con *il y avait*.",
+          "Una verdad general: *l'espoir fait vivre* es un refrán.",
+          "Una materia. *Râpé* solo indica el tipo.",
+          "Una pieza completa: *entier*.",
+          "El valor como idea: el narrador lo define."
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "draw",
+        "titulo": "Exercice 5 : Votre dimanche idéal",
+        "fr": "Racontez votre dimanche idéal : le temps qu'il fait, ce que vous mangez et buvez, la musique que vous écoutez et ce que vous ressentez. Dites aussi ce que vous aimez en général.",
+        "es": "Cuente su domingo ideal: el tiempo que hace, lo que come y bebe, la música que escucha y lo que siente. Diga también lo que le gusta en general.",
+        "ayuda": "Rédigez ici votre texte (le, la, les, un, une, du, de la, de l', des)...",
+        "modelo_fr": "Mon dimanche idéal commence tard. Il y a **du** soleil, mais aussi **un** petit vent frais. J'aime **le** calme du matin : je bois **du** café, je mange **des** crêpes avec **de la** confiture et j'écoute **du** Satie. Vers midi, **des** amis arrivent avec **un** gros melon et **du** jambon. L'après-midi, nous marchons au bord de la mer. Il faut **de l'**énergie, parce que le chemin est long ! Le soir, je ressens **de la** fatigue, mais surtout **une** joie très simple. Pour moi, **le** bonheur, c'est avoir **du** temps pour les gens que j'aime.",
+        "modelo_es": "Mi domingo ideal empieza tarde. Hace sol, pero también un vientecito fresco. Me gusta la calma de la mañana: bebo café, como crepes con mermelada y escucho a Satie. Hacia el mediodía llegan unos amigos con un melón grande y jamón. Por la tarde caminamos a la orilla del mar. ¡Hace falta energía, porque el camino es largo! Por la noche siento cansancio, pero sobre todo una alegría muy sencilla. Para mí, la felicidad es tener tiempo para la gente que quiero."
+      }
+    ]
+  }
+}
