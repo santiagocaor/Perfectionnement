@@ -302,9 +302,9 @@ const COURS_DATA = {
           title: "LE ciel, LE soleil, LA mer",
           subtitle: "Le genre du nom (masculin / féminin)",
           page: "68",
-          status: "planned",
-          url: "Clases/c08-genre-du-nom.html",
-          tags: ["genre", "masculin", "féminin"]
+          status: "ready",
+          url: "Clases/c-le-nom/25-le-ciel-le-soleil-la-mer/25-le-ciel-le-soleil-la-mer.html",
+          tags: ["genre", "masculin", "féminin", "le ou la", "un ou une", "terminaisons", "suffixes", "-age", "-tion", "-eur", "-ette", "double genre", "homophones", "le poste", "la poste", "le tour", "la tour", "accord de l'adjectif"]
         },
         {
           id: "c-09",
