@@ -329,12 +329,12 @@ const COURS_DATA = {
         {
           id: "c-11",
           num: "28",
-          title: "UN PETIT commerçant, un commerçant PETIT...",
+          title: "Un PETIT commerçant, un commerçant PETIT",
           subtitle: "La place des adjectifs et particularités",
-          page: "76-77",
-          status: "planned",
-          url: "Clases/c11-place-des-adjectifs.html",
-          tags: ["adjectifs", "place", "sens"]
+          page: "76-79",
+          status: "ready",
+          url: "Clases/c-le-nom/28-un-petit-commercant-un-commercant-petit/28-un-petit-commercant-un-commercant-petit.html",
+          tags: ["adjectifs", "place", "sens", "place des adjectifs", "avant le nom", "après le nom", "changement de sens", "ancien", "grand", "petit", "pauvre", "propre", "seul", "drôle de", "premier", "dernier", "prochain", "bel", "vieil", "nouvel", "liaison", "h aspiré", "accord"]
         },
         {
           id: "c-rec-3",
