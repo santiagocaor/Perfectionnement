@@ -30,7 +30,7 @@
 
 11\. **À midi, LE matin, DU lundi AU jeudi** - L'heure, le moment, l'intervalle
 
-12\. **CHAQUE jour, TOUS les trois jours** - La fréquence
+12\. **CHAQUE jour, TOUS les jours, TOUS les trois jours** - La fréquence
 
 13\. **AN/ANNÉE, JOUR/JOURNÉE** - Unités de temps
 
