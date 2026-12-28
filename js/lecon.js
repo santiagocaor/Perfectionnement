@@ -50,6 +50,13 @@ let isAudioPaused = false;
 let activeSpeechElement = null;
 let currentUtterance = null;
 
+// Siècles : certaines voix lisent « XXe » lettre par lettre ; « 20e » est toujours lu « vingtième »
+function siecleParle(texte) {
+  const valeurs = { I: 1, V: 5, X: 10 };
+  return texte.replace(/(?<![\p{L}\d])([IVX]+)(e|er)(?![\p{L}\d])/gu, (_, romain, fin) =>
+    [...romain].reduce((n, c, i, t) => n + (valeurs[c] < (valeurs[t[i + 1]] || 0) ? -valeurs[c] : valeurs[c]), 0) + fin);
+}
+
 function speakText(text, elem) {
   if ('speechSynthesis' in window) {
     window.speechSynthesis.cancel();
@@ -57,7 +64,7 @@ function speakText(text, elem) {
     window.speechSynthesis.resume();
     isAudioPaused = false;
 
-    const utterance = new SpeechSynthesisUtterance(text);
+    const utterance = new SpeechSynthesisUtterance(siecleParle(text));
     currentUtterance = utterance;
     utterance.lang = 'fr-FR';
     utterance.rate = currentSpeed;

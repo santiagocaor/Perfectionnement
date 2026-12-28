@@ -1,0 +1,1287 @@
+{
+  "id": "b-01",
+  "subtitulo_es": "Fechas, años, décadas, siglos, estaciones y meses: *le, en, dans les, au, début, mi-, fin*",
+  "minutos": 45,
+  "tags": [
+    "date",
+    "jour",
+    "mois",
+    "année",
+    "décennie",
+    "siècle",
+    "saison",
+    "époque",
+    "le",
+    "en",
+    "au",
+    "dans les",
+    "au cours de",
+    "début",
+    "fin",
+    "mi-",
+    "milieu",
+    "moitié",
+    "avenir",
+    "passé"
+  ],
+  "tachados": [
+    {
+      "libro": "dans les années vingtième",
+      "patrones": [
+        "années vingtième",
+        "années trentième",
+        "années cinquantième",
+        "années soixantième"
+      ]
+    },
+    {
+      "libro": "À l'Antiquité",
+      "patrones": [
+        "à l'Antiquité"
+      ]
+    },
+    {
+      "libro": "au passé (en el pasado)",
+      "patrones": [],
+      "nota": "correcto para la conjugación, tachado para «en el pasado»"
+    },
+    {
+      "libro": "pendant les dernières années",
+      "patrones": [
+        "pendant les dernières",
+        "pendant les derniers",
+        "pendant les prochaines",
+        "pendant les prochains"
+      ]
+    },
+    {
+      "libro": "au cours des derniers 2 ans",
+      "patrones": [
+        "derniers 2",
+        "derniers deux",
+        "dernières deux",
+        "dernières trois",
+        "dernières cinq",
+        "derniers trois"
+      ]
+    },
+    {
+      "libro": "début de mars",
+      "patrones": [
+        "début de mars",
+        "début de juin",
+        "début de janvier"
+      ]
+    },
+    {
+      "libro": "fin d'avril",
+      "patrones": [
+        "fin d'avril",
+        "fin de juin",
+        "fin d'août"
+      ]
+    },
+    {
+      "libro": "à la moitié de juin",
+      "patrones": [
+        "moitié de juin",
+        "moitié de mars",
+        "moitié de mai"
+      ]
+    }
+  ],
+  "intro": [
+    "«En 1922, en los años veinte, en el siglo XX, en primavera». El español lo resuelve todo con «en». El francés cambia de palabra según el tamaño del periodo: *en 1922*, *dans les années vingt*, *au XXe siècle*, *au printemps*.",
+    "La segunda trampa está en los meses. «A principios de marzo» se queda en dos palabras: *début mars*, sin preposición ni *de*. Y «mitad» se divide en dos: *milieu* o *mi-* para un punto en el tiempo o en el espacio, *moitié* para una cantidad."
+  ],
+  "regla": {
+    "titulo": "Las 4 preguntas que resuelven la duda",
+    "puntos": [
+      "**¿Es un día?** *Le*: *le 2 mai*. Después de *hier, aujourd'hui, demain*, sin artículo: *demain, 8 mai*.",
+      "**¿Es un año, un mes o una estación?** *En*: *en 1964, en mars, en été*. Única excepción: *au printemps*.",
+      "**¿Es una década o un siglo?** *Dans les années vingt*, pero *au XXe siècle*.",
+      "**¿Es una parte del mes?** *Début mars, mi-mars, fin mars*: directamente delante del mes."
+    ]
+  },
+  "contraste_raiz": {
+    "texto": "El mismo «en» del español, cuatro soluciones en francés:",
+    "pares": [
+      {
+        "es": "Nació **en** 1964.",
+        "fr": "Il est né **en** 1964."
+      },
+      {
+        "es": "Nació **en los** años sesenta.",
+        "fr": "Il est né **dans les** années soixante."
+      },
+      {
+        "es": "Nació **en el** siglo XX.",
+        "fr": "Il est né **au** XXe siècle."
+      },
+      {
+        "es": "Nació **en** primavera.",
+        "fr": "Il est né **au** printemps."
+      }
+    ]
+  },
+  "tabla": [
+    {
+      "caso": "Un día",
+      "estructura": "le",
+      "color": 1,
+      "criterio": "Con o sin día de la semana. El primero de mes es *le premier*; los demás, *le deux, le trois*",
+      "fr": "Le contrat commence **le** lundi 4 mars.",
+      "es": "El contrato empieza el lunes 4 de marzo."
+    },
+    {
+      "caso": "Después de *hier, aujourd'hui, demain*",
+      "estructura": "sin artículo",
+      "color": 1,
+      "criterio": "También con *avant-hier* y *après-demain*. La fecha va entre comas",
+      "fr": "**Demain, 12 juin**, le magasin sera fermé.",
+      "es": "Mañana, 12 de junio, la tienda estará cerrada.",
+      "audio": "demain, 12 juin"
+    },
+    {
+      "caso": "Un año",
+      "estructura": "en",
+      "color": 1,
+      "criterio": "Sin artículo",
+      "fr": "Ils se sont mariés **en** 1998.",
+      "es": "Se casaron en 1998."
+    },
+    {
+      "caso": "Una década",
+      "estructura": "dans les années",
+      "color": 2,
+      "criterio": "El número no cambia: *vingt, trente, quarante*. También en cifras: *les années 80*",
+      "fr": "On dansait le twist **dans les** années soixante.",
+      "es": "En los años sesenta se bailaba el twist."
+    },
+    {
+      "caso": "Un siglo",
+      "estructura": "au",
+      "color": 2,
+      "criterio": "El siglo se lee como ordinal: *vingtième*",
+      "fr": "La télévision est née **au** XXe siècle.",
+      "es": "La televisión nació en el siglo XX."
+    },
+    {
+      "caso": "El siglo pasado",
+      "estructura": "au siècle dernier",
+      "color": 2,
+      "criterio": "Igual: *au siècle prochain*",
+      "fr": "Cette usine a fermé **au** siècle **dernier**.",
+      "es": "Esta fábrica cerró en el siglo pasado."
+    },
+    {
+      "caso": "El Renacimiento, la Edad Media",
+      "estructura": "à la / au",
+      "color": 2,
+      "criterio": "*À la Renaissance, au Moyen Âge*",
+      "fr": "**Au** Moyen Âge, peu de gens savaient lire.",
+      "es": "En la Edad Media poca gente sabía leer.",
+      "audio": "à la Renaissance, au Moyen Âge"
+    },
+    {
+      "caso": "La Antigüedad",
+      "estructura": "dans l'Antiquité",
+      "color": 2,
+      "criterio": "La excepción: *dans*",
+      "fr": "**Dans l'**Antiquité, Marseille était un port grec.",
+      "es": "En la Antigüedad, Marsella era un puerto griego."
+    },
+    {
+      "caso": "El futuro",
+      "estructura": "dans l'avenir / à l'avenir",
+      "color": 1,
+      "criterio": "Las dos formas valen, con un matiz: *à l'avenir* suele significar «de ahora en adelante»",
+      "fr": "**Dans l'avenir**, nous travaillerons peut-être moins.",
+      "es": "En el futuro quizás trabajemos menos.",
+      "audio": "dans l'avenir, à l'avenir"
+    },
+    {
+      "caso": "El pasado",
+      "estructura": "dans le passé",
+      "color": 1,
+      "criterio": "*Au passé* y *au futur* hablan solo de conjugación",
+      "fr": "**Dans le passé**, ce quartier était un village.",
+      "es": "En el pasado, este barrio era un pueblo."
+    },
+    {
+      "caso": "Con *dernier, passé, prochain*, en plural",
+      "estructura": "au cours de",
+      "color": 2,
+      "criterio": "Mejor que *pendant*. Con artículo: *au cours des*",
+      "fr": "Il a beaucoup plu **au cours des** derniers mois.",
+      "es": "Ha llovido mucho en los últimos meses.",
+      "audio": "au cours des derniers mois"
+    },
+    {
+      "caso": "Con un número",
+      "estructura": "au cours des 2 dernières années",
+      "color": 2,
+      "criterio": "El número va **antes** de *dernières* o *prochaines*",
+      "fr": "J'ai changé d'adresse trois fois **au cours des cinq dernières** années.",
+      "es": "He cambiado de dirección tres veces en los últimos cinco años."
+    },
+    {
+      "caso": "Una estación",
+      "estructura": "en",
+      "color": 1,
+      "criterio": "*En été, en automne, en hiver*",
+      "fr": "**En** automne, la forêt devient rouge.",
+      "es": "En otoño el bosque se vuelve rojo.",
+      "audio": "en été, en automne, en hiver"
+    },
+    {
+      "caso": "La primavera",
+      "estructura": "au printemps",
+      "color": 2,
+      "criterio": "Empieza por consonante",
+      "fr": "Les cerisiers fleurissent **au** printemps.",
+      "es": "Los cerezos florecen en primavera."
+    },
+    {
+      "caso": "Una estación con una precisión",
+      "estructura": "l'été dernier",
+      "color": 1,
+      "criterio": "Artículo sin preposición: *l'hiver 1956*. La primavera conserva *au*: *au printemps prochain*",
+      "fr": "**L'automne dernier**, nous avons repeint la maison.",
+      "es": "El otoño pasado volvimos a pintar la casa."
+    },
+    {
+      "caso": "Una costumbre, en verano o en invierno",
+      "estructura": "l'été, l'hiver",
+      "color": 1,
+      "criterio": "También se puede decir *en été, en hiver*",
+      "fr": "**L'hiver**, je vais au bureau en métro.",
+      "es": "En invierno voy a la oficina en metro."
+    },
+    {
+      "caso": "Un mes",
+      "estructura": "en / au mois de",
+      "color": 1,
+      "criterio": "*En avril* o *au mois d'avril*",
+      "fr": "Elle passe son examen **en** avril.",
+      "es": "Se examina en abril.",
+      "audio": "en avril, au mois d'avril"
+    },
+    {
+      "caso": "Principio de mes",
+      "estructura": "début",
+      "color": 2,
+      "criterio": "O *au début du mois de mars*",
+      "fr": "Les travaux commencent **début** mars.",
+      "es": "Las obras empiezan a principios de marzo."
+    },
+    {
+      "caso": "Mediados de mes",
+      "estructura": "mi-",
+      "color": 2,
+      "criterio": "O *à la mi-avril, au milieu du mois d'avril*. Siempre con guion",
+      "fr": "Le festival a lieu **mi-**avril.",
+      "es": "El festival se celebra a mediados de abril.",
+      "audio": "mi-avril, à la mi-avril"
+    },
+    {
+      "caso": "Final de mes",
+      "estructura": "fin",
+      "color": 2,
+      "criterio": "O *à la fin du mois de juin, à la fin juin*",
+      "fr": "L'école se termine **fin** juin.",
+      "es": "El colegio termina a finales de junio."
+    },
+    {
+      "caso": "Un punto en el centro",
+      "estructura": "le milieu, mi-",
+      "color": 1,
+      "criterio": "Lugar o tiempo",
+      "fr": "Il s'est arrêté **au milieu** de la phrase.",
+      "es": "Se detuvo en mitad de la frase.",
+      "audio": "le milieu"
+    },
+    {
+      "caso": "Una cantidad",
+      "estructura": "la moitié",
+      "color": 2,
+      "criterio": "Una de dos partes iguales",
+      "fr": "**La moitié** des invités sont en retard.",
+      "es": "La mitad de los invitados llega tarde."
+    }
+  ],
+  "modulos": [
+    {
+      "titulo": "*En* vs. *Dans les* vs. *Au*",
+      "grupos": [
+        {
+          "idea": "__En__: un año concreto.",
+          "ejemplos": [
+            {
+              "fr": "Mes parents ont acheté cette maison **en** 1987.",
+              "es": "Mis padres compraron esta casa en 1987.",
+              "nota": "Un año, sin artículo."
+            }
+          ]
+        },
+        {
+          "idea": "__Dans les années__: una década.",
+          "ejemplos": [
+            {
+              "fr": "Tout le monde fumait au bureau **dans les** années soixante-dix.",
+              "es": "En los años setenta todo el mundo fumaba en la oficina.",
+              "nota": "El número queda invariable."
+            }
+          ]
+        },
+        {
+          "idea": "__Au__: un siglo.",
+          "ejemplos": [
+            {
+              "fr": "La photographie est née **au** XIXe siècle.",
+              "es": "La fotografía nació en el siglo XIX.",
+              "nota": "*Au dix-neuvième siècle*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*En été* vs. *L'été dernier*",
+      "grupos": [
+        {
+          "idea": "__En__: la estación en general.",
+          "ejemplos": [
+            {
+              "fr": "**En** été, la ville se vide.",
+              "es": "En verano la ciudad se vacía.",
+              "nota": "*L'été* también sería posible."
+            },
+            {
+              "fr": "Elle se marie **au** printemps.",
+              "es": "Se casa en primavera.",
+              "nota": "La excepción: *au*."
+            }
+          ]
+        },
+        {
+          "idea": "**Con una precisión** desaparece *en*.",
+          "ejemplos": [
+            {
+              "fr": "**L'hiver dernier**, la rivière a gelé.",
+              "es": "El invierno pasado se heló el río.",
+              "nota": "*Dernier* precisa cuál."
+            },
+            {
+              "fr": "Ils se sont connus **l'été** 2015.",
+              "es": "Se conocieron en el verano de 2015.",
+              "nota": "El año va sin *de*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Début mars* vs. *Au début du mois de mars*",
+      "grupos": [
+        {
+          "idea": "**Forma corta**: sin artículo y sin *de*.",
+          "ejemplos": [
+            {
+              "fr": "Je vous rappelle **début** février.",
+              "es": "Le vuelvo a llamar a principios de febrero.",
+              "nota": "La más frecuente en el trabajo."
+            },
+            {
+              "fr": "Le rapport sera prêt **fin** octobre.",
+              "es": "El informe estará listo a finales de octubre.",
+              "nota": "*Fin* + mes."
+            }
+          ]
+        },
+        {
+          "idea": "**Forma larga**: con *du mois de*.",
+          "ejemplos": [
+            {
+              "fr": "Je vous rappelle **au début du mois de** février.",
+              "es": "Le vuelvo a llamar a principios del mes de febrero.",
+              "nota": "Lleva todas las palabras."
+            },
+            {
+              "fr": "Le rapport sera prêt **à la fin du mois d'**octobre.",
+              "es": "El informe estará listo a finales del mes de octubre.",
+              "nota": "*D'* delante de vocal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Milieu, mi-* vs. *Moitié*",
+      "grupos": [
+        {
+          "idea": "__Milieu__ y __mi-__: un punto, en el espacio o en el tiempo.",
+          "ejemplos": [
+            {
+              "fr": "La voiture est tombée en panne **à mi-chemin**.",
+              "es": "El coche se averió a medio camino.",
+              "nota": "Un punto del trayecto."
+            },
+            {
+              "fr": "Il est parti **au milieu** de la nuit.",
+              "es": "Se fue en mitad de la noche.",
+              "nota": "Un momento."
+            }
+          ]
+        },
+        {
+          "idea": "__Moitié__: una cantidad que se puede contar o medir.",
+          "ejemplos": [
+            {
+              "fr": "Nous avons fait **la moitié** du chemin.",
+              "es": "Hemos hecho la mitad del camino.",
+              "nota": "Una distancia recorrida."
+            },
+            {
+              "fr": "Il dépense **la moitié** de son salaire en loyer.",
+              "es": "Gasta la mitad de su sueldo en el alquiler.",
+              "nota": "50 %."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Dans l'avenir* vs. *Au futur*",
+      "grupos": [
+        {
+          "idea": "__Dans l'avenir, dans le passé__: el tiempo real.",
+          "ejemplos": [
+            {
+              "fr": "**Dans le passé**, on écrivait plus de lettres.",
+              "es": "En el pasado se escribían más cartas.",
+              "nota": "La vida de antes."
+            },
+            {
+              "fr": "**À l'avenir**, prévenez-moi avant de venir.",
+              "es": "De ahora en adelante, avíseme antes de venir.",
+              "nota": "A partir de este momento."
+            }
+          ]
+        },
+        {
+          "idea": "__Au futur, au passé__: la gramática.",
+          "ejemplos": [
+            {
+              "fr": "Mettez ces verbes **au futur**, puis **au passé**.",
+              "es": "Ponga estos verbos en futuro y luego en pasado.",
+              "nota": "Tiempos verbales."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pares": [
+    {
+      "titulo": "Año vs. Década",
+      "a": {
+        "fr": "Il a quitté Lima **en** 1980.",
+        "es": "Se fue de Lima en 1980.",
+        "nota": "un año exacto"
+      },
+      "b": {
+        "fr": "Il a quitté Lima **dans les années** 80.",
+        "es": "Se fue de Lima en los años 80.",
+        "nota": "entre 1980 y 1989"
+      }
+    },
+    {
+      "titulo": "Fecha sola vs. Fecha después de *demain*",
+      "a": {
+        "fr": "Le musée ouvre **le 8 mai**.",
+        "es": "El museo abre el 8 de mayo.",
+        "nota": "con artículo"
+      },
+      "b": {
+        "fr": "Le musée ouvre **demain, 8 mai**.",
+        "es": "El museo abre mañana, 8 de mayo.",
+        "nota": "sin artículo"
+      }
+    },
+    {
+      "titulo": "Estación vs. Estación precisa",
+      "a": {
+        "fr": "Je l'ai rencontré **en été**.",
+        "es": "Lo conocí en verano.",
+        "nota": "no digo cuál"
+      },
+      "b": {
+        "fr": "Je l'ai rencontré **l'été dernier**.",
+        "es": "Lo conocí el verano pasado.",
+        "nota": "uno en concreto, sin *en*"
+      }
+    },
+    {
+      "titulo": "Momento vs. Cantidad",
+      "a": {
+        "fr": "Elle est tombée malade **au milieu du** mois.",
+        "es": "Se puso enferma a mediados de mes.",
+        "nota": "¿cuándo?"
+      },
+      "b": {
+        "fr": "Elle a été malade **la moitié du** mois.",
+        "es": "Estuvo enferma la mitad del mes.",
+        "nota": "¿cuánto tiempo?"
+      }
+    },
+    {
+      "titulo": "Tiempo real vs. Conjugación",
+      "a": {
+        "fr": "Elle vit **dans le passé**.",
+        "es": "Vive en el pasado.",
+        "nota": "piensa siempre en lo de antes"
+      },
+      "b": {
+        "fr": "Elle écrit **au passé**.",
+        "es": "Escribe en pasado.",
+        "nota": "usa los tiempos del pasado"
+      }
+    }
+  ],
+  "extra": [
+    {
+      "fr": "Le loyer est à payer **le premier** du mois.",
+      "es": "El alquiler se paga el primer día del mes.",
+      "nota": "solo el día 1 es ordinal"
+    },
+    {
+      "fr": "Votre commande sera livrée **mi-**janvier.",
+      "es": "Su pedido se entregará a mediados de enero.",
+      "nota": "compras y entregas"
+    },
+    {
+      "fr": "Nos ventes ont baissé **au cours des deux derniers** trimestres.",
+      "es": "Nuestras ventas han bajado en los dos últimos trimestres.",
+      "nota": "número antes de *derniers*"
+    },
+    {
+      "fr": "On se revoit **fin août**, à la rentrée.",
+      "es": "Nos vemos a finales de agosto, a la vuelta de las vacaciones.",
+      "nota": "muy frecuente al hablar"
+    }
+  ],
+  "alertas": [
+    {
+      "titulo": "Poner la década en ordinal",
+      "mal": [
+        "Elle est née dans les années vingtième."
+      ],
+      "bien": "Elle est née dans les années vingt.",
+      "es": "Nació en los años veinte.",
+      "por_que": "El ordinal es para los siglos: *au vingtième siècle*. La década lleva el número normal, sin *-s* final: *les années vingt*."
+    },
+    {
+      "titulo": "Usar *à* con *Antiquité*",
+      "mal": [
+        "À l'Antiquité, on voyageait surtout en bateau."
+      ],
+      "bien": "Dans l'Antiquité, on voyageait surtout en bateau.",
+      "es": "En la Antigüedad se viajaba sobre todo en barco.",
+      "por_que": "*Au Moyen Âge* y *à la Renaissance*, pero *dans l'Antiquité*."
+    },
+    {
+      "titulo": "Usar *au passé* para «en el pasado»",
+      "mal": [
+        "Au passé, les hivers étaient plus froids."
+      ],
+      "bien": "Dans le passé, les hivers étaient plus froids.",
+      "es": "En el pasado, los inviernos eran más fríos.",
+      "por_que": "*Au passé* solo sirve para la conjugación de un verbo."
+    },
+    {
+      "titulo": "Usar *pendant* con *dernières* o *prochaines*",
+      "mal": [
+        "Pendant les dernières années, la ville a changé."
+      ],
+      "bien": "Au cours des dernières années, la ville a changé.",
+      "es": "En los últimos años la ciudad ha cambiado.",
+      "por_que": "La norma prefiere *au cours de*. Al hablar oirás mucho otra solución correcta: *ces dernières années*."
+    },
+    {
+      "titulo": "Poner el número después de *derniers*",
+      "mal": [
+        "au cours des derniers 2 ans"
+      ],
+      "bien": "au cours des 2 dernières années",
+      "es": "en los últimos dos años",
+      "por_que": "En francés, el número va siempre delante: *les deux dernières années*. Además, aquí se prefiere *années* a *ans*."
+    },
+    {
+      "titulo": "Añadir *de* después de *début* o *fin*",
+      "mal": [
+        "Je pars début de mars.",
+        "Je reviens fin d'avril."
+      ],
+      "bien": "Je pars début mars et je reviens fin avril.",
+      "es": "Me voy a principios de marzo y vuelvo a finales de abril.",
+      "por_que": "O la forma corta (*début mars*) o la larga completa (*au début du mois de mars*)."
+    },
+    {
+      "titulo": "Traducir «a mitad de junio» con *moitié*",
+      "mal": [
+        "J'arriverai à la moitié de juin."
+      ],
+      "bien": "J'arriverai mi-juin.",
+      "es": "Llegaré a mediados de junio.",
+      "por_que": "*Moitié* es una cantidad. También puedes decir *à la mi-juin* o *au milieu du mois de juin*."
+    },
+    {
+      "titulo": "Usar *en* con la primavera",
+      "mal": [
+        "Je préfère voyager en printemps."
+      ],
+      "bien": "Je préfère voyager au printemps.",
+      "es": "Prefiero viajar en primavera.",
+      "por_que": "Es la única estación que empieza por consonante, y la única con *au*."
+    },
+    {
+      "titulo": "Poner *de* entre el día, el mes y el año",
+      "mal": [
+        "le 2 de mai de 1964"
+      ],
+      "bien": "le 2 mai 1964",
+      "es": "el 2 de mayo de 1964",
+      "por_que": "La fecha francesa va sin *de* y con el mes en minúscula."
+    }
+  ],
+  "fonetica": {
+    "titulo": "Alerta fonética: enlaces y fechas",
+    "intro": "En las fechas, muchas consonantes finales cambian según la palabra que sigue.",
+    "items": [
+      {
+        "texto": "En été",
+        "ipa": "[ɑ̃‿nete]",
+        "es": "en verano",
+        "nota": "La *n* se une a la vocal."
+      },
+      {
+        "texto": "En hiver",
+        "ipa": "[ɑ̃‿nivɛʁ]",
+        "es": "en invierno",
+        "nota": "La *h* es muda: también hay enlace."
+      },
+      {
+        "texto": "Les années vingt",
+        "ipa": "[le‿zane vɛ̃]",
+        "es": "los años veinte",
+        "nota": "La *t* de *vingt* no suena al final."
+      },
+      {
+        "texto": "Vingt-deux",
+        "ipa": "[vɛ̃tdø]",
+        "es": "veintidós",
+        "nota": "Aquí la *t* sí suena."
+      },
+      {
+        "texto": "Au printemps",
+        "ipa": "[o pʁɛ̃tɑ̃]",
+        "es": "en primavera",
+        "nota": "No suenan ni la *p* ni la *s* finales."
+      },
+      {
+        "texto": "Au Moyen Âge",
+        "ipa": "[o mwajɛnɑʒ]",
+        "es": "en la Edad Media",
+        "nota": "*Moyen* se une a *Âge* y suena como *moyenne*."
+      },
+      {
+        "texto": "Août",
+        "ipa": "[ut]",
+        "es": "agosto",
+        "nota": "También se oye sin la *t*. La *a* no suena."
+      }
+    ]
+  },
+  "formulas": [
+    {
+      "emoji": "🗓️",
+      "titulo": "Leer el año",
+      "items": [
+        {
+          "fr": "mille neuf cent vingt-deux",
+          "es": "1922",
+          "nota": "la forma habitual"
+        },
+        {
+          "fr": "dix-neuf cent vingt-deux",
+          "es": "1922",
+          "nota": "sobre todo en fechas históricas, entre 1100 y 1999"
+        },
+        {
+          "fr": "deux mille huit",
+          "es": "2008",
+          "nota": "única forma posible"
+        },
+        {
+          "fr": "en l'an 2000",
+          "es": "en el año 2000",
+          "nota": "con los años redondos"
+        }
+      ]
+    },
+    {
+      "emoji": "½",
+      "titulo": "Con *mi-*",
+      "items": [
+        {
+          "fr": "à mi-temps",
+          "es": "a media jornada",
+          "nota": "*travailler à mi-temps*"
+        },
+        {
+          "fr": "à mi-voix",
+          "es": "a media voz",
+          "nota": "sin levantar la voz"
+        },
+        {
+          "fr": "à mi-chemin",
+          "es": "a medio camino",
+          "nota": "sentido propio o figurado"
+        }
+      ]
+    },
+    {
+      "emoji": "🌗",
+      "titulo": "Con *moitié* y *milieu*",
+      "items": [
+        {
+          "fr": "à moitié prix",
+          "es": "a mitad de precio",
+          "nota": "rebajas"
+        },
+        {
+          "fr": "faire les choses à moitié",
+          "es": "hacer las cosas a medias",
+          "nota": "sin terminarlas"
+        },
+        {
+          "fr": "en plein milieu",
+          "es": "justo en medio",
+          "nota": "de un lugar o de un momento"
+        }
+      ]
+    },
+    {
+      "emoji": "🍂",
+      "titulo": "Con las estaciones y las épocas",
+      "items": [
+        {
+          "fr": "en plein hiver",
+          "es": "en pleno invierno",
+          "nota": "en el momento más frío"
+        },
+        {
+          "fr": "l'arrière-saison",
+          "es": "el final del buen tiempo, en otoño",
+          "nota": "palabra elegante y frecuente"
+        },
+        {
+          "fr": "de nos jours",
+          "es": "hoy en día",
+          "nota": "para comparar con el pasado"
+        }
+      ]
+    }
+  ],
+  "libro": {
+    "pagina": "33",
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "menu_book",
+        "titulo": "Lecture : une date à l'ancienne",
+        "consigna": "Lee el fragmento de Raymond Queneau, arriba a la izquierda. Luego, sin mirarlo, escribe con letras lo que dice.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "25 septembre → [[le vingt-cinq septembre]]",
+            "es": "25 de septiembre",
+            "por_que": "Un día: con *le*. El número queda en cardinal; solo el día 1 es *le premier*."
+          },
+          {
+            "n": "b",
+            "fr": "1264 → [[douze cent soixante-quatre]]",
+            "es": "1264",
+            "por_que": "Se cuenta por centenas. La otra lectura sería *mille deux cent soixante-quatre*, pero Queneau elige el tono histórico."
+          },
+          {
+            "n": "c",
+            "fr": "à l'aube → au petit [[jour]]",
+            "es": "al amanecer",
+            "por_que": "*Au petit jour* = cuando empieza a salir el sol."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "edit_calendar",
+        "titulo": "Exercice 1 : Complétez, si c'est nécessaire",
+        "consigna": "Algunos espacios del libro quedan vacíos: por eso, en 1 y 2b, escribe el grupo entero. El primer hueco (*le 20 juin*) está resuelto en el libro.",
+        "items": [
+          {
+            "n": "1",
+            "fr": "Demain, [[21 juin]], c'est l'été",
+            "es": "mañana, 21 de junio, es verano",
+            "por_que": "Después de *demain*, sin artículo.",
+            "opciones": "le 21 juin / 21 juin"
+          },
+          {
+            "n": "2a",
+            "fr": "en vacances [[en]] août",
+            "es": "de vacaciones en agosto",
+            "por_que": "Un mes: *en*."
+          },
+          {
+            "n": "2b",
+            "fr": "l'école reprend [[début septembre|au début du mois de septembre|au début de septembre]]",
+            "es": "las clases se reanudan a principios de septiembre",
+            "por_que": "Forma corta, sin nada en los dos espacios, o larga: *au début du mois de septembre*."
+          },
+          {
+            "n": "3",
+            "fr": "[[Dans l']]Antiquité",
+            "es": "en la Antigüedad",
+            "por_que": "La excepción entre las épocas: *dans*."
+          },
+          {
+            "n": "4a",
+            "fr": "[[Dans le]] passé",
+            "es": "en el pasado",
+            "por_que": "El tiempo real: *dans le passé*."
+          },
+          {
+            "n": "4b",
+            "fr": "jusqu'[[au]] début",
+            "es": "hasta el principio",
+            "por_que": "*Jusqu'à + le début* = *jusqu'au début*."
+          },
+          {
+            "n": "4c",
+            "fr": "le début [[du]] XXe siècle",
+            "es": "el principio del siglo XX",
+            "por_que": "*De + le siècle* = *du*. No es un mes: aquí *de* es necesario."
+          },
+          {
+            "n": "5",
+            "fr": "[[Dans les]] années 40",
+            "es": "en los años 40",
+            "por_que": "Una década: *dans les*."
+          },
+          {
+            "n": "6",
+            "fr": "[[Au]] XVIe siècle",
+            "es": "en el siglo XVI",
+            "por_que": "Un siglo: *au*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "cake",
+        "titulo": "Exercice 2 : Dates de naissance",
+        "consigna": "Desarrolla las fechas según el modelo de Auguste, resuelto en el libro. Escribe los números con letras cuando se indique.",
+        "items": [
+          {
+            "n": "2a",
+            "fr": "Louis est né [[un jeudi]]",
+            "es": "Louis nació un jueves",
+            "por_que": "Un jueves cualquiera: *un*."
+          },
+          {
+            "n": "2b",
+            "fr": "[[Le jeudi 31 août]]",
+            "es": "el jueves 31 de agosto",
+            "por_que": "La fecha exacta: *le*."
+          },
+          {
+            "n": "2c",
+            "fr": "1720, con letras → en [[mille sept cent vingt|dix-sept cent vingt]]",
+            "es": "en 1720",
+            "por_que": "Un año: *en*. Para una fecha histórica también vale *dix-sept cent vingt*."
+          },
+          {
+            "n": "2d",
+            "fr": "el siglo → [[au dix-huitième siècle|au XVIIIe siècle]]",
+            "es": "en el siglo XVIII",
+            "por_que": "De 1701 a 1800."
+          },
+          {
+            "n": "2e",
+            "fr": "Il est né [[fin août|à la fin août|à la fin du mois d'août]]",
+            "es": "nació a finales de agosto",
+            "por_que": "El 31: *fin août* o *à la fin du mois d'août*."
+          },
+          {
+            "n": "2f",
+            "fr": "[[en]] été",
+            "es": "en verano",
+            "por_que": "Una estación con vocal inicial: *en*."
+          },
+          {
+            "n": "3a",
+            "fr": "Agnès est née [[un samedi]]",
+            "es": "Agnès nació un sábado",
+            "por_que": "Un sábado cualquiera: *un*."
+          },
+          {
+            "n": "3b",
+            "fr": "[[Le samedi 3 mars]]",
+            "es": "el sábado 3 de marzo",
+            "por_que": "La fecha exacta: *le*."
+          },
+          {
+            "n": "3c",
+            "fr": "2008, con letras → en [[deux mille huit]]",
+            "es": "en 2008",
+            "por_que": "*Mille* nunca lleva *-s*."
+          },
+          {
+            "n": "3d",
+            "fr": "el siglo → [[au vingt et unième siècle|au XXIe siècle]]",
+            "es": "en el siglo XXI",
+            "por_que": "*Un* se convierte en *unième* dentro de un número compuesto."
+          },
+          {
+            "n": "3e",
+            "fr": "Elle est née [[début mars|au début du mois de mars]]",
+            "es": "nació a principios de marzo",
+            "por_que": "El 3: *début mars* o *au début du mois de mars*."
+          },
+          {
+            "n": "3f",
+            "fr": "[[au]] printemps",
+            "es": "en primavera",
+            "por_que": "La excepción: *au*. El 3 de marzo aún es invierno en el calendario, pero el libro da la primavera."
+          }
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "draw",
+        "titulo": "Exercice 2 (suite) : Et vous ?",
+        "fr": "Donnez votre propre date de naissance, sur le modèle du livre, puis celle d'une personne que vous aimez.",
+        "es": "Dé su propia fecha de nacimiento, según el modelo del libro, y luego la de una persona a la que quiere.",
+        "ayuda": "Rédigez ici vos dates (un, le, en, au, début, mi-, fin)...",
+        "modelo_fr": "Je suis née **un** mercredi. **Le** mercredi 14 novembre. **En** mille neuf cent quatre-vingt-dix. **Au** vingtième siècle. Je suis née **mi-**novembre, **en** automne. Mon fils est né **un** dimanche. **Le** dimanche 29 mai. **En** deux mille seize. **Au** vingt et unième siècle. Il est né **fin** mai, **au** printemps.",
+        "modelo_es": "Nací un miércoles. El miércoles 14 de noviembre. En mil novecientos noventa. En el siglo veinte. Nací a mediados de noviembre, en otoño. Mi hijo nació un domingo. El domingo 29 de mayo. En dos mil dieciséis. En el siglo veintiuno. Nació a finales de mayo, en primavera."
+      },
+      {
+        "tipo": "frases",
+        "icono": "kitchen",
+        "titulo": "Exercice 3 : Le réfrigérateur",
+        "consigna": "Completa con *au, à la, dans, en, au cours de* y el artículo que haga falta. El primer hueco (*au VIe siècle*) está resuelto en el libro.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "la glace découpée [[en|au cours de l']] hiver",
+            "es": "el hielo cortado en invierno",
+            "por_que": "Una estación: *en*. *Au cours de l'hiver* también es correcto."
+          },
+          {
+            "n": "b",
+            "fr": "[[Dans l'|Au cours de l']]Antiquité",
+            "es": "en la Antigüedad",
+            "por_que": "La excepción entre las épocas: *dans*. *Au cours de l'Antiquité* también vale."
+          },
+          {
+            "n": "c",
+            "fr": "[[au|au cours du]] Moyen Âge",
+            "es": "en la Edad Media",
+            "por_que": "Masculino: *au*."
+          },
+          {
+            "n": "d",
+            "fr": "[[À la|Au cours de la]] Renaissance",
+            "es": "en el Renacimiento",
+            "por_que": "Femenino: *à la*."
+          },
+          {
+            "n": "e",
+            "fr": "[[En]] 1834",
+            "es": "en 1834",
+            "por_que": "Un año: *en*."
+          },
+          {
+            "n": "f",
+            "fr": "[[dans les|au cours des]] années vingt",
+            "es": "en los años veinte",
+            "por_que": "Una década: *dans les*."
+          },
+          {
+            "n": "g",
+            "fr": "[[au cours des]] dernières années",
+            "es": "en los últimos años",
+            "por_que": "Con *dernières*, *au cours de + les* = *au cours des*."
+          },
+          {
+            "n": "h",
+            "fr": "[[au|au cours du]] siècle prochain",
+            "es": "en el próximo siglo",
+            "por_que": "Un siglo: *au*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "contrast",
+        "titulo": "Exercice 4 : Milieu, mi- ou moitié",
+        "consigna": "Completa con *milieu*, *mi-* o *moitié (de)*, más las preposiciones y los artículos necesarios. El número 1 está resuelto en el libro.",
+        "items": [
+          {
+            "n": "2",
+            "fr": "jouer [[au milieu de la]] route",
+            "es": "jugar en medio de la carretera",
+            "por_que": "Un punto en el espacio: *milieu*."
+          },
+          {
+            "n": "3a",
+            "fr": "arriver [[au milieu du]] spectacle",
+            "es": "llegar en mitad del espectáculo",
+            "por_que": "Un momento: *milieu*. Al hablar se oye *à la moitié du spectacle*, pero la lección reserva *moitié* para las cantidades."
+          },
+          {
+            "n": "3b",
+            "fr": "manquer la première [[moitié]]",
+            "es": "perderse la primera mitad",
+            "por_que": "Una de las dos partes: *moitié*."
+          },
+          {
+            "n": "4a",
+            "fr": "[[Mi-|À la mi-|Au milieu du mois de|Au milieu de]]septembre",
+            "es": "a mediados de septiembre",
+            "por_que": "Un momento del mes. Lo más natural es *mi-septembre*."
+          },
+          {
+            "n": "4b",
+            "fr": "coûter [[la moitié du]] prix",
+            "es": "costar la mitad del precio",
+            "por_que": "Una cantidad: 50 %."
+          },
+          {
+            "n": "5a",
+            "fr": "être arrivé [[au milieu du]] livre",
+            "es": "haber llegado a la mitad del libro",
+            "por_que": "Un punto del recorrido: *milieu*."
+          },
+          {
+            "n": "5b",
+            "fr": "avoir lu [[la moitié des]] pages",
+            "es": "haber leído la mitad de las páginas",
+            "por_que": "Una cantidad de páginas: *moitié*. *De + les* = *des*."
+          }
+        ]
+      }
+    ]
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "checklist",
+        "titulo": "Exercice 1 : Discrimination binaire simple",
+        "consigna": "Choisissez l'option correcte entre les deux propositions.",
+        "consigna_es": "Elige la opción correcta entre las dos propuestas.",
+        "items": [
+          {
+            "fr": "Le prochain rendez-vous est demain, [[6 mars]], à neuf heures.",
+            "es": "La próxima cita es mañana, 6 de marzo, a las nueve.",
+            "por_que": "Después de *demain*, sin artículo.",
+            "opciones": "le 6 mars / 6 mars"
+          },
+          {
+            "fr": "Ce cinéma a été construit dans les années [[trente]].",
+            "es": "Este cine se construyó en los años treinta.",
+            "por_que": "Década: el número normal, no el ordinal.",
+            "opciones": "trentième / trente"
+          },
+          {
+            "fr": "[[Dans l']]Antiquité, on écrivait sur des tablettes.",
+            "es": "En la Antigüedad se escribía en tablillas.",
+            "por_que": "La única de las tres épocas con *dans*.",
+            "opciones": "À l' / Dans l'"
+          },
+          {
+            "fr": "Ici, il pleut surtout [[au]] printemps.",
+            "es": "Aquí llueve sobre todo en primavera.",
+            "por_que": "La única estación con *au*.",
+            "opciones": "en / au"
+          },
+          {
+            "fr": "[[Dans le]] passé, cette rue était une rivière.",
+            "es": "En el pasado, esta calle era un río.",
+            "por_que": "*Au passé* es solo para la conjugación.",
+            "opciones": "Au / Dans le"
+          },
+          {
+            "fr": "Au cours des [[trois dernières]] années, le loyer a doublé.",
+            "es": "En los últimos tres años, el alquiler se ha duplicado.",
+            "por_que": "El número va delante de *dernières*.",
+            "opciones": "dernières trois / trois dernières"
+          },
+          {
+            "fr": "Le festival commence [[début]] mars.",
+            "es": "El festival empieza a principios de marzo.",
+            "por_que": "Forma corta, sin *de*.",
+            "opciones": "début de / début"
+          },
+          {
+            "fr": "Je rentre de Madrid [[mi-juin]].",
+            "es": "Vuelvo de Madrid a mediados de junio.",
+            "por_que": "Un momento, no una cantidad: *mi-*.",
+            "opciones": "à la moitié de juin / mi-juin"
+          },
+          {
+            "fr": "J'ai dormi pendant [[la moitié]] du film.",
+            "es": "Dormí durante la mitad de la película.",
+            "por_que": "Una cantidad de tiempo: *moitié*.",
+            "opciones": "le milieu / la moitié"
+          },
+          {
+            "fr": "[[L'été dernier]], nous avons traversé les Pyrénées à pied.",
+            "es": "El verano pasado cruzamos los Pirineos a pie.",
+            "por_que": "Con una precisión, *en* desaparece.",
+            "opciones": "En été dernier / L'été dernier"
+          },
+          {
+            "fr": "Les prix ont baissé [[au cours des]] derniers mois.",
+            "es": "Los precios han bajado en los últimos meses.",
+            "por_que": "Con *derniers*, mejor *au cours de*.",
+            "opciones": "pendant les / au cours des"
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "forum",
+        "titulo": "Exercice 2 : Questions et réponses",
+        "consigna": "Complétez avec : **au, cours, dans l', dans les, début, en, fin, l', la moitié, le, mi-, milieu**.",
+        "consigna_es": "Completa con las expresiones propuestas. Cada una se usa una sola vez.",
+        "items": [
+          {
+            "fr": "Quand êtes-vous arrivé en France ? – [[Le]] 4 janvier 2019.",
+            "es": "¿Cuándo llegó a Francia? – El 4 de enero de 2019.",
+            "por_que": "Un día concreto: *le*."
+          },
+          {
+            "fr": "De quand date la tour Eiffel ? – On l'a terminée [[en]] 1889.",
+            "es": "¿De cuándo es la torre Eiffel? – Se terminó en 1889.",
+            "por_que": "Un año: *en*."
+          },
+          {
+            "fr": "C'est une chanson récente ? – Non, on l'écoutait déjà [[dans les]] années soixante.",
+            "es": "¿Es una canción reciente? – No, ya se escuchaba en los años sesenta.",
+            "por_que": "Una década: *dans les*."
+          },
+          {
+            "fr": "Ce pont est-il médiéval ? – Non, on l'a construit [[dans l']]Antiquité.",
+            "es": "¿Este puente es medieval? – No, se construyó en la Antigüedad.",
+            "por_que": "*Antiquité* lleva *dans*."
+          },
+          {
+            "fr": "Et la cathédrale ? – Elle a été bâtie [[au]] XIIIe siècle.",
+            "es": "¿Y la catedral? – Se construyó en el siglo XIII.",
+            "por_que": "Un siglo: *au*."
+          },
+          {
+            "fr": "Quand as-tu appris à skier ? – [[L']]hiver dernier, avec mes enfants.",
+            "es": "¿Cuándo aprendiste a esquiar? – El invierno pasado, con mis hijos.",
+            "por_que": "Estación con *dernier*: solo el artículo."
+          },
+          {
+            "fr": "Vous avez souvent déménagé ? – Quatre fois au [[cours]] des dix dernières années.",
+            "es": "¿Se han mudado a menudo? – Cuatro veces en los últimos diez años.",
+            "por_que": "Con *dernières*: *au cours de*."
+          },
+          {
+            "fr": "Quand le magasin ferme-t-il pour les vacances ? – [[Mi-]]août, le 14 ou le 15.",
+            "es": "¿Cuándo cierra la tienda por vacaciones? – A mediados de agosto, el 14 o el 15.",
+            "por_que": "El centro del mes: *mi-*, con guion."
+          },
+          {
+            "fr": "Et quand rouvre-t-il ? – [[Début]] septembre, le 2 ou le 3.",
+            "es": "¿Y cuándo vuelve a abrir? – A principios de septiembre, el 2 o el 3.",
+            "por_que": "Los primeros días: *début*, sin *de*."
+          },
+          {
+            "fr": "Quand recevrez-vous votre salaire ? – [[Fin]] juin, le 29 ou le 30.",
+            "es": "¿Cuándo recibirá su sueldo? – A finales de junio, el 29 o el 30.",
+            "por_que": "Los últimos días: *fin*, sin *de*."
+          },
+          {
+            "fr": "Où le bus s'est-il arrêté ? – En plein [[milieu]] de la route !",
+            "es": "¿Dónde se paró el autobús? – ¡Justo en medio de la carretera!",
+            "por_que": "Un punto en el espacio: *milieu*."
+          },
+          {
+            "fr": "Tu as fini les gâteaux ? – Non, seulement [[la moitié]].",
+            "es": "¿Te has acabado los pasteles? – No, solo la mitad.",
+            "por_que": "Una cantidad: *moitié*."
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "hotel",
+        "titulo": "Exercice 3 : L'hôtel du Lac",
+        "consigna": "Complétez avec : **au, au cours des, dans les, en, l', le**. Certaines expressions servent plusieurs fois.",
+        "consigna_es": "Completa el texto con las expresiones propuestas. Algunas se usan varias veces.",
+        "fr": "L'hôtel du Lac a ouvert ses portes [[le]] 3 juin 1926. À l'époque, les clients venaient surtout [[en|l']] été, pour nager et se reposer. [[Dans les|Au cours des]] années cinquante, la famille Morel a construit une piscine, et l'hôtel est devenu célèbre dans toute la région. [[En]] 1987, un incendie a détruit les cuisines ; il a fallu fermer pendant deux ans. [[Au]] siècle dernier, personne n'imaginait réserver une chambre depuis son téléphone. Aujourd'hui, tout se fait en ligne et, [[au cours des]] cinq dernières années, le nombre de clients a doublé. L'hôtel ferme toujours [[en]] novembre et rouvre [[au]] printemps, quand la neige a fondu. Mais, [[l']]hiver prochain, il restera ouvert pour la première fois. Et demain, 3 juin, nous fêterons ses cent ans !",
+        "es": "El hotel del Lago abrió sus puertas el 3 de junio de 1926. En aquella época los clientes venían sobre todo en verano, para nadar y descansar. En los años cincuenta, la familia Morel construyó una piscina y el hotel se hizo famoso en toda la región. En 1987 un incendio destruyó las cocinas; hubo que cerrar durante dos años. En el siglo pasado nadie imaginaba reservar una habitación desde el teléfono. Hoy todo se hace en línea y, en los últimos cinco años, el número de clientes se ha duplicado. El hotel cierra siempre en noviembre y vuelve a abrir en primavera, cuando se ha derretido la nieve. Pero el próximo invierno se quedará abierto por primera vez. Y mañana, 3 de junio, ¡celebraremos sus cien años!",
+        "por_que": [
+          "Un día concreto: *le*.",
+          "Una estación: *en*. *L'été* también es correcto: era una costumbre.",
+          "Una década: *dans les*. *Au cours des* también es correcto.",
+          "Un año: *en*.",
+          "Un siglo: *au*.",
+          "Con *dernières* y un número: *au cours des*.",
+          "Un mes: *en*.",
+          "La primavera: *au*.",
+          "Una estación con *prochain*: solo el artículo, sin *en*."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "inventory_2",
+        "titulo": "Exercice 4 : La boîte de l'instituteur",
+        "consigna": "Complétez avec : **à la, au, au cours des, au milieu, dans l', dans le, début, en, la moitié, le, mi-**.",
+        "consigna_es": "Completa el relato con las expresiones propuestas. Cada una se usa una sola vez.",
+        "fr": "[[Début]] mars, le 2 exactement, des ouvriers qui rénovaient l'école du village ont découvert une boîte en fer, enterrée juste [[au milieu]] de la cour. À l'intérieur se trouvait une lettre de 1931, écrite par l'instituteur et ses élèves. « Chers inconnus, disait-elle, nous ne savons pas comment vous vivrez [[dans l']]avenir. Ici, [[en]] hiver, il fait si froid que l'encre gèle. Paul aurait aimé vivre [[au]] Moyen Âge pour devenir chevalier, et Jeanne, [[à la]] Renaissance, pour rencontrer Léonard de Vinci. » La directrice a lu la lettre aux enfants [[le]] 4 mars, puis elle a cherché ces élèves. [[Au cours des]] semaines suivantes, elle a téléphoné à toutes les mairies de la région. Presque tous étaient morts, mais Jeanne, cent deux ans, habitait à dix kilomètres de là. [[Mi-]]avril, le 15, un taxi l'a déposée devant l'école. Les enfants avaient préparé un énorme gâteau : elle en a mangé [[la moitié]] ! Puis elle a posé la main sur le vieux mur et elle a murmuré : « [[Dans le]] passé, je rêvais de rencontrer Léonard. Aujourd'hui, je suis plus heureuse de vous rencontrer, vous. »",
+        "es": "A principios de marzo, el día 2 exactamente, unos obreros que reformaban la escuela del pueblo descubrieron una caja de hierro, enterrada justo en medio del patio. Dentro había una carta de 1931, escrita por el maestro y sus alumnos. «Queridos desconocidos —decía—, no sabemos cómo vivirán ustedes en el futuro. Aquí, en invierno, hace tanto frío que la tinta se congela. A Paul le habría gustado vivir en la Edad Media para ser caballero, y a Jeanne, en el Renacimiento, para conocer a Leonardo da Vinci». La directora leyó la carta a los niños el 4 de marzo y luego buscó a aquellos alumnos. En las semanas siguientes llamó por teléfono a todos los ayuntamientos de la región. Casi todos habían muerto, pero Jeanne, de ciento dos años, vivía a diez kilómetros de allí. A mediados de abril, el día 15, un taxi la dejó delante de la escuela. Los niños habían preparado un pastel enorme: ¡ella se comió la mitad! Luego puso la mano en el viejo muro y murmuró: «En el pasado soñaba con conocer a Leonardo. Hoy me alegra más conocerlos a ustedes».",
+        "por_que": [
+          "Los primeros días del mes: *début*, sin *de*.",
+          "Un punto en el espacio: *au milieu*.",
+          "El tiempo que vendrá: *dans l'avenir*. Aquí *à l'avenir* también sería correcto, pero no está en la lista.",
+          "Una estación: *en*.",
+          "Época en masculino: *au*.",
+          "Época en femenino: *à la*.",
+          "Un día concreto: *le*.",
+          "A lo largo de un periodo: *au cours de + les* = *au cours des*.",
+          "El centro del mes: *mi-*, con guion.",
+          "Una cantidad: *la moitié*.",
+          "El tiempo real, no la conjugación: *dans le passé*."
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "draw",
+        "titulo": "Exercice 5 : Une vie en dates",
+        "fr": "Racontez en quelques dates la vie d'une personne de votre famille ou l'histoire d'un lieu que vous connaissez. Situez les événements : le jour, le mois, la saison, l'année, la décennie.",
+        "es": "Cuente en unas cuantas fechas la vida de una persona de su familia o la historia de un lugar que conozca. Sitúe los acontecimientos: el día, el mes, la estación, el año, la década.",
+        "ayuda": "Rédigez ici votre texte (le, en, dans les années, au, début, mi-, fin, au cours de)...",
+        "modelo_fr": "Ma grand-mère est née **le** 14 février 1932, **en** été : c'était au Chili ! **Dans les** années cinquante, elle est venue étudier en France. Elle a rencontré mon grand-père **au** printemps 1955, dans un train en panne **au milieu** des champs. Ils se sont mariés **fin** juin. **Au cours des** vingt années suivantes, ils ont eu cinq enfants et déménagé huit fois. **Au** siècle dernier, on s'écrivait de longues lettres, et elle a gardé toutes les siennes. **L'hiver** dernier, j'en ai lu **la moitié**. J'irai la voir **mi-**avril pour lire le reste avec elle.",
+        "modelo_es": "Mi abuela nació el 14 de febrero de 1932, en verano: ¡fue en Chile! En los años cincuenta vino a estudiar a Francia. Conoció a mi abuelo en la primavera de 1955, en un tren averiado en medio de los campos. Se casaron a finales de junio. En los veinte años siguientes tuvieron cinco hijos y se mudaron ocho veces. En el siglo pasado la gente se escribía largas cartas, y ella ha guardado todas las suyas. El invierno pasado leí la mitad. Iré a verla a mediados de abril para leer el resto con ella."
+      }
+    ]
+  }
+}

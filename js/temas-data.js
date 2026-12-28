@@ -132,9 +132,9 @@ const COURS_DATA = {
           title: "AU XXe siècle, EN été, FIN août",
           subtitle: "La date, la saison, le mois",
           page: "32",
-          status: "planned",
-          url: "Clases/b01-date-saison-mois.html",
-          tags: ["temps", "date", "saison", "mois"]
+          status: "ready",
+          url: "Clases/b-le-moment/10-au-xxe-siecle-en-ete-fin-aout/10-au-xxe-siecle-en-ete-fin-aout.html",
+          tags: ["temps", "date", "saison", "mois", "jour", "année", "décennie", "siècle", "époque", "le", "en", "au", "dans les", "au cours de", "début", "fin", "mi-", "milieu", "moitié", "avenir", "passé"]
         },
         {
           id: "b-02",
