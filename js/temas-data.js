@@ -242,9 +242,9 @@ const COURS_DATA = {
           title: "LES enfants, DES enfants, DE beaux enfants",
           subtitle: "L'article pluriel",
           page: "56",
-          status: "planned",
-          url: "Clases/c02-article-pluriel.html",
-          tags: ["articles", "pluriel", "des", "de"]
+          status: "ready",
+          url: "Clases/c-le-nom/19-les-enfants-des-enfants-de-beaux-enfants/19-les-enfants-des-enfants-de-beaux-enfants.html",
+          tags: ["articles", "pluriel", "des", "de", "article pluriel", "article défini", "article indéfini", "article contracté", "les", "d'", "d'autres", "des autres", "avoir besoin de", "avoir envie de", "avoir horreur de", "manquer de", "raffoler de", "adjectif avant le nom", "verbes de sentiment"]
         },
         {
           id: "c-03",

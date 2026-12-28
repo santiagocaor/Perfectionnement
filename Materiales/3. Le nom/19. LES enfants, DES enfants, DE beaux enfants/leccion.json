@@ -1,0 +1,1358 @@
+{
+  "id": "c-02",
+  "subtitulo_es": "Algunos o todos (*des, les*), y cuándo *des* se convierte en *de*: *besoin de vacances, de beaux enfants, d'autres enfants*",
+  "minutos": 45,
+  "tags": [
+    "article pluriel",
+    "article défini",
+    "article indéfini",
+    "article contracté",
+    "des",
+    "les",
+    "de",
+    "d'",
+    "d'autres",
+    "des autres",
+    "avoir besoin de",
+    "avoir envie de",
+    "avoir horreur de",
+    "manquer de",
+    "raffoler de",
+    "adjectif avant le nom",
+    "verbes de sentiment"
+  ],
+  "tachados": [
+    {
+      "libro": "il y a les problèmes",
+      "patrones": [
+        "il y a les problèmes"
+      ]
+    },
+    {
+      "libro": "on se pose les questions",
+      "patrones": [
+        "on se pose les questions"
+      ]
+    },
+    {
+      "libro": "j'ai acheté les parfums français",
+      "patrones": [
+        "j'ai acheté les parfums français"
+      ]
+    },
+    {
+      "libro": "avoir besoin de des",
+      "patrones": [
+        "besoin de des"
+      ]
+    },
+    {
+      "libro": "avoir envie de des",
+      "patrones": [
+        "envie de des"
+      ]
+    },
+    {
+      "libro": "manquer de des",
+      "patrones": [
+        "manque de des",
+        "manquons de des"
+      ]
+    },
+    {
+      "libro": "des autres (plural de un autre)",
+      "patrones": [
+        "voudrais des autres",
+        "avez-vous des autres"
+      ]
+    }
+  ],
+  "intro": [
+    "En español, el plural puede ir solo: «tengo amigos», «hay problemas», «compré manzanas». En francés, no: hace falta *des*. El instinto lleva a no poner nada, o a refugiarse en *les*, que significa otra cosa: todos, o los que ya conocemos.",
+    "Cuando por fin te acostumbras a *des*, aparece el segundo problema: a veces *des* se reduce a *de*. Ocurre después de otro *de* (*j'ai besoin de vacances*), delante de un adjetivo (*de beaux enfants*) y con *autres* (*d'autres enfants*)."
+  ],
+  "regla": {
+    "titulo": "Las 4 preguntas que resuelven la duda",
+    "puntos": [
+      "**¿Son algunos, o son todos o los ya conocidos?** Algunos: *des*. Todos o conocidos: *les*.",
+      "**¿El verbo o la expresión lleva *de*?** *De + les* = *des*: *j'ai peur des araignées*. *De + des* = *de*: *j'ai besoin de conseils*.",
+      "**¿Hay un adjetivo delante del nombre?** *Des* pasa a *de* o *d'*: *de longues vacances*. Si *des* es *de + les*, no cambia.",
+      "**¿Es el plural de *un autre*?** Siempre *d'autres*: *d'autres idées*."
+    ]
+  },
+  "contraste_raiz": {
+    "texto": "Lo que dice el español y lo que pide el francés:",
+    "pares": [
+      {
+        "es": "Tengo amigos en Lyon.",
+        "fr": "J'ai **des** amis à Lyon."
+      },
+      {
+        "es": "Me gustan los gatos.",
+        "fr": "J'aime **les** chats."
+      },
+      {
+        "es": "Necesito consejos.",
+        "fr": "J'ai besoin **de** conseils."
+      },
+      {
+        "es": "Tienen grandes proyectos.",
+        "fr": "Ils ont **de** grands projets."
+      },
+      {
+        "es": "¿Hay otras soluciones?",
+        "fr": "Il y a **d'autres** solutions ?"
+      }
+    ]
+  },
+  "tabla": [
+    {
+      "caso": "Más de uno",
+      "estructura": "des",
+      "color": 1,
+      "criterio": "El plural de *un, une*. El español no suele poner nada",
+      "fr": "J'ai planté **des** tulipes.",
+      "es": "Planté tulipanes."
+    },
+    {
+      "caso": "Algunos, no todos",
+      "estructura": "des",
+      "color": 1,
+      "criterio": "Una parte del grupo",
+      "fr": "**Des** passagers ont protesté.",
+      "es": "Algunos pasajeros protestaron."
+    },
+    {
+      "caso": "Todos, en general",
+      "estructura": "les",
+      "color": 2,
+      "criterio": "La categoría entera",
+      "fr": "**Les** abeilles sont utiles.",
+      "es": "Las abejas son útiles."
+    },
+    {
+      "caso": "Los ya conocidos",
+      "estructura": "les",
+      "color": 2,
+      "criterio": "Se sabe cuáles son",
+      "fr": "**Les** passagers du vol 12 attendent.",
+      "es": "Los pasajeros del vuelo 12 esperan."
+    },
+    {
+      "caso": "Después de *il y a*",
+      "estructura": "il y a des",
+      "color": 1,
+      "criterio": "Se presenta algo nuevo: *des*",
+      "fr": "Il y a **des** travaux dans la rue.",
+      "es": "Hay obras en la calle."
+    },
+    {
+      "caso": "Gustos y sentimientos",
+      "estructura": "aimer les",
+      "color": 2,
+      "criterio": "*Aimer, adorer, préférer, détester, haïr*: se habla de todos",
+      "fr": "Je déteste **les** réunions du lundi.",
+      "es": "Odio las reuniones de los lunes."
+    },
+    {
+      "caso": "Sentimiento vivido",
+      "estructura": "j'ai aimé des",
+      "color": 1,
+      "criterio": "Una experiencia concreta: algunos, no la categoría",
+      "fr": "Dans ce club, j'ai détesté **des** gens que j'admire aujourd'hui.",
+      "es": "En ese club detesté a personas que hoy admiro."
+    },
+    {
+      "caso": "*De* + *les*",
+      "estructura": "des",
+      "color": 2,
+      "criterio": "Se contraen. *Avoir horreur de, avoir peur de, raffoler de, s'occuper de*",
+      "fr": "Il a peur **des** serpents.",
+      "es": "Les tiene miedo a las serpientes."
+    },
+    {
+      "caso": "*De* + *des*",
+      "estructura": "de, d'",
+      "color": 1,
+      "criterio": "*Des* desaparece. *Avoir besoin de, avoir envie de, manquer de, rêver de*",
+      "fr": "Nous manquons **de** volontaires.",
+      "es": "Nos faltan voluntarios."
+    },
+    {
+      "caso": "*Des* + adjetivo + nombre",
+      "estructura": "de, d'",
+      "color": 1,
+      "criterio": "Sobre todo por escrito, y delante de vocal",
+      "fr": "Elle a reçu **de** magnifiques fleurs.",
+      "es": "Recibió unas flores magníficas."
+    },
+    {
+      "caso": "*Des* + nombre + adjetivo",
+      "estructura": "des",
+      "color": 1,
+      "criterio": "Con el adjetivo detrás no cambia nada",
+      "fr": "Elle a reçu **des** fleurs magnifiques.",
+      "es": "Recibió unas flores magníficas."
+    },
+    {
+      "caso": "Adjetivo que forma parte del nombre",
+      "estructura": "des petits pois",
+      "color": 1,
+      "criterio": "El conjunto funciona como una sola palabra: se conserva *des*",
+      "fr": "On vend **des** petits pains au lait.",
+      "es": "Venden panecillos de leche."
+    },
+    {
+      "caso": "*De + les* + adjetivo",
+      "estructura": "des",
+      "color": 2,
+      "criterio": "La contracción nunca se reduce",
+      "fr": "Je me souviens **des** longues soirées d'été.",
+      "es": "Me acuerdo de las largas veladas de verano."
+    },
+    {
+      "caso": "Plural de *un autre*",
+      "estructura": "d'autres",
+      "color": 1,
+      "criterio": "«Otros», «otras»: siempre *d'autres*",
+      "fr": "Essayez **d'autres** chaussures.",
+      "es": "Pruébese otros zapatos."
+    },
+    {
+      "caso": "*De + les autres*",
+      "estructura": "des autres",
+      "color": 2,
+      "criterio": "«De los demás»",
+      "fr": "Elle se moque de l'avis **des autres**.",
+      "es": "Le da igual la opinión de los demás."
+    }
+  ],
+  "modulos": [
+    {
+      "titulo": "*Des* vs. *Les*",
+      "grupos": [
+        {
+          "idea": "__Des__: algunos, sin decir cuáles.",
+          "ejemplos": [
+            {
+              "fr": "Il a corrigé **des** copies.",
+              "es": "Corrigió exámenes.",
+              "nota": "Quizá le quedan más."
+            },
+            {
+              "fr": "**Des** touristes se sont perdus.",
+              "es": "Unos turistas se perdieron.",
+              "nota": "No todos."
+            }
+          ]
+        },
+        {
+          "idea": "__Les__: todos, o los que ya conocemos.",
+          "ejemplos": [
+            {
+              "fr": "Il a corrigé **les** copies.",
+              "es": "Corrigió los exámenes.",
+              "nota": "Los de su clase, todos."
+            },
+            {
+              "fr": "**Les** touristes du car se sont perdus.",
+              "es": "Los turistas del autocar se perdieron.",
+              "nota": "Un grupo conocido."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Gustar vs. Hacer",
+      "grupos": [
+        {
+          "idea": "**Verbos de sentimiento**: la categoría entera, con *les*.",
+          "ejemplos": [
+            {
+              "fr": "J'adore **les** romans policiers.",
+              "es": "Me encantan las novelas policíacas.",
+              "nota": "Todas, en general."
+            }
+          ]
+        },
+        {
+          "idea": "**Verbos de acción**: una cantidad, con *des*.",
+          "ejemplos": [
+            {
+              "fr": "Je lis **des** romans policiers.",
+              "es": "Leo novelas policíacas.",
+              "nota": "¡Nadie las lee todas!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "En general vs. Experiencia concreta",
+      "grupos": [
+        {
+          "idea": "**En general**: *les*, incluso con *ne… que*.",
+          "ejemplos": [
+            {
+              "fr": "Elle n'aime que **les** voyages en train.",
+              "es": "Solo le gustan los viajes en tren.",
+              "nota": "Su gusto permanente."
+            }
+          ]
+        },
+        {
+          "idea": "**Lo vivido**: *des*.",
+          "ejemplos": [
+            {
+              "fr": "Cette année, elle n'a aimé que **des** films coréens.",
+              "es": "Este año solo le han gustado películas coreanas.",
+              "nota": "Unas cuantas películas que vio."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*De + les* vs. *De + des*",
+      "grupos": [
+        {
+          "idea": "**Todos o conocidos**: *de + les* = *des*.",
+          "ejemplos": [
+            {
+              "fr": "Mon chat a horreur **des** orages.",
+              "es": "Mi gato no soporta las tormentas.",
+              "nota": "Se dice *détester les orages*: hay un *les* dentro."
+            },
+            {
+              "fr": "Il s'occupe **des** plantes du bureau.",
+              "es": "Se ocupa de las plantas de la oficina.",
+              "nota": "Plantas conocidas."
+            }
+          ]
+        },
+        {
+          "idea": "**Algunos**: *de + des* = *de*.",
+          "ejemplos": [
+            {
+              "fr": "Ce plat manque **d'**épices.",
+              "es": "A este plato le faltan especias.",
+              "nota": "Se dice *ajouter des épices*: el *des* desaparece."
+            },
+            {
+              "fr": "J'ai envie **de** crevettes.",
+              "es": "Me apetecen gambas.",
+              "nota": "Como en español «ganas de gambas»."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Adjetivo delante vs. Adjetivo detrás",
+      "grupos": [
+        {
+          "idea": "**Delante**: *de* o *d'*.",
+          "ejemplos": [
+            {
+              "fr": "Ils ont **de** vieux meubles.",
+              "es": "Tienen muebles viejos.",
+              "nota": "Por escrito, *de*. Al hablar se oye mucho *des* delante de consonante."
+            },
+            {
+              "fr": "Nous avons **d'**excellentes nouvelles.",
+              "es": "Tenemos excelentes noticias.",
+              "nota": "Delante de vocal, *d'* también al hablar."
+            }
+          ]
+        },
+        {
+          "idea": "**Detrás**: *des*.",
+          "ejemplos": [
+            {
+              "fr": "Ils ont **des** meubles anciens.",
+              "es": "Tienen muebles antiguos.",
+              "nota": "Nada separa *des* del nombre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Adjetivo libre vs. Nombre compuesto",
+      "grupos": [
+        {
+          "idea": "**Adjetivo libre**: describe, y se puede quitar.",
+          "ejemplos": [
+            {
+              "fr": "Il a fait **de** grosses erreurs.",
+              "es": "Cometió grandes errores.",
+              "nota": "Siguen siendo errores sin *grosses*."
+            }
+          ]
+        },
+        {
+          "idea": "**Nombre compuesto**: si quitas el adjetivo, cambia el sentido.",
+          "ejemplos": [
+            {
+              "fr": "Il a dit **des** gros mots.",
+              "es": "Dijo palabrotas.",
+              "nota": "*Un gros mot* no es una palabra grande."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*D'autres* vs. *Des autres*",
+      "grupos": [
+        {
+          "idea": "__D'autres__: «otros», «otras».",
+          "ejemplos": [
+            {
+              "fr": "Vous avez **d'autres** modèles ?",
+              "es": "¿Tienen otros modelos?",
+              "nota": "Plural de *un autre modèle*."
+            }
+          ]
+        },
+        {
+          "idea": "__Des autres__: «de los demás», «de los otros».",
+          "ejemplos": [
+            {
+              "fr": "Il écoute les conseils **des autres**.",
+              "es": "Escucha los consejos de los demás.",
+              "nota": "*De + les autres*."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pares": [
+    {
+      "titulo": "Algunos vs. Todos",
+      "a": {
+        "fr": "J'ai mangé **des** cerises.",
+        "es": "Comí cerezas.",
+        "nota": "unas cuantas"
+      },
+      "b": {
+        "fr": "J'ai mangé **les** cerises.",
+        "es": "Me comí las cerezas.",
+        "nota": "ya no quedan"
+      }
+    },
+    {
+      "titulo": "Cualquiera vs. Las que conocemos",
+      "a": {
+        "fr": "J'ai besoin **de** clés.",
+        "es": "Necesito llaves.",
+        "nota": "*de + des*: aún no sé cuáles"
+      },
+      "b": {
+        "fr": "J'ai besoin **des** clés.",
+        "es": "Necesito las llaves.",
+        "nota": "*de + les*: las de casa, por ejemplo"
+      }
+    },
+    {
+      "titulo": "Un tema vs. Personas conocidas",
+      "a": {
+        "fr": "Ils parlent **de** voisins bruyants.",
+        "es": "Hablan de vecinos ruidosos.",
+        "nota": "vecinos cualesquiera"
+      },
+      "b": {
+        "fr": "Ils parlent **des** voisins.",
+        "es": "Hablan de los vecinos.",
+        "nota": "los suyos"
+      }
+    },
+    {
+      "titulo": "Niñas vs. Nietas",
+      "a": {
+        "fr": "Elle a **de** petites filles.",
+        "es": "Tiene hijas pequeñas.",
+        "nota": "adjetivo + nombre"
+      },
+      "b": {
+        "fr": "Elle a **des** petites-filles.",
+        "es": "Tiene nietas.",
+        "nota": "nombre compuesto, con guion"
+      }
+    }
+  ],
+  "extra": [
+    {
+      "fr": "Vous avez **des** questions ?",
+      "es": "¿Tienen preguntas?",
+      "nota": "al final de una presentación"
+    },
+    {
+      "fr": "Nous recherchons **de** nouveaux collaborateurs.",
+      "es": "Buscamos nuevos colaboradores.",
+      "nota": "oferta de empleo"
+    },
+    {
+      "fr": "Je vous envoie **les** documents demandés.",
+      "es": "Le envío los documentos solicitados.",
+      "nota": "correo: ya se sabe cuáles"
+    },
+    {
+      "fr": "Il me faudrait **d'autres** informations.",
+      "es": "Necesitaría más información.",
+      "nota": "literalmente, «otras informaciones»"
+    }
+  ],
+  "alertas": [
+    {
+      "titulo": "Usar *les* después de *il y a*",
+      "mal": [
+        "Il y a les problèmes au bureau."
+      ],
+      "bien": "Il y a des problèmes au bureau.",
+      "es": "Hay problemas en la oficina.",
+      "por_que": "Se presenta algo nuevo, más de uno: *des*."
+    },
+    {
+      "titulo": "Usar *les* para «hacerse preguntas»",
+      "mal": [
+        "On se pose les questions."
+      ],
+      "bien": "On se pose des questions.",
+      "es": "Nos hacemos preguntas.",
+      "por_que": "Son algunas, sin decir cuáles."
+    },
+    {
+      "titulo": "Comprar «todos» los perfumes",
+      "mal": [
+        "J'ai acheté les parfums français."
+      ],
+      "bien": "J'ai acheté des parfums français.",
+      "es": "Compré perfumes franceses.",
+      "por_que": "Te gustan todos (*j'aime les parfums français*), pero no los compraste todos."
+    },
+    {
+      "titulo": "Dejar *des* detrás de *besoin de*",
+      "mal": [
+        "J'ai besoin de des vacances."
+      ],
+      "bien": "J'ai besoin de vacances.",
+      "es": "Necesito vacaciones.",
+      "por_que": "*De + des* = *de*. El *des* desaparece."
+    },
+    {
+      "titulo": "Dejar *des* detrás de *envie de*",
+      "mal": [
+        "J'ai envie de des fruits."
+      ],
+      "bien": "J'ai envie de fruits.",
+      "es": "Me apetece fruta.",
+      "por_que": "La misma regla: *de + des* = *de*."
+    },
+    {
+      "titulo": "Dejar *des* detrás de *manquer de*",
+      "mal": [
+        "Il manque de des distractions."
+      ],
+      "bien": "Il manque de distractions.",
+      "es": "Le faltan distracciones.",
+      "por_que": "También *rêver de, se nourrir de, être couvert de*."
+    },
+    {
+      "titulo": "Decir *des autres* por «otros»",
+      "mal": [
+        "Je voudrais des autres verres."
+      ],
+      "bien": "Je voudrais d'autres verres.",
+      "es": "Quisiera otros vasos.",
+      "por_que": "El plural de *un autre* es *d'autres*. *Des autres* significa «de los demás»."
+    },
+    {
+      "titulo": "Dejar el plural sin artículo",
+      "mal": [
+        "J'ai amis à Paris."
+      ],
+      "bien": "J'ai des amis à Paris.",
+      "es": "Tengo amigos en París.",
+      "por_que": "El español omite el artículo; el francés necesita *des*."
+    },
+    {
+      "titulo": "Olvidar la contracción",
+      "mal": [
+        "J'ai horreur de les moustiques."
+      ],
+      "bien": "J'ai horreur des moustiques.",
+      "es": "No soporto los mosquitos.",
+      "por_que": "*De + les* = *des*, siempre."
+    },
+    {
+      "titulo": "Usar *des* delante de adjetivo con vocal",
+      "mal": [
+        "Elle a des immenses qualités."
+      ],
+      "bien": "Elle a d'immenses qualités.",
+      "es": "Tiene inmensas cualidades.",
+      "por_que": "Delante de un adjetivo que empieza por vocal, *d'*."
+    }
+  ],
+  "fonetica": {
+    "titulo": "Alerta fonética: *de*, *des*, *deux*",
+    "intro": "Para un oído español, estas palabras se parecen demasiado. La vocal lo cambia todo.",
+    "items": [
+      {
+        "texto": "De",
+        "ipa": "[də]",
+        "es": "de",
+        "nota": "Labios redondeados, vocal breve y relajada."
+      },
+      {
+        "texto": "Des",
+        "ipa": "[de]",
+        "es": "unos, unas; de los",
+        "nota": "Como la «e» española, con los labios estirados. La *s* no suena."
+      },
+      {
+        "texto": "Des amis",
+        "ipa": "[de‿zami]",
+        "es": "amigos",
+        "nota": "Enlace con [z] delante de vocal."
+      },
+      {
+        "texto": "Deux amis",
+        "ipa": "[dø‿zami]",
+        "es": "dos amigos",
+        "nota": "Labios muy redondeados. Con [e] se oiría *des amis*."
+      },
+      {
+        "texto": "De beaux enfants",
+        "ipa": "[də bo‿zɑ̃fɑ̃]",
+        "es": "niños guapos",
+        "nota": "La *x* de *beaux* se enlaza con [z]."
+      },
+      {
+        "texto": "D'autres amis",
+        "ipa": "[dotʁə‿zami]",
+        "es": "otros amigos",
+        "nota": "Una sola palabra al oído, y enlace con [z]."
+      }
+    ]
+  },
+  "formulas": [
+    {
+      "emoji": "🧩",
+      "titulo": "Nombres compuestos: se conserva *des*",
+      "items": [
+        {
+          "fr": "des petites annonces",
+          "es": "anuncios por palabras",
+          "nota": "*consulter les petites annonces*"
+        },
+        {
+          "fr": "des grands-parents",
+          "es": "abuelos",
+          "nota": "con guion"
+        },
+        {
+          "fr": "des petits-enfants",
+          "es": "nietos",
+          "nota": "con guion"
+        },
+        {
+          "fr": "des petits pois",
+          "es": "guisantes, arvejas",
+          "nota": "sin guion"
+        },
+        {
+          "fr": "des jeunes filles",
+          "es": "chicas jóvenes",
+          "nota": "se siente como una sola palabra"
+        },
+        {
+          "fr": "des grandes surfaces",
+          "es": "hipermercados",
+          "nota": "comercio"
+        },
+        {
+          "fr": "des faux amis",
+          "es": "falsos amigos",
+          "nota": "palabras engañosas de otra lengua"
+        }
+      ]
+    },
+    {
+      "emoji": "🤲",
+      "titulo": "Con *de* + *des*: solo queda *de*",
+      "items": [
+        {
+          "fr": "avoir besoin de conseils",
+          "es": "necesitar consejos",
+          "nota": "neutro"
+        },
+        {
+          "fr": "avoir envie de cerises",
+          "es": "tener ganas de cerezas",
+          "nota": "neutro"
+        },
+        {
+          "fr": "manquer d'arguments",
+          "es": "no tener suficientes argumentos",
+          "nota": "con vocal, *d'*"
+        },
+        {
+          "fr": "rêver de voyages",
+          "es": "soñar con viajes",
+          "nota": "«con» en español, *de* en francés"
+        },
+        {
+          "fr": "être couvert de taches",
+          "es": "estar cubierto de manchas",
+          "nota": "igual que en español"
+        }
+      ]
+    },
+    {
+      "emoji": "🕷️",
+      "titulo": "Con *de* + *les*: se oye *des*",
+      "items": [
+        {
+          "fr": "avoir horreur des araignées",
+          "es": "tener horror a las arañas",
+          "nota": "= *détester les araignées*"
+        },
+        {
+          "fr": "raffoler des bonbons",
+          "es": "volverse loco por los caramelos",
+          "nota": "= *adorer les bonbons*"
+        },
+        {
+          "fr": "se méfier des apparences",
+          "es": "desconfiar de las apariencias",
+          "nota": "en general"
+        },
+        {
+          "fr": "s'occuper des invités",
+          "es": "ocuparse de los invitados",
+          "nota": "invitados conocidos"
+        }
+      ]
+    },
+    {
+      "emoji": "🗣️",
+      "titulo": "Expresiones con *autres*",
+      "items": [
+        {
+          "fr": "entre autres",
+          "es": "entre otras cosas",
+          "nota": "sin artículo"
+        },
+        {
+          "fr": "en d'autres termes",
+          "es": "en otras palabras",
+          "nota": "formal"
+        },
+        {
+          "fr": "d'autres fois",
+          "es": "otras veces",
+          "nota": "neutro"
+        },
+        {
+          "fr": "avoir d'autres chats à fouetter",
+          "es": "tener cosas más importantes que hacer",
+          "nota": "familiar; literalmente, «otros gatos que azotar»"
+        }
+      ]
+    }
+  ],
+  "libro": {
+    "pagina": "57",
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "menu_book",
+        "titulo": "Exercice 1 : Lisez, observez",
+        "consigna": "Lee el texto *Enfants* en el libro. Luego, sin mirarlo, recupera las palabras en negrita.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "représenter [[des]] maisons",
+            "es": "representar casas",
+            "por_que": "Algunas casas, sin decir cuáles."
+          },
+          {
+            "n": "b",
+            "fr": "aimer [[les]] formes simples",
+            "es": "gustarles las formas sencillas",
+            "por_que": "Verbo de gusto: *les*."
+          },
+          {
+            "n": "c",
+            "fr": "employer [[des]] couleurs vives",
+            "es": "usar colores vivos",
+            "por_que": "Algunos colores. El adjetivo va detrás: *des* no cambia."
+          },
+          {
+            "n": "d",
+            "fr": "[[de]] véritables œuvres d'art",
+            "es": "verdaderas obras de arte",
+            "por_que": "Adjetivo delante del nombre: *des* pasa a *de*."
+          },
+          {
+            "n": "e",
+            "fr": "à côté [[des]] chefs-d'œuvre",
+            "es": "al lado de las obras maestras",
+            "por_que": "*À côté de + les* = *des*."
+          },
+          {
+            "n": "f",
+            "fr": "les chefs-d'œuvre [[des]] grands artistes",
+            "es": "las obras maestras de los grandes artistas",
+            "por_que": "*De + les*: la contracción no cambia, aunque siga un adjetivo."
+          },
+          {
+            "n": "g",
+            "fr": "le génie [[des]] enfants",
+            "es": "el genio de los niños",
+            "por_que": "*De + les*: los niños en general."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "weekend",
+        "titulo": "Exercice 2 : Mon samedi",
+        "consigna": "Completa con *des*, *les* o *de*. El primer hueco (*les lits*) está resuelto en el libro.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "changer [[les]] draps",
+            "es": "cambiar las sábanas",
+            "por_que": "Las de esas camas: conocidas."
+          },
+          {
+            "n": "b",
+            "fr": "recevoir [[des]] lettres",
+            "es": "recibir cartas",
+            "por_que": "Más de una."
+          },
+          {
+            "n": "c",
+            "fr": "archiver [[les]] mails reçus",
+            "es": "archivar los correos recibidos",
+            "por_que": "*Reçus* los identifica: todos los que llegaron."
+          },
+          {
+            "n": "d",
+            "fr": "passer [[des]] coups de fil",
+            "es": "hacer llamadas",
+            "por_que": "Más de una. *Passer un coup de fil*: llamar por teléfono."
+          },
+          {
+            "n": "e",
+            "fr": "chercher [[des]] idées",
+            "es": "buscar ideas",
+            "por_que": "Algunas, todavía sin identificar."
+          },
+          {
+            "n": "f",
+            "fr": "lire [[des]] magazines",
+            "es": "leer revistas",
+            "por_que": "Algunas, no todas."
+          },
+          {
+            "n": "g",
+            "fr": "acheter [[des]] rideaux blancs",
+            "es": "comprar cortinas blancas",
+            "por_que": "El adjetivo va detrás: *des*."
+          },
+          {
+            "n": "h",
+            "fr": "et [[de]] nouveaux coussins",
+            "es": "y cojines nuevos",
+            "por_que": "Adjetivo delante: *de*. Al hablar se oye también *des*, pero la norma escrita pide *de*."
+          },
+          {
+            "n": "i",
+            "fr": "faire [[de]] beaux rêves",
+            "es": "tener sueños bonitos",
+            "por_que": "Adjetivo delante: *de*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "favorite",
+        "titulo": "Exercice 3 : Mes goûts",
+        "consigna": "Completa con *des*, *les*, *de* o *d'*. El primer hueco (*les fruits*) está resuelto en el libro.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "avoir horreur [[des]] légumes",
+            "es": "no soportar las verduras",
+            "por_que": "*Avoir horreur de + les* = *des*."
+          },
+          {
+            "n": "b",
+            "fr": "aimer [[les]] jeans",
+            "es": "gustarle los vaqueros",
+            "por_que": "Verbo de gusto: *les*."
+          },
+          {
+            "n": "c",
+            "fr": "préférer [[les]] jeans étroits",
+            "es": "preferir los vaqueros ajustados",
+            "por_que": "Verbo de gusto: *les*."
+          },
+          {
+            "n": "d",
+            "fr": "aimer porter [[des]] vêtements colorés",
+            "es": "gustarle llevar ropa de colores",
+            "por_que": "El artículo depende de *porter*, no de *aimer*: se llevan algunas prendas, no todas."
+          },
+          {
+            "n": "e",
+            "fr": "se poser [[des]] questions",
+            "es": "hacerse preguntas",
+            "por_que": "Más de una."
+          },
+          {
+            "n": "f",
+            "fr": "détester [[les]] conflits",
+            "es": "odiar los conflictos",
+            "por_que": "Verbo de sentimiento: *les*."
+          },
+          {
+            "n": "g",
+            "fr": "avoir besoin [[d']]amis",
+            "es": "necesitar amigos",
+            "por_que": "*De + des* = *de*, y *d'* delante de vocal."
+          },
+          {
+            "n": "h",
+            "fr": "haïr [[les]] contraintes",
+            "es": "odiar las obligaciones",
+            "por_que": "Verbo de sentimiento: *les*. Se dice *je hais*, sin diéresis."
+          },
+          {
+            "n": "i",
+            "fr": "avoir envie [[d']]émotions",
+            "es": "tener ganas de emociones",
+            "por_que": "*De + des* = *de*, y *d'* delante de vocal."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "forum",
+        "titulo": "Exercice 4 : Interview",
+        "consigna": "Completa la entrevista con *des*, *les*, *de* o *d'*. Las pistas siguen el orden del libro: Gisèle (a-i), Daniel (j-q) y Marianne (r-u).",
+        "items": [
+          {
+            "n": "a",
+            "fr": "[[les]] jeunes passent…",
+            "es": "los jóvenes pasan…",
+            "por_que": "Los jóvenes en general."
+          },
+          {
+            "n": "b",
+            "fr": "passer [[des]] heures",
+            "es": "pasar horas",
+            "por_que": "Muchas horas, sin precisar."
+          },
+          {
+            "n": "c",
+            "fr": "sur [[les]] écrans de leurs ordinateurs",
+            "es": "en las pantallas de sus ordenadores",
+            "por_que": "*De leurs ordinateurs* las identifica."
+          },
+          {
+            "n": "d",
+            "fr": "avoir [[des]] téléphones portables",
+            "es": "tener teléfonos móviles",
+            "por_que": "Más de uno. El adjetivo va detrás."
+          },
+          {
+            "n": "e",
+            "fr": "[[des]] consoles vidéo",
+            "es": "videoconsolas",
+            "por_que": "Más de una."
+          },
+          {
+            "n": "f",
+            "fr": "et [[d']]autres trucs",
+            "es": "y otros cacharros",
+            "por_que": "Plural de *un autre truc*: *d'autres*."
+          },
+          {
+            "n": "g",
+            "fr": "il y a [[des]] milliers d'informations",
+            "es": "hay miles de informaciones",
+            "por_que": "Después de *il y a*: *des*."
+          },
+          {
+            "n": "h",
+            "fr": "pour moi, [[les]] jeunes sont…",
+            "es": "para mí, los jóvenes son…",
+            "por_que": "Otra vez, en general."
+          },
+          {
+            "n": "i",
+            "fr": "être [[des]] mutants",
+            "es": "ser mutantes",
+            "por_que": "Plural de *c'est un mutant*. El español no pone artículo."
+          },
+          {
+            "n": "j",
+            "fr": "la confusion [[des]] genres",
+            "es": "la confusión de los géneros",
+            "por_que": "*De + les*."
+          },
+          {
+            "n": "k",
+            "fr": "connaître [[des]] jeunes de dix-sept ans",
+            "es": "conocer a jóvenes de diecisiete años",
+            "por_que": "Algunos, no todos."
+          },
+          {
+            "n": "l",
+            "fr": "trouver que [[les]] parents…",
+            "es": "creer que los padres…",
+            "por_que": "Los padres en general."
+          },
+          {
+            "n": "m",
+            "fr": "encourager [[les]] enfants",
+            "es": "animar a los hijos",
+            "por_que": "En general: los hijos de esos padres."
+          },
+          {
+            "n": "n",
+            "fr": "à mon époque, [[les]] jeunes…",
+            "es": "en mi época, los jóvenes…",
+            "por_que": "Los de entonces, en general."
+          },
+          {
+            "n": "o",
+            "fr": "rêver [[de]] voyages",
+            "es": "soñar con viajes",
+            "por_que": "*Rêver de + des* = *de*."
+          },
+          {
+            "n": "p",
+            "fr": "vivre [[de]] nombreuses expériences",
+            "es": "vivir numerosas experiencias",
+            "por_que": "Adjetivo delante: *de*."
+          },
+          {
+            "n": "q",
+            "fr": "avoir [[des]] responsabilités",
+            "es": "tener responsabilidades",
+            "por_que": "Más de una."
+          },
+          {
+            "n": "r",
+            "fr": "il y a [[des]] problèmes",
+            "es": "hay problemas",
+            "por_que": "Después de *il y a*: *des*."
+          },
+          {
+            "n": "s",
+            "fr": "[[les]] jeunes reviennent",
+            "es": "los jóvenes vuelven",
+            "por_que": "En general."
+          },
+          {
+            "n": "t",
+            "fr": "vivre comme [[des]] divorcés",
+            "es": "vivir como divorciados",
+            "por_que": "Plural de *comme un divorcé*."
+          },
+          {
+            "n": "u",
+            "fr": "avoir peur [[d']]autres échecs",
+            "es": "tener miedo de otros fracasos",
+            "por_que": "*De + d'autres* = *d'autres*: no se repite el *de*."
+          }
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "chat",
+        "titulo": "Exercice 4 (suite) : Commentez",
+        "fr": "Êtes-vous d'accord avec Gisèle, Daniel et Marianne ? Commentez.",
+        "es": "¿Está de acuerdo con Gisèle, Daniel y Marianne? Comente.",
+        "ayuda": "Rédigez ici votre commentaire (des, les, de, d')...",
+        "modelo_fr": "Je ne suis pas tout à fait d'accord. **Les** jeunes regardent beaucoup leur téléphone, c'est vrai, mais **les** adultes aussi ! Je connais **des** étudiants qui font du bénévolat et qui ont **de** vraies responsabilités. S'ils restent chez leurs parents, c'est souvent parce que **les** loyers sont trop chers. Ils ont surtout besoin **de** logements et **d'**emplois stables.",
+        "modelo_es": "No estoy del todo de acuerdo. Los jóvenes miran mucho el teléfono, es verdad, ¡pero los adultos también! Conozco a estudiantes que son voluntarios y que tienen verdaderas responsabilidades. Si se quedan en casa de sus padres, suele ser porque los alquileres son demasiado caros. Lo que más necesitan son viviendas y empleos estables."
+      },
+      {
+        "tipo": "frases",
+        "icono": "shopping_cart",
+        "titulo": "Exercice 5 : Un autre, d'autres",
+        "consigna": "Completa la lista de compras con *un autre*, *une autre* o *d'autres*. Los dos primeros objetos están resueltos en el libro.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "[[un autre]] frigo",
+            "es": "otra nevera",
+            "por_que": "Masculino singular. *Frigo* es la forma corriente de *réfrigérateur*."
+          },
+          {
+            "n": "b",
+            "fr": "[[d'autres]] lunettes",
+            "es": "otras gafas",
+            "por_que": "Plural: *d'autres*. *Lunettes* se usa siempre en plural."
+          },
+          {
+            "n": "c",
+            "fr": "[[une autre]] montre",
+            "es": "otro reloj",
+            "por_que": "*Montre* es femenino."
+          },
+          {
+            "n": "d",
+            "fr": "[[d'autres]] cahiers",
+            "es": "otros cuadernos",
+            "por_que": "Plural: *d'autres*."
+          },
+          {
+            "n": "e",
+            "fr": "[[un autre]] stylo",
+            "es": "otro bolígrafo",
+            "por_que": "Masculino singular."
+          },
+          {
+            "n": "f",
+            "fr": "[[d'autres]] verres",
+            "es": "otros vasos",
+            "por_que": "Plural: *d'autres*."
+          }
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "edit_note",
+        "titulo": "Exercice 5 (suite) : Continuez librement",
+        "fr": "Que devez-vous remplacer chez vous ? Continuez la liste et dites pourquoi.",
+        "es": "¿Qué tiene que cambiar en su casa? Continúe la lista y diga por qué.",
+        "ayuda": "Je dois acheter un autre..., d'autres...",
+        "modelo_fr": "Je dois acheter **une autre** lampe, parce que la mienne ne marche plus, et **d'autres** serviettes, car le chien a mangé les miennes. Il me faut aussi **un autre** parapluie et **d'autres** gants : je perds tout dans le métro !",
+        "modelo_es": "Tengo que comprar otra lámpara, porque la mía ya no funciona, y otras toallas, porque el perro se comió las mías. También necesito otro paraguas y otros guantes: ¡lo pierdo todo en el metro!"
+      }
+    ]
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "checklist",
+        "titulo": "Exercice 1 : Discrimination binaire simple",
+        "consigna": "Choisissez l'option correcte entre les deux propositions.",
+        "consigna_es": "Elige la opción correcta entre las dos propuestas.",
+        "items": [
+          {
+            "fr": "Il y a [[des]] embouteillages ce matin.",
+            "es": "Esta mañana hay atascos.",
+            "por_que": "Después de *il y a*, se presenta algo nuevo.",
+            "opciones": "les / des"
+          },
+          {
+            "fr": "J'aime [[les]] films d'aventures.",
+            "es": "Me gustan las películas de aventuras.",
+            "por_que": "Un gusto general: *les*.",
+            "opciones": "des / les"
+          },
+          {
+            "fr": "À la gare, j'ai acheté [[des]] magazines au hasard.",
+            "es": "En la estación compré revistas al azar.",
+            "por_que": "Algunas, no todas.",
+            "opciones": "les / des"
+          },
+          {
+            "fr": "[[Les]] clés de la voiture sont sur la table.",
+            "es": "Las llaves del coche están en la mesa.",
+            "por_que": "*De la voiture* las identifica.",
+            "opciones": "Des / Les"
+          },
+          {
+            "fr": "Ma sœur a horreur [[des]] araignées.",
+            "es": "Mi hermana no soporta las arañas.",
+            "por_que": "*De + les* = *des*.",
+            "opciones": "de les / des"
+          },
+          {
+            "fr": "Ce malade manque [[de]] vitamines.",
+            "es": "A este enfermo le faltan vitaminas.",
+            "por_que": "*De + des* = *de*.",
+            "opciones": "de des / de"
+          },
+          {
+            "fr": "Les lièvres ont [[de]] longues oreilles.",
+            "es": "Las liebres tienen las orejas largas.",
+            "por_que": "Adjetivo delante del nombre: *de* en la norma escrita.",
+            "opciones": "des / de"
+          },
+          {
+            "fr": "Les lièvres ont [[des]] oreilles immenses.",
+            "es": "Las liebres tienen unas orejas inmensas.",
+            "por_que": "Adjetivo detrás: *des*.",
+            "opciones": "de / des"
+          },
+          {
+            "fr": "Elle raconte [[d']]incroyables histoires.",
+            "es": "Cuenta historias increíbles.",
+            "por_que": "Adjetivo delante, y empieza por vocal.",
+            "opciones": "des / d'"
+          },
+          {
+            "fr": "Ce soir, nous mangeons [[des]] petits pois.",
+            "es": "Esta noche comemos guisantes.",
+            "por_que": "*Petits pois* funciona como una sola palabra.",
+            "opciones": "de / des"
+          },
+          {
+            "fr": "Avez-vous [[d'autres]] questions ?",
+            "es": "¿Tienen más preguntas?",
+            "por_que": "Plural de *une autre question*.",
+            "opciones": "des autres / d'autres"
+          },
+          {
+            "fr": "Ne te mêle pas de la vie [[des autres]] !",
+            "es": "¡No te metas en la vida de los demás!",
+            "por_que": "*De + les autres*: «de los demás».",
+            "opciones": "d'autres / des autres"
+          },
+          {
+            "fr": "Elle est fière [[des]] bons résultats de son fils.",
+            "es": "Está orgullosa de los buenos resultados de su hijo.",
+            "por_que": "*Fière de + les*: la contracción no cambia delante de un adjetivo.",
+            "opciones": "de / des"
+          },
+          {
+            "fr": "Pendant ce voyage, je n'ai rencontré que [[des]] gens charmants.",
+            "es": "En ese viaje solo conocí a gente encantadora.",
+            "por_que": "Una experiencia concreta: algunas personas.",
+            "opciones": "les / des"
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "visibility",
+        "titulo": "Exercice 2 : Quatre petits mots",
+        "consigna": "Complétez avec : **des, les, de, d'**. Suivez la norme de l'écrit.",
+        "consigna_es": "Completa con las palabras propuestas. Sigue la norma escrita.",
+        "items": [
+          {
+            "fr": "Je cherche [[des]] chaussures confortables pour marcher.",
+            "es": "Busco zapatos cómodos para caminar.",
+            "por_que": "Más de uno, sin identificar. Adjetivo detrás."
+          },
+          {
+            "fr": "En général, [[les]] chats détestent l'eau.",
+            "es": "En general, los gatos odian el agua.",
+            "por_que": "Toda la categoría: *les*."
+          },
+          {
+            "fr": "Mon fils raffole [[des]] crêpes.",
+            "es": "A mi hijo le vuelven loco las crepes.",
+            "por_que": "*Raffoler de + les*, como *adorer les crêpes*."
+          },
+          {
+            "fr": "Nous manquons [[de]] chaises : va en chercher chez la voisine !",
+            "es": "Nos faltan sillas: ¡ve a buscar algunas a casa de la vecina!",
+            "por_que": "*Manquer de + des* = *de*."
+          },
+          {
+            "fr": "Tu as [[de]] beaux yeux, tu sais.",
+            "es": "Tienes unos ojos bonitos, ¿sabes?",
+            "por_que": "Adjetivo delante. Es una frase célebre del cine francés."
+          },
+          {
+            "fr": "Elle a eu [[d']]excellentes notes à l'examen.",
+            "es": "Sacó unas notas excelentes en el examen.",
+            "por_que": "Adjetivo delante, y empieza por vocal."
+          },
+          {
+            "fr": "Cet enfant dit [[des]] gros mots.",
+            "es": "Ese niño dice palabrotas.",
+            "por_que": "*Gros mots* es un nombre compuesto: se conserva *des*."
+          },
+          {
+            "fr": "Je me souviens [[des]] vacances de mon enfance.",
+            "es": "Me acuerdo de las vacaciones de mi infancia.",
+            "por_que": "*Se souvenir de + les*: vacaciones identificadas."
+          },
+          {
+            "fr": "Il y a [[des]] clients qui ne disent jamais bonjour.",
+            "es": "Hay clientes que nunca saludan.",
+            "por_que": "Algunos, después de *il y a*."
+          },
+          {
+            "fr": "Je n'ai aucune inspiration : j'ai besoin [[d']]idées !",
+            "es": "No tengo ninguna inspiración: ¡necesito ideas!",
+            "por_que": "*De + des* = *de*, y *d'* delante de vocal."
+          },
+          {
+            "fr": "Ces gants sont trop petits. Vous en avez [[d']]autres ?",
+            "es": "Estos guantes son demasiado pequeños. ¿Tiene otros?",
+            "por_que": "Plural de *un autre*, también con *en*."
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "celebration",
+        "titulo": "Exercice 3 : Une fête au jardin",
+        "consigna": "Complétez le message avec : **des, les, de, d'**. Certains mots servent plusieurs fois.",
+        "consigna_es": "Completa el mensaje con las palabras propuestas. Algunas se usan varias veces.",
+        "fr": "Chers collègues, samedi, j'organise une fête dans mon nouveau jardin. J'ai invité [[des]] amis d'enfance, et vous, bien sûr ! J'ai déjà acheté [[des|les]] boissons fraîches et [[de]] jolies assiettes, mais j'ai encore besoin [[de]] chaises. Si vous en avez, apportez-les ! Au menu, il y aura [[des]] légumes grillés : mon mari adore [[les]] légumes. Moi, je raffole [[des]] desserts, alors ne soyez pas timides. Venez avec vos enfants : il y aura [[d']]autres petits invités. Un dernier détail : notre chien a peur [[des]] ballons. Merci de laisser [[les]] ballons de vos enfants à la maison. À samedi !",
+        "es": "Queridos compañeros: el sábado organizo una fiesta en mi nuevo jardín. He invitado a amigos de la infancia y, por supuesto, ¡a ustedes! Ya he comprado bebidas frías y platos bonitos, pero todavía necesito sillas. Si tienen, ¡tráiganlas! En el menú habrá verduras a la parrilla: a mi marido le encantan las verduras. A mí me vuelven loca los postres, así que no sean tímidos. Vengan con sus hijos: habrá otros pequeños invitados. Un último detalle: nuestro perro les tiene miedo a los globos. Por favor, dejen los globos de sus hijos en casa. ¡Hasta el sábado!",
+        "por_que": [
+          "Algunos amigos, sin decir cuáles.",
+          "Más de una, sin precisar. También *les*, si piensas en todas las bebidas de la fiesta.",
+          "Adjetivo delante: *de*.",
+          "*Avoir besoin de + des* = *de*.",
+          "Después de *il y aura*, algo nuevo.",
+          "*Adorer*: la categoría entera.",
+          "*Raffoler de + les* = *des*.",
+          "Plural de *un autre*.",
+          "*Avoir peur de + les*: los globos en general.",
+          "*De vos enfants* los identifica."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "key",
+        "titulo": "Exercice 4 : La boîte de Nadia",
+        "consigna": "Complétez avec : **de vieux, de voyages, d'autres, d'étranges, des autres, des clés, des gros mots, des voyages, les clés, les perroquets**.",
+        "consigna_es": "Completa el relato con las expresiones propuestas. Cada una se usa una sola vez.",
+        "fr": "Au marché aux puces, Nadia cherche [[de vieux]] livres pour sa librairie. Ce matin-là, elle trouve plutôt une petite boîte. À l'intérieur, il y a [[des clés]] rouillées et une feuille couverte [[d'étranges]] inscriptions. Le vendeur ne s'occupe jamais des affaires [[des autres]] et ne pose aucune question. Son oiseau, en revanche, crie [[des gros mots]] aux clients. « Excusez-le, madame. [[Les perroquets]] répètent tout ! » Nadia rentre avec la boîte et, soudain, elle comprend : [[les clés]] ouvrent l'armoire de sa grand-mère ! Le premier tiroir est vide. Elle en ouvre [[d'autres]] et découvre enfin un paquet de lettres. Sa grand-mère, qui n'avait jamais quitté son village, y rêvait [[de voyages]] lointains. Nadia se souvient alors [[des voyages]] que la vieille dame lui racontait le soir : elle les avait tous inventés.",
+        "es": "En el mercadillo, Nadia busca libros viejos para su librería. Esa mañana, en cambio, encuentra una cajita. Dentro hay llaves oxidadas y una hoja cubierta de extrañas inscripciones. El vendedor nunca se mete en los asuntos de los demás y no hace ninguna pregunta. Su pájaro, en cambio, les grita palabrotas a los clientes. «Discúlpelo, señora. ¡Los loros lo repiten todo!». Nadia vuelve a casa con la caja y, de pronto, comprende: ¡las llaves abren el armario de su abuela! El primer cajón está vacío. Abre otros y descubre por fin un paquete de cartas. Su abuela, que nunca había salido de su pueblo, soñaba en ellas con viajes lejanos. Nadia se acuerda entonces de los viajes que la anciana le contaba por la noche: se los había inventado todos.",
+        "por_que": [
+          "Adjetivo delante de un nombre masculino plural.",
+          "Primera mención, después de *il y a*.",
+          "*Couverte de + des* = *de*. Adjetivo con vocal: *d'*.",
+          "«De los demás»: *de + les autres*.",
+          "Nombre compuesto: se conserva *des*.",
+          "Los loros en general: *les*.",
+          "Ya mencionadas: *les*.",
+          "Otros cajones: plural de *un autre*, con *en*.",
+          "*Rêver de + des* = *de*.",
+          "*Se souvenir de + les*: la frase con *que* los identifica."
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "draw",
+        "titulo": "Exercice 5 : Mes goûts et mes besoins",
+        "fr": "Parlez de vos goûts (j'aime les…, j'ai horreur des…), de vos habitudes (des…) et de ce qui vous manque (j'ai besoin de…, d'autres…). Employez au moins deux adjectifs placés avant le nom.",
+        "es": "Hable de sus gustos (*j'aime les…, j'ai horreur des…*), de sus costumbres (*des…*) y de lo que le falta (*j'ai besoin de…, d'autres…*). Use al menos dos adjetivos colocados delante del nombre.",
+        "ayuda": "Rédigez ici votre texte (des, les, de, d', d'autres)...",
+        "modelo_fr": "J'adore **les** marchés, mais j'ai horreur **des** supermarchés. Le dimanche, j'achète **des** légumes, **des** petits pains et **de** belles pommes, puis je prépare **d'**immenses salades pour mes amis. Je me pose souvent **des** questions sur ma vie en ville : j'ai besoin **d'**arbres, **de** silence et **de** longues promenades. L'an prochain, j'aimerais découvrir **d'autres** régions et travailler moins. En attendant, je profite **des** petits plaisirs de mon quartier.",
+        "modelo_es": "Me encantan los mercados, pero no soporto los supermercados. Los domingos compro verduras, panecillos y unas manzanas bonitas, y luego preparo ensaladas inmensas para mis amigos. A menudo me hago preguntas sobre mi vida en la ciudad: necesito árboles, silencio y largos paseos. El año que viene me gustaría descubrir otras regiones y trabajar menos. Mientras tanto, disfruto de los pequeños placeres de mi barrio."
+      }
+    ]
+  }
+}
