@@ -294,7 +294,7 @@ def oir_todo(s, etiqueta):
 
 def pildoras(fr):
     letras, negrita = [], False
-    for trozo in re.split(r'(\*\*)', re.sub(r' ([?!:;»])', '\u00a0\\1', fr).replace('« ', '«\u00a0').replace('– ', '–\u00a0')):
+    for trozo in re.split(r'(\*\*)', re.sub(r' ([?!:;»%])', '\u00a0\\1', fr).replace('« ', '«\u00a0').replace('– ', '–\u00a0')):
         if trozo == '**':
             negrita = not negrita
         else:
