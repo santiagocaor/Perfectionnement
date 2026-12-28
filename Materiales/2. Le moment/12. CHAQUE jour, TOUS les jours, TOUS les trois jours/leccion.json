@@ -1,0 +1,1244 @@
+{
+  "id": "b-03",
+  "subtitulo_es": "La frecuencia: *chaque, tous les, par, sur*; y las preguntas sobre el tiempo: *quel jour, en quelle année, combien de fois*",
+  "minutos": 45,
+  "tags": [
+    "fréquence",
+    "chaque",
+    "tous les",
+    "toutes les",
+    "par",
+    "sur",
+    "fois",
+    "un jour sur deux",
+    "à chaque instant",
+    "questions",
+    "quel jour",
+    "en quelle année",
+    "à quelle heure",
+    "à quelle époque",
+    "combien de fois",
+    "combien de temps",
+    "la fois où",
+    "chaque fois que"
+  ],
+  "tachados": [
+    {
+      "libro": "Un bus passe chaque heure",
+      "patrones": [
+        "passe chaque heure",
+        "chaque heure",
+        "chaque minute"
+      ]
+    },
+    {
+      "libro": "chaque 3 jours",
+      "patrones": [
+        "chaque 3",
+        "chaque trois",
+        "chaque quinze",
+        "chaque six"
+      ]
+    },
+    {
+      "libro": "chaque 2 ans",
+      "patrones": [
+        "chaque 2",
+        "chaque deux",
+        "chaque quatre"
+      ]
+    },
+    {
+      "libro": "trois fois chaque jour",
+      "patrones": [
+        "fois chaque jour",
+        "fois chaque semaine",
+        "fois chaque mois"
+      ]
+    },
+    {
+      "libro": "une fois chaque an",
+      "patrones": [
+        "fois chaque an",
+        "fois chaque année"
+      ]
+    }
+  ],
+  "intro": [
+    "«Cada día, cada tres días, dos veces cada día». En español, «cada» sirve para todo. En francés, *chaque* solo admite un nombre en singular y **nunca** un número: *chaque jour*, pero *tous les trois jours*.",
+    "La segunda parte trata de las preguntas. «¿Cuándo?» tiene en francés una pregunta precisa para cada respuesta: *quel jour, en quelle année, à quelle heure, à quelle époque*. Lo difícil es acertar con la preposición."
+  ],
+  "regla": {
+    "titulo": "Las 4 preguntas que resuelven la duda",
+    "puntos": [
+      "**¿Hay un número antes del periodo?** *Tous les* o *toutes les*: *tous les trois jours, toutes les deux heures*.",
+      "**¿Son horas, minutos o segundos?** Siempre *toutes les*: *toutes les heures*.",
+      "**¿Cuentas cuántas veces?** *Fois par*: *trois fois par jour*.",
+      "**¿Comparas una parte con el total?** *Sur*: *un jour sur deux*."
+    ]
+  },
+  "contraste_raiz": {
+    "texto": "El mismo «cada» del español, cuatro soluciones en francés:",
+    "pares": [
+      {
+        "es": "Nado **cada** día.",
+        "fr": "Je nage **chaque** jour."
+      },
+      {
+        "es": "Nado **cada** tres días.",
+        "fr": "Je nage **tous les** trois jours."
+      },
+      {
+        "es": "El barco sale **cada** hora.",
+        "fr": "Le bateau part **toutes les** heures."
+      },
+      {
+        "es": "Nado uno de **cada** dos días.",
+        "fr": "Je nage un jour **sur** deux."
+      }
+    ]
+  },
+  "tabla": [
+    {
+      "caso": "Cada día, mes o año",
+      "estructura": "chaque + singular",
+      "color": 1,
+      "criterio": "Sin número. *Chaque jour, chaque mois, chaque année*",
+      "fr": "**Chaque** année, il change de voiture.",
+      "es": "Cada año cambia de coche.",
+      "audio": "chaque jour, chaque année"
+    },
+    {
+      "caso": "Todos los días, meses o años",
+      "estructura": "tous les + plural",
+      "color": 2,
+      "criterio": "Mismo sentido. Se dice *chaque année*, pero *tous les ans*",
+      "fr": "Elle court **tous les** jours.",
+      "es": "Corre todos los días.",
+      "audio": "tous les jours, tous les ans"
+    },
+    {
+      "caso": "Con un número",
+      "estructura": "tous les 3 jours",
+      "color": 2,
+      "criterio": "El número va detrás de *les*",
+      "fr": "On change les filtres **tous les** six mois.",
+      "es": "Los filtros se cambian cada seis meses."
+    },
+    {
+      "caso": "Horas, minutos, segundos",
+      "estructura": "toutes les heures",
+      "color": 2,
+      "criterio": "Con *heure, minute, seconde* no se usa *chaque*",
+      "fr": "L'horloge sonne **toutes les** heures.",
+      "es": "El reloj da todas las horas."
+    },
+    {
+      "caso": "Horas con un número",
+      "estructura": "toutes les 2 heures",
+      "color": 2,
+      "criterio": "Femenino: *toutes*",
+      "fr": "Le bébé mange **toutes les** trois heures.",
+      "es": "El bebé come cada tres horas."
+    },
+    {
+      "caso": "Sin parar",
+      "estructura": "à chaque instant",
+      "color": 1,
+      "criterio": "También *à chaque seconde*. Significa «continuamente», no una frecuencia exacta",
+      "fr": "Il vérifie son téléphone **à chaque** instant.",
+      "es": "Mira el teléfono a cada instante."
+    },
+    {
+      "caso": "Número de veces en un periodo",
+      "estructura": "fois par",
+      "color": 1,
+      "criterio": "Sin artículo: *par jour, par mois, par an*",
+      "fr": "Je vais à la piscine deux fois **par** semaine.",
+      "es": "Voy a la piscina dos veces por semana.",
+      "audio": "trois fois par jour"
+    },
+    {
+      "caso": "Una parte de un total",
+      "estructura": "un jour sur deux",
+      "color": 2,
+      "criterio": "Relaciona dos cantidades: *deux mois sur trois*",
+      "fr": "Il cuisine un soir **sur** deux.",
+      "es": "Cocina una de cada dos noches."
+    },
+    {
+      "caso": "Siempre abierto, siempre disponible",
+      "estructura": "24 h sur 24",
+      "color": 2,
+      "criterio": "También *sept jours sur sept*",
+      "fr": "Ce numéro répond vingt-quatre heures **sur** vingt-quatre.",
+      "es": "Este número atiende las veinticuatro horas.",
+      "audio": "vingt-quatre heures sur vingt-quatre, sept jours sur sept"
+    },
+    {
+      "caso": "Preguntar por el día",
+      "estructura": "quel jour ?",
+      "color": 1,
+      "criterio": "Sin preposición → *Le 18 mai*",
+      "fr": "**Quel jour** partez-vous ?",
+      "es": "¿Qué día se van?"
+    },
+    {
+      "caso": "Preguntar por el año",
+      "estructura": "en quelle année ?",
+      "color": 1,
+      "criterio": "→ *En 1950*",
+      "fr": "**En quelle année** a-t-il pris sa retraite ?",
+      "es": "¿En qué año se jubiló?"
+    },
+    {
+      "caso": "Preguntar por la estación",
+      "estructura": "en quelle saison ?",
+      "color": 1,
+      "criterio": "→ *Au printemps, en été*",
+      "fr": "**En quelle saison** récolte-t-on les olives ?",
+      "es": "¿En qué estación se recogen las aceitunas?"
+    },
+    {
+      "caso": "Preguntar por la hora",
+      "estructura": "à quelle heure ?",
+      "color": 2,
+      "criterio": "→ *À midi*",
+      "fr": "**À quelle heure** ouvre la banque ?",
+      "es": "¿A qué hora abre el banco?"
+    },
+    {
+      "caso": "Preguntar por el momento del día",
+      "estructura": "à quel moment ?",
+      "color": 2,
+      "criterio": "→ *Le matin, le soir*",
+      "fr": "**À quel moment** êtes-vous chez vous ?",
+      "es": "¿En qué momento está usted en casa?"
+    },
+    {
+      "caso": "Preguntar por el mes",
+      "estructura": "à quelle période ?",
+      "color": 2,
+      "criterio": "→ *En mai*",
+      "fr": "**À quelle période** fleurit la lavande ?",
+      "es": "¿En qué época del año florece la lavanda?"
+    },
+    {
+      "caso": "Preguntar por el siglo",
+      "estructura": "à quelle époque ?",
+      "color": 2,
+      "criterio": "→ *Au XVe siècle, dans les années vingt*",
+      "fr": "**À quelle époque** a vécu cette reine ?",
+      "es": "¿En qué época vivió esta reina?"
+    },
+    {
+      "caso": "Preguntar cuánto hace",
+      "estructura": "il y a combien de temps ?",
+      "color": 1,
+      "criterio": "→ *Il y a dix ans*",
+      "fr": "Vous avez déménagé **il y a combien de temps** ?",
+      "es": "¿Cuánto hace que se mudaron?"
+    },
+    {
+      "caso": "Preguntar por la frecuencia",
+      "estructura": "combien de fois ?",
+      "color": 1,
+      "criterio": "→ *Trois fois*",
+      "fr": "**Combien de fois** as-tu vu ce film ?",
+      "es": "¿Cuántas veces has visto esta película?"
+    },
+    {
+      "caso": "Preguntar por la duración",
+      "estructura": "combien de temps ?",
+      "color": 2,
+      "criterio": "→ *Trois ans*",
+      "fr": "**Combien de temps** dure le trajet ?",
+      "es": "¿Cuánto dura el trayecto?"
+    },
+    {
+      "caso": "Un momento preciso",
+      "estructura": "la fois où",
+      "color": 1,
+      "criterio": "Un solo episodio",
+      "fr": "C'est **la fois où** nous avons raté le bateau.",
+      "es": "Es la vez que perdimos el barco."
+    },
+    {
+      "caso": "Una repetición",
+      "estructura": "chaque fois que",
+      "color": 2,
+      "criterio": "Con *que*, no con *où*",
+      "fr": "**Chaque fois que** je viens, il pleut.",
+      "es": "Cada vez que vengo, llueve."
+    }
+  ],
+  "modulos": [
+    {
+      "titulo": "*Chaque* vs. *Tous les*",
+      "grupos": [
+        {
+          "idea": "__Chaque__: singular y sin número.",
+          "ejemplos": [
+            {
+              "fr": "**Chaque** dimanche, mon père fait des crêpes.",
+              "es": "Cada domingo mi padre hace crepes.",
+              "nota": "*Chaque dimanche* = *tous les dimanches*."
+            }
+          ]
+        },
+        {
+          "idea": "__Tous les__: plural, con número o sin él.",
+          "ejemplos": [
+            {
+              "fr": "**Tous les** dimanches, mon père fait des crêpes.",
+              "es": "Todos los domingos mi padre hace crepes.",
+              "nota": "Mismo sentido."
+            },
+            {
+              "fr": "Le jardinier vient **tous les** quinze jours.",
+              "es": "El jardinero viene cada quince días.",
+              "nota": "Con número, solo *tous les*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Toutes les heures* vs. *À chaque instant*",
+      "grupos": [
+        {
+          "idea": "__Toutes les__: una frecuencia que se puede medir.",
+          "ejemplos": [
+            {
+              "fr": "Reposez vos yeux **toutes les** vingt minutes.",
+              "es": "Descanse la vista cada veinte minutos.",
+              "nota": "*Minute* es femenino: *toutes*."
+            }
+          ]
+        },
+        {
+          "idea": "__À chaque__: continuamente, sin medida.",
+          "ejemplos": [
+            {
+              "fr": "On apprend quelque chose **à chaque** instant.",
+              "es": "Se aprende algo a cada instante.",
+              "nota": "= *à tout moment*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Tous les* vs. *Par*",
+      "grupos": [
+        {
+          "idea": "__Tous les__: el tiempo que pasa entre dos veces.",
+          "ejemplos": [
+            {
+              "fr": "Elle appelle sa mère **tous les** deux jours.",
+              "es": "Llama a su madre cada dos días.",
+              "nota": "¿Cada cuánto?"
+            }
+          ]
+        },
+        {
+          "idea": "__Fois par__: cuántas veces dentro de un periodo.",
+          "ejemplos": [
+            {
+              "fr": "Elle appelle sa mère trois fois **par** semaine.",
+              "es": "Llama a su madre tres veces por semana.",
+              "nota": "¿Cuántas veces?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Par* vs. *Sur*",
+      "grupos": [
+        {
+          "idea": "__Par__ cuenta veces.",
+          "ejemplos": [
+            {
+              "fr": "Je travaille chez moi deux fois **par** semaine.",
+              "es": "Trabajo en casa dos veces por semana.",
+              "nota": "Con *fois*."
+            }
+          ]
+        },
+        {
+          "idea": "__Sur__ compara dos cantidades de lo mismo.",
+          "ejemplos": [
+            {
+              "fr": "Je travaille chez moi deux jours **sur** cinq.",
+              "es": "Trabajo en casa dos de cada cinco días.",
+              "nota": "Días sobre días."
+            },
+            {
+              "fr": "Neuf fois **sur** dix, il a raison.",
+              "es": "Nueve de cada diez veces tiene razón.",
+              "nota": "Veces sobre veces."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Combien de fois* vs. *Combien de temps*",
+      "grupos": [
+        {
+          "idea": "__Combien de fois__: la respuesta es un número de veces.",
+          "ejemplos": [
+            {
+              "fr": "**Combien de fois** avez-vous déménagé ? – Quatre fois.",
+              "es": "¿Cuántas veces se han mudado? – Cuatro veces.",
+              "nota": "Frecuencia."
+            }
+          ]
+        },
+        {
+          "idea": "__Combien de temps__: la respuesta es una duración.",
+          "ejemplos": [
+            {
+              "fr": "**Combien de temps** avez-vous attendu ? – Une heure.",
+              "es": "¿Cuánto tiempo han esperado? – Una hora.",
+              "nota": "Duración."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*En quelle* vs. *À quelle*",
+      "grupos": [
+        {
+          "idea": "__En quelle__: *année* y *saison*, igual que en la respuesta *en 1980, en été*.",
+          "ejemplos": [
+            {
+              "fr": "**En quelle année** as-tu appris à conduire ?",
+              "es": "¿En qué año aprendiste a conducir?",
+              "nota": "Respuesta: *en 2009*."
+            }
+          ]
+        },
+        {
+          "idea": "__À quel, à quelle__: *heure, moment, période, époque*.",
+          "ejemplos": [
+            {
+              "fr": "**À quelle heure** se lève le soleil ?",
+              "es": "¿A qué hora sale el sol?",
+              "nota": "Respuesta: *à six heures*."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pares": [
+    {
+      "titulo": "Cada año vs. Cada dos años",
+      "a": {
+        "fr": "Il voyage **chaque** année.",
+        "es": "Viaja cada año.",
+        "nota": "sin número"
+      },
+      "b": {
+        "fr": "Il voyage **tous les** deux ans.",
+        "es": "Viaja cada dos años.",
+        "nota": "con número"
+      }
+    },
+    {
+      "titulo": "Ritmo vs. Los dos",
+      "a": {
+        "fr": "Ils viennent **tous les deux jours**.",
+        "es": "Vienen cada dos días.",
+        "nota": "frecuencia"
+      },
+      "b": {
+        "fr": "Ils viennent **tous les deux**.",
+        "es": "Vienen los dos.",
+        "nota": "dos personas"
+      }
+    },
+    {
+      "titulo": "Veces vs. Tiempo",
+      "a": {
+        "fr": "Tu es partie **combien de fois** ?",
+        "es": "¿Cuántas veces te has ido?",
+        "nota": "respuesta: *trois fois*"
+      },
+      "b": {
+        "fr": "Tu es partie **combien de temps** ?",
+        "es": "¿Cuánto tiempo te fuiste?",
+        "nota": "respuesta: *trois mois*"
+      }
+    },
+    {
+      "titulo": "Un episodio vs. Una repetición",
+      "a": {
+        "fr": "Je ris en pensant à **la fois où** il est tombé.",
+        "es": "Me río al pensar en la vez que se cayó.",
+        "nota": "ocurrió una vez"
+      },
+      "b": {
+        "fr": "Je ris **chaque fois qu'**il tombe.",
+        "es": "Me río cada vez que se cae.",
+        "nota": "ocurre a menudo"
+      }
+    },
+    {
+      "titulo": "Frecuencia vs. Pregunta por la frecuencia",
+      "a": {
+        "fr": "Le métro passe **toutes les** trois minutes.",
+        "es": "El metro pasa cada tres minutos.",
+        "nota": "respuesta"
+      },
+      "b": {
+        "fr": "Le métro passe **tous les combien** ?",
+        "es": "¿Cada cuánto pasa el metro?",
+        "nota": "pregunta familiar"
+      }
+    }
+  ],
+  "extra": [
+    {
+      "fr": "Prenez un comprimé **toutes les** huit heures.",
+      "es": "Tome un comprimido cada ocho horas.",
+      "nota": "receta médica"
+    },
+    {
+      "fr": "Nous faisons le point une fois **par** mois.",
+      "es": "Hacemos balance una vez al mes.",
+      "nota": "trabajo"
+    },
+    {
+      "fr": "L'assistance est ouverte sept jours **sur** sept.",
+      "es": "La asistencia está abierta los siete días de la semana.",
+      "nota": "servicio al cliente"
+    },
+    {
+      "fr": "**À quelle heure** finit votre réunion ?",
+      "es": "¿A qué hora termina su reunión?",
+      "nota": "agenda"
+    }
+  ],
+  "alertas": [
+    {
+      "titulo": "Usar *chaque* con horas o minutos",
+      "mal": [
+        "Un bus passe chaque heure."
+      ],
+      "bien": "Un bus passe toutes les heures.",
+      "es": "Pasa un autobús cada hora.",
+      "por_que": "Con *heure, minute, seconde*, la norma del libro pide *toutes les*. Al hablar oirás a veces *chaque* con *heure*, pero *toutes les heures* es siempre correcto."
+    },
+    {
+      "titulo": "Poner un número después de *chaque*",
+      "mal": [
+        "chaque 3 jours",
+        "chaque 2 ans"
+      ],
+      "bien": "tous les trois jours, tous les deux ans",
+      "es": "cada tres días, cada dos años",
+      "por_que": "*Chaque* es singular. En cuanto aparece un número, *tous les* o *toutes les*."
+    },
+    {
+      "titulo": "Contar las veces con *chaque*",
+      "mal": [
+        "trois fois chaque jour",
+        "une fois chaque an"
+      ],
+      "bien": "trois fois par jour, une fois par an",
+      "es": "tres veces al día, una vez al año",
+      "por_que": "Después de *fois*, siempre *par*, sin artículo."
+    },
+    {
+      "titulo": "Traducir «al día» con *au*",
+      "mal": [
+        "Je me brosse les dents deux fois au jour."
+      ],
+      "bien": "Je me brosse les dents deux fois par jour.",
+      "es": "Me cepillo los dientes dos veces al día.",
+      "por_que": "El español elige entre «al día» y «por día». El francés solo tiene *par jour*."
+    },
+    {
+      "titulo": "Decir *la fois que* para un episodio",
+      "mal": [
+        "Tu te souviens de la fois que tu as perdu tes clés ?"
+      ],
+      "bien": "Tu te souviens de la fois où tu as perdu tes clés ?",
+      "es": "¿Te acuerdas de la vez que perdiste las llaves?",
+      "por_que": "Un momento preciso: *la fois où*. *Que* aparece solo en *chaque fois que*."
+    },
+    {
+      "titulo": "Confundir *fois* y *temps*",
+      "mal": [
+        "Combien de temps es-tu allé à Rome ? – Trois fois."
+      ],
+      "bien": "Combien de fois es-tu allé à Rome ? – Trois fois.",
+      "es": "¿Cuántas veces has ido a Roma? – Tres veces.",
+      "por_que": "«Vez» es *fois*, con *-s* también en singular: *une fois*."
+    },
+    {
+      "titulo": "Traducir «cada vez más»",
+      "mal": [
+        "Il fait chaque fois plus froid."
+      ],
+      "bien": "Il fait de plus en plus froid.",
+      "es": "Hace cada vez más frío.",
+      "por_que": "«Cada vez más» es *de plus en plus*, y «cada vez menos», *de moins en moins*."
+    }
+  ],
+  "fonetica": {
+    "titulo": "Alerta fonética: *tous*, *toutes* y los enlaces",
+    "intro": "Delante de *les*, la *s* de *tous* nunca suena. Los números se unen a la palabra siguiente si empieza por vocal.",
+    "items": [
+      {
+        "texto": "Tous les jours",
+        "ipa": "[tu le ʒuʁ]",
+        "es": "todos los días",
+        "nota": "Ni la *s* de *tous* ni la de *jours* suenan."
+      },
+      {
+        "texto": "Toutes les heures",
+        "ipa": "[tut le‿zœʁ]",
+        "es": "cada hora",
+        "nota": "En *toutes* sí suena la *t*."
+      },
+      {
+        "texto": "Tous les deux ans",
+        "ipa": "[tu le dø‿zɑ̃]",
+        "es": "cada dos años",
+        "nota": "La *x* se une a la vocal y suena [z]."
+      },
+      {
+        "texto": "Tous les six mois",
+        "ipa": "[tu le si mwa]",
+        "es": "cada seis meses",
+        "nota": "Delante de consonante, la *x* de *six* no suena."
+      },
+      {
+        "texto": "Tous les ans",
+        "ipa": "[tu le‿zɑ̃]",
+        "es": "todos los años",
+        "nota": "La *s* de *les* se une a la vocal."
+      },
+      {
+        "texto": "Une fois",
+        "ipa": "[yn fwa]",
+        "es": "una vez",
+        "nota": "La *s* nunca suena."
+      }
+    ]
+  },
+  "formulas": [
+    {
+      "emoji": "🔁",
+      "titulo": "Con *fois*",
+      "items": [
+        {
+          "fr": "à la fois",
+          "es": "a la vez",
+          "nota": "= *en même temps*"
+        },
+        {
+          "fr": "une fois pour toutes",
+          "es": "de una vez por todas",
+          "nota": "de manera definitiva"
+        },
+        {
+          "fr": "il était une fois",
+          "es": "érase una vez",
+          "nota": "comienzo de los cuentos"
+        }
+      ]
+    },
+    {
+      "emoji": "📆",
+      "titulo": "Con *tous les*",
+      "items": [
+        {
+          "fr": "tous les quinze jours",
+          "es": "cada dos semanas",
+          "nota": "se dice quince, no catorce"
+        },
+        {
+          "fr": "tous les trente-six du mois",
+          "es": "de Pascuas a Ramos, casi nunca",
+          "nota": "familiar"
+        },
+        {
+          "fr": "tous les deux, toutes les deux",
+          "es": "los dos, las dos",
+          "nota": "personas, no frecuencia"
+        }
+      ]
+    },
+    {
+      "emoji": "☝️",
+      "titulo": "Con *chaque*",
+      "items": [
+        {
+          "fr": "chaque chose en son temps",
+          "es": "cada cosa a su tiempo",
+          "nota": "refrán"
+        },
+        {
+          "fr": "à chaque fois",
+          "es": "todas las veces",
+          "nota": "muy frecuente al hablar"
+        },
+        {
+          "fr": "chacun son tour",
+          "es": "por turnos, uno cada vez",
+          "nota": "*chacun* no lleva nombre detrás"
+        }
+      ]
+    },
+    {
+      "emoji": "❓",
+      "titulo": "Otras preguntas sobre la frecuencia",
+      "items": [
+        {
+          "fr": "à quelle fréquence ?",
+          "es": "¿con qué frecuencia?",
+          "nota": "neutro o formal"
+        },
+        {
+          "fr": "tous les combien ?",
+          "es": "¿cada cuánto?",
+          "nota": "familiar"
+        },
+        {
+          "fr": "depuis quand ?",
+          "es": "¿desde cuándo?",
+          "nota": "punto de partida"
+        }
+      ]
+    }
+  ],
+  "libro": {
+    "pagina": "37",
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "menu_book",
+        "titulo": "Exercice 1 : Lisez, observez",
+        "consigna": "Lee el texto *Robinson* en el libro. Luego, sin mirarlo, recupera las palabras en negrita.",
+        "items": [
+          {
+            "n": "1a",
+            "fr": "[[Chaque]] jour, une marque",
+            "es": "cada día, una marca",
+            "por_que": "Singular y sin número: *chaque*."
+          },
+          {
+            "n": "1b",
+            "fr": "une croix [[tous les]] trente jours",
+            "es": "una cruz cada treinta días",
+            "por_que": "Hay un número: *tous les*."
+          },
+          {
+            "n": "1c",
+            "fr": "un cercle à la fin de [[chaque]] année",
+            "es": "un círculo al final de cada año",
+            "por_que": "Singular y sin número: *chaque année*."
+          },
+          {
+            "n": "1d",
+            "fr": "un autre arbre [[tous les]] sept ans",
+            "es": "otro árbol cada siete años",
+            "por_que": "Hay un número: *tous les*."
+          },
+          {
+            "n": "1e",
+            "fr": "trois fois [[par]] jour",
+            "es": "tres veces al día",
+            "por_que": "Se cuentan las veces: *fois par*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "speed",
+        "titulo": "Exercice 2 : Donnez une fréquence",
+        "consigna": "Elige una duración de la lista del libro y escribe la frecuencia completa. El número 1 (*toutes les 2 secondes*) está resuelto en el libro. Puedes escribir los números con letras o con cifras.",
+        "items": [
+          {
+            "n": "2",
+            "fr": "les jeux Olympiques → [[tous les 4 ans|tous les quatre ans]]",
+            "es": "los Juegos Olímpicos: ¿cada cuánto?",
+            "por_que": "*An* es masculino: *tous*."
+          },
+          {
+            "n": "3",
+            "fr": "ce magazine → [[tous les 2 mois|tous les deux mois]]",
+            "es": "esta revista: ¿cada cuánto sale?",
+            "por_que": "*Mois* es masculino: *tous*."
+          },
+          {
+            "n": "4",
+            "fr": "le métro → [[toutes les 3 minutes|toutes les trois minutes|toutes les 3 min]]",
+            "es": "el metro: ¿cada cuánto pasa?",
+            "por_que": "*Minute* es femenino: *toutes*."
+          },
+          {
+            "n": "5",
+            "fr": "recharger un portable → [[toutes les 24 heures|toutes les vingt-quatre heures|toutes les 24 h]]",
+            "es": "cargar un móvil: ¿cada cuánto?",
+            "por_que": "*Heure* es femenino: *toutes*."
+          },
+          {
+            "n": "6",
+            "fr": "recenser la population → [[tous les 10 ans|tous les dix ans]]",
+            "es": "censar a la población: ¿cada cuánto?",
+            "por_que": "*An* es masculino: *tous*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "sync_alt",
+        "titulo": "Exercice 3 : Trouvez un synonyme",
+        "consigna": "Elige en la lista del libro la expresión que significa lo mismo. El número 1 (*chaque jour*) está resuelto.",
+        "items": [
+          {
+            "n": "2",
+            "fr": "chaque année = [[tous les ans]]",
+            "es": "cada año",
+            "por_que": "*Chaque année*, pero *tous les ans*."
+          },
+          {
+            "n": "3",
+            "fr": "tous les 2 jours = [[un jour sur deux|1 jour sur 2|un jour sur 2]]",
+            "es": "cada dos días",
+            "por_que": "La mitad de los días: *un jour sur deux*."
+          },
+          {
+            "n": "4",
+            "fr": "2 fois par mois = [[tous les quinze jours|tous les 15 jours|toutes les deux semaines|toutes les 2 semaines]]",
+            "es": "dos veces al mes",
+            "por_que": "Un mes, dos quincenas. También *toutes les deux semaines*."
+          },
+          {
+            "n": "5",
+            "fr": "tous les 2 ans = [[un an sur deux|1 an sur 2|un an sur 2|une année sur deux]]",
+            "es": "cada dos años",
+            "por_que": "La mitad de los años: *un an sur deux*."
+          },
+          {
+            "n": "6",
+            "fr": "2 fois par an = [[tous les six mois|tous les 6 mois]]",
+            "es": "dos veces al año",
+            "por_que": "Doce meses divididos entre dos."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "tune",
+        "titulo": "Exercice 4 : Tous les, sur, par, chaque",
+        "consigna": "Completa con *tous les, toutes les, sur, par* o *(à) chaque*. El número 1 (*chaque jour*) está resuelto en el libro.",
+        "items": [
+          {
+            "n": "2",
+            "fr": "une navette [[toutes les]] heures",
+            "es": "una lanzadera cada hora",
+            "por_que": "Con *heure*, en femenino plural: *toutes les*."
+          },
+          {
+            "n": "3",
+            "fr": "une semaine [[sur]] deux",
+            "es": "una de cada dos semanas",
+            "por_que": "Una parte del total: *sur*."
+          },
+          {
+            "n": "4",
+            "fr": "six fois [[par]] jour",
+            "es": "seis veces al día",
+            "por_que": "Después de *fois*: *par*."
+          },
+          {
+            "n": "5",
+            "fr": "une pause [[toutes les]] deux heures",
+            "es": "una pausa cada dos horas",
+            "por_que": "Número y femenino: *toutes les*."
+          },
+          {
+            "n": "6",
+            "fr": "en congé [[tous les]] deux mois",
+            "es": "de vacaciones cada dos meses",
+            "por_que": "Número y masculino: *tous les*."
+          },
+          {
+            "n": "7",
+            "fr": "interrompre quelqu'un [[à chaque]] seconde",
+            "es": "interrumpir a alguien a cada segundo",
+            "por_que": "Sin parar: *à chaque seconde*."
+          },
+          {
+            "n": "8",
+            "fr": "ouvert 24 h [[sur]] 24",
+            "es": "abierto las 24 horas",
+            "por_que": "Una cantidad sobre el total: *sur*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "help",
+        "titulo": "Exercice 5 : Posez des questions",
+        "consigna": "Escribe la pregunta más precisa para cada respuesta, como en la teoría, y completa la respuesta. El número 1 (*En quelle année… ? – En 1980*) está resuelto en el libro.",
+        "items": [
+          {
+            "n": "2a",
+            "fr": "la Saint-Valentin : [[quel jour]] ?",
+            "es": "San Valentín: ¿qué día?",
+            "por_que": "El día, sin preposición: *quel jour*."
+          },
+          {
+            "n": "2b",
+            "fr": "– [[Le]] 14 février",
+            "es": "– El 14 de febrero",
+            "por_que": "Una fecha: *le*."
+          },
+          {
+            "n": "3a",
+            "fr": "le plus de naissances : [[en quelle saison]] ?",
+            "es": "más nacimientos: ¿en qué estación?",
+            "por_que": "La respuesta es una estación: *en quelle saison*."
+          },
+          {
+            "n": "3b",
+            "fr": "– [[Au]] printemps",
+            "es": "– En primavera",
+            "por_que": "La excepción: *au*."
+          },
+          {
+            "n": "4a",
+            "fr": "la sortie de l'école : [[à quelle heure]] ?",
+            "es": "la salida del colegio: ¿a qué hora?",
+            "por_que": "La hora: *à quelle heure*."
+          },
+          {
+            "n": "4b",
+            "fr": "– [[À]] quatre heures et demie",
+            "es": "– A las cuatro y media",
+            "por_que": "*À* en la pregunta y en la respuesta."
+          },
+          {
+            "n": "5a",
+            "fr": "le premier homme sur la Lune : [[en quelle année]] ?",
+            "es": "el primer hombre en la Luna: ¿en qué año?",
+            "por_que": "El año: *en quelle année*."
+          },
+          {
+            "n": "5b",
+            "fr": "– [[En]] 1969",
+            "es": "– En 1969",
+            "por_que": "*En* en la pregunta y en la respuesta."
+          },
+          {
+            "n": "6a",
+            "fr": "pas d'huîtres : [[en quelle saison]] ?",
+            "es": "sin ostras: ¿en qué estación?",
+            "por_que": "La estación: *en quelle saison*."
+          },
+          {
+            "n": "6b",
+            "fr": "– [[En]] été",
+            "es": "– En verano",
+            "por_que": "Una estación con vocal: *en*."
+          },
+          {
+            "n": "7a",
+            "fr": "le courrier : [[à quel moment|à quel moment de la journée]] ?",
+            "es": "el correo: ¿en qué momento?",
+            "por_que": "La respuesta es una parte del día: *à quel moment*."
+          },
+          {
+            "n": "7b",
+            "fr": "– [[Le]] matin",
+            "es": "– Por la mañana",
+            "por_que": "Solo el artículo."
+          },
+          {
+            "n": "8a",
+            "fr": "la vie de Molière : [[à quelle époque]] ?",
+            "es": "la vida de Molière: ¿en qué época?",
+            "por_que": "Para un siglo, *à quelle époque*. También existe *en quel siècle*."
+          },
+          {
+            "n": "8b",
+            "fr": "– [[Au]] XVIIe siècle",
+            "es": "– En el siglo XVII",
+            "por_que": "Un siglo: *au*."
+          },
+          {
+            "n": "9a",
+            "fr": "la naissance du rock : [[à quelle époque]] ?",
+            "es": "el nacimiento del rock: ¿en qué época?",
+            "por_que": "Una década también es una época."
+          },
+          {
+            "n": "9b",
+            "fr": "– [[Dans les]] années soixante",
+            "es": "– En los años sesenta",
+            "por_que": "Una década: *dans les*."
+          },
+          {
+            "n": "10a",
+            "fr": "le carnaval de Rio : [[à quelle période|à quelle période de l'année]] ?",
+            "es": "el carnaval de Río: ¿en qué periodo?",
+            "por_que": "Para un mes, *à quelle période*. También existe *en quel mois*."
+          },
+          {
+            "n": "10b",
+            "fr": "– [[En]] février",
+            "es": "– En febrero",
+            "por_que": "Un mes: *en*."
+          },
+          {
+            "n": "11a",
+            "fr": "la fin des études : [[en quelle année]] ?",
+            "es": "el final de los estudios: ¿en qué año?",
+            "por_que": "La respuesta empieza por *l'année*: *en quelle année*."
+          },
+          {
+            "n": "11b",
+            "fr": "– L'année [[où]] je me suis marié",
+            "es": "– El año en que me casé",
+            "por_que": "Después de un momento, *où*, igual que en *la fois où*."
+          },
+          {
+            "n": "12a",
+            "fr": "Notre-Dame de Paris : [[à quelle époque]] ?",
+            "es": "Notre-Dame de París: ¿en qué época?",
+            "por_que": "La Edad Media es una época."
+          },
+          {
+            "n": "12b",
+            "fr": "– [[Au]] Moyen Âge",
+            "es": "– En la Edad Media",
+            "por_que": "Masculino: *au*."
+          },
+          {
+            "n": "13",
+            "fr": "la durée du chantier : [[combien de temps]] ?",
+            "es": "la duración de la obra: ¿cuánto tiempo?",
+            "por_que": "La respuesta es una duración: *presque deux siècles*."
+          },
+          {
+            "n": "14",
+            "fr": "les mariages de Liz Taylor : [[combien de fois]] ?",
+            "es": "las bodas de Liz Taylor: ¿cuántas veces?",
+            "por_que": "La respuesta es un número de veces: *huit fois*."
+          }
+        ]
+      }
+    ]
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "checklist",
+        "titulo": "Exercice 1 : Discrimination binaire simple",
+        "consigna": "Choisissez l'option correcte entre les deux propositions.",
+        "consigna_es": "Elige la opción correcta entre las dos propuestas.",
+        "items": [
+          {
+            "fr": "Il faut arroser cette plante [[tous les]] trois jours.",
+            "es": "Hay que regar esta planta cada tres días.",
+            "por_que": "Hay un número: *chaque* es imposible.",
+            "opciones": "chaque / tous les"
+          },
+          {
+            "fr": "Le médecin passe deux fois [[par]] jour.",
+            "es": "El médico pasa dos veces al día.",
+            "por_que": "Después de *fois*: *par*.",
+            "opciones": "chaque / par"
+          },
+          {
+            "fr": "Un train part pour Lyon [[toutes les heures]].",
+            "es": "Sale un tren hacia Lyon cada hora.",
+            "por_que": "Con *heure*, *toutes les*.",
+            "opciones": "chaque heure / toutes les heures"
+          },
+          {
+            "fr": "[[Chaque]] année, la mairie plante cent arbres.",
+            "es": "Cada año, el ayuntamiento planta cien árboles.",
+            "por_que": "Nombre en singular y sin número.",
+            "opciones": "Tous les / Chaque"
+          },
+          {
+            "fr": "Elle travaille à la maison un jour [[sur]] deux.",
+            "es": "Trabaja en casa uno de cada dos días.",
+            "por_que": "Una parte del total: *sur*.",
+            "opciones": "par / sur"
+          },
+          {
+            "fr": "Ce journal paraît [[toutes les]] deux semaines.",
+            "es": "Este periódico sale cada dos semanas.",
+            "por_que": "*Semaine* es femenino.",
+            "opciones": "tous les / toutes les"
+          },
+          {
+            "fr": "Te souviens-tu de la fois [[où]] nous avons raté l'avion ?",
+            "es": "¿Te acuerdas de la vez que perdimos el avión?",
+            "por_que": "Un momento preciso: *la fois où*.",
+            "opciones": "que / où"
+          },
+          {
+            "fr": "Chaque fois [[que]] je l'appelle, il est occupé.",
+            "es": "Cada vez que lo llamo, está ocupado.",
+            "por_que": "Una repetición: *chaque fois que*.",
+            "opciones": "où / que"
+          },
+          {
+            "fr": "[[Combien de fois]] avez-vous visité ce musée ? – Trois fois.",
+            "es": "¿Cuántas veces ha visitado este museo? – Tres veces.",
+            "por_que": "La respuesta es un número de veces.",
+            "opciones": "Combien de temps / Combien de fois"
+          },
+          {
+            "fr": "[[En]] quelle année êtes-vous arrivé ici ?",
+            "es": "¿En qué año llegó aquí?",
+            "por_que": "Con *année*, *en*, igual que en *en 2010*.",
+            "opciones": "À / En"
+          },
+          {
+            "fr": "[[À]] quelle époque a-t-on inventé l'imprimerie ?",
+            "es": "¿En qué época se inventó la imprenta?",
+            "por_que": "Con *époque*, *à*.",
+            "opciones": "En / À"
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "forum",
+        "titulo": "Exercice 2 : Questions et réponses",
+        "consigna": "Complétez avec : **à chaque, à quelle époque, à quelle heure, chaque, combien de fois, combien de temps, en quelle année, la fois où, par, sur, tous les, toutes les**.",
+        "consigna_es": "Completa con las expresiones propuestas. Cada una se usa una sola vez.",
+        "items": [
+          {
+            "fr": "Le bus passe souvent ? – Oui, [[toutes les]] dix minutes.",
+            "es": "¿El autobús pasa a menudo? – Sí, cada diez minutos.",
+            "por_que": "*Minute* es femenino: *toutes les*."
+          },
+          {
+            "fr": "Tu vois souvent tes parents ? – Deux fois [[par]] mois.",
+            "es": "¿Ves a menudo a tus padres? – Dos veces al mes.",
+            "por_que": "Después de *fois*: *par*."
+          },
+          {
+            "fr": "Vous allez au bureau tous les jours ? – Non, un jour [[sur]] deux.",
+            "es": "¿Va a la oficina todos los días? – No, uno de cada dos.",
+            "por_que": "Una parte del total: *sur*."
+          },
+          {
+            "fr": "Quand a lieu la Coupe du monde ? – [[Tous les]] quatre ans.",
+            "es": "¿Cuándo se celebra el Mundial? – Cada cuatro años.",
+            "por_que": "Hay un número: *tous les*."
+          },
+          {
+            "fr": "Quand fais-tu les courses ? – [[Chaque]] samedi, au marché.",
+            "es": "¿Cuándo haces la compra? – Cada sábado, en el mercado.",
+            "por_que": "Singular y sin número."
+          },
+          {
+            "fr": "Pourquoi es-tu énervé ? – Mon voisin m'interrompt [[à chaque]] instant !",
+            "es": "¿Por qué estás enfadado? – ¡Mi vecino me interrumpe a cada instante!",
+            "por_que": "Sin parar: *à chaque instant*."
+          },
+          {
+            "fr": "[[À quelle heure]] ferme la poste ? – À dix-huit heures.",
+            "es": "¿A qué hora cierra Correos? – A las dieciocho horas.",
+            "por_que": "La respuesta es una hora."
+          },
+          {
+            "fr": "[[En quelle année]] a-t-elle eu son diplôme ? – En 2012.",
+            "es": "¿En qué año se graduó? – En 2012.",
+            "por_que": "La respuesta es un año."
+          },
+          {
+            "fr": "[[À quelle époque]] a-t-on construit ce château ? – À la Renaissance.",
+            "es": "¿En qué época se construyó este castillo? – En el Renacimiento.",
+            "por_que": "La respuesta es una época."
+          },
+          {
+            "fr": "[[Combien de temps]] a duré la grève ? – Trois semaines.",
+            "es": "¿Cuánto duró la huelga? – Tres semanas.",
+            "por_que": "La respuesta es una duración."
+          },
+          {
+            "fr": "[[Combien de fois]] as-tu passé le permis ? – Quatre fois, hélas.",
+            "es": "¿Cuántas veces te examinaste del carné de conducir? – Cuatro, por desgracia.",
+            "por_que": "La respuesta es un número de veces."
+          },
+          {
+            "fr": "De quoi riez-vous ? – De [[la fois où]] Paul s'est endormi au théâtre.",
+            "es": "¿De qué se ríen? – De la vez que Paul se quedó dormido en el teatro.",
+            "por_que": "Un solo episodio: *la fois où*."
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "local_hospital",
+        "titulo": "Exercice 3 : Une infirmière de nuit",
+        "consigna": "Complétez avec : **chaque, par, sur, tous les, toutes les**. Chaque expression sert plusieurs fois.",
+        "consigna_es": "Completa el texto con las expresiones propuestas. Cada una se usa varias veces.",
+        "fr": "Je suis infirmière dans un hôpital de Lille et je travaille de nuit une semaine [[sur]] deux. [[Chaque]] soir, je commence par lire les notes de mes collègues. Ensuite, je passe dans les chambres [[toutes les]] deux heures. Certains patients prennent leurs médicaments trois fois [[par]] jour, d'autres seulement [[tous les]] deux jours. Monsieur Petit, lui, sonne [[toutes les]] dix minutes pour me raconter une histoire. Neuf fois [[sur]] dix, c'est la même ! [[Chaque]] matin, je rentre chez moi à pied. Je cours deux fois [[par]] semaine et, [[tous les]] ans, je passe le mois de juin au bord de la mer. L'hôpital, lui, ne ferme jamais : il est ouvert vingt-quatre heures [[sur]] vingt-quatre.",
+        "es": "Soy enfermera en un hospital de Lille y trabajo de noche una de cada dos semanas. Cada noche empiezo por leer las notas de mis compañeros. Después paso por las habitaciones cada dos horas. Algunos pacientes toman sus medicamentos tres veces al día; otros, solo cada dos días. El señor Petit llama al timbre cada diez minutos para contarme una historia. ¡Nueve de cada diez veces es la misma! Cada mañana vuelvo a casa andando. Corro dos veces por semana y todos los años paso el mes de junio a la orilla del mar. El hospital no cierra nunca: está abierto las veinticuatro horas.",
+        "por_que": [
+          "Una parte del total: *sur*.",
+          "Singular y sin número: *chaque*.",
+          "*Heure* es femenino: *toutes les*.",
+          "Después de *fois*: *par*.",
+          "Número y masculino: *tous les*.",
+          "*Minute* es femenino: *toutes les*.",
+          "Veces sobre veces: *sur*.",
+          "Singular y sin número: *chaque*.",
+          "Después de *fois*: *par*.",
+          "Plural masculino: *tous les ans*.",
+          "Fórmula fija: *vingt-quatre heures sur vingt-quatre*."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "groups",
+        "titulo": "Exercice 4 : Les anciens du lycée",
+        "consigna": "Complétez avec : **à chaque, chaque, chaque fois que, combien de fois, combien de temps, en quelle année, la fois où, par, sur, tous les, toutes les**.",
+        "consigna_es": "Completa el relato con las expresiones propuestas. Cada una se usa una sola vez.",
+        "fr": "[[Tous les]] cinq ans, mes amis de lycée et moi, nous nous retrouvons dans le même café de Grenoble. Cette fois, Hugo est arrivé avec un vieux cahier. « Examen ! a-t-il annoncé. [[En quelle année]] avons-nous quitté le lycée ? – En 1995 ! – [[Combien de temps]] a duré notre voyage en Italie ? – Dix jours ! – Et [[combien de fois]] sommes-nous tombés en panne ? – Quatre fois ! » [[Chaque]] réponse nous faisait rire. Puis Claire a raconté [[la fois où]] Hugo avait enfermé le professeur de chimie dans son laboratoire. [[Chaque fois que]] j'entends cette histoire, j'en pleure. Le serveur, inquiet, venait nous voir [[toutes les]] cinq minutes. À minuit, Hugo a proposé de nous réunir plus souvent : deux fois [[par]] an, par exemple. Tout le monde a dit oui. Je n'y croyais pas trop : neuf fois [[sur]] dix, mes amis oublient leurs promesses. Mais, le lendemain, mon téléphone vibrait [[à chaque]] instant : ils choisissaient déjà la date.",
+        "es": "Cada cinco años, mis amigos del instituto y yo nos reunimos en el mismo café de Grenoble. Esta vez, Hugo llegó con un viejo cuaderno. «¡Examen! —anunció—. ¿En qué año dejamos el instituto?». «¡En 1995!». «¿Cuánto duró nuestro viaje a Italia?». «¡Diez días!». «¿Y cuántas veces se nos averió el coche?». «¡Cuatro veces!». Cada respuesta nos hacía reír. Luego Claire contó la vez que Hugo encerró al profesor de química en su laboratorio. Cada vez que oigo esa historia, lloro de risa. El camarero, preocupado, venía a vernos cada cinco minutos. A medianoche, Hugo propuso que nos reuniéramos más a menudo: dos veces al año, por ejemplo. Todos dijeron que sí. Yo no me lo creía mucho: nueve de cada diez veces, mis amigos olvidan sus promesas. Pero, al día siguiente, mi teléfono vibraba a cada instante: ya estaban eligiendo la fecha.",
+        "por_que": [
+          "Hay un número y *an* es masculino: *tous les*.",
+          "La respuesta es un año: *en quelle année*.",
+          "La respuesta es una duración: *combien de temps*.",
+          "La respuesta es un número de veces: *combien de fois*.",
+          "Singular y sin número: *chaque*.",
+          "Un solo episodio: *la fois où*.",
+          "Una repetición, con un verbo detrás: *chaque fois que*.",
+          "*Minute* es femenino: *toutes les*.",
+          "Después de *fois*: *par*.",
+          "Veces sobre veces: *sur*.",
+          "Sin parar: *à chaque instant*."
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "draw",
+        "titulo": "Exercice 5 : Mes habitudes",
+        "fr": "Présentez vos habitudes : que faites-vous chaque jour, plusieurs fois par semaine, un jour sur deux, tous les ans ? Terminez par trois questions sur les habitudes de votre voisin(e).",
+        "es": "Presente sus costumbres: ¿qué hace cada día, varias veces por semana, uno de cada dos días, todos los años? Termine con tres preguntas sobre las costumbres de su compañero o compañera.",
+        "ayuda": "Rédigez ici votre texte (chaque, tous les, toutes les, par, sur, chaque fois que)...",
+        "modelo_fr": "**Chaque** matin, j'écoute les informations en français. Je vais au travail à vélo un jour **sur** deux et je nage deux fois **par** semaine. Au bureau, je me lève **toutes les** heures pour marcher un peu. **Tous les** quinze jours, je dîne chez ma sœur, et **chaque fois que** j'y vais, j'apporte le dessert. **Tous les** deux ans, je pars loin, avec un sac à dos. Je n'oublierai jamais **la fois où** j'ai dormi dans une gare au Portugal ! Et vous, **à quelle heure** vous levez-vous ? **Combien de fois** par an partez-vous en voyage ? **En quelle saison** préférez-vous voyager ?",
+        "modelo_es": "Cada mañana escucho las noticias en francés. Voy al trabajo en bicicleta uno de cada dos días y nado dos veces por semana. En la oficina me levanto cada hora para andar un poco. Cada quince días ceno en casa de mi hermana, y cada vez que voy llevo el postre. Cada dos años me voy lejos, con una mochila. ¡Nunca olvidaré la vez que dormí en una estación en Portugal! Y usted, ¿a qué hora se levanta? ¿Cuántas veces al año se va de viaje? ¿En qué estación prefiere viajar?"
+      }
+    ]
+  }
+}

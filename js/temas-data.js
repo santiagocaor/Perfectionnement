@@ -149,12 +149,12 @@ const COURS_DATA = {
         {
           id: "b-03",
           num: "12",
-          title: "CHAQUE jour, TOUS les trois jours",
+          title: "CHAQUE jour, TOUS les jours, TOUS les trois jours",
           subtitle: "La fréquence",
           page: "36",
-          status: "planned",
-          url: "Clases/b03-frequence.html",
-          tags: ["temps", "fréquence", "chaque", "tous"]
+          status: "ready",
+          url: "Clases/b-le-moment/12-chaque-jour-tous-les-jours-tous-les-trois-jours/12-chaque-jour-tous-les-jours-tous-les-trois-jours.html",
+          tags: ["temps", "fréquence", "chaque", "tous", "tous les", "toutes les", "par", "sur", "fois", "un jour sur deux", "à chaque instant", "questions", "quel jour", "en quelle année", "à quelle heure", "à quelle époque", "combien de fois", "combien de temps", "la fois où", "chaque fois que"]
         },
         {
           id: "b-04",
