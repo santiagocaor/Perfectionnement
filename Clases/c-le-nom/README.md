@@ -13,6 +13,6 @@ Leçons interactives sur les articles, nominalisations, quantification et adject
 | **24** | **Faire DU judo, avoir LA grippe, être fou DE joie** | [`24-faire-du-judo-avoir-la-grippe-etre-fou-de-joie.html`](24-faire-du-judo-avoir-la-grippe-etre-fou-de-joie/24-faire-du-judo-avoir-la-grippe-etre-fou-de-joie.html) | — | ✅ Prêt |
 | **25** | **LE ciel, LE soleil, LA mer** | [`25-le-ciel-le-soleil-la-mer.html`](25-le-ciel-le-soleil-la-mer/25-le-ciel-le-soleil-la-mer.html) | — | ✅ Prêt |
 | **26** | **HAUSSE de la température, BAISSE des prix** | [`26-hausse-de-la-temperature-baisse-des-prix.html`](26-hausse-de-la-temperature-baisse-des-prix/26-hausse-de-la-temperature-baisse-des-prix.html) | — | ✅ Prêt |
-| **27** | LES YEUX NOIRS, DES YEUX MAGNIFIQUES... | *À venir* | — | ⏳ Planifié |
+| **27** | **LES YEUX NOIRS, DES YEUX MAGNIFIQUES** | [`27-les-yeux-noirs-des-yeux-magnifiques.html`](27-les-yeux-noirs-des-yeux-magnifiques/27-les-yeux-noirs-des-yeux-magnifiques.html) | — | ✅ Prêt |
 | **28** | UN PETIT commerçant, un commerçant PETIT... | *À venir* | — | ⏳ Planifié |
 | **✦** | Récréation n° 3 & Sondage-test n° 3 | *À venir* | — | ⏳ Planifié |
