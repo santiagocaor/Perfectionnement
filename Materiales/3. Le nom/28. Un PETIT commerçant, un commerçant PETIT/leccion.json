@@ -1,0 +1,728 @@
+{
+  "id": "c-11",
+  "subtitulo_es": "La posición del adjetivo: delante, detrás y los que cambian de sentido",
+  "minutos": 55,
+  "tags": ["adjectifs", "place des adjectifs", "avant le nom", "après le nom", "changement de sens", "ancien", "grand", "petit", "pauvre", "propre", "seul", "drôle de", "premier", "dernier", "prochain", "bel", "vieil", "nouvel", "liaison", "h aspiré", "accord"],
+  "tachados": [],
+  "intro": [
+    "En español, el adjetivo va casi siempre detrás: «una casa grande», «un café bueno», «un coche pequeño». Si lo copias en francés, fallas justo con los adjetivos más frecuentes, porque *grand, bon, petit, beau* y otros parecidos van **delante**: *une grande maison*, *un bon café*, *une petite voiture*.",
+    "En cambio, el español ayuda con los adjetivos que cambian de sentido. Ya distingues «un gran hombre» de «un hombre grande», y «un pobre hombre» de «un hombre pobre». El francés hace lo mismo con más adjetivos, y algunos engañan: *un brave homme* no es un valiente, y *une drôle d'histoire* no hace reír."
+  ],
+  "regla": {
+    "titulo": "Las 5 preguntas que resuelven la duda",
+    "puntos": [
+      "**¿El adjetivo clasifica?** Color, forma, nacionalidad o tipo: siempre **detrás**. *Un manteau gris*, *une série coréenne*.",
+      "**¿Es uno de los cortos y frecuentes?** *Petit, grand, gros, haut, long, beau, joli, jeune, vieux, gentil, bon, mauvais, faux, nouveau, autre*: **delante**.",
+      "**¿Lleva un adverbio largo?** Entonces pasa **detrás**, aunque sea corto: *un très long voyage*, pero *un voyage extrêmement long*.",
+      "**¿Cambia de sentido?** Delante, suele tener un sentido figurado o subjetivo; detrás, el sentido literal: *mon ancien quartier* (donde viví), *un quartier ancien* (de otra época).",
+      "**¿Expresa una opinión?** *Magnifique, délicieux, énorme*… valen en los dos sitios. Delante tienen más fuerza: *un magnifique jardin*."
+    ]
+  },
+  "contraste_raiz": {
+    "texto": "Cinco frases diarias en las que el orden del español no funciona:",
+    "pares": [
+      { "es": "Tienen una casa grande.", "fr": "Ils ont une **grande** maison." },
+      { "es": "Conozco un restaurante bueno.", "fr": "Je connais un **bon** restaurant." },
+      { "es": "Me voy la próxima semana.", "fr": "Je pars la semaine **prochaine**." },
+      { "es": "Los últimos dos días ha llovido.", "fr": "Il a plu ces **deux derniers** jours." },
+      { "es": "Necesitamos un ordenador nuevo.", "fr": "Il nous faut un **nouvel** ordinateur." }
+    ]
+  },
+  "tabla": [
+    { "caso": "Color y forma", "estructura": "nom + adjectif", "audio": "un tapis rond, un manteau gris", "color": 1, "criterio": "Lo que se ve y no se discute: detrás", "fr": "Elle porte un manteau **gris**.", "es": "Lleva un abrigo gris." },
+    { "caso": "Nacionalidad", "estructura": "nom + adjectif", "audio": "une série coréenne", "color": 1, "criterio": "Detrás y con minúscula, como en español", "fr": "Je regarde une série **coréenne**.", "es": "Estoy viendo una serie coreana." },
+    { "caso": "Categoría o tipo", "estructura": "nom + adjectif", "audio": "un rendez-vous médical", "color": 1, "criterio": "Responde a «¿de qué tipo?»", "fr": "J'ai un rendez-vous **médical** à dix heures.", "es": "Tengo una cita médica a las diez." },
+    { "caso": "Varios adjetivos detrás", "estructura": "nom + type + description", "audio": "une lampe solaire ronde", "color": 1, "criterio": "Primero el tipo, pegado al nombre; después, la descripción", "fr": "Nous avons une lampe **solaire** ronde.", "es": "Tenemos una lámpara solar redonda." },
+    { "caso": "Participio pasado", "estructura": "nom + … + participe", "audio": "un jean noir déchiré", "color": 1, "criterio": "Normalmente, el último de todos", "fr": "Il porte un jean noir **déchiré**.", "es": "Lleva unos vaqueros negros rotos." },
+    { "caso": "Cortos que van detrás", "estructura": "neuf, chaud, froid, cru…", "color": 1, "criterio": "Ser corto no basta: estos no están en la lista", "fr": "Je prends une boisson **chaude**.", "es": "Voy a tomar una bebida caliente." },
+    { "caso": "Tamaño", "estructura": "petit, grand, gros, haut, long", "color": 2, "criterio": "Cortos y muy frecuentes: delante", "fr": "On a loué un **petit** bateau.", "es": "Hemos alquilado un barco pequeño." },
+    { "caso": "Aspecto y edad", "estructura": "beau, joli, jeune, vieux, nouveau", "color": 2, "criterio": "Delante", "fr": "C'est une **jolie** chanson.", "es": "Es una canción bonita." },
+    { "caso": "Cualidad o naturaleza", "estructura": "gentil, bon, mauvais, faux, autre", "color": 2, "criterio": "Delante", "fr": "C'est une **mauvaise** nouvelle.", "es": "Es una mala noticia." },
+    { "caso": "Delante y detrás a la vez", "estructura": "adjectif + nom + adjectif", "audio": "une grosse valise verte", "color": 2, "criterio": "Cada adjetivo ocupa su sitio", "fr": "J'ai perdu une **grosse** valise **verte**.", "es": "He perdido una maleta grande y verde." },
+    { "caso": "Dos adjetivos delante", "estructura": "beau, bon, joli + petit, gros…", "audio": "une jolie petite place", "color": 2, "criterio": "*Beau, bon* y *joli* van los primeros", "fr": "Il y a une **jolie** petite place derrière l'église.", "es": "Hay una placita muy bonita detrás de la iglesia." },
+    { "caso": "Orden en una serie", "estructura": "premier, dernier, prochain + nom", "audio": "le premier, le dernier, le prochain", "color": 2, "criterio": "Uno detrás de otro: delante", "fr": "Le **prochain** train part dans une heure.", "es": "El próximo tren sale dentro de una hora." },
+    { "caso": "Fecha", "estructura": "nom + dernier, prochain", "audio": "samedi dernier, samedi prochain", "color": 1, "criterio": "Un momento del calendario: detrás", "fr": "Il est arrivé samedi **dernier**.", "es": "Llegó el sábado pasado." },
+    { "caso": "Con un número", "estructura": "nombre + dernier, premier, autre…", "audio": "les deux dernières, les trois autres", "color": 2, "criterio": "El número va siempre el primero", "fr": "Lisez les **deux dernières** pages.", "es": "Lean las dos últimas páginas." },
+    { "caso": "Con un adverbio corto", "estructura": "très, assez, trop + adjectif + nom", "audio": "une très bonne idée", "color": 2, "criterio": "El adjetivo no se mueve", "fr": "C'est une **très bonne** idée.", "es": "Es una idea muy buena." },
+    { "caso": "Con un adverbio largo", "estructura": "nom + adverbe en -ment + adjectif", "audio": "un hiver particulièrement long", "color": 1, "criterio": "Demasiado peso delante del nombre: todo pasa detrás", "fr": "Nous avons eu un hiver **particulièrement long**.", "es": "Hemos tenido un invierno especialmente largo." },
+    { "caso": "Cambia de sentido: delante", "estructura": "ancien, pauvre, propre… + nom", "audio": "mon ancien quartier", "color": 2, "criterio": "Sentido figurado o subjetivo", "fr": "Je suis passé dans mon **ancien** quartier.", "es": "He pasado por mi antiguo barrio." },
+    { "caso": "Cambia de sentido: detrás", "estructura": "nom + ancien, pauvre, propre…", "audio": "un quartier ancien", "color": 1, "criterio": "Sentido literal", "fr": "Ils vivent dans un quartier **ancien**.", "es": "Viven en un barrio antiguo, de otra época." },
+    { "caso": "Opinión o impresión", "estructura": "magnifique, délicieux, affreux…", "color": 2, "criterio": "Los dos sitios son correctos; delante, más énfasis", "fr": "Quel **magnifique** jardin !", "es": "¡Qué jardín tan magnífico!" },
+    { "caso": "Delante de vocal o *h* muda", "estructura": "bel, nouvel, vieil, fol", "color": 2, "criterio": "Solo en masculino singular", "fr": "J'ai un **nouvel** ordinateur.", "es": "Tengo un ordenador nuevo." },
+    { "caso": "Plural con adjetivo delante", "estructura": "de, d' + adjectif + nom", "audio": "de petites rues", "color": 2, "criterio": "*Des* + adjetivo = *de*", "fr": "J'aime me perdre dans **de** petites rues.", "es": "Me gusta perderme por callecitas." }
+  ],
+  "modulos": [
+    {
+      "titulo": "Detrás del nombre: lo que clasifica",
+      "grupos": [
+        {
+          "idea": "**Color, forma, nacionalidad, tipo**: el mismo orden que en español.",
+          "ejemplos": [
+            { "fr": "Il cherche un bureau **carré**.", "es": "Busca un escritorio cuadrado.", "nota": "Una forma." },
+            { "fr": "C'est une décision **politique**.", "es": "Es una decisión política.", "nota": "Un tipo de decisión." }
+          ]
+        },
+        {
+          "idea": "**Varios detrás**: primero el que define el tipo, luego los que describen. El participio cierra el grupo.",
+          "ejemplos": [
+            { "fr": "J'ai un sac **isotherme** bleu.", "es": "Tengo una bolsa térmica azul.", "nota": "*Sac isotherme* es un tipo de bolsa; *bleu* solo la describe." },
+            { "fr": "Elle a acheté une veste **italienne** noire **brodée**.", "es": "Se compró una chaqueta italiana negra bordada.", "nota": "Origen, color y, al final, el participio." }
+          ]
+        },
+        {
+          "idea": "**Cortos, pero detrás**: *neuf, chaud, froid, cru*. Ser corto no basta: hay que estar en la lista de los que van delante.",
+          "ejemplos": [
+            { "fr": "Je n'aime pas le poisson **cru**.", "es": "No me gusta el pescado crudo.", "nota": "Una sílaba, y va detrás." },
+            { "fr": "Il s'est lavé à l'eau **froide**.", "es": "Se lavó con agua fría.", "nota": "Igual que en español." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Delante del nombre: los cortos y frecuentes",
+      "grupos": [
+        {
+          "idea": "**Tamaño, aspecto, cualidad**: la posición normal es delante. No añade énfasis, como haría en español.",
+          "ejemplos": [
+            { "fr": "Nous avons un **gros** problème.", "es": "Tenemos un problema grande.", "nota": "El orden neutro en francés." },
+            { "fr": "Tu as une **autre** solution ?", "es": "¿Tienes otra solución?", "nota": "Igual que en español, pero con *une*." }
+          ]
+        },
+        {
+          "idea": "**Dos delante**: *beau, bon* y *joli* van antes que los demás.",
+          "ejemplos": [
+            { "fr": "On a mangé une **bonne** grosse soupe.", "es": "Nos tomamos una buena sopa, bien contundente.", "nota": "*Bonne* va antes que *grosse*." },
+            { "fr": "Ils ont un **beau** grand jardin.", "es": "Tienen un jardín grande y bonito.", "nota": "*Beau* va antes que *grand*." }
+          ]
+        },
+        {
+          "idea": "**Uno delante y otro detrás**: cada adjetivo sigue su propia regla.",
+          "ejemplos": [
+            { "fr": "J'ai retrouvé une **vieille** photo **jaunie**.", "es": "He encontrado una foto vieja y amarillenta.", "nota": "*Vieille*, delante; el participio *jaunie*, detrás." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Premier, dernier, prochain*: serie vs. fecha",
+      "grupos": [
+        {
+          "idea": "**Una serie**: delante. Uno va detrás de otro.",
+          "ejemplos": [
+            { "fr": "Descendez au **prochain** arrêt.", "es": "Bajen en la próxima parada.", "nota": "La que sigue en la línea." },
+            { "fr": "C'est mon **premier** emploi.", "es": "Es mi primer empleo.", "nota": "El número uno de la lista." }
+          ]
+        },
+        {
+          "idea": "**Una fecha**, calculada desde hoy: *dernier* y *prochain* van detrás. El español dice «el próximo mes» o «el mes próximo»; el francés solo admite un orden.",
+          "ejemplos": [
+            { "fr": "Je commence le mois **prochain**.", "es": "Empiezo el próximo mes.", "nota": "El mes que viene." },
+            { "fr": "L'année **dernière**, il a neigé en mai.", "es": "El año pasado nevó en mayo.", "nota": "*Dernier* traduce aquí «pasado»." }
+          ]
+        },
+        {
+          "idea": "**Con un número**: el número va primero, siempre.",
+          "ejemplos": [
+            { "fr": "Les **trois premières** leçons sont faciles.", "es": "Las tres primeras lecciones son fáciles.", "nota": "En español también se oye «las primeras tres»; en francés, no." },
+            { "fr": "Où sont les **deux autres** clés ?", "es": "¿Dónde están las otras dos llaves?", "nota": "Justo al revés que en español." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Adverbio corto vs. Adverbio largo",
+      "grupos": [
+        {
+          "idea": "**Corto** (*très, assez, trop, si*): el adjetivo se queda delante.",
+          "ejemplos": [
+            { "fr": "C'est un **très gentil** garçon.", "es": "Es un chico muy amable.", "nota": "*Très* no cambia nada." },
+            { "fr": "J'ai fait une **assez longue** sieste.", "es": "He dormido una siesta bastante larga.", "nota": "*Assez* tampoco." }
+          ]
+        },
+        {
+          "idea": "**Largo** (casi todos los que terminan en *-ment*): el grupo entero pasa detrás.",
+          "ejemplos": [
+            { "fr": "C'est un hôtel **vraiment beau**.", "es": "Es un hotel realmente bonito.", "nota": "Detrás del nombre, *beau* ya no se convierte en *bel*." },
+            { "fr": "Il a une voiture **ridiculement petite**.", "es": "Tiene un coche ridículamente pequeño.", "nota": "Sin adverbio: *une petite voiture*." }
+          ]
+        },
+        {
+          "idea": "**Con** __plus__ **y** __moins__, valen los dos órdenes. El libro no lo menciona.",
+          "ejemplos": [
+            { "fr": "Il nous faut une table **plus grande**.", "es": "Necesitamos una mesa más grande.", "nota": "También *une plus grande table*." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Cambian de sentido, como en español",
+      "grupos": [
+        {
+          "idea": "*Ancien*: delante, «que ya no lo es»; detrás, «de otra época».",
+          "ejemplos": [
+            { "fr": "J'ai croisé mon **ancienne** voisine.", "es": "Me crucé con mi antigua vecina.", "nota": "Ya no vivimos en el mismo edificio." },
+            { "fr": "Il collectionne les cartes **anciennes**.", "es": "Colecciona mapas antiguos.", "nota": "Mapas de hace siglos." }
+          ]
+        },
+        {
+          "idea": "*Certain*: delante, «cierto, algo de»; detrás, «seguro, indudable».",
+          "ejemplos": [
+            { "fr": "Elle a un **certain** talent.", "es": "Tiene cierto talento.", "nota": "Algo de talento." },
+            { "fr": "Elle a un talent **certain**.", "es": "Tiene un talento indudable.", "nota": "Nadie lo discute." }
+          ]
+        },
+        {
+          "idea": "*Différents*: delante y sin artículo, «varios»; detrás, «distintos».",
+          "ejemplos": [
+            { "fr": "J'ai visité **différents** appartements.", "es": "He visitado diferentes apartamentos.", "nota": "Varios. No se dice ~~des différents appartements~~." },
+            { "fr": "J'ai visité deux appartements très **différents**.", "es": "He visitado dos apartamentos muy distintos.", "nota": "No se parecen." }
+          ]
+        },
+        {
+          "idea": "*Grand*, con personas: delante, «importante, célebre»; detrás, «alto».",
+          "ejemplos": [
+            { "fr": "Marie Curie est une **grande** scientifique.", "es": "Marie Curie es una gran científica.", "nota": "Por su obra." },
+            { "fr": "Notre entraîneur est un homme **grand** et mince.", "es": "Nuestro entrenador es un hombre alto y delgado.", "nota": "Por su estatura. Con las cosas, *grand* va delante y solo habla del tamaño." }
+          ]
+        },
+        {
+          "idea": "*Pauvre*: delante, «que da pena»; detrás, «sin dinero».",
+          "ejemplos": [
+            { "fr": "Le **pauvre** garçon a encore raté son bus.", "es": "El pobre chico ha vuelto a perder el autobús.", "nota": "Nos da pena." },
+            { "fr": "Il vient d'une famille **pauvre**.", "es": "Viene de una familia pobre.", "nota": "Con poco dinero." }
+          ]
+        },
+        {
+          "idea": "*Petit*, con una profesión: delante, «modesto»; detrás, «bajo».",
+          "ejemplos": [
+            { "fr": "Cette loi protège les **petits** producteurs.", "es": "Esta ley protege a los pequeños productores.", "nota": "Su negocio es modesto." },
+            { "fr": "Pour ce rôle, on cherche un acteur **petit**.", "es": "Para este papel se busca un actor bajo.", "nota": "Su estatura." }
+          ]
+        },
+        {
+          "idea": "*Seul*: delante, «uno solo, único»; detrás, «sin compañía».",
+          "ejemplos": [
+            { "fr": "Il reste une **seule** place.", "es": "Queda una sola plaza.", "nota": "No hay dos." },
+            { "fr": "Un homme **seul** dînait près de la fenêtre.", "es": "Un hombre solo cenaba junto a la ventana.", "nota": "Nadie lo acompañaba." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Cambian de sentido, y el español no ayuda",
+      "grupos": [
+        {
+          "idea": "*Brave*: delante, «bueno, honrado»; detrás, «valiente».",
+          "ejemplos": [
+            { "fr": "Le gardien est un **brave** homme.", "es": "El portero es un buen hombre.", "nota": "Honrado y de buen corazón." },
+            { "fr": "C'est une femme **brave**.", "es": "Es una mujer valiente.", "nota": "Hoy se dice más *courageuse*." }
+          ]
+        },
+        {
+          "idea": "*Cher*: delante, «querido»; detrás, «caro».",
+          "ejemplos": [
+            { "fr": "Mes **chers** collègues, merci d'être venus.", "es": "Queridos colegas, gracias por venir.", "nota": "Afecto o cortesía." },
+            { "fr": "C'est un quartier **cher**.", "es": "Es un barrio caro.", "nota": "El precio." }
+          ]
+        },
+        {
+          "idea": "*Curieux*, con personas: delante, «raro»; detrás, «que quiere saber».",
+          "ejemplos": [
+            { "fr": "Quel **curieux** personnage !", "es": "¡Qué personaje más raro!", "nota": "Nos intriga." },
+            { "fr": "C'est un enfant **curieux**.", "es": "Es un niño curioso.", "nota": "Pregunta por todo." }
+          ]
+        },
+        {
+          "idea": "*Drôle*: delante y con *de*, «raro»; detrás, «gracioso».",
+          "ejemplos": [
+            { "fr": "Il y a une **drôle** d'odeur ici.", "es": "Aquí huele raro.", "nota": "La estructura es *un drôle de*, *une drôle de*." },
+            { "fr": "On a vu un film très **drôle**.", "es": "Vimos una película muy graciosa.", "nota": "Nos reímos mucho." }
+          ]
+        },
+        {
+          "idea": "*Propre*: delante, «propio»; detrás, «limpio».",
+          "ejemplos": [
+            { "fr": "Il a créé sa **propre** entreprise.", "es": "Ha creado su propia empresa.", "nota": "Suya, de nadie más." },
+            { "fr": "Mets une chemise **propre**.", "es": "Ponte una camisa limpia.", "nota": "Sin manchas." }
+          ]
+        },
+        {
+          "idea": "*Sacré*: delante, «menudo, tremendo» (familiar); detrás, «sagrado».",
+          "ejemplos": [
+            { "fr": "Tu as eu une **sacrée** chance !", "es": "¡Menuda suerte has tenido!", "nota": "Admiración o sorpresa." },
+            { "fr": "Ce temple est un lieu **sacré**.", "es": "Este templo es un lugar sagrado.", "nota": "Sentido religioso." }
+          ]
+        },
+        {
+          "idea": "*Sale*: delante, «malo, despreciable»; detrás, «sucio».",
+          "ejemplos": [
+            { "fr": "Quel **sale** temps !", "es": "¡Qué tiempo tan horrible!", "nota": "Muy desagradable. Familiar." },
+            { "fr": "Enlève tes chaussures **sales**.", "es": "Quítate los zapatos sucios.", "nota": "Hay que limpiarlos." }
+          ]
+        },
+        {
+          "idea": "*Triste*: delante, «despreciable, lamentable»; detrás, «sin alegría».",
+          "ejemplos": [
+            { "fr": "Ce **triste** personnage a volé ses amis.", "es": "Ese miserable les robó a sus amigos.", "nota": "Un juicio moral." },
+            { "fr": "C'est une chanson **triste**.", "es": "Es una canción triste.", "nota": "No es alegre." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Opinar vs. Opinar con énfasis",
+      "grupos": [
+        {
+          "idea": "**Detrás**, el tono es neutro.",
+          "ejemplos": [
+            { "fr": "Elle a préparé un gâteau **délicieux**.", "es": "Ha preparado un pastel delicioso.", "nota": "Una opinión tranquila." },
+            { "fr": "J'ai fait une erreur **énorme**.", "es": "He cometido un error enorme.", "nota": "Se informa de un hecho." }
+          ]
+        },
+        {
+          "idea": "**Delante**, el adjetivo transmite más emoción. Lo admiten *magnifique, délicieux, énorme, profond, lourd, étonnant, charmant, tragique, affreux* y otros de opinión; un color o una nacionalidad, nunca.",
+          "ejemplos": [
+            { "fr": "Elle a préparé un **délicieux** gâteau.", "es": "Ha preparado un delicioso pastel.", "nota": "Se nota el entusiasmo. El español hace lo mismo." },
+            { "fr": "Il garde un **profond** respect pour son maître.", "es": "Guarda un profundo respeto por su maestro.", "nota": "Más solemne." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "La forma cambia: *bel, vieil, nouvel* y *de*",
+      "grupos": [
+        {
+          "idea": "**Masculino singular + vocal o *h* muda**: *beau* → *bel*, *nouveau* → *nouvel*, *vieux* → *vieil*, *fou* → *fol*.",
+          "ejemplos": [
+            { "fr": "C'est un **bel** endroit.", "es": "Es un lugar bonito.", "nota": "En plural, *de beaux endroits*." },
+            { "fr": "Un **vieil** homme lisait sur un banc.", "es": "Un hombre mayor leía en un banco.", "nota": "La *h* de *homme* es muda." },
+            { "fr": "Il gardait un **fol** espoir.", "es": "Conservaba una esperanza loca.", "nota": "Literario. Fuera de *un fol espoir* y poco más, *fou* va detrás." }
+          ]
+        },
+        {
+          "idea": "__H__ **aspirada**: no se cambia nada.",
+          "ejemplos": [
+            { "fr": "C'est un **vieux** hibou.", "es": "Es un búho viejo.", "nota": "Se dice *le hibou*, no ~~l'hibou~~." }
+          ]
+        },
+        {
+          "idea": "__Des__ **+ adjetivo + nombre** = *de*, o *d'* delante de vocal.",
+          "ejemplos": [
+            { "fr": "Elle raconte **de** belles histoires.", "es": "Cuenta historias bonitas.", "nota": "Pero *des histoires tristes*, con el adjetivo detrás." },
+            { "fr": "J'ai acheté **des** petits pois.", "es": "He comprado guisantes.", "nota": "*Petits pois* es una sola palabra con sentido propio: *des* no cambia. Igual, *des jeunes filles*." }
+          ]
+        }
+      ]
+    }
+  ],
+  "pares": [
+    {
+      "titulo": "La semana pasada vs. La última semana",
+      "a": { "fr": "J'étais à Rome la semaine **dernière**.", "es": "La semana pasada estuve en Roma.", "nota": "una fecha" },
+      "b": { "fr": "C'est la **dernière** semaine des soldes.", "es": "Es la última semana de rebajas.", "nota": "el final de una serie" }
+    },
+    {
+      "titulo": "Nuevo para mí vs. Sin estrenar",
+      "a": { "fr": "Elle a une **nouvelle** voiture.", "es": "Tiene un coche nuevo.", "nota": "es otro coche, quizá de segunda mano" },
+      "b": { "fr": "Elle a une voiture **neuve**.", "es": "Tiene un coche nuevo, a estrenar.", "nota": "recién salido de fábrica" }
+    },
+    {
+      "titulo": "Ya no es iglesia vs. Es muy antigua",
+      "a": { "fr": "C'est une **ancienne** église.", "es": "Es una antigua iglesia.", "nota": "hoy es un teatro o una vivienda" },
+      "b": { "fr": "C'est une église **ancienne**.", "es": "Es una iglesia antigua.", "nota": "tiene siglos" }
+    },
+    {
+      "titulo": "Rara vs. Graciosa",
+      "a": { "fr": "C'est une **drôle** de fille.", "es": "Es una chica rara.", "nota": "sorprende, intriga" },
+      "b": { "fr": "C'est une fille **drôle**.", "es": "Es una chica graciosa.", "nota": "hace reír" }
+    },
+    {
+      "titulo": "Sus propias sábanas vs. Sábanas limpias",
+      "a": { "fr": "Elle a apporté ses **propres** draps.", "es": "Ha traído sus propias sábanas.", "nota": "son suyas" },
+      "b": { "fr": "Elle a apporté des draps **propres**.", "es": "Ha traído sábanas limpias.", "nota": "recién lavadas" }
+    },
+    {
+      "titulo": "Algunas pruebas vs. Pruebas seguras",
+      "a": { "fr": "La police a **certaines** preuves.", "es": "La policía tiene algunas pruebas.", "nota": "unas cuantas" },
+      "b": { "fr": "La police a des preuves **certaines**.", "es": "La policía tiene pruebas irrefutables.", "nota": "no dejan dudas" }
+    },
+    {
+      "titulo": "Una sola mujer vs. Una mujer sola",
+      "a": { "fr": "Une **seule** femme a répondu.", "es": "Respondió una sola mujer.", "nota": "una, no dos" },
+      "b": { "fr": "Une femme **seule** a répondu.", "es": "Respondió una mujer sola.", "nota": "sin pareja o sin compañía" }
+    }
+  ],
+  "extra": [
+    { "fr": "Je cherche un **petit** appartement **meublé** près de la gare.", "es": "Busco un apartamento pequeño y amueblado cerca de la estación.", "nota": "en una agencia inmobiliaria" },
+    { "fr": "La **prochaine** réunion aura lieu mardi **prochain**.", "es": "La próxima reunión será el martes que viene.", "nota": "serie y fecha en la misma frase" },
+    { "fr": "Les **trois premiers** mois sont gratuits.", "es": "Los tres primeros meses son gratis.", "nota": "publicidad de un abono" },
+    { "fr": "Je voudrais une **grande** bouteille d'eau **gazeuse**, s'il vous plaît.", "es": "Quisiera una botella grande de agua con gas, por favor.", "nota": "en el restaurante" },
+    { "fr": "Mon **ancien** patron m'a écrit une **très bonne** lettre de recommandation.", "es": "Mi antiguo jefe me escribió una carta de recomendación muy buena.", "nota": "en una entrevista de trabajo" }
+  ],
+  "alertas": [
+    {
+      "titulo": "Dejar detrás los adjetivos cortos",
+      "mal": ["Ils ont une maison grande.", "C'est un film bon."],
+      "bien": "Ils ont une grande maison.",
+      "es": "Tienen una casa grande.",
+      "por_que": "*Grand, petit, bon, mauvais, beau*… van delante. Se dice *un bon film*. Es el error más frecuente, porque el español hace lo contrario."
+    },
+    {
+      "titulo": "Poner *dernier* o *premier* antes del número",
+      "mal": ["J'ai lu les dernières dix pages."],
+      "bien": "J'ai lu les dix dernières pages.",
+      "es": "He leído las últimas diez páginas.",
+      "por_que": "En francés, el número va siempre el primero: *les dix dernières*, *les deux autres*."
+    },
+    {
+      "titulo": "Decir la próxima semana con el orden español",
+      "mal": ["Je pars la prochaine semaine."],
+      "bien": "Je pars la semaine prochaine.",
+      "es": "Me voy la próxima semana.",
+      "por_que": "Una fecha calculada desde hoy lleva *prochain* y *dernier* detrás. En cambio, *la prochaine fois* es una serie."
+    },
+    {
+      "titulo": "Olvidar *bel, vieil, nouvel*",
+      "mal": ["C'est un vieux ami.", "J'ai un nouveau ordinateur."],
+      "bien": "C'est un vieil ami.",
+      "es": "Es un viejo amigo.",
+      "por_que": "Delante de vocal o *h* muda, el masculino singular cambia: *un bel appartement*, *un nouvel ordinateur*."
+    },
+    {
+      "titulo": "Dejar *des* delante del adjetivo",
+      "mal": ["Elle a des bonnes idées."],
+      "bien": "Elle a de bonnes idées.",
+      "es": "Tiene buenas ideas.",
+      "por_que": "*Des* + adjetivo = *de*. Al hablar se oye *des*, pero la norma escrita es *de*."
+    },
+    {
+      "titulo": "Olvidar el *de* de *drôle de*",
+      "mal": ["Il a une drôle voix."],
+      "bien": "Il a une drôle de voix.",
+      "es": "Tiene una voz rara.",
+      "por_que": "Cuando significa «raro», *drôle* necesita *de*: *un drôle de type*, *une drôle d'idée*."
+    },
+    {
+      "titulo": "Confundir «propio» y «limpio»",
+      "mal": ["Je veux avoir ma chambre propre."],
+      "bien": "Je veux avoir ma propre chambre.",
+      "es": "Quiero tener mi propia habitación.",
+      "por_que": "Detrás del nombre, *propre* significa «limpio». El español permite «tener una habitación propia»; el francés, no."
+    },
+    {
+      "titulo": "Poner un adverbio largo delante",
+      "mal": ["C'est un incroyablement beau village."],
+      "bien": "C'est un village incroyablement beau.",
+      "es": "Es un pueblo increíblemente bonito.",
+      "por_que": "Con un adverbio en *-ment*, el adjetivo pasa detrás del nombre."
+    },
+    {
+      "titulo": "Separar el nombre de su tipo",
+      "mal": ["J'ai acheté une table blanche basse."],
+      "bien": "J'ai acheté une table basse blanche.",
+      "es": "He comprado una mesa de centro blanca.",
+      "por_que": "*Table basse* es un tipo de mesa: el adjetivo que clasifica va pegado al nombre."
+    },
+    {
+      "titulo": "Poner *petit* antes que *joli*",
+      "mal": ["Ils ont une petite jolie maison."],
+      "bien": "Ils ont une jolie petite maison.",
+      "es": "Tienen una casita muy bonita.",
+      "por_que": "*Beau, bon* y *joli* van siempre los primeros."
+    }
+  ],
+  "fonetica": {
+    "titulo": "Alerta fonética: el enlace entre el adjetivo y el nombre",
+    "intro": "Si el adjetivo va delante y el nombre empieza por vocal o *h* muda, el enlace es obligatorio: la consonante final, que normalmente no suena, se une a la palabra siguiente. Con una *h* aspirada no hay enlace.",
+    "items": [
+      { "texto": "un grand hôtel", "ipa": "[œ̃.ɡʁɑ̃.t‿o.tɛl]", "es": "un gran hotel", "nota": "La *d* suena [t]." },
+      { "texto": "un petit oiseau", "ipa": "[œ̃.pə.ti.t‿wa.zo]", "es": "un pajarito", "nota": "La *t* de *petit*, muda en *un petit chat*, aquí suena." },
+      { "texto": "un gros effort", "ipa": "[œ̃.ɡʁo.z‿e.fɔʁ]", "es": "un gran esfuerzo", "nota": "La *s* suena [z], como una abeja." },
+      { "texto": "de vieux amis", "ipa": "[də.vjø.z‿a.mi]", "es": "viejos amigos", "nota": "La *x* también suena [z]." },
+      { "texto": "le premier étage", "ipa": "[lə.pʁə.mjɛ.ʁ‿e.taʒ]", "es": "el primer piso", "nota": "La *r* suena y la *e* se abre: [ɛ]." },
+      { "texto": "un bon ami", "ipa": "[œ̃.bɔ.n‿a.mi]", "es": "un buen amigo", "nota": "*Bon* pierde su sonido nasal y suena como *bonne*." },
+      { "texto": "un vieil arbre", "ipa": "[œ̃.vjɛ.j‿aʁbʁ]", "es": "un árbol viejo", "nota": "*Vieil* suena igual que el femenino *vieille*." },
+      { "texto": "un gros homard", "ipa": "[œ̃.ɡʁo.ɔ.maʁ]", "es": "un bogavante grande", "nota": "*H* aspirada: sin enlace. La *h* no suena nunca, solo separa." },
+      { "texto": "de grands héros", "ipa": "[də.ɡʁɑ̃.e.ʁo]", "es": "grandes héroes", "nota": "Sin enlace. Con él, sonaría *zéros* («ceros»)." }
+    ]
+  },
+  "formulas": [
+    {
+      "emoji": "🎭",
+      "titulo": "Otros casos particulares: *parfait, faux, pur, chic, fou*",
+      "items": [
+        { "fr": "une réponse **parfaite**", "es": "una respuesta perfecta", "nota": "detrás: excelente" },
+        { "fr": "un **parfait** inconnu", "es": "un perfecto desconocido", "nota": "delante: total, completo. Con un insulto, lo refuerza" },
+        { "fr": "un **faux** passeport", "es": "un pasaporte falso", "nota": "no es auténtico" },
+        { "fr": "une **fausse** adresse", "es": "una dirección falsa", "nota": "no es la correcta. En los dos casos, *faux* va delante" },
+        { "fr": "une **pure** coïncidence", "es": "pura casualidad", "nota": "delante: total" },
+        { "fr": "de l'eau **pure**", "es": "agua pura", "nota": "detrás: sin contaminar" },
+        { "fr": "une **chic** fille", "es": "una chica estupenda", "nota": "delante: muy simpática. Familiar y algo anticuado" },
+        { "fr": "un quartier **chic**", "es": "un barrio elegante", "nota": "detrás: elegante. *Chic* no cambia en femenino" },
+        { "fr": "une idée **folle**", "es": "una idea descabellada", "nota": "detrás: delirante" },
+        { "fr": "un succès **fou**", "es": "un éxito tremendo", "nota": "detrás: enorme" },
+        { "fr": "avoir un **fou** rire", "es": "tener un ataque de risa", "nota": "delante: incontrolable" }
+      ]
+    },
+    {
+      "emoji": "🕰️",
+      "titulo": "La edad, con delicadeza y con humor",
+      "items": [
+        { "fr": "une dame d'un **certain** âge", "es": "una señora de cierta edad", "nota": "ya no es muy joven" },
+        { "fr": "une dame d'un âge **certain**", "es": "una señora de edad avanzada", "nota": "es bastante mayor; suele decirse con ironía" },
+        { "fr": "un **jeune** homme", "es": "un joven", "nota": "en plural, *des jeunes gens*" },
+        { "fr": "une **grande** personne", "es": "una persona adulta", "nota": "lo dicen los niños" }
+      ]
+    },
+    {
+      "emoji": "📌",
+      "titulo": "Expresiones fijas con el adjetivo delante",
+      "items": [
+        { "fr": "lire à **haute** voix", "es": "leer en voz alta", "nota": "al revés que en español" },
+        { "fr": "être de **mauvaise** humeur", "es": "estar de mal humor", "nota": "lo contrario: *de bonne humeur*" },
+        { "fr": "dire un **gros** mot", "es": "decir una palabrota", "nota": "*gros* no habla aquí del tamaño" },
+        { "fr": "réussir du **premier** coup", "es": "conseguirlo a la primera", "nota": "en el primer intento" },
+        { "fr": "passer un **sale** quart d'heure", "es": "pasar un mal rato", "nota": "familiar" },
+        { "fr": "une **bonne** fois pour toutes", "es": "de una vez por todas", "nota": "para zanjar un asunto" }
+      ]
+    }
+  ],
+  "libro": {
+    "pagina": "77-79",
+    "ejercicios": [
+      {
+        "tipo": "frases", "icono": "directions_car", "titulo": "Page 77 – Exercice 1 : J'aime les voitures…",
+        "consigna": "Coloca cada adjetivo delante o detrás de *voitures*. El número 1 (*les voitures italiennes*) está resuelto en el libro.",
+        "items": [
+          { "n": "2", "fr": "grosses → [[les grosses voitures]]", "es": "los coches grandes", "por_que": "*Gros* está en la lista de los cortos y frecuentes: delante." },
+          { "n": "3", "fr": "rouges → [[les voitures rouges]]", "es": "los coches rojos", "por_que": "Un color: detrás." },
+          { "n": "4", "fr": "rapides → [[les voitures rapides]]", "es": "los coches rápidos", "por_que": "No está en la lista de los que van delante." },
+          { "n": "5", "fr": "confortables → [[les voitures confortables]]", "es": "los coches cómodos", "por_que": "Un adjetivo largo que describe: detrás." },
+          { "n": "6", "fr": "belles → [[les belles voitures]]", "es": "los coches bonitos", "por_que": "*Beau* va delante." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "local_florist", "titulo": "Page 77 – Exercice 2 : Une petite fleur bleue",
+        "consigna": "Escribe el grupo completo, con el artículo: coloca los adjetivos y haz la concordancia. El número 1 está resuelto en el libro.",
+        "items": [
+          { "n": "2", "fr": "une femme (blond, joli) → [[une jolie femme blonde]]", "es": "una mujer rubia y guapa", "por_que": "*Joli*, delante; el color del pelo, detrás." },
+          { "n": "3", "fr": "un balai (cassé, vieux) → [[un vieux balai cassé]]", "es": "una escoba vieja y rota", "por_que": "*Vieux*, delante; el participio, detrás." },
+          { "n": "4", "fr": "un livre (gros, illustré) → [[un gros livre illustré]]", "es": "un libro grueso ilustrado", "por_que": "*Illustré* es un participio: detrás." },
+          { "n": "5", "fr": "une montagne (enneigé, haut) → [[une haute montagne enneigée]]", "es": "una montaña alta y nevada", "por_que": "*Haut*, delante; *enneigée*, detrás." },
+          { "n": "6", "fr": "un salaire (mensuel, bon) → [[un bon salaire mensuel]]", "es": "un buen sueldo mensual", "por_que": "*Mensuel* dice de qué tipo es: detrás." },
+          { "n": "7", "fr": "un chat (perdu, petit) → [[un petit chat perdu]]", "es": "un gatito perdido", "por_que": "*Perdu* es un participio: detrás." },
+          { "n": "8", "fr": "un chien (gros, bon) → [[un bon gros chien]]", "es": "un perro grandote y bueno", "por_que": "Los dos van delante, y *bon* es el primero." },
+          { "n": "9", "fr": "un bébé (petit, beau) → [[un beau petit bébé]]", "es": "un bebé pequeñito y precioso", "por_que": "Los dos van delante, y *beau* es el primero." },
+          { "n": "10", "fr": "une table (rectangulaire, bas) → [[une table basse rectangulaire]]", "es": "una mesa de centro rectangular", "por_que": "*Table basse* es un tipo de mesa: *basse* va pegado al nombre." },
+          { "n": "11", "fr": "une voiture (joli, petit, bleu) → [[une jolie petite voiture bleue]]", "es": "un bonito coche pequeño azul", "por_que": "*Jolie* antes que *petite*; el color, detrás." },
+          { "n": "12", "fr": "un homme (brun, beau, bronzé) → [[un bel homme brun bronzé]]", "es": "un hombre guapo, moreno y bronceado", "por_que": "*Beau* → *bel* delante de *h* muda. El participio *bronzé* cierra el grupo." },
+          { "n": "13", "fr": "un pull (joli, décolleté, blanc) → [[un joli pull blanc décolleté]]", "es": "un bonito jersey blanco escotado", "por_que": "El color y, al final, el participio *décolleté*." },
+          { "n": "14", "fr": "un immeuble (rose, vieux, classé) → [[un vieil immeuble rose classé]]", "es": "un viejo edificio rosa protegido", "por_que": "*Vieux* → *vieil* delante de vocal. *Classé*: declarado de interés histórico." },
+          { "n": "15", "fr": "un chien (gros, furieux, noir) → [[un gros chien noir furieux]]", "es": "un perro grande, negro y furioso", "por_que": "El color, que es un rasgo fijo, va antes que *furieux*, un estado pasajero." },
+          { "n": "16", "fr": "des yeux (grand, pétillant, noir) → [[de grands yeux noirs pétillants]]", "es": "unos grandes ojos negros chispeantes", "por_que": "*Des* + adjetivo = *de*. Detrás, primero el color." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "beach_access", "titulo": "Page 77 – Exercice 3 : Vacances paradisiaques !",
+        "consigna": "Añade los dos adjetivos a cada nombre y escribe el grupo completo. El primero (*de bonnes vacances reposantes*) está resuelto en el libro.",
+        "items": [
+          { "n": "2", "fr": "une île (grec, petit) → [[une petite île grecque]]", "es": "una pequeña isla griega", "por_que": "La nacionalidad, detrás. *Grec* → *grecque*." },
+          { "n": "3", "fr": "une crique (joli, ensoleillé) → [[une jolie crique ensoleillée]]", "es": "una bonita cala soleada", "por_que": "*Joli*, delante; el participio, detrás." },
+          { "n": "4", "fr": "un roman (gros, bon) → [[un bon gros roman]]", "es": "una buena novela, bien gorda", "por_que": "Los dos delante, y *bon* es el primero." },
+          { "n": "5", "fr": "un café (typique, vieux) → [[un vieux café typique]]", "es": "un viejo café típico", "por_que": "*Café* empieza por consonante: *vieux* no cambia." },
+          { "n": "6", "fr": "une promenade (long, agréable) → [[une longue promenade agréable]]", "es": "un largo y agradable paseo", "por_que": "*Long*, delante. *Long* → *longue*." },
+          { "n": "7", "fr": "un restaurant (petit, familial) → [[un petit restaurant familial]]", "es": "un pequeño restaurante familiar", "por_que": "*Familial* dice de qué tipo es: detrás." },
+          { "n": "8", "fr": "des brochettes (grillé, délicieux) → [[de délicieuses brochettes grillées|des brochettes grillées délicieuses]]", "es": "unas deliciosas brochetas a la parrilla", "por_que": "*Délicieux* es una opinión y vale en los dos sitios. Delante, *des* pasa a *de*." },
+          { "n": "9", "fr": "des chansons (beau, folklorique) → [[de belles chansons folkloriques]]", "es": "bonitas canciones folclóricas", "por_que": "*Beau* delante, así que *des* → *de*." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "looks_two", "titulo": "Page 77 – Exercice 4 : Les deux premiers jours",
+        "consigna": "Pon la parte que falta en plural, con *deux*. El número 1 está resuelto en el libro.",
+        "items": [
+          { "n": "2", "fr": "pendant [[les deux premières années]] d'école", "es": "durante los dos primeros años de colegio", "por_que": "El número va antes que *premières*." },
+          { "n": "3", "fr": "[[les deux derniers jours]] d'école", "es": "los dos últimos días de clase", "por_que": "Una serie: *derniers* va delante del nombre, y *deux* va el primero." },
+          { "n": "4", "fr": "assister [[aux deux prochains spectacles]]", "es": "asistir a los dos próximos espectáculos", "por_que": "*Assister à + les* = *aux*." },
+          { "n": "5", "fr": "ne pas aimer [[les deux derniers films]] de…", "es": "no gustarle las dos últimas películas de…", "por_que": "El español permite «las últimas dos»; el francés, solo *les deux derniers*." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "movie", "titulo": "Page 77 – Exercice 5 : Commentaires",
+        "consigna": "Añade el adverbio y cambia el orden si hace falta. El primero (*un très beau film*) está resuelto en el libro.",
+        "items": [
+          { "n": "2", "fr": "une bonne actrice (très) → [[une très bonne actrice]]", "es": "una actriz muy buena", "por_que": "Un adverbio corto: *bonne* no se mueve." },
+          { "n": "3", "fr": "une œuvre originale (extrêmement) → [[une œuvre extrêmement originale]]", "es": "una obra extremadamente original", "por_que": "*Originale* ya iba detrás; el adverbio se coloca delante de ella." },
+          { "n": "4", "fr": "une musique magnifique (absolument) → [[une musique absolument magnifique]]", "es": "una música absolutamente magnífica", "por_que": "*Magnifique* podría ir delante, pero no con un adverbio largo." },
+          { "n": "5", "fr": "une histoire touchante (incroyablement) → [[une histoire incroyablement touchante]]", "es": "una historia increíblemente conmovedora", "por_que": "Adverbio en *-ment*: detrás del nombre." },
+          { "n": "6", "fr": "un film réussi (tout à fait) → [[un film tout à fait réussi]]", "es": "una película muy lograda", "por_que": "*Tout à fait* es largo y *réussi* es un participio: detrás." }
+        ]
+      },
+      {
+        "tipo": "redaccion", "icono": "rate_review", "titulo": "Page 77 – Exercice 5 (suite) : Continuez librement",
+        "fr": "Commentez un film, un livre ou un concert que vous avez aimé ou détesté.",
+        "es": "Comente una película, un libro o un concierto que le gustó o que detestó.",
+        "ayuda": "Rédigez ici votre commentaire (C'est un très beau..., une histoire incroyablement...)...",
+        "modelo_fr": "Hier, j'ai vu un **très mauvais** film. Les deux acteurs principaux ont de **belles** voix, mais leurs dialogues sont ridicules. L'histoire se passe dans un **vieux** château **abandonné**, avec un fantôme **terriblement bavard**. La **dernière** scène est **interminable**. Heureusement, j'étais avec une **bonne** amie, et nous avons eu un **fou** rire **incontrôlable**.",
+        "modelo_es": "Ayer vi una película muy mala. Los dos actores principales tienen una voz bonita, pero sus diálogos son ridículos. La historia transcurre en un viejo castillo abandonado, con un fantasma terriblemente charlatán. La última escena es interminable. Por suerte, estaba con una buena amiga y nos dio un ataque de risa incontrolable."
+      },
+      {
+        "tipo": "frases", "icono": "group", "titulo": "Page 79 – Exercice 1 : Mon frère",
+        "consigna": "Lee el texto en el libro y elige el sentido de cada expresión destacada. Las dos primeras (*homme curieux, curieux homme*) están resueltas en el libro. En el libro puedes explicarlas con tus propias palabras.",
+        "items": [
+          { "fr": "différents points → [[plusieurs points]]", "audio": "différents points, plusieurs points", "opciones": "plusieurs points / des points qui s'opposent", "es": "varios puntos", "por_que": "Delante y sin artículo: «varios»." },
+          { "fr": "on est différents → [[pas pareils]]", "audio": "on est différents, pas pareils", "opciones": "plusieurs / pas pareils", "es": "somos distintos", "por_que": "Detrás del verbo tiene el mismo sentido que detrás del nombre: «distintos»." },
+          { "fr": "une seule femme → [[une femme et pas deux]]", "audio": "une seule femme, une femme et pas deux", "opciones": "une femme sans compagnon / une femme et pas deux", "es": "una sola mujer", "por_que": "Delante: «única»." },
+          { "fr": "des femmes seules → [[des femmes sans compagnon]]", "audio": "des femmes seules, des femmes sans compagnon", "opciones": "des femmes sans compagnon / quelques femmes", "es": "mujeres solas", "por_que": "Detrás: sin compañía, solitarias." },
+          { "fr": "un homme grand → [[de grande taille]]", "audio": "un homme grand, de grande taille", "opciones": "célèbre / de grande taille", "es": "un hombre alto", "por_que": "Detrás: la estatura. El texto lo opone a los 1,58 m del hermano." },
+          { "fr": "un grand homme → [[célèbre]]", "audio": "un grand homme, célèbre", "opciones": "célèbre / de grande taille", "es": "un gran hombre", "por_que": "Delante: importante por lo que hace." },
+          { "fr": "un homme pauvre → [[sans argent]]", "audio": "un homme pauvre, sans argent", "opciones": "qui fait pitié / sans argent", "es": "un hombre pobre", "por_que": "Detrás: sentido literal." },
+          { "fr": "un pauvre homme → [[qui fait pitié]]", "audio": "un pauvre homme, qui fait pitié", "opciones": "qui fait pitié / sans argent", "es": "un pobre hombre", "por_que": "Delante: da pena. Por eso puede ser «un pobre hombre rico»." },
+          { "fr": "des chemises chères → [[qui ont un prix élevé]]", "audio": "des chemises chères, qui ont un prix élevé", "opciones": "qu'on aime beaucoup / qui ont un prix élevé", "es": "camisas caras", "por_que": "Detrás: el precio." },
+          { "fr": "de chers amis → [[des amis proches]]", "audio": "de chers amis, des amis proches", "opciones": "des amis qui coûtent beaucoup / des amis proches", "es": "amigos queridos", "por_que": "Delante: afecto." },
+          { "fr": "des amis qui deviennent vieux → [[âgés]]", "audio": "des amis qui deviennent vieux, âgés", "opciones": "âgés / connus depuis longtemps", "es": "amigos que se hacen viejos", "por_que": "Detrás del verbo: la edad de las personas." },
+          { "fr": "de vieux amis → [[des amis depuis longtemps]]", "audio": "de vieux amis, des amis depuis longtemps", "opciones": "des amis âgés / des amis depuis longtemps", "es": "viejos amigos", "por_que": "Delante: lo antiguo es la amistad, no las personas." },
+          { "fr": "les mains propres → [[honnête]]", "audio": "les mains propres, honnête", "opciones": "honnête / bien à lui", "es": "las manos limpias", "por_que": "Detrás: «limpias». Aquí, en sentido figurado: sin hacer nada ilegal." },
+          { "fr": "mes propres mains → [[mes mains à moi]]", "audio": "mes propres mains, mes mains à moi", "opciones": "mes mains bien lavées / mes mains à moi", "es": "mis propias manos", "por_que": "Delante: «propias»." },
+          { "fr": "un brave homme → [[gentil et honnête]]", "audio": "un brave homme, gentil et honnête", "opciones": "courageux / gentil et honnête", "es": "un buen hombre", "por_que": "Delante: buena persona, incluso algo ingenua." },
+          { "fr": "un homme brave → [[courageux]]", "audio": "un homme brave, courageux", "opciones": "courageux / gentil et honnête", "es": "un hombre valiente", "por_que": "Detrás: no tiene miedo." },
+          { "fr": "mon ancien comptable → [[le comptable précédent]]", "audio": "mon ancien comptable, le comptable précédent", "opciones": "un comptable très âgé / le comptable précédent", "es": "mi antiguo contable", "por_que": "Delante: lo fue y ya no lo es. El texto dice que es joven." },
+          { "fr": "les voitures anciennes → [[d'une autre époque]]", "audio": "les voitures anciennes, d'une autre époque", "opciones": "d'une autre époque / déjà vendues", "es": "los coches antiguos", "por_que": "Detrás: tienen muchos años, son de colección." },
+          { "fr": "des yeux tristes → [[pas gais]]", "audio": "des yeux tristes, pas gais", "opciones": "pas gais / méprisables", "es": "ojos tristes", "por_que": "Detrás: expresan tristeza." },
+          { "fr": "de tristes individus → [[méprisables]]", "audio": "de tristes individus, méprisables", "opciones": "pas gais / méprisables", "es": "individuos despreciables", "por_que": "Delante: un juicio moral. *Individu* ya suele ser negativo en francés." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "hotel", "titulo": "Page 79 – Exercice 2 : Restaurants et hôtels",
+        "consigna": "Coloca cada adjetivo con *un restaurant* y con *un hôtel*. *Un petit restaurant* y *un beau restaurant* están en el modelo del libro.",
+        "items": [
+          { "n": "1", "fr": "restaurant, bruyant → [[un restaurant bruyant]]", "es": "un restaurante ruidoso", "por_que": "No está en la lista de los cortos: detrás." },
+          { "n": "2", "fr": "restaurant, bon marché → [[un restaurant bon marché]]", "es": "un restaurante barato", "por_que": "*Bon marché* es una expresión invariable y va detrás, aunque empiece por *bon*." },
+          { "n": "3", "fr": "restaurant, nouveau → [[un nouveau restaurant]]", "es": "un restaurante nuevo", "por_que": "Delante. *Restaurant* empieza por consonante: *nouveau*." },
+          { "n": "4", "fr": "restaurant, moderne → [[un restaurant moderne]]", "es": "un restaurante moderno", "por_que": "Dice de qué estilo es: detrás." },
+          { "n": "5", "fr": "restaurant, vieux → [[un vieux restaurant]]", "es": "un restaurante viejo", "por_que": "Delante." },
+          { "n": "6", "fr": "restaurant, confortable → [[un restaurant confortable]]", "es": "un restaurante cómodo", "por_que": "Detrás." },
+          { "n": "7", "fr": "restaurant, grand → [[un grand restaurant]]", "es": "un restaurante grande", "por_que": "Delante. También puede significar «un restaurante de lujo»." },
+          { "n": "8", "fr": "restaurant, central → [[un restaurant central]]", "es": "un restaurante céntrico", "por_que": "La situación: detrás." },
+          { "n": "9", "fr": "hôtel, petit → [[un petit hôtel]]", "es": "un hotel pequeño", "por_que": "Delante, con enlace: la *t* suena." },
+          { "n": "10", "fr": "hôtel, beau → [[un bel hôtel]]", "es": "un hotel bonito", "por_que": "La *h* de *hôtel* es muda: *beau* → *bel*." },
+          { "n": "11", "fr": "hôtel, bruyant → [[un hôtel bruyant]]", "es": "un hotel ruidoso", "por_que": "Detrás." },
+          { "n": "12", "fr": "hôtel, bon marché → [[un hôtel bon marché]]", "es": "un hotel barato", "por_que": "Expresión invariable: detrás." },
+          { "n": "13", "fr": "hôtel, nouveau → [[un nouvel hôtel]]", "es": "un hotel nuevo", "por_que": "*Nouveau* → *nouvel* delante de *h* muda." },
+          { "n": "14", "fr": "hôtel, moderne → [[un hôtel moderne]]", "es": "un hotel moderno", "por_que": "Detrás." },
+          { "n": "15", "fr": "hôtel, vieux → [[un vieil hôtel]]", "es": "un hotel viejo", "por_que": "*Vieux* → *vieil* delante de *h* muda." },
+          { "n": "16", "fr": "hôtel, confortable → [[un hôtel confortable]]", "es": "un hotel cómodo", "por_que": "Detrás." },
+          { "n": "17", "fr": "hôtel, grand → [[un grand hôtel]]", "es": "un hotel grande", "por_que": "Delante, con enlace: la *d* suena [t]." },
+          { "n": "18", "fr": "hôtel, central → [[un hôtel central]]", "es": "un hotel céntrico", "por_que": "Detrás." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "record_voice_over", "titulo": "Page 79 – Exercice 3 : Avec ou sans liaison",
+        "consigna": "Escribe el plural y léelo en voz alta, con enlace o sin él. La explicación te dice si hay enlace. Recuerda: *des* + adjetivo = *de*.",
+        "items": [
+          { "fr": "un gros hareng → [[de gros harengs]]", "es": "arenques grandes", "por_que": "*H* aspirada: sin enlace, ni en singular ni en plural." },
+          { "fr": "un bel enfant → [[de beaux enfants]]", "es": "niños guapos", "por_que": "Con enlace. En singular suena [l]; en plural, [z]." },
+          { "fr": "un vieil hôpital → [[de vieux hôpitaux]]", "es": "hospitales viejos", "por_que": "*H* muda: enlace en [z]. *Hôpital* → *hôpitaux*." },
+          { "fr": "un petit hélicoptère → [[de petits hélicoptères]]", "es": "helicópteros pequeños", "por_que": "*H* muda: [t] en singular, [z] en plural." },
+          { "fr": "un grand hangar → [[de grands hangars]]", "es": "hangares grandes", "por_que": "*H* aspirada: sin enlace." },
+          { "fr": "un grand homme → [[de grands hommes]]", "es": "grandes hombres", "por_que": "*H* muda: [t] en singular, [z] en plural." },
+          { "fr": "une hache aiguisée → [[des haches aiguisées]]", "es": "hachas afiladas", "por_que": "El adjetivo va detrás: *des*. *H* aspirada: *des haches* se lee sin enlace." },
+          { "fr": "un bon ami → [[de bons amis]]", "es": "buenos amigos", "por_que": "Con enlace: [n] en singular, [z] en plural." },
+          { "fr": "un bel écran plat → [[de beaux écrans plats]]", "es": "bonitas pantallas planas", "por_que": "Con enlace en [z]. Los dos adjetivos llevan plural." },
+          { "fr": "un grand Hollandais → [[de grands Hollandais]]", "es": "holandeses altos", "por_que": "*H* aspirada: sin enlace. *Hollandais* no cambia en plural." },
+          { "fr": "un hurlement terrible → [[des hurlements terribles]]", "es": "aullidos terribles", "por_que": "*H* aspirada: sin enlace. El adjetivo va detrás: *des*." },
+          { "fr": "un grand artiste → [[de grands artistes]]", "es": "grandes artistas", "por_que": "Con enlace: [t] en singular, [z] en plural." },
+          { "fr": "un gros hamburger → [[de gros hamburgers]]", "es": "hamburguesas grandes", "por_que": "*H* aspirada: sin enlace." },
+          { "fr": "un hors-d'œuvre délicieux → [[des hors-d'œuvre délicieux]]", "es": "entremeses deliciosos", "por_que": "*H* aspirada: sin enlace. *Hors-d'œuvre* es invariable." }
+        ]
+      }
+    ]
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases", "icono": "checklist", "titulo": "Exercice 1 : Discrimination binaire simple",
+        "consigna": "Choisissez l'option correcte entre les deux propositions.",
+        "consigna_es": "Elige la opción correcta entre las dos propuestas.",
+        "items": [
+          { "fr": "Ils ont acheté [[une grande maison]] à la campagne.", "opciones": "une maison grande / une grande maison", "es": "Han comprado una casa grande en el campo.", "por_que": "*Grand* va delante; con una cosa, solo indica el tamaño." },
+          { "fr": "Mon oncle conduit [[une voiture allemande]].", "opciones": "une allemande voiture / une voiture allemande", "es": "Mi tío conduce un coche alemán.", "por_que": "La nacionalidad va siempre detrás." },
+          { "fr": "J'ai beaucoup travaillé pendant [[les trois derniers mois]].", "opciones": "les derniers trois mois / les trois derniers mois", "es": "He trabajado mucho durante los últimos tres meses.", "por_que": "El número va el primero." },
+          { "fr": "On se voit [[la semaine prochaine]] ?", "opciones": "la prochaine semaine / la semaine prochaine", "es": "¿Nos vemos la próxima semana?", "por_que": "Una fecha calculada desde hoy: detrás." },
+          { "fr": "C'est [[un ancien collègue]] : il a changé de métier l'an dernier.", "opciones": "un collègue ancien / un ancien collègue", "es": "Es un antiguo compañero: cambió de profesión el año pasado.", "por_que": "Ya no es compañero: *ancien* delante." },
+          { "fr": "Il y a [[de]] beaux parcs dans cette ville.", "opciones": "des / de", "es": "Hay parques bonitos en esta ciudad.", "por_que": "*Des* + adjetivo = *de*." },
+          { "fr": "[[Un vieil homme]] jouait du violon dans le métro.", "opciones": "Un vieux homme / Un vieil homme", "es": "Un anciano tocaba el violín en el metro.", "por_que": "*H* muda: *vieux* → *vieil*." },
+          { "fr": "Elle ne loue plus : elle a enfin [[sa propre maison]].", "opciones": "sa maison propre / sa propre maison", "es": "Ya no vive de alquiler: por fin tiene su propia casa.", "por_que": "Delante, «propia»; detrás sería «limpia»." },
+          { "fr": "C'est [[un roman extrêmement long]].", "opciones": "un extrêmement long roman / un roman extrêmement long", "es": "Es una novela larguísima.", "por_que": "Con un adverbio en *-ment*, *long* pasa detrás." },
+          { "fr": "Elle porte [[une jolie petite robe]].", "opciones": "une petite jolie robe / une jolie petite robe", "es": "Lleva un vestidito muy bonito.", "por_que": "*Joli* va antes que *petit*." },
+          { "fr": "J'ai réparé [[un vélo électrique cassé]].", "opciones": "un vélo cassé électrique / un vélo électrique cassé", "es": "He arreglado una bicicleta eléctrica rota.", "por_que": "Primero el tipo; el participio, al final." },
+          { "fr": "J'ai entendu [[un drôle de bruit]] dans la cave : j'ai peur !", "opciones": "un drôle bruit / un drôle de bruit", "es": "He oído un ruido raro en el sótano: ¡tengo miedo!", "por_que": "«Raro» = *drôle de*, siempre con *de*." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "edit", "titulo": "Exercice 2 : Chaque mot à sa place",
+        "consigna": "Mettez les mots entre parenthèses dans le bon ordre et accordez les adjectifs.",
+        "consigna_es": "Pon en orden las palabras entre paréntesis y haz la concordancia de los adjetivos.",
+        "items": [
+          { "fr": "Ils habitent dans un [[vieil immeuble]] (immeuble, vieux).", "audio": "Ils habitent dans un vieil immeuble.", "es": "Viven en un edificio viejo.", "por_que": "Delante de vocal, *vieux* → *vieil*." },
+          { "fr": "Je connais un [[bon restaurant italien]] (restaurant, italien, bon).", "audio": "Je connais un bon restaurant italien.", "es": "Conozco un buen restaurante italiano.", "por_que": "*Bon*, delante; la nacionalidad, detrás." },
+          { "fr": "Elle a perdu une [[belle écharpe blanche]] (écharpe, blanc, beau).", "audio": "Elle a perdu une belle écharpe blanche.", "es": "Ha perdido una bonita bufanda blanca.", "por_que": "*Beau* → *belle*, delante; *blanc* → *blanche*, detrás." },
+          { "fr": "Il reste [[deux autres places]] (places, autre, deux) au fond de la salle.", "audio": "Il reste deux autres places au fond de la salle.", "es": "Quedan otras dos plazas al fondo de la sala.", "por_que": "El número antes que *autres*, al revés que en español." },
+          { "fr": "Le musée sera fermé les [[trois prochaines semaines]] (semaines, prochain, trois).", "audio": "Le musée sera fermé les trois prochaines semaines.", "es": "El museo estará cerrado las próximas tres semanas.", "por_que": "Con un número es una serie: *prochaines* va delante del nombre." },
+          { "fr": "J'ai vu Paul [[samedi dernier]] (dernier, samedi) au marché.", "audio": "J'ai vu Paul samedi dernier au marché.", "es": "Vi a Paul el sábado pasado en el mercado.", "por_que": "Una fecha: *dernier* va detrás." },
+          { "fr": "Tu as vu ses [[nouvelles lunettes rondes]] (lunettes, rond, nouveau) ?", "audio": "Tu as vu ses nouvelles lunettes rondes ?", "es": "¿Has visto sus nuevas gafas redondas?", "por_que": "*Nouveau*, delante; la forma, detrás. *Lunettes* es femenino plural." },
+          { "fr": "Le maire a fait un [[discours terriblement long]] (long, terriblement, discours).", "audio": "Le maire a fait un discours terriblement long.", "es": "El alcalde dio un discurso terriblemente largo.", "por_que": "Adverbio largo: el adjetivo pasa detrás." },
+          { "fr": "Il a ouvert un [[nouvel hôtel]] (hôtel, nouveau) près de la plage.", "audio": "Il a ouvert un nouvel hôtel près de la plage.", "es": "Ha abierto un nuevo hotel cerca de la playa.", "por_que": "*H* muda: *nouveau* → *nouvel*." },
+          { "fr": "On s'est abrités dans un [[vieux hangar abandonné]] (hangar, abandonné, vieux).", "audio": "On s'est abrités dans un vieux hangar abandonné.", "es": "Nos refugiamos en un viejo hangar abandonado.", "por_que": "La *h* de *hangar* es aspirada: *vieux* no cambia. El participio, al final." },
+          { "fr": "Ma tante m'a donné [[de bons conseils]] (des, conseils, bon).", "audio": "Ma tante m'a donné de bons conseils.", "es": "Mi tía me dio buenos consejos.", "por_que": "*Bons* va delante, así que *des* → *de*." },
+          { "fr": "Elle a posé son café sur une [[petite table basse ronde]] (table, rond, petit, bas).", "audio": "Elle a posé son café sur une petite table basse ronde.", "es": "Dejó el café en una mesita de centro redonda.", "por_que": "*Table basse* es el tipo y no se separa; *petite*, delante; la forma, detrás." }
+        ]
+      },
+      {
+        "tipo": "texto", "icono": "mail", "titulo": "Exercice 3 : Le nouveau bureau de Léa",
+        "consigna": "Complétez le message avec les adjectifs suivants, et accordez-les : **ancien, certain, cher, dernier, différent, drôle, neuf, nouveau, propre, seul**. Chaque adjectif sert une seule fois.",
+        "consigna_es": "Completa el mensaje con los adjetivos de la lista y haz la concordancia. Cada adjetivo se usa una sola vez: fíjate en si el hueco va delante o detrás del nombre.",
+        "fr": "Salut Inès ! Ça y est, j'ai changé de travail. Mon [[nouveau]] bureau se trouve au dixième étage d'une tour, avec vue sur le fleuve. Ici, je ne partage plus rien : j'ai mon [[propre]] ordinateur, un appareil tout [[neuf]], encore dans son carton. Dans mon [[ancienne]] entreprise, on utilisait une machine pour trois ! Mes collègues sont gentils, mais il se passe de [[drôles]] de choses dans cette tour. Hier, trois personnes très [[différentes]], un comptable, une stagiaire et le facteur, m'ont posé la même question : « Vous l'avez entendu ? » La [[seule]] personne qui ne m'a rien demandé, c'est le directeur, un monsieur d'un [[certain]] âge, toujours très élégant. À midi, je ne vais jamais au restaurant d'en face, un endroit trop [[cher]] : trente euros la salade ! Je mange donc au bureau, et parfois j'y reste tard. Lundi [[dernier]], vers vingt heures, j'ai enfin entendu quelque chose : quelqu'un chantait de l'opéra dans l'ascenseur. Les portes se sont ouvertes. C'était le directeur, avec un balai pour micro. Depuis, il me dit bonjour en rougissant. Je t'embrasse, Léa",
+        "es": "¡Hola, Inés! Ya está, he cambiado de trabajo. Mi nueva oficina está en el décimo piso de una torre, con vistas al río. Aquí ya no comparto nada: tengo mi propio ordenador, un aparato completamente nuevo, todavía en su caja. ¡En mi antigua empresa usábamos una máquina para tres! Mis compañeros son amables, pero en esta torre pasan cosas raras. Ayer, tres personas muy distintas, un contable, una becaria y el cartero, me hicieron la misma pregunta: «¿Lo ha oído?». La única persona que no me ha preguntado nada es el director, un señor de cierta edad, siempre muy elegante. A mediodía nunca voy al restaurante de enfrente, un sitio demasiado caro: ¡treinta euros la ensalada! Así que como en la oficina y a veces me quedo hasta tarde. El lunes pasado, hacia las ocho de la tarde, por fin oí algo: alguien cantaba ópera en el ascensor. Se abrieron las puertas. Era el director, con una escoba como micrófono. Desde entonces, me saluda poniéndose rojo. Un beso, Léa",
+        "por_que": [
+          "Acaba de cambiar de trabajo: es otra oficina. *Nouveau*, delante.",
+          "*Mon propre ordinateur*: «propio», delante del nombre.",
+          "*Tout neuf*: sin estrenar. *Neuf* va detrás.",
+          "Ya no trabaja allí: *ancienne*, delante. Se dice *mon* porque *ancienne* empieza por vocal.",
+          "*De drôles de choses*: cosas raras. *Des* → *de* delante del adjetivo, y *drôles* lleva plural.",
+          "Detrás del nombre: no se parecen entre sí.",
+          "Delante del nombre: la única.",
+          "*Un monsieur d'un certain âge*: ya no es muy joven.",
+          "Detrás del nombre: el precio.",
+          "Una fecha: *lundi dernier*."
+        ]
+      },
+      {
+        "tipo": "texto", "icono": "auto_stories", "titulo": "Exercice 4 : Le testament du sculpteur",
+        "consigna": "Complétez avec : **le dernier mois, le mois dernier, les mains propres, ses propres mains, un grand homme, un homme grand, un homme pauvre, un pauvre homme, une drôle d'histoire, une histoire drôle**.",
+        "consigna_es": "Completa con las expresiones de la lista. Cada una se usa una sola vez: la posición del adjetivo decide el sentido.",
+        "fr": "[[Le mois dernier]], une notaire a réuni les habitants de Valmont pour leur lire le testament d'Anselme Roux, un sculpteur connu dans toute l'Europe. Le maire le répétait depuis vingt ans : « Ses œuvres sont dans tous les musées. Anselme est [[un grand homme]] ! » Le sculpteur, qui mesurait un mètre cinquante-huit, faisait semblant de ne pas comprendre : « [[Un homme grand]], moi ? Achetez-vous des lunettes ! » Au village, on le croyait riche. En réalité, c'était [[un homme pauvre]] : il donnait tout son argent à une école. Il avait construit sa petite maison de [[ses propres mains]], pierre après pierre, et il y vivait avec un vieux perroquet. Pendant [[le dernier mois]] de sa vie, une seule personne lui a rendu visite : Lucie, la boulangère. « C'est [[un pauvre homme]], disait-elle, tout le monde l'admire et personne ne vient le voir. » Dans son testament, Anselme lui laissait la maison, à une condition : garder le perroquet. La notaire n'avait jamais rien lu de pareil. « C'est vraiment [[une drôle d'histoire]] », a-t-elle murmuré, inquiète. Lucie, elle, a accepté tout de suite. Le soir même, elle a nettoyé la maison. Elle venait de se laver et elle avait enfin [[les mains propres]] quand l'oiseau a ouvert le bec : « Derrière l'armoire ! Derrière l'armoire ! » Derrière la grosse armoire normande, il y avait douze petites sculptures en bronze. Depuis, Lucie garde le perroquet dans sa boulangerie. Chaque matin, pour faire rire ses clients, elle raconte [[une histoire drôle]], et l'oiseau rit toujours avant la fin.",
+        "es": "El mes pasado, una notaria reunió a los habitantes de Valmont para leerles el testamento de Anselme Roux, un escultor conocido en toda Europa. El alcalde lo repetía desde hacía veinte años: «Sus obras están en todos los museos. ¡Anselme es un gran hombre!». El escultor, que medía un metro cincuenta y ocho, fingía no entender: «¿Un hombre grande, yo? ¡Cómprese unas gafas!». En el pueblo lo creían rico. En realidad, era un hombre pobre: donaba todo su dinero a una escuela. Había construido su casita con sus propias manos, piedra a piedra, y vivía allí con un viejo loro. Durante el último mes de su vida, una sola persona lo visitó: Lucie, la panadera. «Es un pobre hombre», decía, «todos lo admiran y nadie viene a verlo». En su testamento, Anselme le dejaba la casa con una condición: quedarse con el loro. La notaria nunca había leído nada parecido. «Es una historia realmente rara», murmuró, inquieta. Lucie, en cambio, aceptó enseguida. Esa misma noche limpió la casa. Acababa de lavarse y por fin tenía las manos limpias cuando el pájaro abrió el pico: «¡Detrás del armario! ¡Detrás del armario!». Detrás del gran armario normando había doce pequeñas esculturas de bronce. Desde entonces, Lucie tiene al loro en su panadería. Cada mañana, para hacer reír a sus clientes, cuenta una historia graciosa, y el pájaro siempre se ríe antes del final.",
+        "por_que": [
+          "Una fecha, calculada desde hoy: *dernier* va detrás.",
+          "Es célebre: *grand* va delante.",
+          "El escultor hace como si hablaran de su estatura: *grand* va detrás.",
+          "No tiene dinero: *pauvre* va detrás.",
+          "Suyas, sin ayuda de nadie: *propres* va delante. En francés se dice *construire de ses propres mains*.",
+          "El último de una serie, los meses de su vida: *dernier* va delante.",
+          "Da pena porque nadie lo visita: *pauvre* va delante.",
+          "Una historia rara: *drôle de*, delante.",
+          "Limpias: *propres* va detrás.",
+          "Una historia que hace reír: *drôle* va detrás."
+        ]
+      },
+      {
+        "tipo": "redaccion", "icono": "edit_note", "titulo": "Exercice 5 : Une rencontre hors du commun",
+        "fr": "Racontez votre rencontre avec un voisin ou une voisine hors du commun. Décrivez la personne, son logement et ses habitudes. Employez au moins dix adjectifs, dont trois qui changent de sens selon leur place.",
+        "es": "Cuente cómo conoció a un vecino o una vecina fuera de lo común. Describa a la persona, su vivienda y sus costumbres. Use al menos diez adjetivos, tres de ellos de los que cambian de sentido según su posición.",
+        "ayuda": "Rédigez ici votre récit (C'est un ancien..., il vit dans un vieil..., la première fois que..., une drôle de...)...",
+        "modelo_fr": "Ma voisine du cinquième s'appelle Olga. C'est une **petite** femme **énergique**, une **ancienne** danseuse de l'Opéra. Elle vit avec un **gros** chat **gris** dans un **vieil** appartement **ensoleillé**, plein de meubles **anciens**. La **première** fois que je l'ai vue, elle portait une **belle** robe **rouge** et des bottes de pluie. Quelle **drôle** de tenue ! Depuis, nous prenons le thé tous les jeudis, et elle me raconte des histoires **incroyablement drôles**. L'hiver **dernier**, elle s'est cassé la jambe et j'ai fait ses courses pendant **deux longs** mois. Ce n'est pourtant pas une femme **seule** : elle a de **vieux** amis dans le monde entier. Mais je suis, dit-elle, la **seule** personne de l'immeuble qui danse plus mal que son chat.",
+        "modelo_es": "Mi vecina del quinto se llama Olga. Es una mujer menuda y enérgica, una antigua bailarina de la Ópera. Vive con un gran gato gris en un viejo apartamento soleado, lleno de muebles antiguos. La primera vez que la vi llevaba un bonito vestido rojo y botas de agua. ¡Qué atuendo más raro! Desde entonces, tomamos el té todos los jueves y me cuenta historias increíblemente graciosas. El invierno pasado se rompió la pierna y le hice la compra durante dos largos meses. Sin embargo, no es una mujer sola: tiene viejos amigos en todo el mundo. Pero yo soy, según dice, la única persona del edificio que baila peor que su gato."
+      }
+    ]
+  }
+}
