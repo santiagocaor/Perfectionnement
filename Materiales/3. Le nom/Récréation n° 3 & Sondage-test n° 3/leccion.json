@@ -1,0 +1,1089 @@
+{
+  "id": "c-rec-3",
+  "subtitulo_es": "Expresiones, sinónimos, etimologías y un test de 50 puntos sobre las lecciones 18 a 28",
+  "minutos": 60,
+  "tags": [
+    "bilan",
+    "expressions",
+    "nom",
+    "articles",
+    "genre",
+    "synonymes",
+    "étymologie",
+    "cherchez la femme",
+    "ordinateur"
+  ],
+  "intro": [
+    "Has terminado la tercera parte del libro: once lecciones sobre el nombre y todo lo que lo acompaña. Aquí no hay reglas nuevas: se trata de jugar con las que ya conoces y comprobar cuáles siguen dándote problemas.",
+    "Lee primero este recordatorio, una idea por lección. Después pasa a los juegos y al test. Al corregir el test verás tu nota y qué lecciones te conviene repasar."
+  ],
+  "repaso": [
+    {
+      "leccion": 18,
+      "clave": "*Un, une*: uno entre otros. *Le, la*: el que ya se conoce. Para hablar de todos, *les*.",
+      "fr": "J'ai **une** idée : et si on invitait **les** voisins ?",
+      "es": "Tengo una idea: ¿y si invitamos a los vecinos?",
+      "nota": "algo nuevo y personas conocidas"
+    },
+    {
+      "leccion": 19,
+      "clave": "*Des* pasa a *de* delante de un adjetivo y después de *avoir besoin de, avoir envie de*…",
+      "fr": "Elle a **de** bonnes notes, mais elle a besoin **de** vacances.",
+      "es": "Saca buenas notas, pero necesita vacaciones.",
+      "nota": "adjetivo delante y expresión con *de*"
+    },
+    {
+      "leccion": 20,
+      "clave": "Dos cosas concretas: *de la, du, des*. Un tipo de cosa: *de*, sin artículo.",
+      "fr": "Le chauffeur **du** bus a perdu ses lunettes **de** soleil.",
+      "es": "El conductor del autobús ha perdido sus gafas de sol.",
+      "nota": "ese autobús y un tipo de gafas"
+    },
+    {
+      "leccion": 21,
+      "clave": "El país en sí mismo lleva artículo. Con productos y títulos, los países femeninos lo pierden.",
+      "fr": "Ce vin **d'**Italie vient du sud **de l'**Italie.",
+      "es": "Este vino de Italia viene del sur de Italia.",
+      "nota": "procedencia y país en sí mismo"
+    },
+    {
+      "leccion": 22,
+      "clave": "Algo en general: *le, la, les*. Cierta cantidad: *du, de la, de l', des*.",
+      "fr": "J'aime **le** poisson, mais ce soir je mange **de la** viande.",
+      "es": "Me gusta el pescado, pero esta noche como carne.",
+      "nota": "gusto y cantidad"
+    },
+    {
+      "leccion": 23,
+      "clave": "Si dices cuánto, aunque sea cero, solo *de*. Con *être* y *ne… que*, el partitivo se queda.",
+      "fr": "Il reste un peu **de** fromage, mais il n'y a plus **de** pain.",
+      "es": "Queda un poco de queso, pero ya no hay pan.",
+      "nota": "poca cantidad y cantidad cero"
+    },
+    {
+      "leccion": 24,
+      "clave": "*Faire du, jouer du, jouer au, avoir la grippe, avoir faim*: cada expresión tiene su artículo, o ninguno.",
+      "fr": "Elle joue **au** tennis et **du** violon, mais aujourd'hui elle a **la** grippe.",
+      "es": "Juega al tenis y toca el violín, pero hoy tiene gripe.",
+      "nota": "juego, instrumento y enfermedad"
+    },
+    {
+      "leccion": 25,
+      "clave": "La terminación avisa. En *-age, -ment, -eau*, casi siempre masculino. En *-tion, -té*, y las ideas en *-eur*, casi siempre femenino.",
+      "fr": "**Le** voyage a été long et **la** chaleur, terrible.",
+      "es": "El viaje fue largo y el calor, terrible.",
+      "nota": "«el calor», pero *la chaleur*"
+    },
+    {
+      "leccion": 26,
+      "clave": "Un verbo o un adjetivo se convierte en nombre: *partir* → *le départ*, *poli* → *la politesse*.",
+      "fr": "**L'ouverture** du magasin est prévue samedi.",
+      "es": "La apertura de la tienda está prevista para el sábado.",
+      "nota": "de *ouvrir*"
+    },
+    {
+      "leccion": 27,
+      "clave": "Si ya se sabe de quién es, *le, la, les*. Con una opinión o con dos adjetivos, *un, une, des*.",
+      "fr": "Elle s'est coupé **les** cheveux, et pourtant elle avait **des** cheveux splendides.",
+      "es": "Se ha cortado el pelo, y eso que tenía un pelo espléndido.",
+      "nota": "gesto y opinión"
+    },
+    {
+      "leccion": 28,
+      "clave": "Color, forma, nacionalidad y tipo van detrás. Los cortos y frecuentes, delante. Algunos cambian de sentido.",
+      "fr": "Mon **ancien** voisin a acheté une **petite** voiture **verte**.",
+      "es": "Mi antiguo vecino ha comprado un coche verde pequeño.",
+      "nota": "*ancien* delante: ya no es mi vecino"
+    }
+  ],
+  "formulas": [
+    {
+      "emoji": "⚖️",
+      "titulo": "Del texto *Cherchez la femme*",
+      "items": [
+        {
+          "fr": "cherchez la femme",
+          "es": "aquí hay una mujer detrás",
+          "nota": "tópico antiguo: hoy se usa con ironía"
+        },
+        {
+          "fr": "un pauvre diable",
+          "es": "un pobre diablo",
+          "nota": "*pauvre* delante: da lástima"
+        },
+        {
+          "fr": "avoir la tête qui tourne",
+          "es": "estar mareado",
+          "nota": "también *la tête me tourne*"
+        },
+        {
+          "fr": "ne pas manquer de demander",
+          "es": "preguntar siempre, no dejar de preguntar",
+          "nota": "registro culto"
+        }
+      ]
+    },
+    {
+      "emoji": "🍎",
+      "titulo": "Más expresiones con comida",
+      "items": [
+        {
+          "fr": "tomber dans les pommes",
+          "es": "desmayarse",
+          "nota": "familiar"
+        },
+        {
+          "fr": "raconter des salades",
+          "es": "contar mentiras",
+          "nota": "familiar"
+        },
+        {
+          "fr": "mettre du beurre dans les épinards",
+          "es": "mejorar los ingresos",
+          "nota": "familiar: vivir con menos estrecheces"
+        },
+        {
+          "fr": "en faire tout un fromage",
+          "es": "hacer una montaña de un grano de arena",
+          "nota": "familiar"
+        }
+      ]
+    },
+    {
+      "emoji": "🫀",
+      "titulo": "Más expresiones con el cuerpo",
+      "items": [
+        {
+          "fr": "mettre la main à la pâte",
+          "es": "poner manos a la obra",
+          "nota": "participar en el trabajo"
+        },
+        {
+          "fr": "coûter les yeux de la tête",
+          "es": "costar un ojo de la cara",
+          "nota": "en francés, los dos ojos"
+        },
+        {
+          "fr": "avoir les dents longues",
+          "es": "ser muy ambicioso",
+          "nota": "descripción con *les*, sentido figurado"
+        },
+        {
+          "fr": "avoir la grosse tête",
+          "es": "creerse muy importante",
+          "nota": "familiar"
+        }
+      ]
+    }
+  ],
+  "libro": {
+    "pagina": "80-81",
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "theater_comedy",
+        "titulo": "Exercice 1 : Cherchez la femme",
+        "consigna": "Lee en el libro la historia del juez siciliano. Luego, sin mirarla, completa: cada hueco recuerda una regla de esta parte.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "aboutir à [[des]] choses de sentiment",
+            "es": "acabar en asuntos sentimentales",
+            "por_que": "Algunas, sin decir cuáles: *des*. Solo *de* hace desaparecer *des*; *à* no. Lección 19."
+          },
+          {
+            "n": "b",
+            "fr": "tuer un [[passant]]",
+            "es": "matar a un transeúnte",
+            "por_que": "De *passer*: «el que pasa». No lo confundas con *un passager*, «un pasajero»."
+          },
+          {
+            "n": "c",
+            "fr": "il n'y a point [[de]] femme",
+            "es": "no hay ninguna mujer",
+            "por_que": "*Point* es un *pas* antiguo o literario: cantidad cero, *de*. Lección 23."
+          },
+          {
+            "n": "d",
+            "fr": "un [[pauvre homme]]",
+            "es": "un hombre que da lástima",
+            "por_que": "Delante, *pauvre* expresa compasión. *Un homme pauvre* no tiene dinero. Lección 28.",
+            "opciones": "homme pauvre / pauvre homme"
+          },
+          {
+            "n": "e",
+            "fr": "[[la]] tête lui a tourné",
+            "es": "se mareó",
+            "por_que": "*Lui* ya dice de quién es la cabeza: artículo, no posesivo. Lección 27."
+          },
+          {
+            "n": "f",
+            "fr": "donner [[des]] distractions",
+            "es": "distraer, hacer perder la atención",
+            "por_que": "*Donner* + partitivo o plural indefinido: *des*. Lección 24."
+          },
+          {
+            "n": "g",
+            "fr": "Cherchez [[la]] femme !",
+            "es": "¡Busquen a la mujer!",
+            "por_que": "La que está, supuestamente, detrás de cada caso: *la*. Lección 18."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "psychology_alt",
+        "titulo": "Exercice 2 : Pas de pot…",
+        "consigna": "Lee el poema en el libro y busca la expresión en negrita que corresponde a cada definición. Escribe los verbos en infinitivo. La primera (*pas de pot*) está resuelta.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "faire de vifs reproches → [[passer un savon|passer un savon à quelqu'un]]",
+            "es": "reñir con dureza",
+            "por_que": "Literalmente, «pasar un jabón»: echar una buena bronca. Familiar."
+          },
+          {
+            "n": "b",
+            "fr": "être bon et un peu naïf → [[être une bonne pomme]]",
+            "es": "ser bueno y un poco ingenuo",
+            "por_que": "«Ser un buenazo». *Bonne* va delante: es corto y frecuente. Lección 28."
+          },
+          {
+            "n": "c",
+            "fr": "être très généreux → [[avoir le cœur sur la main]]",
+            "es": "ser muy generoso",
+            "por_que": "Literalmente, «tener el corazón en la mano». Ojo: en español, «con el corazón en la mano» habla de sinceridad, no de generosidad."
+          },
+          {
+            "n": "d",
+            "fr": "être très paresseux → [[avoir un poil dans la main]]",
+            "es": "ser muy perezoso",
+            "por_que": "De tanto no trabajar, crece un pelo en la mano. Familiar."
+          },
+          {
+            "n": "e",
+            "fr": "vivre sans souci → [[se la couler douce]]",
+            "es": "vivir sin preocupaciones",
+            "por_que": "«Darse la gran vida». El *la* no se refiere a nada concreto, como en «pasarla bien»."
+          },
+          {
+            "n": "f",
+            "fr": "devenir fou → [[perdre le nord]]",
+            "es": "volverse loco",
+            "por_que": "«Perder el norte», casi igual que en español: desorientarse, perder la cabeza."
+          },
+          {
+            "n": "g",
+            "fr": "être un peu rusé → [[être un petit malin]]",
+            "es": "ser algo astuto",
+            "por_que": "«Ser un listillo». *Petit*, delante, no habla de la estatura. Lección 28."
+          },
+          {
+            "n": "h",
+            "fr": "ne pas aller à un rendez-vous → [[poser un lapin|poser un lapin à quelqu'un]]",
+            "es": "no acudir a una cita",
+            "por_que": "«Dejar plantado a alguien». Literalmente, «poner un conejo». Familiar."
+          },
+          {
+            "n": "i",
+            "fr": "pardonner complètement → [[passer l'éponge]]",
+            "es": "perdonar por completo",
+            "por_que": "Como quien borra una pizarra: «hacer borrón y cuenta nueva»."
+          },
+          {
+            "n": "j",
+            "fr": "ça n'arrivera jamais → [[lorsque les poules auront des dents|quand les poules auront des dents|ça arrivera lorsque les poules auront des dents|ça arrivera quand les poules auront des dents]]",
+            "es": "eso no ocurrirá jamás",
+            "por_que": "«Cuando las ranas críen pelo». Ya salió en la récréation n° 2, con *quand*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "compare_arrows",
+        "titulo": "Exercice 3 : Synonymes et genre",
+        "consigna": "Escribe *un* o *une* delante de cada palabra (a). Luego busca en el libro su sinónimo y escríbelo también con *un* o *une* (b). La pareja 1 (*un chemin → une route*) está resuelta. Fíjate: en cada pareja, los dos géneros son distintos.",
+        "items": [
+          {
+            "n": "2a",
+            "fr": "[[un]] foulard",
+            "es": "un pañuelo de cuello",
+            "por_que": "Final en *-ard*: masculino.",
+            "opciones": "un / une"
+          },
+          {
+            "n": "2b",
+            "fr": "foulard → [[une écharpe]]",
+            "es": "pañuelo de cuello → bufanda",
+            "por_que": "Femenino. *Un foulard* es de tela fina; *une écharpe* suele abrigar."
+          },
+          {
+            "n": "3a",
+            "fr": "[[une]] tentative",
+            "es": "una tentativa",
+            "por_que": "Femenino, como en español.",
+            "opciones": "un / une"
+          },
+          {
+            "n": "3b",
+            "fr": "tentative → [[un essai]]",
+            "es": "tentativa → intento",
+            "por_que": "Masculino: final en vocal que se oye. Lección 25."
+          },
+          {
+            "n": "4a",
+            "fr": "[[une]] thérapie",
+            "es": "una terapia",
+            "por_que": "Final en *-ie*: femenino, como en español.",
+            "opciones": "un / une"
+          },
+          {
+            "n": "4b",
+            "fr": "thérapie → [[un traitement]]",
+            "es": "terapia → tratamiento",
+            "por_que": "*-ment*: masculino. Lección 25."
+          },
+          {
+            "n": "5a",
+            "fr": "[[une]] boutique",
+            "es": "una tienda",
+            "por_que": "Final en *-ique*: femenino, como «una boutique».",
+            "opciones": "un / une"
+          },
+          {
+            "n": "5b",
+            "fr": "boutique → [[un magasin]]",
+            "es": "tienda pequeña → tienda",
+            "por_que": "Masculino, aunque en español sea «una tienda»."
+          },
+          {
+            "n": "6a",
+            "fr": "[[un]] soulèvement",
+            "es": "un levantamiento",
+            "por_que": "*-ment*: masculino. Lección 25.",
+            "opciones": "un / une"
+          },
+          {
+            "n": "6b",
+            "fr": "soulèvement → [[une révolte]]",
+            "es": "levantamiento → revuelta",
+            "por_que": "Femenino, como en español."
+          },
+          {
+            "n": "7a",
+            "fr": "[[une]] discussion",
+            "es": "una discusión, una conversación",
+            "por_que": "*-sion*: femenino. *Discuter* suele ser hablar, sin enfadarse. Lección 25.",
+            "opciones": "un / une"
+          },
+          {
+            "n": "7b",
+            "fr": "discussion → [[un débat]]",
+            "es": "conversación → debate",
+            "por_que": "Masculino, como en español."
+          },
+          {
+            "n": "8a",
+            "fr": "[[une]] poésie",
+            "es": "una poesía",
+            "por_que": "Final en *-ie*: femenino, como en español.",
+            "opciones": "un / une"
+          },
+          {
+            "n": "8b",
+            "fr": "poésie → [[un poème]]",
+            "es": "poesía → poema",
+            "por_que": "Termina en *-e*, pero es masculino, como en español. Lección 25."
+          },
+          {
+            "n": "9a",
+            "fr": "[[un]] square",
+            "es": "una placita con jardín",
+            "por_que": "Palabra inglesa: masculino, como casi todas.",
+            "opciones": "un / une"
+          },
+          {
+            "n": "9b",
+            "fr": "square → [[une place]]",
+            "es": "jardincito urbano → plaza",
+            "por_que": "Femenino, como en español."
+          },
+          {
+            "n": "10a",
+            "fr": "[[une]] combinaison",
+            "es": "una combinación",
+            "por_que": "Final en *-aison*: femenino, como «-ción».",
+            "opciones": "un / une"
+          },
+          {
+            "n": "10b",
+            "fr": "combinaison → [[un mélange]]",
+            "es": "combinación → mezcla",
+            "por_que": "Cuidado: «la mezcla», pero *le mélange*. Lección 25."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "computer",
+        "titulo": "Exercice 4 : Le genre des mots",
+        "consigna": "Lee en el libro el chiste del ordenador, que juega con los tópicos sobre chicos y chicas. Luego, sin mirarlo, completa.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "trois [[bonnes raisons]]",
+            "es": "tres buenas razones",
+            "por_que": "*Bon* va delante. Lección 28.",
+            "opciones": "raisons bonnes / bonnes raisons"
+          },
+          {
+            "n": "b",
+            "fr": "[[la]] plus petite erreur",
+            "es": "el más mínimo error",
+            "por_que": "«El error», pero *une erreur*: femenino, como casi todos los nombres en *-eur* que no son personas ni aparatos. Lección 25."
+          },
+          {
+            "n": "c",
+            "fr": "la moitié [[de]] sa paie",
+            "es": "la mitad de su sueldo",
+            "por_que": "Una fracción: *la moitié de*. Con *sa*, no hay artículo que contraer. Lección 21."
+          },
+          {
+            "n": "d",
+            "fr": "être bourré [[de]] matériel",
+            "es": "estar repleto de material",
+            "por_que": "La expresión termina en *de*: el partitivo desaparece. Lección 24."
+          },
+          {
+            "n": "e",
+            "fr": "beaucoup [[de]] problèmes",
+            "es": "muchos problemas",
+            "por_que": "Adverbio de cantidad + *de*. Lección 23."
+          },
+          {
+            "n": "f",
+            "fr": "[[un]] meilleur modèle",
+            "es": "un modelo mejor",
+            "por_que": "«El modelo», *le modèle*: masculino. *Meilleur* suele ir delante. Lecciones 25 y 28."
+          },
+          {
+            "n": "g",
+            "fr": "la bonne réponse : [[un]] ordinateur",
+            "es": "la respuesta correcta: un ordenador",
+            "por_que": "Masculino: los aparatos en *-eur* lo son (*un ordinateur, un moteur, un aspirateur*).",
+            "opciones": "un / une"
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "history_edu",
+        "titulo": "Exercice 5 : Étymologie",
+        "consigna": "Lee en el libro el origen de *homme*, *femme* y *robinet*, y completa. Un detalle: *homme* viene del latín «homo», de la misma familia que «humus».",
+        "items": [
+          {
+            "n": "a",
+            "fr": "humus → [[la]] terre",
+            "es": "humus → la tierra",
+            "por_que": "Algo único, en general: *la*. Lección 18."
+          },
+          {
+            "n": "b",
+            "fr": "Adam → [[la]] boue",
+            "es": "Adán → el barro",
+            "por_que": "«El barro», pero *la boue*: femenino."
+          },
+          {
+            "n": "c",
+            "fr": "avoir [[la même racine]]",
+            "es": "tener la misma raíz",
+            "por_que": "*Racine* es femenino, como «raíz», y *même* va delante.",
+            "opciones": "la racine même / la même racine"
+          },
+          {
+            "n": "d",
+            "fr": "sortir [[de]] têtes de mouton",
+            "es": "salir de unas cabezas de carnero",
+            "por_que": "*De + des* = *de*. Lección 19."
+          },
+          {
+            "n": "e",
+            "fr": "des têtes [[de]] lion",
+            "es": "unas cabezas de león",
+            "por_que": "Un tipo de cabeza, no la de un león concreto: *de* sin artículo. Lección 20."
+          },
+          {
+            "n": "f",
+            "fr": "une tête [[en|de]] bronze",
+            "es": "una cabeza de bronce",
+            "por_que": "La materia: *en*, como en el libro. *De* también es correcto. Lección 20."
+          },
+          {
+            "n": "g",
+            "fr": "[[un]] robinet",
+            "es": "un grifo",
+            "por_que": "Final en *-et*: masculino. No lo confundas con *-ette*, femenino.",
+            "opciones": "un / une"
+          }
+        ]
+      }
+    ]
+  },
+  "test": {
+    "pagina": "82",
+    "puntos": 50,
+    "ejercicio": {
+      "tipo": "frases",
+      "icono": "quiz",
+      "titulo": "Sondage-test : 50 points",
+      "consigna": "Haz el test sin mirar las lecciones: 50 huecos, un punto cada uno. Abre el libro para leer las preguntas completas y pulsa el botón de verificar solo al final. Obtendrás tu nota y las lecciones que te conviene repasar.",
+      "items": [
+        {
+          "n": "1a",
+          "leccion": 25,
+          "fr": "[[le]] bricolage",
+          "es": "el bricolaje",
+          "por_que": "*-age*: masculino.",
+          "grupo": "Question 1 (4 points)"
+        },
+        {
+          "n": "1b",
+          "leccion": 18,
+          "fr": "[[le]] cinéma",
+          "es": "el cine",
+          "por_que": "Una afición en general: *le*."
+        },
+        {
+          "n": "1c",
+          "leccion": 25,
+          "fr": "[[le]] jardinage",
+          "es": "la jardinería",
+          "por_que": "«La jardinería», pero *le jardinage*: *-age* es masculino."
+        },
+        {
+          "n": "1d",
+          "leccion": 18,
+          "fr": "[[le]] sport",
+          "es": "el deporte",
+          "por_que": "Una afición en general: *le*."
+        },
+        {
+          "n": "2a",
+          "leccion": 25,
+          "fr": "[[la]] télévision",
+          "es": "la televisión",
+          "por_que": "*-sion*: femenino.",
+          "grupo": "Question 2 (5 points)"
+        },
+        {
+          "n": "2b",
+          "leccion": 25,
+          "fr": "plus que [[la]] lecture",
+          "es": "más que la lectura",
+          "por_que": "*-ure*: femenino."
+        },
+        {
+          "n": "2c",
+          "leccion": 18,
+          "fr": "avoir [[un]] téléviseur",
+          "es": "tener un televisor",
+          "por_que": "Uno cualquiera: *un*. En español puede faltar («¿tiene televisor?»); en francés, no."
+        },
+        {
+          "n": "2d",
+          "leccion": 18,
+          "fr": "souffrir dans [[un]] appartement…",
+          "es": "sufrir en un apartamento…",
+          "por_que": "Uno cualquiera, sin identificar: *un*."
+        },
+        {
+          "n": "2e",
+          "leccion": 23,
+          "fr": "… sans [[télévision]]",
+          "es": "… sin televisión",
+          "por_que": "*Sans* + nombre: nada delante. En el libro, el hueco queda vacío."
+        },
+        {
+          "n": "3a",
+          "leccion": 19,
+          "fr": "aimer [[les]] reportages",
+          "es": "gustarle a uno los reportajes",
+          "por_que": "Con *aimer* se habla de todos: *les*.",
+          "grupo": "Question 3 (6 points)"
+        },
+        {
+          "n": "3b",
+          "leccion": 20,
+          "fr": "les sujets [[de]] société",
+          "es": "los temas de sociedad",
+          "por_que": "Un tipo de tema: *de* sin artículo."
+        },
+        {
+          "n": "3c",
+          "leccion": 20,
+          "fr": "les débats [[d']]idées",
+          "es": "los debates de ideas",
+          "por_que": "Un tipo de debate: *de*, que pasa a *d'* delante de vocal."
+        },
+        {
+          "n": "3d",
+          "leccion": 19,
+          "fr": "regarder [[des|les]] séries américaines",
+          "es": "ver series estadounidenses",
+          "por_que": "Algunas: *des*. *Les*, las series en general, también es correcto."
+        },
+        {
+          "n": "3e",
+          "leccion": 19,
+          "fr": "préférer [[les]] films doublés",
+          "es": "preferir las películas dobladas",
+          "por_que": "Con *préférer* se habla de todas: *les*."
+        },
+        {
+          "n": "3f",
+          "leccion": 19,
+          "fr": "passer [[de]] longues heures",
+          "es": "pasar largas horas",
+          "por_que": "Adjetivo delante: *des* pasa a *de*."
+        },
+        {
+          "n": "4a",
+          "leccion": 22,
+          "fr": "écouter [[de la]] musique classique",
+          "es": "escuchar música clásica",
+          "por_que": "Cierta cantidad, sin decir cuánta: *de la*.",
+          "grupo": "Question 4 (5 points)"
+        },
+        {
+          "n": "4b",
+          "leccion": 22,
+          "fr": "[[du]] rock",
+          "es": "rock",
+          "por_que": "Partitivo masculino: *du*."
+        },
+        {
+          "n": "4c",
+          "leccion": 22,
+          "fr": "[[de la]] techno",
+          "es": "techno",
+          "por_que": "*La techno* es femenino, por *la musique techno*: *de la*."
+        },
+        {
+          "n": "4d",
+          "leccion": 19,
+          "fr": "connaître [[des]] chansons françaises",
+          "es": "conocer canciones francesas",
+          "por_que": "Algunas, no todas: *des*. La pregunta siguiente, *lesquelles ?*, lo confirma."
+        },
+        {
+          "n": "4e",
+          "leccion": 24,
+          "fr": "jouer [[du]] piano",
+          "es": "tocar el piano",
+          "por_que": "Instrumento: *jouer de + le* = *du*."
+        },
+        {
+          "n": "5a",
+          "leccion": 22,
+          "fr": "boire [[du]] café",
+          "es": "beber café",
+          "por_que": "Una cantidad sin precisar: *du*.",
+          "grupo": "Question 5 (8 points)"
+        },
+        {
+          "n": "5b",
+          "leccion": 22,
+          "fr": "[[de la]] tisane",
+          "es": "infusión",
+          "por_que": "Partitivo femenino: *de la*."
+        },
+        {
+          "n": "5c",
+          "leccion": 22,
+          "fr": "[[du]] champagne",
+          "es": "champán",
+          "por_que": "Partitivo masculino: *du*. *La Champagne*, en femenino, es la región."
+        },
+        {
+          "n": "5d",
+          "leccion": 22,
+          "fr": "préférer [[le]] café…",
+          "es": "preferir el café…",
+          "por_que": "Un gusto: artículo definido."
+        },
+        {
+          "n": "5e",
+          "leccion": 22,
+          "fr": "… avec [[du]] sucre",
+          "es": "… con azúcar",
+          "por_que": "Cierta cantidad: *du*. En español no se pone nada."
+        },
+        {
+          "n": "5f",
+          "leccion": 23,
+          "fr": "un peu [[de]] lait",
+          "es": "un poco de leche",
+          "por_que": "*Un peu de*: ya se dice cuánto."
+        },
+        {
+          "n": "5g",
+          "leccion": 23,
+          "fr": "ne prendre jamais [[de]] sucre…",
+          "es": "no tomar nunca azúcar…",
+          "por_que": "Cantidad cero: *jamais de*."
+        },
+        {
+          "n": "5h",
+          "leccion": 23,
+          "fr": "… ni [[de]] lait",
+          "es": "… ni leche",
+          "por_que": "Después de *jamais de*, se repite *de*. Con *ni… ni*, en cambio, nada: *ni sucre ni lait*."
+        },
+        {
+          "n": "6a",
+          "leccion": 24,
+          "fr": "avoir besoin [[de]] temps",
+          "es": "necesitar tiempo",
+          "por_que": "La expresión termina en *de*: el partitivo desaparece.",
+          "grupo": "Question 6 (4 points)"
+        },
+        {
+          "n": "6b",
+          "leccion": 24,
+          "fr": "faire [[du]] yoga",
+          "es": "hacer yoga",
+          "por_que": "Una actividad: *faire du*."
+        },
+        {
+          "n": "6c",
+          "leccion": 20,
+          "fr": "quelques mouvements [[de]] gymnastique",
+          "es": "unos ejercicios de gimnasia",
+          "por_que": "Un tipo de movimiento: *de* sin artículo."
+        },
+        {
+          "n": "6d",
+          "leccion": 19,
+          "fr": "porter [[des]] vêtements décontractés",
+          "es": "llevar ropa informal",
+          "por_que": "Plural de *un*. El adjetivo va detrás: *des* no cambia."
+        },
+        {
+          "n": "7a",
+          "leccion": 27,
+          "fr": "remarquer [[les]] yeux",
+          "es": "fijarse en los ojos",
+          "por_que": "*Chez un homme* ya dice de quién son: artículo, no posesivo.",
+          "grupo": "Question 7 (4 points)"
+        },
+        {
+          "n": "7b",
+          "leccion": 27,
+          "fr": "[[la]] silhouette",
+          "es": "la silueta",
+          "por_que": "Artículo, por la misma razón. *-ette*: femenino."
+        },
+        {
+          "n": "7c",
+          "leccion": 27,
+          "fr": "[[les]] chaussures",
+          "es": "los zapatos",
+          "por_que": "La ropa que se lleva funciona como el cuerpo: *les*."
+        },
+        {
+          "n": "7d",
+          "leccion": 27,
+          "fr": "[[le]] sourire",
+          "es": "la sonrisa",
+          "por_que": "«La sonrisa», pero *le sourire*: masculino."
+        },
+        {
+          "n": "8a",
+          "leccion": 20,
+          "fr": "chauffeur [[de]] taxi",
+          "es": "taxista",
+          "por_que": "Un oficio: *de* sin artículo.",
+          "grupo": "Question 8 (4 points)"
+        },
+        {
+          "n": "8b",
+          "leccion": 21,
+          "fr": "ministre [[de l']]Intérieur",
+          "es": "ministro o ministra del Interior",
+          "por_que": "Los ministerios llevan artículo; ante vocal, *de l'*."
+        },
+        {
+          "n": "8c",
+          "leccion": 21,
+          "fr": "président [[de la]] République",
+          "es": "presidente de la República",
+          "por_que": "Una institución: con artículo."
+        },
+        {
+          "n": "8d",
+          "leccion": 20,
+          "fr": "professeur [[de]] français",
+          "es": "profesor de francés",
+          "por_que": "Un oficio: *de* sin artículo."
+        },
+        {
+          "n": "9a",
+          "leccion": 26,
+          "fr": "[[la]] beauté",
+          "es": "la belleza",
+          "por_que": "De *beau*, con *-té*: femenino.",
+          "grupo": "Question 9 (5 points)"
+        },
+        {
+          "n": "9b",
+          "leccion": 26,
+          "fr": "[[le]] courage",
+          "es": "el valor",
+          "por_que": "De *courageux*: masculino."
+        },
+        {
+          "n": "9c",
+          "leccion": 25,
+          "fr": "[[la]] santé",
+          "es": "la salud",
+          "por_que": "Final en *-té*: femenino."
+        },
+        {
+          "n": "9d",
+          "leccion": 25,
+          "fr": "[[la]] chance",
+          "es": "la suerte",
+          "por_que": "*-ance*: femenino."
+        },
+        {
+          "n": "9e",
+          "leccion": 18,
+          "fr": "[[l']]argent",
+          "es": "el dinero",
+          "por_que": "En general: artículo definido, con elisión."
+        },
+        {
+          "n": "10a",
+          "leccion": 26,
+          "fr": "l'apprentissage [[du]] français",
+          "es": "el aprendizaje del francés",
+          "por_que": "*Apprendre le français* → *l'apprentissage du français*: *de + le* = *du*.",
+          "grupo": "Question 10 (5 points)"
+        },
+        {
+          "n": "10b",
+          "leccion": 28,
+          "fr": "faire [[d']]énormes progrès",
+          "es": "hacer enormes progresos",
+          "por_que": "Adjetivo delante, en plural: *des* pasa a *d'*. Con el adjetivo detrás: *des progrès énormes*."
+        },
+        {
+          "n": "10c",
+          "leccion": 23,
+          "fr": "peu [[de]] progrès",
+          "es": "pocos progresos",
+          "por_que": "Cantidad: *peu de*."
+        },
+        {
+          "n": "10d",
+          "leccion": 23,
+          "fr": "pas [[de]] progrès…",
+          "es": "ningún progreso…",
+          "por_que": "Cantidad cero: *pas de*."
+        },
+        {
+          "n": "10e",
+          "leccion": 23,
+          "fr": "… [[du]] tout",
+          "es": "… en absoluto",
+          "por_que": "Expresión fija: *pas du tout*."
+        }
+      ]
+    }
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "checklist",
+        "titulo": "Exercice 1 : Chassez l'erreur",
+        "consigna": "Choisissez l'option correcte. Chaque phrase cache un piège d'une des onze leçons.",
+        "consigna_es": "Elige la opción correcta. Cada frase esconde una trampa de una de las once lecciones.",
+        "items": [
+          {
+            "fr": "Vous avez [[une autre]] taille ?",
+            "es": "¿Tienen otra talla?",
+            "por_que": "«Otra» lleva *une* en francés. Lección 18.",
+            "opciones": "autre / une autre"
+          },
+          {
+            "fr": "[[Les]] hiboux chassent la nuit.",
+            "es": "Los búhos cazan de noche.",
+            "por_que": "Todos, en general: *les*. Lección 18.",
+            "opciones": "Des / Les"
+          },
+          {
+            "fr": "J'ai envie [[de]] vacances au soleil.",
+            "es": "Me apetecen unas vacaciones al sol.",
+            "por_que": "*Avoir envie de + des* = *de*. Lección 19.",
+            "opciones": "des / de"
+          },
+          {
+            "fr": "Nous avons visité [[de]] vieux villages en Bretagne.",
+            "es": "Visitamos pueblos antiguos en Bretaña.",
+            "por_que": "Adjetivo delante: *de*. Al hablar se oye también *des*. Lección 19.",
+            "opciones": "des / de"
+          },
+          {
+            "fr": "Elle veut devenir pilote [[d']]avion.",
+            "es": "Quiere ser piloto de avión.",
+            "por_que": "Un oficio: *de* sin artículo. Lección 20.",
+            "opciones": "de l' / d'"
+          },
+          {
+            "fr": "Les clés [[du]] voisin sont sur la table.",
+            "es": "Las llaves del vecino están en la mesa.",
+            "por_que": "*De + le* se contraen siempre. Lección 20.",
+            "opciones": "de le / du"
+          },
+          {
+            "fr": "Ils vivent dans l'est [[de la]] Pologne.",
+            "es": "Viven en el este de Polonia.",
+            "por_que": "Una parte del país: con artículo. Lección 21.",
+            "opciones": "de / de la"
+          },
+          {
+            "fr": "La plupart des boulangeries [[ferment]] le lundi.",
+            "es": "La mayoría de las panaderías cierran los lunes.",
+            "por_que": "*La plupart* pide siempre plural. Lección 21.",
+            "opciones": "ferme / ferment"
+          },
+          {
+            "fr": "Il faut [[du]] courage pour dire non.",
+            "es": "Hace falta valor para decir que no.",
+            "por_que": "Cierta cantidad de una cualidad: *du*. Lección 22.",
+            "opciones": "le / du"
+          },
+          {
+            "fr": "Il y a [[du vent]] ce matin.",
+            "es": "Esta mañana hace viento.",
+            "por_que": "El tiempo atmosférico lleva partitivo. Lección 22.",
+            "opciones": "vent / du vent"
+          },
+          {
+            "fr": "Je ne mets jamais [[de]] sel dans la soupe.",
+            "es": "Nunca le pongo sal a la sopa.",
+            "por_que": "Cantidad cero: *de*. Lección 23.",
+            "opciones": "du / de"
+          },
+          {
+            "fr": "Ce n'est pas [[du]] cuir, c'est du plastique.",
+            "es": "No es cuero, es plástico.",
+            "por_que": "Con *être* se dice qué es, no cuánto hay. Lección 23.",
+            "opciones": "de / du"
+          },
+          {
+            "fr": "Ma fille joue [[de la]] guitare.",
+            "es": "Mi hija toca la guitarra.",
+            "por_que": "Instrumento: *jouer de*. Juego: *jouer à*. Lección 24.",
+            "opciones": "à la / de la"
+          },
+          {
+            "fr": "Désolé, je n'ai pas [[le]] temps.",
+            "es": "Lo siento, no tengo tiempo.",
+            "por_que": "La frase termina ahí: se mantiene *le*. Lección 24.",
+            "opciones": "de / le"
+          },
+          {
+            "fr": "[[La]] douleur a disparu en deux jours.",
+            "es": "El dolor desapareció en dos días.",
+            "por_que": "Sensación en *-eur*: femenino. Lección 25.",
+            "opciones": "Le / La"
+          },
+          {
+            "fr": "[[Un]] nuage cache le soleil.",
+            "es": "Una nube tapa el sol.",
+            "por_que": "«Una nube», pero *-age* es masculino. Lección 25.",
+            "opciones": "Une / Un"
+          },
+          {
+            "fr": "[[La perte]] de mon passeport a tout compliqué.",
+            "es": "La pérdida de mi pasaporte lo complicó todo.",
+            "por_que": "*Perdre* un objeto → *la perte*. *La défaite* es perder un partido o una guerra. Lección 26.",
+            "opciones": "La défaite / La perte"
+          },
+          {
+            "fr": "[[Le départ]] du bus est prévu à midi.",
+            "es": "La salida del autobús está prevista a mediodía.",
+            "por_que": "*Partir* → *le départ*. *La sortie* es el lugar por donde se sale, o el hecho de salir de él. Lección 26.",
+            "opciones": "La sortie / Le départ"
+          },
+          {
+            "fr": "Il s'est brûlé [[la]] main en cuisinant.",
+            "es": "Se quemó la mano cocinando.",
+            "por_que": "*Se* ya dice de quién es. Lección 27.",
+            "opciones": "sa / la"
+          },
+          {
+            "fr": "Elle a [[des]] mains fines et élégantes.",
+            "es": "Tiene unas manos finas y elegantes.",
+            "por_que": "Dos adjetivos: *des*. Lección 27.",
+            "opciones": "les / des"
+          },
+          {
+            "fr": "Mes parents sont arrivés [[le mois dernier]].",
+            "es": "Mis padres llegaron el mes pasado.",
+            "por_que": "Una fecha del calendario: *dernier* va detrás. Lección 28.",
+            "opciones": "le dernier mois / le mois dernier"
+          },
+          {
+            "fr": "J'ai lu les [[trois premiers]] chapitres.",
+            "es": "He leído los tres primeros capítulos.",
+            "por_que": "El número va siempre el primero. Lección 28.",
+            "opciones": "premiers trois / trois premiers"
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "piano",
+        "titulo": "Exercice 2 : Le piano du troisième",
+        "consigna": "Complétez avec un article (défini, indéfini, partitif ou contracté) ou avec **de**.",
+        "consigna_es": "Completa el relato con un artículo (definido, indefinido, partitivo o contracto) o con «de».",
+        "fr": "Au fond de l'appartement vide, au troisième étage, il y avait [[un]] piano. « L'ancien locataire l'a laissé, a expliqué l'agent immobilier. Il jouait [[du]] jazz, paraît-il. » Nour n'avait jamais fait [[de]] musique, mais elle a signé tout de suite. Le premier soir, elle avait mal [[au]] dos et elle n'avait même pas [[de]] lit : elle a dormi par terre. Vers minuit, elle a ouvert [[les]] yeux : quelqu'un frappait à [[la]] porte. C'était la voisine du dessous, une vieille dame qui tenait une assiette [[de]] soupe. « Vous devez avoir faim. Et puis, j'ai [[une]] question : est-ce que vous allez jouer ? » Nour a baissé [[la]] tête. « Non, madame. Je suis professeure [[de]] mathématiques. » La vieille dame a eu l'air triste. « Pendant trente ans, j'ai écouté ce piano à travers [[le]] plafond. [[Le]] silence, ça m'empêche de dormir. » Le lendemain, Nour s'est inscrite à un cours. Il lui a fallu [[du]] courage et beaucoup [[de]] patience. Aujourd'hui, elle ne joue que [[des]] airs faciles, et elle fait encore [[de]] grosses erreurs. Mais, tous les soirs, à neuf heures, la plupart [[des]] voisins ouvrent leur fenêtre. Et, au deuxième étage, une vieille dame s'endort enfin, [[les]] mains croisées.",
+        "es": "Al fondo del apartamento vacío, en el tercer piso, había un piano. «Lo dejó el antiguo inquilino —explicó el agente inmobiliario—. Al parecer, tocaba jazz». Nour nunca había hecho música, pero firmó enseguida. La primera noche le dolía la espalda y ni siquiera tenía cama: durmió en el suelo. Hacia medianoche abrió los ojos: alguien llamaba a la puerta. Era la vecina de abajo, una señora mayor que llevaba un plato de sopa. «Debe de tener hambre. Y además, tengo una pregunta: ¿va a tocar?». Nour bajó la cabeza. «No, señora. Soy profesora de matemáticas». La anciana puso cara de tristeza. «Durante treinta años he escuchado ese piano a través del techo. El silencio no me deja dormir». Al día siguiente, Nour se apuntó a un curso. Le hizo falta valor y mucha paciencia. Hoy solo toca melodías fáciles y todavía comete errores muy gordos. Pero todas las noches, a las nueve, la mayoría de los vecinos abren la ventana. Y, en el segundo piso, una anciana se duerme por fin, con las manos cruzadas.",
+        "por_que": [
+          "Aparece por primera vez: *un*. Lección 18.",
+          "Un tipo de música, sin medirla: *du*. Lección 24.",
+          "Cantidad cero, con *jamais*: *de*. Lección 23.",
+          "*Avoir mal à + le* = *au*. Lección 27.",
+          "Cantidad cero: *pas de*. Lección 23.",
+          "Un movimiento del cuerpo: *les*, no el posesivo. Lección 27.",
+          "La del apartamento: se sabe cuál es. Lección 18.",
+          "El contenido de un plato: *de*. Lección 23.",
+          "Algo nuevo en la conversación: *une*. Lección 18.",
+          "Un movimiento del cuerpo: *la*. Lección 27.",
+          "Un oficio: *de* sin artículo. Lección 20.",
+          "Solo hay uno, el de su apartamento: *le*. Lección 18.",
+          "La idea, en general: *le*. Lección 22.",
+          "Cierta cantidad de una cualidad: *du*. Lección 22.",
+          "*Beaucoup de*. Lección 23.",
+          "*Ne… que* significa «solo»: no es una negación y *des* se queda. Lección 23.",
+          "Adjetivo delante: *des* pasa a *de*. Lección 19.",
+          "*La plupart des*, con artículo. Lección 21.",
+          "Una postura: *les*, sin preposición. Lección 27."
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "poll",
+        "titulo": "Exercice 3 : Répondez au sondage",
+        "fr": "Répondez maintenant pour de vrai aux questions du test : quels loisirs préférez-vous, quelle musique écoutez-vous, que buvez-vous le matin, que remarquez-vous en premier chez quelqu'un, qu'est-ce qui compte dans la vie ? Puis posez trois questions à quelqu'un.",
+        "es": "Responda ahora de verdad a las preguntas del test: ¿qué aficiones prefiere, qué música escucha, qué bebe por la mañana, en qué se fija primero cuando conoce a alguien, qué es importante en la vida? Después, haga tres preguntas a otra persona.",
+        "ayuda": "Rédigez ici vos réponses et vos trois questions...",
+        "modelo_fr": "J'aime **le** cinéma et **le** jardinage, mais je déteste **le** bricolage. Je n'ai pas **de** téléviseur : je préfère **la** lecture. J'écoute **du** jazz et je joue **de la** guitare depuis deux ans, même si je n'ai pas beaucoup **d'**oreille. Le matin, je bois **du** thé avec un peu **de** lait, jamais **de** café. Je fais **du** yoga quand j'ai **le** temps. Chez les gens, je remarque d'abord **les** mains : mon père a **de** grandes mains de pianiste. Dans la vie, **la** santé et **l'**humour comptent plus que **l'**argent. Et vous, faites-vous **du** sport ? Aimez-vous **le** silence ? Combien **de** langues parlez-vous ?",
+        "modelo_es": "Me gustan el cine y la jardinería, pero odio el bricolaje. No tengo televisor: prefiero la lectura. Escucho jazz y toco la guitarra desde hace dos años, aunque no tengo mucho oído. Por la mañana bebo té con un poco de leche, nunca café. Hago yoga cuando tengo tiempo. En la gente, me fijo primero en las manos: mi padre tiene unas grandes manos de pianista. En la vida, la salud y el humor importan más que el dinero. Y usted, ¿hace deporte? ¿Le gusta el silencio? ¿Cuántos idiomas habla?"
+      }
+    ]
+  }
+}
