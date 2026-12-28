@@ -8,7 +8,7 @@ Leçons interactives sur la durée, la simultanéité, la fréquence et la chron
 | **11** | **À midi, LE matin, DU lundi AU jeudi** | [`11-a-midi-le-matin-du-lundi-au-jeudi.html`](11-a-midi-le-matin-du-lundi-au-jeudi/11-a-midi-le-matin-du-lundi-au-jeudi.html) | — | ✅ Prêt |
 | **12** | **CHAQUE jour, TOUS les jours, TOUS les trois jours** | [`12-chaque-jour-tous-les-jours-tous-les-trois-jours.html`](12-chaque-jour-tous-les-jours-tous-les-trois-jours/12-chaque-jour-tous-les-jours-tous-les-trois-jours.html) | — | ✅ Prêt |
 | **13** | **AN / ANNÉE, JOUR / JOURNÉE** | [`13-an-annee-jour-journee.html`](13-an-annee-jour-journee/13-an-annee-jour-journee.html) | — | ✅ Prêt |
-| **14** | Ce JOUR-LÀ, la VEILLE, le LENDEMAIN | *À venir* | — | ⏳ Planifié |
+| **14** | **Ce JOUR-LÀ, la VEILLE, le LENDEMAIN** | [`14-ce-jour-la-la-veille-le-lendemain.html`](14-ce-jour-la-la-veille-le-lendemain/14-ce-jour-la-la-veille-le-lendemain.html) | — | ✅ Prêt |
 | **15** | PENDANT, EN, DANS, POUR | *À venir* | — | ⏳ Planifié |
 | **16** | IL Y A, DEPUIS, ÇA FAIT que | *À venir* | — | ⏳ Planifié |
 | **17** | DÈS, DEPUIS, AUSSITÔT, À PEINE | *À venir* | — | ⏳ Planifié |

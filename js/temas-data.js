@@ -172,9 +172,9 @@ const COURS_DATA = {
           title: "Ce JOUR-LÀ, la VEILLE, le LENDEMAIN",
           subtitle: "La chronologie",
           page: "40",
-          status: "planned",
-          url: "Clases/b05-chronologie.html",
-          tags: ["chronologie", "veille", "lendemain"]
+          status: "ready",
+          url: "Clases/b-le-moment/14-ce-jour-la-la-veille-le-lendemain/14-ce-jour-la-la-veille-le-lendemain.html",
+          tags: ["chronologie", "veille", "lendemain", "aujourd'hui", "ce jour-là", "hier", "la veille", "avant-hier", "l'avant-veille", "demain", "le lendemain", "après-demain", "le surlendemain", "prochain", "dernier", "suivant", "précédent", "d'avant", "d'après", "plus tôt", "plus tard", "il y a", "dans", "discours rapporté"]
         },
         {
           id: "b-06",

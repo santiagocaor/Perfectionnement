@@ -1,0 +1,1017 @@
+{
+  "id": "b-05",
+  "subtitulo_es": "Situar un hecho desde hoy (*hier, demain, la semaine prochaine*) o desde otro momento (*la veille, le lendemain, la semaine suivante*)",
+  "minutos": 45,
+  "tags": [
+    "chronologie",
+    "aujourd'hui",
+    "ce jour-là",
+    "hier",
+    "la veille",
+    "avant-hier",
+    "l'avant-veille",
+    "demain",
+    "le lendemain",
+    "après-demain",
+    "le surlendemain",
+    "prochain",
+    "dernier",
+    "suivant",
+    "précédent",
+    "d'avant",
+    "d'après",
+    "plus tôt",
+    "plus tard",
+    "il y a",
+    "dans",
+    "discours rapporté"
+  ],
+  "tachados": [
+    {
+      "libro": "le mois avant",
+      "patrones": [
+        "le mois avant",
+        "la semaine avant",
+        "l'année avant"
+      ]
+    },
+    {
+      "libro": "l'année d'après (errata: el libro lo da como correcto en la misma línea; lo que tacha es «l'année après»)",
+      "patrones": [
+        "l'année après",
+        "la semaine après",
+        "le mois après"
+      ]
+    },
+    {
+      "libro": "Il est revenu après 1 heure",
+      "patrones": [
+        "revenu après 1 heure",
+        "revenu après une heure",
+        "revenue après"
+      ]
+    }
+  ],
+  "intro": [
+    "Un amigo te cuenta su boda: «Al día siguiente salimos de viaje». Si traduces con *demain*, has cambiado la fecha: *demain* es siempre el día que sigue a **hoy**. El día que sigue a la boda es *le lendemain*.",
+    "El francés tiene dos juegos de palabras. Uno mira desde **ahora**: *hier, aujourd'hui, demain*. El otro mira desde **otro momento**, pasado o futuro: *la veille, ce jour-là, le lendemain*. El español también distingue («ayer» y «el día anterior»), pero usa varias palabras donde el francés tiene una sola."
+  ],
+  "regla": {
+    "titulo": "Las 4 preguntas que resuelven la duda",
+    "puntos": [
+      "**¿Cuentas desde hoy?** *Hier, demain, la semaine dernière, le mois prochain, il y a, dans*.",
+      "**¿Cuentas desde otro día?** *La veille, le lendemain, la semaine précédente, le mois suivant, plus tôt, plus tard*.",
+      "**¿Es ese mismo día, esa misma época?** Añade *-là*: *ce jour-là, cette année-là, à ce moment-là*.",
+      "**¿Hay artículo antes de *mois, semaine, année*?** Entonces hace falta *d'*: *le mois d'avant*. Sin artículo, no: *un mois avant*."
+    ]
+  },
+  "contraste_raiz": {
+    "texto": "El mismo hecho, contado desde hoy o desde otro día:",
+    "pares": [
+      {
+        "es": "Me voy **mañana**.",
+        "fr": "Je pars **demain**."
+      },
+      {
+        "es": "Se fue **al día siguiente**.",
+        "fr": "Il est parti **le lendemain**."
+      },
+      {
+        "es": "La vi **ayer**.",
+        "fr": "Je l'ai vue **hier**."
+      },
+      {
+        "es": "La había visto **el día anterior**.",
+        "fr": "Je l'avais vue **la veille**."
+      }
+    ]
+  },
+  "tabla": [
+    {
+      "caso": "Hoy → otro día",
+      "estructura": "aujourd'hui → ce jour-là",
+      "color": 1,
+      "criterio": "*Ce matin* pasa a *ce matin-là*; *ce soir*, a *ce soir-là*",
+      "fr": "**Ce jour-là**, le magasin était fermé.",
+      "es": "Aquel día la tienda estaba cerrada.",
+      "audio": "aujourd'hui, ce jour-là"
+    },
+    {
+      "caso": "Ayer → el día anterior",
+      "estructura": "hier → la veille",
+      "color": 2,
+      "criterio": "Con el momento del día: *hier soir*, pero *la veille au soir*",
+      "fr": "Il avait tout préparé **la veille**.",
+      "es": "Lo había preparado todo el día anterior.",
+      "audio": "hier, la veille"
+    },
+    {
+      "caso": "Anteayer → dos días antes",
+      "estructura": "avant-hier → l'avant-veille",
+      "color": 2,
+      "criterio": "También *deux jours avant, deux jours plus tôt*",
+      "fr": "Elle était arrivée **l'avant-veille**.",
+      "es": "Había llegado dos días antes.",
+      "audio": "avant-hier, l'avant-veille"
+    },
+    {
+      "caso": "Mañana → al día siguiente",
+      "estructura": "demain → le lendemain",
+      "color": 1,
+      "criterio": "Sin preposición. *Demain matin, le lendemain matin*",
+      "fr": "**Le lendemain**, tout avait changé.",
+      "es": "Al día siguiente todo había cambiado.",
+      "audio": "demain, le lendemain"
+    },
+    {
+      "caso": "Pasado mañana → dos días después",
+      "estructura": "après-demain → le surlendemain",
+      "color": 1,
+      "criterio": "También *deux jours après, deux jours plus tard*",
+      "fr": "Il a rappelé **le surlendemain**.",
+      "es": "Volvió a llamar dos días después.",
+      "audio": "après-demain, le surlendemain"
+    },
+    {
+      "caso": "La semana, el mes, el año pasados",
+      "estructura": "le mois dernier",
+      "color": 2,
+      "criterio": "Desde hoy. También *passé*: *le mois passé*",
+      "fr": "Nous avons déménagé **le mois dernier**.",
+      "es": "Nos mudamos el mes pasado."
+    },
+    {
+      "caso": "El mes anterior a otro",
+      "estructura": "le mois précédent",
+      "color": 2,
+      "criterio": "Desde otra fecha. También *le mois d'avant*",
+      "fr": "Il avait changé de poste **le mois précédent**.",
+      "es": "Había cambiado de puesto el mes anterior.",
+      "audio": "le mois précédent, le mois d'avant"
+    },
+    {
+      "caso": "La semana, el mes, el año que viene",
+      "estructura": "la semaine prochaine",
+      "color": 1,
+      "criterio": "Desde hoy. *Prochain* va detrás",
+      "fr": "Je commence **la semaine prochaine**.",
+      "es": "Empiezo la semana que viene."
+    },
+    {
+      "caso": "La semana que sigue a otra",
+      "estructura": "la semaine suivante",
+      "color": 1,
+      "criterio": "También *la semaine d'après*",
+      "fr": "Elle a commencé **la semaine suivante**.",
+      "es": "Empezó a la semana siguiente.",
+      "audio": "la semaine suivante, la semaine d'après"
+    },
+    {
+      "caso": "Dos semanas después de hoy",
+      "estructura": "dans deux semaines",
+      "color": 1,
+      "criterio": "Desde hoy, hacia el futuro",
+      "fr": "Les travaux finissent **dans deux semaines**.",
+      "es": "Las obras terminan dentro de dos semanas."
+    },
+    {
+      "caso": "Dos semanas después de otra fecha",
+      "estructura": "deux semaines plus tard",
+      "color": 1,
+      "criterio": "También *deux semaines après*",
+      "fr": "**Deux semaines plus tard**, il a démissionné.",
+      "es": "Dos semanas después dimitió."
+    },
+    {
+      "caso": "Hace un mes",
+      "estructura": "il y a un mois",
+      "color": 2,
+      "criterio": "Desde hoy, hacia el pasado",
+      "fr": "J'ai arrêté de fumer **il y a un mois**.",
+      "es": "Dejé de fumar hace un mes."
+    },
+    {
+      "caso": "Un mes antes de otra fecha",
+      "estructura": "un mois plus tôt",
+      "color": 2,
+      "criterio": "También *un mois avant*",
+      "fr": "Il avait arrêté de fumer **un mois plus tôt**.",
+      "es": "Había dejado de fumar un mes antes."
+    },
+    {
+      "caso": "En estos momentos",
+      "estructura": "en ce moment",
+      "color": 1,
+      "criterio": "También *actuellement*",
+      "fr": "**En ce moment**, je dors mal.",
+      "es": "Últimamente duermo mal."
+    },
+    {
+      "caso": "En aquel momento, en aquella época",
+      "estructura": "à ce moment-là",
+      "color": 2,
+      "criterio": "También *à cette époque-là*",
+      "fr": "**À cette époque-là**, on écrivait des lettres.",
+      "es": "En aquella época se escribían cartas.",
+      "audio": "à ce moment-là, à cette époque-là"
+    },
+    {
+      "caso": "En el pasado",
+      "estructura": "dans le passé",
+      "color": 2,
+      "criterio": "Más literario: *autrefois, jadis*",
+      "fr": "**Autrefois**, ce quartier était un village.",
+      "es": "Antiguamente este barrio era un pueblo.",
+      "audio": "dans le passé, autrefois, jadis"
+    },
+    {
+      "caso": "De ahora en adelante",
+      "estructura": "à l'avenir",
+      "color": 1,
+      "criterio": "Para avisos y consejos",
+      "fr": "**À l'avenir**, prévenez-moi plus tôt.",
+      "es": "En adelante, avíseme antes."
+    },
+    {
+      "caso": "En el futuro",
+      "estructura": "dans l'avenir",
+      "color": 1,
+      "criterio": "Para predicciones",
+      "fr": "Que ferons-nous **dans l'avenir** ?",
+      "es": "¿Qué haremos en el futuro?"
+    }
+  ],
+  "modulos": [
+    {
+      "titulo": "*Demain* vs. *Le lendemain*",
+      "grupos": [
+        {
+          "idea": "__Demain__: el día que sigue a hoy.",
+          "ejemplos": [
+            {
+              "fr": "Il fait beau ; **demain**, on ira à la plage.",
+              "es": "Hace buen tiempo; mañana iremos a la playa.",
+              "nota": "Hablo hoy."
+            }
+          ]
+        },
+        {
+          "idea": "__Le lendemain__: el día que sigue a otro día.",
+          "ejemplos": [
+            {
+              "fr": "Il faisait beau ; **le lendemain**, on est allés à la plage.",
+              "es": "Hacía buen tiempo; al día siguiente fuimos a la playa.",
+              "nota": "Cuento algo pasado."
+            },
+            {
+              "fr": "Vous arriverez le 3 et, **le lendemain**, vous visiterez le port.",
+              "es": "Llegarán el 3 y, al día siguiente, visitarán el puerto.",
+              "nota": "También en futuro: el punto de partida es el 3."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Hier* vs. *La veille*",
+      "grupos": [
+        {
+          "idea": "__Hier__: el día antes de hoy.",
+          "ejemplos": [
+            {
+              "fr": "**Hier soir**, j'ai regardé un film.",
+              "es": "Anoche vi una película.",
+              "nota": "Sin preposición."
+            }
+          ]
+        },
+        {
+          "idea": "__La veille__: el día antes de otro día.",
+          "ejemplos": [
+            {
+              "fr": "Je connaissais la fin : j'avais vu le film **la veille**.",
+              "es": "Conocía el final: había visto la película el día anterior.",
+              "nota": "A menudo con pluscuamperfecto."
+            },
+            {
+              "fr": "**La veille** de mon examen, je n'ai pas dormi.",
+              "es": "El día antes de mi examen no dormí.",
+              "nota": "Con *de* + nombre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Prochain* vs. *Suivant*",
+      "grupos": [
+        {
+          "idea": "__Prochain__: el primero a partir de ahora.",
+          "ejemplos": [
+            {
+              "fr": "Le chantier commence l'année **prochaine**.",
+              "es": "La obra empieza el año que viene.",
+              "nota": "Desde hoy."
+            }
+          ]
+        },
+        {
+          "idea": "__Suivant__: el que va detrás de otro.",
+          "ejemplos": [
+            {
+              "fr": "Ils ont acheté le terrain en 2015 et construit l'année **suivante**.",
+              "es": "Compraron el terreno en 2015 y construyeron al año siguiente.",
+              "nota": "2016: se cuenta desde 2015."
+            },
+            {
+              "fr": "Je suis absent cette semaine et la semaine **d'après**.",
+              "es": "No estoy esta semana ni la siguiente.",
+              "nota": "*D'après*, más corriente al hablar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Il y a, dans* vs. *Plus tôt, plus tard*",
+      "grupos": [
+        {
+          "idea": "__Il y a__, __dans__: van delante y cuentan desde ahora.",
+          "ejemplos": [
+            {
+              "fr": "Le train est parti **il y a** dix minutes.",
+              "es": "El tren salió hace diez minutos.",
+              "nota": "Son las 8:10 y salió a las 8:00."
+            },
+            {
+              "fr": "Le prochain part **dans** une heure.",
+              "es": "El próximo sale dentro de una hora.",
+              "nota": "Futuro."
+            }
+          ]
+        },
+        {
+          "idea": "__Plus tôt__, __plus tard__: van detrás y cuentan desde otro momento.",
+          "ejemplos": [
+            {
+              "fr": "Quand je suis arrivé, le train était parti dix minutes **plus tôt**.",
+              "es": "Cuando llegué, el tren había salido diez minutos antes.",
+              "nota": "También *dix minutes avant*."
+            },
+            {
+              "fr": "J'ai pris le suivant, une heure **plus tard**.",
+              "es": "Tomé el siguiente, una hora después.",
+              "nota": "También *une heure après*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Un mois avant* vs. *Le mois d'avant*",
+      "grupos": [
+        {
+          "idea": "**Una cantidad**, sin *d'*.",
+          "ejemplos": [
+            {
+              "fr": "Il s'était inscrit **un mois avant**.",
+              "es": "Se había inscrito un mes antes.",
+              "nota": "¿Cuánto tiempo antes? Un mes."
+            }
+          ]
+        },
+        {
+          "idea": "**Un mes concreto**, con artículo y con *d'*.",
+          "ejemplos": [
+            {
+              "fr": "Il s'était inscrit **le mois d'avant**.",
+              "es": "Se había inscrito el mes anterior.",
+              "nota": "¿Qué mes? El anterior."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Ce soir* vs. *Ce soir-là*",
+      "grupos": [
+        {
+          "idea": "__Ce soir__: hoy.",
+          "ejemplos": [
+            {
+              "fr": "**Ce soir**, je reste à la maison.",
+              "es": "Esta noche me quedo en casa.",
+              "nota": "Momento presente."
+            }
+          ]
+        },
+        {
+          "idea": "__Ce soir-là__: una noche de la que ya se ha hablado.",
+          "ejemplos": [
+            {
+              "fr": "**Ce soir-là**, je suis resté à la maison.",
+              "es": "Aquella noche me quedé en casa.",
+              "nota": "Pasado."
+            },
+            {
+              "fr": "Venez samedi. **Ce soir-là**, nous fêterons son anniversaire.",
+              "es": "Vengan el sábado. Esa noche celebraremos su cumpleaños.",
+              "nota": "*-là* sirve también para el futuro."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pares": [
+    {
+      "titulo": "Desde hoy vs. Desde otra fecha",
+      "a": {
+        "fr": "Elle se marie **le mois prochain**.",
+        "es": "Se casa el mes que viene.",
+        "nota": "a partir de hoy"
+      },
+      "b": {
+        "fr": "Elle s'est mariée **le mois suivant**.",
+        "es": "Se casó al mes siguiente.",
+        "nota": "a partir de otra fecha"
+      }
+    },
+    {
+      "titulo": "La última vs. La pasada",
+      "a": {
+        "fr": "C'est **la dernière semaine** des soldes.",
+        "es": "Es la última semana de rebajas.",
+        "nota": "delante: la final"
+      },
+      "b": {
+        "fr": "Les soldes ont fini **la semaine dernière**.",
+        "es": "Las rebajas acabaron la semana pasada.",
+        "nota": "detrás: la pasada"
+      }
+    },
+    {
+      "titulo": "Ahora vs. Entonces",
+      "a": {
+        "fr": "Je suis au chômage **en ce moment**.",
+        "es": "Ahora estoy en el paro.",
+        "nota": "ahora"
+      },
+      "b": {
+        "fr": "J'étais au chômage **à ce moment-là**.",
+        "es": "En aquel momento estaba en el paro.",
+        "nota": "entonces"
+      }
+    },
+    {
+      "titulo": "Antes vs. Más bien",
+      "a": {
+        "fr": "Il est arrivé **plus tôt**.",
+        "es": "Llegó antes.",
+        "nota": "dos palabras: tiempo"
+      },
+      "b": {
+        "fr": "Il est **plutôt** timide.",
+        "es": "Es más bien tímido.",
+        "nota": "una palabra: matiz; suenan igual"
+      }
+    },
+    {
+      "titulo": "Consejo vs. Predicción",
+      "a": {
+        "fr": "**À l'avenir**, relisez vos messages.",
+        "es": "En adelante, relea sus mensajes.",
+        "nota": "a partir de ahora"
+      },
+      "b": {
+        "fr": "**Dans l'avenir**, on vivra peut-être sur Mars.",
+        "es": "En el futuro quizá se viva en Marte.",
+        "nota": "un tiempo lejano"
+      }
+    }
+  ],
+  "extra": [
+    {
+      "fr": "Votre colis sera livré **demain matin**.",
+      "es": "Su paquete se entregará mañana por la mañana.",
+      "nota": "mensajería"
+    },
+    {
+      "fr": "Le client a appelé lundi et a annulé **le surlendemain**.",
+      "es": "El cliente llamó el lunes y canceló dos días después.",
+      "nota": "el miércoles"
+    },
+    {
+      "fr": "Le témoin affirme avoir vu l'accusé **la veille au soir**.",
+      "es": "El testigo afirma haber visto al acusado la noche anterior.",
+      "nota": "tribunal"
+    },
+    {
+      "fr": "L'avant-veille du **surlendemain**, c'est le jour même !",
+      "es": "Dos días antes de dos días después, ¡es el mismo día!",
+      "nota": "la broma de la página 41"
+    }
+  ],
+  "alertas": [
+    {
+      "titulo": "Usar *demain* en un relato en pasado",
+      "mal": [
+        "Il s'est marié le 5 et demain il est parti en voyage."
+      ],
+      "bien": "Il s'est marié le 5 et le lendemain il est parti en voyage.",
+      "es": "Se casó el 5 y al día siguiente se fue de viaje.",
+      "por_que": "*Demain* solo existe a partir de hoy."
+    },
+    {
+      "titulo": "Olvidar *d'* después del artículo",
+      "mal": [
+        "Il avait démissionné le mois avant.",
+        "Elle est revenue l'année après."
+      ],
+      "bien": "Il avait démissionné le mois d'avant.",
+      "es": "Había dimitido el mes anterior.",
+      "por_que": "Con artículo: *le mois d'avant, l'année d'après*. Sin artículo: *un mois avant, un an après*. En tu libro, *l'année d'après* aparece tachado por error: es correcto, y la misma línea lo confirma."
+    },
+    {
+      "titulo": "Poner *après* delante de la duración",
+      "mal": [
+        "Il est revenu après 1 heure."
+      ],
+      "bien": "Il est revenu une heure après.",
+      "es": "Volvió una hora después.",
+      "por_que": "Cuando *après* significa «más tarde», va al final. También puedes decir *une heure plus tard* o *au bout d'une heure*."
+    },
+    {
+      "titulo": "Traducir «al día siguiente» palabra por palabra",
+      "mal": [
+        "Au jour suivant, il pleuvait."
+      ],
+      "bien": "Le lendemain, il pleuvait.",
+      "es": "Al día siguiente llovía.",
+      "por_que": "*Le lendemain* no lleva preposición. *Le jour suivant* también existe, sin *au*."
+    },
+    {
+      "titulo": "Poner *prochain* delante",
+      "mal": [
+        "Je pars en France le prochain mois."
+      ],
+      "bien": "Je pars en France le mois prochain.",
+      "es": "Me voy a Francia el próximo mes.",
+      "por_que": "En las fechas, *prochain* y *dernier* van detrás: *le mois prochain, l'année dernière*. Delante, indican el orden de una serie: *le prochain train*."
+    },
+    {
+      "titulo": "Añadir una preposición a la parte del día",
+      "mal": [
+        "On se voit demain par le matin."
+      ],
+      "bien": "On se voit demain matin.",
+      "es": "Nos vemos mañana por la mañana.",
+      "por_que": "*Hier soir, demain matin, le lendemain soir*: nada en medio. Solo *la veille* pide *au*: *la veille au soir*."
+    },
+    {
+      "titulo": "Olvidar *-là*",
+      "mal": [
+        "Je me souviens de 1998. Cette année, j'ai appris à nager."
+      ],
+      "bien": "Je me souviens de 1998. Cette année-là, j'ai appris à nager.",
+      "es": "Me acuerdo de 1998. Aquel año aprendí a nadar.",
+      "por_que": "*Cette année* es el año en curso. Para «aquel» o «ese», *-là*."
+    }
+  ],
+  "fonetica": {
+    "titulo": "Alerta fonética: *hier*, *veille*, *lendemain*",
+    "intro": "Son palabras muy frecuentes con letras que no suenan. Escúchalas antes de repetirlas.",
+    "items": [
+      {
+        "texto": "Avant-hier",
+        "ipa": "[avɑ̃‿tjɛʁ]",
+        "es": "anteayer",
+        "nota": "La *t* se une a *hier*."
+      },
+      {
+        "texto": "Aujourd'hui",
+        "ipa": "[oʒuʁdɥi]",
+        "es": "hoy",
+        "nota": "Termina en [dɥi], en una sola sílaba."
+      },
+      {
+        "texto": "La veille",
+        "ipa": "[la vɛj]",
+        "es": "el día anterior",
+        "nota": "*-eille* suena [ɛj], como en *bouteille*."
+      },
+      {
+        "texto": "Le lendemain",
+        "ipa": "[lə lɑ̃dmɛ̃]",
+        "es": "al día siguiente",
+        "nota": "La *e* del centro no se pronuncia."
+      },
+      {
+        "texto": "Cet après-midi",
+        "ipa": "[sɛ‿tapʁɛmidi]",
+        "es": "esta tarde",
+        "nota": "La *t* de *cet* suena; la *s* de *après*, no."
+      },
+      {
+        "texto": "Plus tôt, plus tard",
+        "ipa": "[ply to, ply taʁ]",
+        "es": "antes, más tarde",
+        "nota": "La *s* de *plus* no suena. *Plus tôt* y *plutôt* se pronuncian igual."
+      }
+    ]
+  },
+  "formulas": [
+    {
+      "emoji": "🌅",
+      "titulo": "Con *veille*",
+      "items": [
+        {
+          "fr": "à la veille de",
+          "es": "en vísperas de",
+          "nota": "*à la veille des élections*"
+        },
+        {
+          "fr": "la veille de Noël",
+          "es": "Nochebuena, el 24 de diciembre",
+          "nota": "el día entero"
+        },
+        {
+          "fr": "ce n'est pas demain la veille",
+          "es": "eso no va a pasar pronto",
+          "nota": "familiar"
+        }
+      ]
+    },
+    {
+      "emoji": "🌄",
+      "titulo": "Con *lendemain*",
+      "items": [
+        {
+          "fr": "au lendemain de",
+          "es": "justo después de",
+          "nota": "*au lendemain de la guerre*"
+        },
+        {
+          "fr": "remettre au lendemain",
+          "es": "dejar para el día siguiente",
+          "nota": "un trabajo, una decisión"
+        },
+        {
+          "fr": "sans lendemain",
+          "es": "sin futuro, pasajero",
+          "nota": "*une aventure sans lendemain*"
+        }
+      ]
+    },
+    {
+      "emoji": "⏳",
+      "titulo": "Con *tôt* y *tard*",
+      "items": [
+        {
+          "fr": "tôt ou tard",
+          "es": "tarde o temprano",
+          "nota": "en español, al revés"
+        },
+        {
+          "fr": "au plus tard",
+          "es": "como muy tarde",
+          "nota": "*lundi au plus tard*"
+        },
+        {
+          "fr": "mieux vaut tard que jamais",
+          "es": "más vale tarde que nunca",
+          "nota": "refrán"
+        }
+      ]
+    },
+    {
+      "emoji": "📅",
+      "titulo": "Días especiales",
+      "items": [
+        {
+          "fr": "le jour J",
+          "es": "el día D, el gran día",
+          "nota": "la *J* es de *jour*"
+        },
+        {
+          "fr": "d'ici demain",
+          "es": "de aquí a mañana",
+          "nota": "plazo"
+        },
+        {
+          "fr": "demain il fera jour",
+          "es": "mañana será otro día",
+          "nota": "refrán"
+        }
+      ]
+    }
+  ],
+  "libro": {
+    "pagina": "41",
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "record_voice_over",
+        "titulo": "Exercice 1 : Interrogatoire",
+        "consigna": "Lee el interrogatorio en el libro y cuenta lo que dijo el señor Blanc. Pon la expresión de tiempo que corresponde. La primera (*il y a deux jours* → *deux jours plus tôt*) está resuelta en el libro.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "demain → André ne pourrait pas venir [[le lendemain]]",
+            "es": "mañana → al día siguiente",
+            "por_que": "El punto de partida es el martes, no hoy. *Je ne pourrai pas* pasa a *il ne pourrait pas*."
+          },
+          {
+            "n": "b",
+            "fr": "hier → il avait appris sa mort [[la veille]]",
+            "es": "ayer → el día anterior",
+            "por_que": "*Hier* pasa a *la veille*, y el pasado, a pluscuamperfecto."
+          },
+          {
+            "n": "c",
+            "fr": "la semaine dernière → il avait acheté sa voiture [[la semaine d'avant|la semaine précédente]]",
+            "es": "la semana pasada → la semana anterior",
+            "por_que": "Con artículo, *d'avant* o *précédente*."
+          },
+          {
+            "n": "d",
+            "fr": "il y a dix ans → il l'avait embauché [[dix ans plus tôt|dix ans avant|10 ans plus tôt|10 ans avant]]",
+            "es": "hace diez años → diez años antes",
+            "por_que": "Una cantidad sin artículo: *plus tôt* o *avant*."
+          },
+          {
+            "n": "e",
+            "fr": "l'année dernière → il avait pris un congé [[l'année précédente|l'année d'avant]]",
+            "es": "el año pasado → el año anterior",
+            "por_que": "Con artículo, *précédente* o *d'avant*."
+          },
+          {
+            "n": "f",
+            "fr": "il y a un mois → il avait remarqué des irrégularités [[un mois plus tôt|un mois avant|1 mois plus tôt|1 mois avant]]",
+            "es": "hace un mes → un mes antes",
+            "por_que": "Una cantidad: *plus tôt* o *avant*, sin *d'*."
+          },
+          {
+            "n": "g",
+            "fr": "dans deux semaines → l'audit devait avoir lieu [[deux semaines plus tard|deux semaines après|2 semaines plus tard|2 semaines après]]",
+            "es": "dentro de dos semanas → dos semanas después",
+            "por_que": "*Dans* pasa a *plus tard* o *après*, al final."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "auto_stories",
+        "titulo": "Exercice 2 : Journal de Félix Gouvard",
+        "consigna": "Primero completa el diario, escrito el 29 de junio de 1948. Después cuenta la historia de Félix desde nuestra época: *ce jour-là, mon grand-père s'est marié*.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "Journal, 28 juin : [[hier]]",
+            "es": "Diario, 28 de junio: ayer",
+            "por_que": "Félix escribe el 29: el 28 es *hier*."
+          },
+          {
+            "n": "b",
+            "fr": "27 juin : [[avant-hier]]",
+            "es": "27 de junio: anteayer",
+            "por_que": "Dos días antes de hoy."
+          },
+          {
+            "n": "c",
+            "fr": "30 juin : [[demain]]",
+            "es": "30 de junio: mañana",
+            "por_que": "El día que sigue a hoy."
+          },
+          {
+            "n": "d",
+            "fr": "1949 : [[l'année prochaine|l'an prochain]]",
+            "es": "1949: el año que viene",
+            "por_que": "Desde 1948, el año que viene."
+          },
+          {
+            "n": "e",
+            "fr": "Récit : [[la veille]], il avait vendu sa maison",
+            "es": "Relato: el día anterior había vendido su casa",
+            "por_que": "*Hier* pasa a *la veille*."
+          },
+          {
+            "n": "f",
+            "fr": "il avait passé son diplôme [[l'avant-veille|deux jours plus tôt|deux jours avant|2 jours plus tôt|2 jours avant]]",
+            "es": "se había examinado dos días antes",
+            "por_que": "*Avant-hier* pasa a *l'avant-veille* o *deux jours plus tôt*."
+          },
+          {
+            "n": "g",
+            "fr": "[[le lendemain]], ils sont partis pour l'Australie",
+            "es": "al día siguiente se fueron a Australia",
+            "por_que": "*Demain* pasa a *le lendemain*."
+          },
+          {
+            "n": "h",
+            "fr": "il deviendrait riche [[l'année d'après|l'année suivante|l'an suivant|un an plus tard|un an après]]",
+            "es": "se haría rico al año siguiente",
+            "por_que": "*L'année prochaine* pasa a *l'année d'après* o *l'année suivante*."
+          }
+        ]
+      }
+    ]
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "checklist",
+        "titulo": "Exercice 1 : Discrimination binaire simple",
+        "consigna": "Choisissez l'option correcte entre les deux propositions.",
+        "consigna_es": "Elige la opción correcta entre las dos propuestas.",
+        "items": [
+          {
+            "fr": "Nous sommes arrivés le 4 août et [[le lendemain]] nous avons visité la vieille ville.",
+            "es": "Llegamos el 4 de agosto y al día siguiente visitamos el casco antiguo.",
+            "por_que": "Se cuenta desde el 4 de agosto.",
+            "opciones": "demain / le lendemain"
+          },
+          {
+            "fr": "Couche-toi tôt : [[demain]], tu as un examen.",
+            "es": "Acuéstate temprano: mañana tienes un examen.",
+            "por_que": "Se habla hoy.",
+            "opciones": "demain / le lendemain"
+          },
+          {
+            "fr": "Elle était fatiguée, car elle avait travaillé tard [[la veille]].",
+            "es": "Estaba cansada porque había trabajado hasta tarde el día anterior.",
+            "por_que": "El día antes de otro día.",
+            "opciones": "hier / la veille"
+          },
+          {
+            "fr": "Je l'ai rencontré en 2010 et je l'ai épousé l'année [[suivante]].",
+            "es": "Lo conocí en 2010 y me casé con él al año siguiente.",
+            "por_que": "Se cuenta desde 2010.",
+            "opciones": "prochaine / suivante"
+          },
+          {
+            "fr": "Prenons rendez-vous pour la semaine [[prochaine]].",
+            "es": "Fijemos una cita para la semana que viene.",
+            "por_que": "Se cuenta desde hoy.",
+            "opciones": "prochaine / suivante"
+          },
+          {
+            "fr": "Le concert avait été annulé le mois [[d'avant]].",
+            "es": "El concierto se había cancelado el mes anterior.",
+            "por_que": "Con artículo, *d'*.",
+            "opciones": "avant / d'avant"
+          },
+          {
+            "fr": "Il a posé sa candidature en mai et a été embauché un mois [[après]].",
+            "es": "Se presentó al puesto en mayo y lo contrataron un mes después.",
+            "por_que": "Una cantidad sin artículo: sin *d'*.",
+            "opciones": "après / d'après"
+          },
+          {
+            "fr": "Le facteur est passé [[il y a]] cinq minutes.",
+            "es": "El cartero pasó hace cinco minutos.",
+            "por_que": "Desde ahora, hacia el pasado.",
+            "opciones": "avant / il y a"
+          },
+          {
+            "fr": "Le spectacle commence [[dans]] dix minutes, dépêche-toi !",
+            "es": "El espectáculo empieza dentro de diez minutos, ¡date prisa!",
+            "por_que": "Desde ahora, hacia el futuro.",
+            "opciones": "dans / après"
+          },
+          {
+            "fr": "En 1968, j'avais vingt ans. [[Cette année-là]], tout semblait possible.",
+            "es": "En 1968 yo tenía veinte años. Aquel año todo parecía posible.",
+            "por_que": "«Aquel»: *-là*.",
+            "opciones": "Cette année / Cette année-là"
+          },
+          {
+            "fr": "Je te rappelle : je suis en réunion [[en ce moment]].",
+            "es": "Te vuelvo a llamar: ahora estoy en una reunión.",
+            "por_que": "Ahora mismo.",
+            "opciones": "en ce moment / à ce moment-là"
+          },
+          {
+            "fr": "Elle est sortie et elle est rentrée [[deux heures après]].",
+            "es": "Salió y volvió dos horas después.",
+            "por_que": "*Après* con sentido de «más tarde» va al final.",
+            "opciones": "après deux heures / deux heures après"
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "sync_alt",
+        "titulo": "Exercice 2 : Racontez au passé",
+        "consigna": "Rapportez ces paroles. Remplacez l'expression de temps entre guillemets.",
+        "consigna_es": "Cuenta estas palabras en pasado. Cambia la expresión de tiempo que aparece entre comillas.",
+        "items": [
+          {
+            "fr": "« Je pars demain. » → Elle a dit qu'elle partait [[le lendemain|le jour suivant|le jour d'après]].",
+            "es": "«Me voy mañana». → Dijo que se iba al día siguiente.",
+            "por_que": "*Demain* pasa a *le lendemain*."
+          },
+          {
+            "fr": "« J'ai vu Paul hier. » → Il a dit qu'il avait vu Paul [[la veille|le jour précédent|le jour d'avant]].",
+            "es": "«Vi a Paul ayer». → Dijo que había visto a Paul el día anterior.",
+            "por_que": "*Hier* pasa a *la veille*."
+          },
+          {
+            "fr": "« Je suis malade aujourd'hui. » → Elle a dit qu'elle était malade [[ce jour-là]].",
+            "es": "«Hoy estoy enferma». → Dijo que aquel día estaba enferma.",
+            "por_que": "*Aujourd'hui* pasa a *ce jour-là*."
+          },
+          {
+            "fr": "« Je suis rentré avant-hier. » → Il a dit qu'il était rentré [[l'avant-veille|deux jours plus tôt|deux jours avant|deux jours auparavant]].",
+            "es": "«Volví anteayer». → Dijo que había vuelto dos días antes.",
+            "por_que": "*Avant-hier* pasa a *l'avant-veille*."
+          },
+          {
+            "fr": "« Je finirai après-demain. » → Elle a dit qu'elle finirait [[le surlendemain|deux jours plus tard|deux jours après]].",
+            "es": "«Terminaré pasado mañana». → Dijo que terminaría dos días después.",
+            "por_que": "*Après-demain* pasa a *le surlendemain*."
+          },
+          {
+            "fr": "« Je déménage le mois prochain. » → Il a dit qu'il déménageait [[le mois suivant|le mois d'après]].",
+            "es": "«Me mudo el mes que viene». → Dijo que se mudaba al mes siguiente.",
+            "por_que": "*Prochain* pasa a *suivant* o *d'après*."
+          },
+          {
+            "fr": "« J'ai changé de travail l'année dernière. » → Elle a dit qu'elle avait changé de travail [[l'année précédente|l'année d'avant]].",
+            "es": "«Cambié de trabajo el año pasado». → Dijo que había cambiado de trabajo el año anterior.",
+            "por_que": "*Dernière* pasa a *précédente* o *d'avant*."
+          },
+          {
+            "fr": "« J'ai arrêté il y a trois mois. » → Il a dit qu'il avait arrêté [[trois mois plus tôt|trois mois avant|trois mois auparavant]].",
+            "es": "«Lo dejé hace tres meses». → Dijo que lo había dejado tres meses antes.",
+            "por_que": "*Il y a* pasa a *plus tôt* o *avant*, detrás."
+          },
+          {
+            "fr": "« Je reviens dans une semaine. » → Elle a dit qu'elle revenait [[une semaine plus tard|une semaine après]].",
+            "es": "«Vuelvo dentro de una semana». → Dijo que volvía una semana después.",
+            "por_que": "*Dans* pasa a *plus tard* o *après*, detrás."
+          },
+          {
+            "fr": "« Je dîne chez moi ce soir. » → Il a dit qu'il dînait chez lui [[ce soir-là]].",
+            "es": "«Esta noche ceno en casa». → Dijo que aquella noche cenaba en casa.",
+            "por_que": "*Ce soir* pasa a *ce soir-là*."
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "mail",
+        "titulo": "Exercice 3 : Un message de Lucie",
+        "consigna": "Complétez avec : **après-demain, aujourd'hui, avant-hier, ce soir, dans, demain, en ce moment, hier, il y a, la semaine prochaine, le mois dernier**.",
+        "consigna_es": "Completa el mensaje, escrito el miércoles 12 de marzo. Cada expresión se usa una sola vez.",
+        "fr": "Mercredi 12 mars. Chère Nadia, [[aujourd'hui]], c'est mercredi et j'ai enfin une heure de calme pour t'écrire. J'ai beaucoup de travail [[en ce moment]], car notre bureau déménage. Tout a commencé [[le mois dernier]], en février, quand le propriétaire a vendu l'immeuble. [[Avant-hier]], lundi, nous avons visité des locaux près de la gare. [[Hier]], mardi, le directeur a signé le contrat. [[Demain]], jeudi, je remplis les premiers cartons et, [[après-demain]], vendredi, un camion emporte les meubles. Et toi, cherches-tu encore un appartement ? J'ai trouvé le mien par hasard, [[il y a]] trois ans. [[Ce soir]], vers vingt heures, j'appelle Karim : il connaît une bonne agence. Viens nous voir [[la semaine prochaine]], le 19 ou le 20 mars. Sinon, viens [[dans]] un mois : tout sera rangé ! Je t'embrasse. Lucie",
+        "es": "Miércoles 12 de marzo. Querida Nadia: hoy es miércoles y por fin tengo una hora de calma para escribirte. Ahora mismo tengo mucho trabajo, porque nuestra oficina se muda. Todo empezó el mes pasado, en febrero, cuando el propietario vendió el edificio. Anteayer, lunes, visitamos unos locales cerca de la estación. Ayer, martes, el director firmó el contrato. Mañana, jueves, lleno las primeras cajas y pasado mañana, viernes, un camión se lleva los muebles. Y tú, ¿sigues buscando piso? Yo encontré el mío por casualidad, hace tres años. Esta noche, hacia las ocho, llamo a Karim: conoce una buena agencia. Ven a vernos la semana que viene, el 19 o el 20 de marzo. Si no, ven dentro de un mes: ¡todo estará ordenado! Un abrazo. Lucie",
+        "por_que": [
+          "El día en que escribe.",
+          "Una situación que dura ahora: *en ce moment*.",
+          "Febrero visto desde marzo: *le mois dernier*.",
+          "Dos días antes de hoy.",
+          "El día antes de hoy.",
+          "El día después de hoy.",
+          "Dos días después de hoy.",
+          "Desde hoy, hacia el pasado: *il y a*, delante de la duración.",
+          "La noche de hoy.",
+          "Siete días después: *la semaine prochaine*.",
+          "Desde hoy, hacia el futuro: *dans*."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "palette",
+        "titulo": "Exercice 4 : Le tableau de tante Adèle",
+        "consigna": "Complétez avec : **à ce moment-là, ce jour-là, la veille, l'année suivante, l'avant-veille, le lendemain, le mois précédent, le surlendemain, plus tard, plus tôt**.",
+        "consigna_es": "Completa el relato. Cada expresión se usa una sola vez.",
+        "fr": "Le 10 juin 1987, ma tante Adèle a vendu un vieux tableau au marché de Nantes. [[Ce jour-là]], il pleuvait, elle avait froid, et elle a accepté cinquante francs. Elle avait trouvé ce tableau [[la veille]], le 9 juin, en vidant son grenier. Et pourquoi vidait-elle son grenier ? Parce qu'un orage avait abîmé le toit [[l'avant-veille]] de la vente, le 8 juin. [[Le lendemain]] du marché, le 11 juin, Adèle a ouvert le journal et a reconnu son tableau sur une photo : un musée le cherchait depuis des années ! Elle a poussé un cri. [[À ce moment-là]], le téléphone a sonné : c'était l'acheteur. « Madame, je vous le rapporte dans deux jours », a-t-il dit. Il est donc venu [[le surlendemain]], le 13 juin, avec le tableau sous le bras. Ils ont parlé tout l'après-midi. Il avait perdu sa femme deux ans [[plus tôt]] et se sentait bien seul. Adèle, elle, avait quitté l'usine [[le mois précédent]], en mai, et ne savait pas quoi faire de ses journées. Ils se sont mariés [[l'année suivante]], en avril 1988. Trente ans [[plus tard]], ils racontaient encore cette histoire à leurs neveux. Le tableau, lui, est au musée.",
+        "es": "El 10 de junio de 1987, mi tía Adèle vendió un viejo cuadro en el mercado de Nantes. Aquel día llovía, tenía frío, y aceptó cincuenta francos. Había encontrado ese cuadro el día anterior, el 9 de junio, vaciando su desván. ¿Y por qué vaciaba el desván? Porque una tormenta había estropeado el tejado dos días antes de la venta, el 8 de junio. Al día siguiente del mercado, el 11 de junio, Adèle abrió el periódico y reconoció su cuadro en una foto: ¡un museo lo buscaba desde hacía años! Dio un grito. En ese momento sonó el teléfono: era el comprador. «Señora, se lo llevo dentro de dos días», dijo. Así que vino dos días después, el 13 de junio, con el cuadro bajo el brazo. Hablaron toda la tarde. Él había perdido a su mujer dos años antes y se sentía muy solo. Adèle, por su parte, había dejado la fábrica el mes anterior, en mayo, y no sabía qué hacer con sus días. Se casaron al año siguiente, en abril de 1988. Treinta años más tarde seguían contando esta historia a sus sobrinos. El cuadro está en el museo.",
+        "por_que": [
+          "El 10 de junio, la fecha ya mencionada: *ce jour-là*.",
+          "El 9, un día antes del 10.",
+          "El 8, dos días antes del 10. *L'avant-veille de* + nombre.",
+          "El 11, un día después. *Le lendemain de* + nombre.",
+          "Un instante preciso del relato: *à ce moment-là*.",
+          "Del 11 al 13: dos días después.",
+          "Una cantidad y un pluscuamperfecto: *deux ans plus tôt*.",
+          "Mayo visto desde junio de 1987: *le mois précédent*.",
+          "1988 visto desde 1987: *l'année suivante*.",
+          "Una cantidad, hacia adelante: *plus tard*."
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "draw",
+        "titulo": "Exercice 5 : Un jour important",
+        "fr": "Racontez au passé un jour important de votre vie. Que s'est-il passé ce jour-là, la veille, le lendemain et quelques années plus tard ?",
+        "es": "Cuente en pasado un día importante de su vida. ¿Qué pasó aquel día, el día anterior, al día siguiente y unos años después?",
+        "ayuda": "Rédigez ici votre récit (ce jour-là, la veille, le lendemain, plus tôt, plus tard)...",
+        "modelo_fr": "Je suis arrivée à Lyon le 2 septembre 2005. **Ce jour-là**, je ne connaissais personne. **La veille**, à Bogota, toute ma famille m'avait accompagnée à l'aéroport. J'avais préparé ce voyage pendant des mois : **un an plus tôt**, je ne parlais pas un mot de français ! **Le lendemain** de mon arrivée, je me suis perdue dans le métro et une étudiante m'a aidée. **La semaine suivante**, nous prenions déjà le café ensemble. **Quatre ans plus tard**, elle était témoin à mon mariage. **Aujourd'hui**, nous nous appelons encore tous les dimanches, et je vais la voir **le mois prochain**.",
+        "modelo_es": "Llegué a Lyon el 2 de septiembre de 2005. Aquel día no conocía a nadie. El día anterior, en Bogotá, toda mi familia me había acompañado al aeropuerto. Había preparado ese viaje durante meses: ¡un año antes no hablaba ni una palabra de francés! Al día siguiente de mi llegada me perdí en el metro y una estudiante me ayudó. A la semana siguiente ya tomábamos café juntas. Cuatro años después fue testigo en mi boda. Hoy seguimos llamándonos todos los domingos, y voy a verla el mes que viene."
+      }
+    ]
+  }
+}
