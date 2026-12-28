@@ -210,11 +210,11 @@ const COURS_DATA = {
           id: "b-rec-2",
           num: "✦",
           title: "Récréation n° 2 & Sondage-test n° 2",
-          subtitle: "Exercices de synthèse sur le temps",
+          subtitle: "Exercices de consolidation et auto-évaluation",
           page: "50/52",
-          status: "review",
-          url: "Clases/rec-02-le-moment.html",
-          tags: ["test", "récréation", "moment"]
+          status: "ready",
+          url: "Clases/b-le-moment/recreation-et-test-2/recreation-et-test-2.html",
+          tags: ["test", "récréation", "moment", "bilan", "expressions", "temps", "durée", "cafés", "saint-glinglin", "dates"]
         }
       ]
     },

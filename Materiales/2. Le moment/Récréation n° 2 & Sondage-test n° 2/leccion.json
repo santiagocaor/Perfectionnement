@@ -1,0 +1,893 @@
+{
+  "id": "b-rec-2",
+  "subtitulo_es": "Expresiones, curiosidades y un test de 50 puntos sobre las lecciones 10 a 17",
+  "minutos": 60,
+  "tags": [
+    "bilan",
+    "expressions",
+    "temps",
+    "moment",
+    "durée",
+    "cafés",
+    "saint-glinglin",
+    "dates"
+  ],
+  "intro": [
+    "Has terminado la segunda parte del libro. Aquí no hay reglas nuevas: se trata de jugar con las que ya conoces y comprobar cuáles siguen dándote problemas.",
+    "Lee primero este recordatorio, una idea por lección. Después pasa a los juegos y al test. Al corregir el test verás tu nota y qué lecciones te conviene repasar."
+  ],
+  "repaso": [
+    {
+      "leccion": 10,
+      "clave": "*En* con años, meses y estaciones, salvo *au printemps*. *Au* con siglos y *dans les* con décadas.",
+      "fr": "Il est né **en** hiver, **dans les** années quarante.",
+      "es": "Nació en invierno, en los años cuarenta.",
+      "nota": "*en* + estación, *dans les* + década"
+    },
+    {
+      "leccion": 11,
+      "clave": "Costumbre: *le matin*, sin preposición. Con una hora: *du matin*. Intervalos: *de… à* y *du… au*.",
+      "fr": "**Le** samedi, je dors **jusqu'à** dix heures **du** matin.",
+      "es": "Los sábados duermo hasta las diez de la mañana.",
+      "nota": "costumbre y hora"
+    },
+    {
+      "leccion": 12,
+      "clave": "*Chaque* va en singular y sin número. Con un número, *tous les* o *toutes les*.",
+      "fr": "Il y a un bus **toutes les** dix minutes.",
+      "es": "Hay un autobús cada diez minutos.",
+      "nota": "con número, nunca *chaque*"
+    },
+    {
+      "leccion": 13,
+      "clave": "*An* y *jour* se cuentan. *Année* y *journée* se viven o se describen.",
+      "fr": "Elle a passé trois **ans** à Oslo, trois belles **années**.",
+      "es": "Pasó tres años en Oslo, tres años preciosos.",
+      "nota": "contar y describir"
+    },
+    {
+      "leccion": 14,
+      "clave": "Desde hoy, *hier* y *demain*. Desde otro día, *la veille* y *le lendemain*.",
+      "fr": "Il a plu **ce jour-là**, mais **le lendemain** fut magnifique.",
+      "es": "Aquel día llovió, pero el día siguiente fue magnífico.",
+      "nota": "relato en pasado"
+    },
+    {
+      "leccion": 15,
+      "clave": "*Pendant* dura, *en* cuesta, *dans* espera y *pour* prevé.",
+      "fr": "Il part **dans** une heure **pour** trois jours.",
+      "es": "Se va dentro de una hora, por tres días.",
+      "nota": "momento futuro y duración prevista"
+    },
+    {
+      "leccion": 16,
+      "clave": "*Il y a* sitúa un hecho. *Depuis* mide una situación que sigue, casi siempre en presente.",
+      "fr": "Elle a acheté ce piano **il y a** un an et elle en joue **depuis** six mois.",
+      "es": "Compró este piano hace un año y lo toca desde hace seis meses.",
+      "nota": "hecho y situación"
+    },
+    {
+      "leccion": 17,
+      "clave": "*Dès* marca el instante y *depuis*, la duración. *Dès que* lleva futuro, nunca subjuntivo.",
+      "fr": "**Dès que** tu seras prêt, nous partirons.",
+      "es": "En cuanto estés listo, nos iremos.",
+      "nota": "«en cuanto» + futuro"
+    }
+  ],
+  "formulas": [
+    {
+      "emoji": "👫",
+      "titulo": "Del texto *Caractères*",
+      "items": [
+        {
+          "fr": "remettre au lendemain",
+          "es": "dejar para el día siguiente",
+          "nota": "para quien aplaza las cosas"
+        },
+        {
+          "fr": "être en pleine forme",
+          "es": "estar en plena forma",
+          "nota": "muy frecuente"
+        },
+        {
+          "fr": "se faire du souci",
+          "es": "preocuparse",
+          "nota": "*ne te fais pas de souci*"
+        },
+        {
+          "fr": "se balader",
+          "es": "pasearse, ir por ahí",
+          "nota": "familiar"
+        }
+      ]
+    },
+    {
+      "emoji": "☕",
+      "titulo": "En el café",
+      "items": [
+        {
+          "fr": "un petit noir",
+          "es": "un café solo",
+          "nota": "familiar"
+        },
+        {
+          "fr": "un café crème",
+          "es": "un café con leche",
+          "nota": "en la barra se pide *un crème*"
+        },
+        {
+          "fr": "le café du coin",
+          "es": "el bar de la esquina",
+          "nota": "el de siempre"
+        },
+        {
+          "fr": "une pause-café",
+          "es": "una pausa para el café",
+          "nota": "en el trabajo"
+        }
+      ]
+    },
+    {
+      "emoji": "⏳",
+      "titulo": "Más expresiones con el tiempo",
+      "items": [
+        {
+          "fr": "du jour au lendemain",
+          "es": "de la noche a la mañana",
+          "nota": "un cambio repentino"
+        },
+        {
+          "fr": "chaque chose en son temps",
+          "es": "cada cosa a su tiempo",
+          "nota": "consejo de paciencia"
+        },
+        {
+          "fr": "en un clin d'œil",
+          "es": "en un abrir y cerrar de ojos",
+          "nota": "muy rápido"
+        },
+        {
+          "fr": "tous les trente-six du mois",
+          "es": "casi nunca",
+          "nota": "familiar: ningún mes tiene 36 días"
+        }
+      ]
+    }
+  ],
+  "libro": {
+    "pagina": "50-51",
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "theater_comedy",
+        "titulo": "Exercice 1 : Caractères",
+        "consigna": "Lee el texto en el libro y busca la expresión en negrita que corresponde a cada definición. Escribe los verbos en infinitivo. La primera (*au petit jour*) está resuelta.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "traîner au lit → [[faire la grasse matinée|faire une grasse matinée]]",
+            "es": "quedarse en la cama hasta tarde",
+            "por_que": "Literalmente, «hacer la mañana gorda». En español, «se le pegan a uno las sábanas»."
+          },
+          {
+            "n": "b",
+            "fr": "ne pas se compliquer la vie → [[ne pas chercher midi à quatorze heures|ne pas chercher midi à 14 heures|ne pas chercher midi à 14 h]]",
+            "es": "no complicarse la vida",
+            "por_que": "Literalmente, «no buscar el mediodía a las dos de la tarde». En español, «no buscarle tres pies al gato»."
+          },
+          {
+            "n": "c",
+            "fr": "c'est l'opposé → [[c'est le jour et la nuit]]",
+            "es": "es lo contrario",
+            "por_que": "Casi igual en español: «son como el día y la noche»."
+          },
+          {
+            "n": "d",
+            "fr": "progressivement → [[au fur et à mesure]]",
+            "es": "poco a poco, a medida que se avanza",
+            "por_que": "*Fur* ya no se usa fuera de esta expresión."
+          },
+          {
+            "n": "e",
+            "fr": "au crépuscule → [[à la tombée de la nuit|la tombée de la nuit]]",
+            "es": "al anochecer",
+            "por_que": "La noche «cae»: *la tombée*."
+          },
+          {
+            "n": "f",
+            "fr": "vivre sans penser à l'avenir → [[vivre au jour le jour]]",
+            "es": "vivir sin pensar en el futuro",
+            "por_que": "«Vivir al día»."
+          },
+          {
+            "n": "g",
+            "fr": "ne pas penser aux difficultés à venir → [[à chaque jour suffit sa peine]]",
+            "es": "no pensar en las dificultades futuras",
+            "por_que": "«A cada día le basta su afán». *Peine* es aquí la dificultad, como en la lección 17."
+          },
+          {
+            "n": "h",
+            "fr": "actualiser → [[remettre à jour|mettre à jour]]",
+            "es": "actualizar",
+            "por_que": "«Poner al día». *Remettre à jour*, si se hace de nuevo."
+          },
+          {
+            "n": "i",
+            "fr": "depuis très longtemps → [[depuis belle lurette]]",
+            "es": "desde hace muchísimo tiempo",
+            "por_que": "Familiar. También *il y a belle lurette*, de la lección 16."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "celebration",
+        "titulo": "Exercice 2 : Savez-vous que…",
+        "consigna": "Lee los tres textos del libro (enero, el 1 de mayo y san Glinglin). Luego, sin mirarlos, completa.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "être encore tourné vers l'année [[précédente]]",
+            "es": "mirar todavía hacia el año anterior",
+            "por_que": "El año de antes, visto desde otro momento: *précédente*. Lección 14."
+          },
+          {
+            "n": "b",
+            "fr": "bien commencer l'[[an|année]] neuf",
+            "es": "empezar bien el año nuevo",
+            "por_que": "Expresión fija: *l'an neuf*. *Le Nouvel An* es la fiesta."
+          },
+          {
+            "n": "c",
+            "fr": "un symbole de lutte [[depuis]] 1889",
+            "es": "un símbolo de lucha desde 1889",
+            "por_que": "Un punto de partida, hasta hoy: *depuis*. Lección 16."
+          },
+          {
+            "n": "d",
+            "fr": "la [[journée]] de huit heures",
+            "es": "la jornada de ocho horas",
+            "por_que": "La duración: *journée*. Lección 13."
+          },
+          {
+            "n": "e",
+            "fr": "le 1er mai : [[ce jour-là]], on vend du muguet",
+            "es": "el 1 de mayo: ese día se vende muguete",
+            "por_que": "El mismo día del que se habla: *ce jour-là*. Lección 14."
+          },
+          {
+            "n": "f",
+            "fr": "jamais, ou [[à]] la saint-glinglin",
+            "es": "nunca, o el día de san Glinglin",
+            "por_que": "Un santo que no existe. Como *à la Saint-Jean, à Noël*."
+          },
+          {
+            "n": "g",
+            "fr": "remettre aux calendes [[grecques]]",
+            "es": "aplazar para siempre",
+            "por_que": "Las calendas eran romanas: los griegos no tenían."
+          },
+          {
+            "n": "h",
+            "fr": "à la semaine des quatre [[jeudis]]",
+            "es": "la semana de los cuatro jueves",
+            "por_que": "El jueves fue el día sin clase hasta 1972: ¡cuatro por semana sería un sueño!"
+          },
+          {
+            "n": "i",
+            "fr": "quand les poules [[auront]] des dents",
+            "es": "cuando las ranas críen pelo",
+            "por_que": "Después de *quand*, futuro, igual que después de *dès que*. Lección 17."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "local_cafe",
+        "titulo": "Exercice 3 : Les cafés",
+        "consigna": "Lee el texto en el libro y completa las expresiones de tiempo. Un detalle: el libro fecha el café Procope en 1723, pero la fecha más admitida de su fundación es 1686.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "goûter le café [[en]] 1669",
+            "es": "probar el café en 1669",
+            "por_que": "Un año: *en*. Lección 10."
+          },
+          {
+            "n": "b",
+            "fr": "plus de 700 cafés [[au]] XVIIIe siècle",
+            "es": "más de 700 cafés en el siglo XVIII",
+            "por_que": "Un siglo: *au*. Lección 10."
+          },
+          {
+            "n": "c",
+            "fr": "se réunir [[le|chaque]] jeudi…",
+            "es": "reunirse los jueves…",
+            "por_que": "Costumbre: *le jeudi*, como en el libro. Lección 11."
+          },
+          {
+            "n": "d",
+            "fr": "… à 5 heures [[de l'après-midi]]",
+            "es": "… a las cinco de la tarde",
+            "por_que": "Con una hora delante: *de l'*. Lección 11."
+          },
+          {
+            "n": "e",
+            "fr": "[[pendant|durant]] des semaines et des semaines",
+            "es": "durante semanas y semanas",
+            "por_que": "La acción continúa: *pendant*. Lección 15."
+          },
+          {
+            "n": "f",
+            "fr": "[[dans les]] années trente",
+            "es": "en los años treinta",
+            "por_que": "Una década: *dans les*. Lección 10."
+          },
+          {
+            "n": "g",
+            "fr": "[[au cours de|pendant|durant]] la Seconde Guerre mondiale",
+            "es": "durante la Segunda Guerra Mundial",
+            "por_que": "*Au cours de*, como en el libro. *Pendant* y *durant* también son correctos. Lección 10."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "coffee",
+        "titulo": "Exercice 4 : Savez-vous que… le café",
+        "consigna": "Lee el texto del libro sobre el primer café de Turquía y completa.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "ouvrir [[au]] XVe siècle",
+            "es": "abrir en el siglo XV",
+            "por_que": "Un siglo: *au*. Lección 10."
+          },
+          {
+            "n": "b",
+            "fr": "une loi turque de l'[[époque]]",
+            "es": "una ley turca de la época",
+            "por_que": "«De aquel tiempo»: *de l'époque*."
+          },
+          {
+            "n": "c",
+            "fr": "une dose quotidienne : une dose [[par|chaque]] jour",
+            "es": "una dosis diaria: una dosis al día",
+            "por_que": "Frecuencia: *par jour*. Lección 12."
+          }
+        ]
+      },
+      {
+        "tipo": "lectura",
+        "icono": "local_library",
+        "titulo": "Exercice 4 (suite) : Un mot d'Alphonse Allais",
+        "consigna": "",
+        "consigna_es": "",
+        "fr": "Le café est un breuvage qui fait dormir quand on n'en prend pas.",
+        "es": "El café es un brebaje que hace dormir cuando no se toma.",
+        "fuente": "Alphonse Allais (1854-1905), humorista normando. Toca la frase para oírla.",
+        "nota": [
+          "*Un breuvage* es una bebida, a menudo rara o con efectos especiales. La palabra corriente es *une boisson*.",
+          "*Quand* + presente expresa aquí una costumbre: «cada vez que».",
+          "*N'en*: el pronombre *en* reemplaza *du café*."
+        ]
+      }
+    ]
+  },
+  "test": {
+    "pagina": "52",
+    "puntos": 50,
+    "ejercicio": {
+      "tipo": "frases",
+      "icono": "quiz",
+      "titulo": "Sondage-test : 50 points",
+      "consigna": "Haz el test sin mirar las lecciones: 50 huecos, un punto cada uno. Abre el libro para leer las preguntas completas y pulsa el botón de verificar solo al final. Obtendrás tu nota y las lecciones que te conviene repasar. El test del libro no pregunta por la lección 14: la practicas en los ejercicios siguientes.",
+      "items": [
+        {
+          "n": "1a",
+          "leccion": 12,
+          "fr": "[[à quelle]] heure ?",
+          "es": "¿a qué hora?",
+          "por_que": "La hora va con *à*, también en la pregunta.",
+          "grupo": "Question 1 (6 points)"
+        },
+        {
+          "n": "1b",
+          "leccion": 12,
+          "fr": "[[en quelle]] saison ?",
+          "es": "¿en qué estación del año?",
+          "por_que": "*En été, en hiver*: la pregunta también lleva *en*."
+        },
+        {
+          "n": "1c",
+          "leccion": 10,
+          "fr": "en forme [[au]] printemps",
+          "es": "en forma en primavera",
+          "por_que": "La única estación con *au*."
+        },
+        {
+          "n": "1d",
+          "leccion": 10,
+          "fr": "ou [[en|l']] automne",
+          "es": "o en otoño",
+          "por_que": "*En* + estación. *L'automne*, sin preposición, también es posible."
+        },
+        {
+          "n": "1e",
+          "leccion": 11,
+          "fr": "plutôt [[le]] matin",
+          "es": "más bien por la mañana",
+          "por_que": "Costumbre: solo el artículo."
+        },
+        {
+          "n": "1f",
+          "leccion": 11,
+          "fr": "ou [[le]] soir",
+          "es": "o por la noche",
+          "por_que": "Costumbre: solo el artículo."
+        },
+        {
+          "n": "2a",
+          "leccion": 10,
+          "fr": "né(e) [[au]] XXe siècle",
+          "es": "nacido o nacida en el siglo XX",
+          "por_que": "Los siglos van con *au*.",
+          "grupo": "Question 2 (5 points)"
+        },
+        {
+          "n": "2b",
+          "leccion": 10,
+          "fr": "[[dans les]] années 60, 80, 90",
+          "es": "en los años 60, 80, 90",
+          "por_que": "Las décadas van con *dans les*."
+        },
+        {
+          "n": "2c",
+          "leccion": 13,
+          "fr": "en quelle [[année]] ?",
+          "es": "¿en qué año?",
+          "por_que": "Un año del calendario, sin número delante: *année*."
+        },
+        {
+          "n": "2d",
+          "leccion": 13,
+          "fr": "avoir soixante [[ans]]",
+          "es": "tener sesenta años",
+          "por_que": "Número exacto y edad: *ans*."
+        },
+        {
+          "n": "2e",
+          "leccion": 10,
+          "fr": "[[au cours des|dans les|durant les|pendant les|ces]] prochaines années",
+          "es": "en los próximos años",
+          "por_que": "*Au cours des* es la respuesta del solucionario. *Dans les, pendant les* y *ces prochaines années* también son correctos."
+        },
+        {
+          "n": "3a",
+          "leccion": 12,
+          "fr": "huit heures [[par|chaque]] nuit",
+          "es": "ocho horas cada noche",
+          "por_que": "Una cantidad y una frecuencia: *par*. *Chaque nuit* también es posible.",
+          "grupo": "Question 3 (3 points)"
+        },
+        {
+          "n": "3b",
+          "leccion": 11,
+          "fr": "après une heure [[du matin]]",
+          "es": "después de la una de la madrugada",
+          "por_que": "Con una hora delante: *du matin*."
+        },
+        {
+          "n": "3c",
+          "leccion": 11,
+          "fr": "la grasse matinée [[le|chaque]] dimanche matin",
+          "es": "levantarse tarde los domingos",
+          "por_que": "Costumbre: *le dimanche*. *Chaque dimanche* también es posible."
+        },
+        {
+          "n": "4a",
+          "leccion": 11,
+          "fr": "[[de]] huit heures…",
+          "es": "de ocho…",
+          "por_que": "Intervalo entre dos horas: *de… à*.",
+          "grupo": "Question 4 (5 points)"
+        },
+        {
+          "n": "4b",
+          "leccion": 11,
+          "fr": "… [[à|jusqu'à]] dix-huit heures",
+          "es": "… a dieciocho horas",
+          "por_que": "Intervalo entre dos horas: *de… à*. También *jusqu'à*."
+        },
+        {
+          "n": "4c",
+          "leccion": 12,
+          "fr": "sept jours [[sur]] sept",
+          "es": "siete días a la semana",
+          "por_que": "Una parte del total: *sur*."
+        },
+        {
+          "n": "4d",
+          "leccion": 11,
+          "fr": "[[du]] lundi…",
+          "es": "de lunes…",
+          "por_que": "Costumbre entre dos días: *du… au*."
+        },
+        {
+          "n": "4e",
+          "leccion": 11,
+          "fr": "… [[au]] vendredi",
+          "es": "… a viernes",
+          "por_que": "Costumbre entre dos días: *du… au*."
+        },
+        {
+          "n": "5a",
+          "leccion": 13,
+          "fr": "pendant combien d'[[années]] ?",
+          "es": "¿durante cuántos años?",
+          "por_que": "Después de *combien de*, *années*.",
+          "grupo": "Question 5 (3 points)"
+        },
+        {
+          "n": "5b",
+          "leccion": 13,
+          "fr": "[[une|la]] demi-…",
+          "es": "media…",
+          "por_que": "*Demi-journée* es femenino: *une* o *la*."
+        },
+        {
+          "n": "5c",
+          "leccion": 13,
+          "fr": "… demi-[[journée]]",
+          "es": "… media jornada",
+          "por_que": "Única excepción: *une demi-journée*, nunca con *jour*."
+        },
+        {
+          "n": "6a",
+          "leccion": 10,
+          "fr": "vivre [[dans le]] passé",
+          "es": "vivir en el pasado",
+          "por_que": "El tiempo real: *dans le passé*.",
+          "grupo": "Question 6 (5 points)"
+        },
+        {
+          "n": "6b",
+          "leccion": 10,
+          "fr": "[[au]] Moyen Âge",
+          "es": "en la Edad Media",
+          "por_que": "Masculino: *au*."
+        },
+        {
+          "n": "6c",
+          "leccion": 10,
+          "fr": "[[dans l'|pendant l'|durant l']]Antiquité",
+          "es": "en la Antigüedad",
+          "por_que": "La excepción: *dans l'Antiquité*. *Pendant* y *durant* también son posibles."
+        },
+        {
+          "n": "6d",
+          "leccion": 10,
+          "fr": "[[à la|pendant la|durant la]] Renaissance",
+          "es": "en el Renacimiento",
+          "por_que": "Femenino: *à la*. *Pendant* y *durant* también son posibles."
+        },
+        {
+          "n": "6e",
+          "leccion": 12,
+          "fr": "[[à l']]époque préhistorique",
+          "es": "en la época prehistórica",
+          "por_que": "*À l'époque*, igual que en la pregunta *à quelle époque ?*"
+        },
+        {
+          "n": "7a",
+          "leccion": 11,
+          "fr": "réserver longtemps [[à l'|d']]avance",
+          "es": "reservar con mucha antelación",
+          "por_que": "Con anticipación: *à l'avance*. Con una duración delante, también *d'avance*.",
+          "grupo": "Question 7 (5 points)"
+        },
+        {
+          "n": "7b",
+          "leccion": 11,
+          "fr": "arriver [[en]] avance",
+          "es": "llegar antes de tiempo",
+          "por_que": "Antes de lo previsto: *en avance*."
+        },
+        {
+          "n": "7c",
+          "leccion": 11,
+          "fr": "ou [[en]] retard",
+          "es": "o llegar tarde",
+          "por_que": "Después de lo previsto: *en retard*."
+        },
+        {
+          "n": "7d",
+          "leccion": 15,
+          "fr": "ce matin, vous [[avez mis|avez pris]] combien de temps…",
+          "es": "esta mañana, ¿cuánto ha tardado…",
+          "por_que": "El tiempo necesario: *mettre*, en pasado. *Prendre* también se usa."
+        },
+        {
+          "n": "7e",
+          "leccion": 15,
+          "fr": "… [[pour]] vous préparer ?",
+          "es": "… en arreglarse?",
+          "por_que": "*Mettre du temps pour* + infinitivo."
+        },
+        {
+          "n": "8a",
+          "leccion": 12,
+          "fr": "trois fois [[par]] jour",
+          "es": "tres veces al día",
+          "por_que": "Cuántas veces: *fois par*.",
+          "grupo": "Question 8 (5 points)"
+        },
+        {
+          "n": "8b",
+          "leccion": 12,
+          "fr": "[[tous]] les mois ?",
+          "es": "¿todos los meses?",
+          "por_que": "*Mois* es masculino plural: *tous les*."
+        },
+        {
+          "n": "8c",
+          "leccion": 12,
+          "fr": "[[tous les]] deux mois ?",
+          "es": "¿cada dos meses?",
+          "por_que": "Con un número: *tous les*, nunca *chaque*."
+        },
+        {
+          "n": "8d",
+          "leccion": 16,
+          "fr": "ne plus voir le dentiste [[depuis]] combien de temps ?",
+          "es": "¿cuánto hace que no va al dentista?",
+          "por_que": "La ausencia continúa: *depuis*."
+        },
+        {
+          "n": "8e",
+          "leccion": 16,
+          "fr": "il y a [[combien de temps que|longtemps que]] vous avez votre permis ?",
+          "es": "¿cuánto hace que tiene el carné?, ¿hace mucho?",
+          "por_que": "*Il y a… que*, con la duración en el centro."
+        },
+        {
+          "n": "9a",
+          "leccion": 17,
+          "fr": "attacher sa ceinture [[dès que|aussitôt que|sitôt que]] l'on monte",
+          "es": "abrocharse el cinturón en cuanto se sube",
+          "por_que": "«En cuanto»: *dès que*.",
+          "grupo": "Question 9 (3 points)"
+        },
+        {
+          "n": "9b",
+          "leccion": 17,
+          "fr": "freiner [[dès que|aussitôt que|sitôt que]] l'on voit un radar",
+          "es": "frenar en cuanto se ve un radar",
+          "por_que": "Dos hechos casi simultáneos: *dès que*."
+        },
+        {
+          "n": "9c",
+          "leccion": 11,
+          "fr": "conduire et téléphoner [[en]] même temps",
+          "es": "conducir y hablar por teléfono al mismo tiempo",
+          "por_que": "*En même temps*, sin artículo."
+        },
+        {
+          "n": "10a",
+          "leccion": 10,
+          "fr": "des vacances [[en|l']] été",
+          "es": "vacaciones en verano",
+          "por_que": "*En été*. *L'été*, sin preposición, también es posible.",
+          "grupo": "Question 10 (4 points)"
+        },
+        {
+          "n": "10b",
+          "leccion": 10,
+          "fr": "[[l']]été dernier",
+          "es": "el verano pasado",
+          "por_que": "Con *dernier*, solo el artículo."
+        },
+        {
+          "n": "10c",
+          "leccion": 13,
+          "fr": "une fois par [[an]]",
+          "es": "una vez al año",
+          "por_que": "Frecuencia: *par an*."
+        },
+        {
+          "n": "10d",
+          "leccion": 15,
+          "fr": "partir [[pour]] de longs week-ends",
+          "es": "irse de puente",
+          "por_que": "Una duración prevista: *pour*."
+        },
+        {
+          "n": "11a",
+          "leccion": 16,
+          "fr": "étudier le français [[depuis]] combien de temps ?",
+          "es": "¿cuánto lleva estudiando francés?",
+          "por_que": "La situación continúa: *depuis*.",
+          "grupo": "Question 11 (4 points)"
+        },
+        {
+          "n": "11b",
+          "leccion": 12,
+          "fr": "un cours [[chaque]] jour ?",
+          "es": "¿una clase cada día?",
+          "por_que": "Singular, sin artículo: *chaque*."
+        },
+        {
+          "n": "11c",
+          "leccion": 12,
+          "fr": "[[tous les]] deux jours ?",
+          "es": "¿cada dos días?",
+          "por_que": "Con un número: *tous les*."
+        },
+        {
+          "n": "11d",
+          "leccion": 12,
+          "fr": "combien d'heures [[par|chaque]] semaine ?",
+          "es": "¿cuántas horas a la semana?",
+          "por_que": "Una cantidad y una frecuencia: *par*. *Chaque semaine* también es posible."
+        },
+        {
+          "n": "12a",
+          "leccion": 15,
+          "fr": "tout finir [[en]] combien de temps ?",
+          "es": "¿en cuánto tiempo lo ha terminado todo?",
+          "por_que": "El tiempo que costó un resultado: *en*.",
+          "grupo": "Question 12 (2 points)"
+        },
+        {
+          "n": "12b",
+          "leccion": 17,
+          "fr": "avoir [[de la]] peine à répondre",
+          "es": "tener dificultades para responder",
+          "por_que": "La dificultad: *de la peine à*."
+        }
+      ]
+    }
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "checklist",
+        "titulo": "Exercice 1 : Chassez l'erreur",
+        "consigna": "Choisissez l'option correcte. Chaque phrase cache un piège d'une des huit leçons.",
+        "consigna_es": "Elige la opción correcta. Cada frase esconde una trampa de una de las ocho lecciones.",
+        "items": [
+          {
+            "fr": "Les cerisiers fleurissent [[au]] printemps.",
+            "es": "Los cerezos florecen en primavera.",
+            "por_que": "La única estación con *au*. Lección 10.",
+            "opciones": "en / au"
+          },
+          {
+            "fr": "Mes parents se sont connus [[dans les]] années soixante.",
+            "es": "Mis padres se conocieron en los años sesenta.",
+            "por_que": "Una década: *dans les*. Lección 10.",
+            "opciones": "en les / dans les"
+          },
+          {
+            "fr": "L'avion décolle à six heures [[du]] matin.",
+            "es": "El avión despega a las seis de la mañana.",
+            "por_que": "Con una hora delante: *du matin*. Lección 11.",
+            "opciones": "de la / du"
+          },
+          {
+            "fr": "Ils ont répondu tous les deux [[en]] même temps.",
+            "es": "Los dos respondieron al mismo tiempo.",
+            "por_que": "*En même temps*, sin artículo. Lección 11.",
+            "opciones": "au / en"
+          },
+          {
+            "fr": "Il faut prendre ce sirop [[toutes les]] quatre heures.",
+            "es": "Hay que tomar este jarabe cada cuatro horas.",
+            "por_que": "Con un número, nunca *chaque*. Lección 12.",
+            "opciones": "chaque / toutes les"
+          },
+          {
+            "fr": "Elle travaille un samedi [[sur]] deux.",
+            "es": "Trabaja un sábado de cada dos.",
+            "por_que": "Una parte del total: *sur*. Lección 12.",
+            "opciones": "de / sur"
+          },
+          {
+            "fr": "Nous avons vécu à Dakar pendant quelques [[années]].",
+            "es": "Vivimos en Dakar durante unos años.",
+            "por_que": "Sin número exacto: *années*. Lección 13.",
+            "opciones": "ans / années"
+          },
+          {
+            "fr": "Merci pour cette belle [[journée]] !",
+            "es": "¡Gracias por este día tan bonito!",
+            "por_que": "Con un adjetivo que la describe: *journée*. Lección 13.",
+            "opciones": "jour / journée"
+          },
+          {
+            "fr": "Il est arrivé un lundi et il est reparti [[le lendemain]].",
+            "es": "Llegó un lunes y se fue al día siguiente.",
+            "por_que": "Contado desde otro día: *le lendemain*. Lección 14.",
+            "opciones": "demain / le lendemain"
+          },
+          {
+            "fr": "J'ai connu Rosa en 1998. [[Cette année-là]], je vivais à Metz.",
+            "es": "Conocí a Rosa en 1998. Aquel año vivía en Metz.",
+            "por_que": "Un año del pasado: *-là*. Lección 14.",
+            "opciones": "Cette année / Cette année-là"
+          },
+          {
+            "fr": "Dépêche-toi, le film commence [[dans]] dix minutes !",
+            "es": "¡Date prisa, la película empieza dentro de diez minutos!",
+            "por_que": "Un momento futuro: *dans*. Lección 15.",
+            "opciones": "en / dans"
+          },
+          {
+            "fr": "J'ai lu ce roman [[en]] une nuit, sans m'arrêter.",
+            "es": "Leí esta novela en una noche, sin parar.",
+            "por_que": "El tiempo que costó: *en*. Lección 15.",
+            "opciones": "dans / en"
+          },
+          {
+            "fr": "Nous habitons à Nantes [[depuis]] six ans.",
+            "es": "Vivimos en Nantes desde hace seis años.",
+            "por_que": "Presente: la situación sigue. Lección 16.",
+            "opciones": "il y a / depuis"
+          },
+          {
+            "fr": "Ça fait longtemps que je [[n'ai pas mangé]] d'huîtres.",
+            "es": "Hace mucho que no como ostras.",
+            "por_que": "Se cuenta el tiempo sin hacerlo: negación. Lección 16.",
+            "opciones": "ai mangé / n'ai pas mangé"
+          },
+          {
+            "fr": "Dès que tu [[auras]] une minute, viens me voir.",
+            "es": "En cuanto tengas un minuto, ven a verme.",
+            "por_que": "Futuro, nunca subjuntivo. Lección 17.",
+            "opciones": "aies / auras"
+          },
+          {
+            "fr": "Il était [[à peine]] huit heures et la salle était déjà pleine.",
+            "es": "Apenas eran las ocho y la sala ya estaba llena.",
+            "por_que": "Muy poco: *à peine*. Lección 17.",
+            "opciones": "de la peine / à peine"
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "schedule",
+        "titulo": "Exercice 2 : Le train de 7 h 12",
+        "consigna": "Complétez avec : **à peine, ce jour-là, chaque, dans, depuis, dès que, en, en avance, fin, il y a, la veille, pendant**.",
+        "consigna_es": "Completa el relato con las expresiones propuestas. Cada una se usa una sola vez.",
+        "fr": "Camille vend des fleurs au marché d'Arras [[depuis]] dix ans. [[Chaque]] dimanche, elle prend le train de 7 h 12. [[Il y a]] un an, pourtant, rien ne s'est passé comme prévu. [[La veille]], elle avait réglé son réveil pour six heures et demie, comme d'habitude. [[Ce jour-là]], tout semblait donc normal : elle s'est préparée [[en]] dix minutes, puis elle a couru jusqu'à la gare. [[À peine]] était-elle arrivée sur le quai qu'elle a vu la grande horloge : six heures cinq ! Pour une fois, elle était [[en avance]]. Elle a attendu [[pendant]] une demi-heure, seule avec un pigeon. [[Dès que]] le café de la gare a ouvert, elle est entrée et elle a commandé un chocolat. « C'est normal, [[fin|en]] octobre, a dit le serveur en riant. Cette nuit, on est passé à l'heure d'hiver ! » Ils ont parlé si longtemps que Camille a manqué son train. [[Dans]] un mois, ils se marient. À sept heures douze, bien sûr.",
+        "es": "Camille vende flores en el mercado de Arrás desde hace diez años. Cada domingo toma el tren de las 7:12. Hace un año, sin embargo, nada salió como estaba previsto. La víspera había puesto el despertador a las seis y media, como de costumbre. Así que aquel día todo parecía normal: se arregló en diez minutos y corrió hasta la estación. Apenas había llegado al andén cuando vio el gran reloj: ¡las seis y cinco! Por una vez, llegaba antes de tiempo. Esperó durante media hora, sola con una paloma. En cuanto abrió el café de la estación, entró y pidió un chocolate. «Es normal a finales de octubre —dijo el camarero, riendo—. ¡Esta noche hemos pasado al horario de invierno!». Hablaron tanto tiempo que Camille perdió el tren. Dentro de un mes se casan. A las siete y doce, por supuesto.",
+        "por_que": [
+          "Una situación que sigue, en presente: *depuis*. Lección 16.",
+          "Singular, sin artículo: *chaque*. Lección 12.",
+          "Un hecho del pasado: *il y a*. Lección 16.",
+          "El día anterior, en un relato: *la veille*. Lección 14.",
+          "El mismo día del que se habla: *ce jour-là*. Lección 14.",
+          "El tiempo que costó: *en*. Lección 15.",
+          "Al principio de la frase, con inversión y *que*: *à peine*. Lección 17.",
+          "Antes de lo previsto: *en avance*. Lección 11.",
+          "La acción continúa: *pendant*. Lección 15.",
+          "«En cuanto»: *dès que*. Lección 17.",
+          "A finales de mes: *fin octobre*, sin preposición. Lección 10.",
+          "Un momento futuro: *dans*. Lección 15."
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "poll",
+        "titulo": "Exercice 3 : Répondez au sondage",
+        "fr": "Répondez maintenant pour de vrai aux questions du test : à quel moment êtes-vous en forme, combien de temps dormez-vous, êtes-vous souvent en retard, depuis combien de temps étudiez-vous le français ? Puis posez trois questions à quelqu'un.",
+        "es": "Responda ahora de verdad a las preguntas del test: ¿en qué momento está en forma, cuánto duerme, llega tarde a menudo, cuánto lleva estudiando francés? Después, haga tres preguntas a otra persona.",
+        "ayuda": "Rédigez ici vos réponses et vos trois questions...",
+        "modelo_fr": "Je suis né **en** hiver, à trois heures **du matin**, et je suis pourtant plus en forme **le** soir. Je travaille **du** lundi **au** vendredi, **de** neuf heures **à** dix-sept heures. **Le** dimanche, je fais la grasse matinée. J'arrive toujours **en** avance, car je me prépare **en** un quart d'heure. J'étudie le français **depuis** quatre ans et j'ai deux cours **par** semaine. **Dès que** j'aurai des vacances, je partirai à Lyon **pour** dix jours. Et vous, **en quelle** saison préférez-vous voyager ? Allez-vous au cinéma **tous les** mois ? **Il y a combien de temps que** vous n'avez pas écrit de lettre ?",
+        "modelo_es": "Nací en invierno, a las tres de la madrugada, y sin embargo estoy más en forma por la noche. Trabajo de lunes a viernes, de nueve a cinco. Los domingos me levanto tarde. Siempre llego antes de tiempo, porque me arreglo en un cuarto de hora. Estudio francés desde hace cuatro años y tengo dos clases por semana. En cuanto tenga vacaciones, me iré a Lyon por diez días. Y usted, ¿en qué estación prefiere viajar? ¿Va al cine todos los meses? ¿Cuánto hace que no escribe una carta?"
+      }
+    ]
+  }
+}
