@@ -90,7 +90,7 @@ const contraste = () => {
           const v = quitar(a);
           if (v === a || todas.includes(v)) continue;
           o.n++;
-          const exigida = /(^|[ '-])(à|là|où|dès|sûr|dû)(?=$|[ '-])|ée?s?(?=$|[ '-])/.test(a);
+          const exigida = /(^|[ '-])(à|[Ll]à|[Oo]ù|[Dd]ès|[Ss]ûr|[Dd]û)(?=$|[ '-])|ée?s?(?=$|[ '-])/.test(a);
           i.value = v; i.dispatchEvent(new Event('input', { bubbles: true })); checkExercise(i.closest('.exercise-block').id);
           const nota = i.nextElementSibling;
           if (i.classList.contains('is-correct') === exigida || !nota || !nota.matches('.accent-note')) o.mal.push(v);
