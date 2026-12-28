@@ -9,7 +9,7 @@ Leçons interactives sur la durée, la simultanéité, la fréquence et la chron
 | **12** | **CHAQUE jour, TOUS les jours, TOUS les trois jours** | [`12-chaque-jour-tous-les-jours-tous-les-trois-jours.html`](12-chaque-jour-tous-les-jours-tous-les-trois-jours/12-chaque-jour-tous-les-jours-tous-les-trois-jours.html) | — | ✅ Prêt |
 | **13** | **AN / ANNÉE, JOUR / JOURNÉE** | [`13-an-annee-jour-journee.html`](13-an-annee-jour-journee/13-an-annee-jour-journee.html) | — | ✅ Prêt |
 | **14** | **Ce JOUR-LÀ, la VEILLE, le LENDEMAIN** | [`14-ce-jour-la-la-veille-le-lendemain.html`](14-ce-jour-la-la-veille-le-lendemain/14-ce-jour-la-la-veille-le-lendemain.html) | — | ✅ Prêt |
-| **15** | PENDANT, EN, DANS, POUR | *À venir* | — | ⏳ Planifié |
+| **15** | **PENDANT, EN, DANS, POUR** | [`15-pendant-en-dans-pour.html`](15-pendant-en-dans-pour/15-pendant-en-dans-pour.html) | — | ✅ Prêt |
 | **16** | IL Y A, DEPUIS, ÇA FAIT que | *À venir* | — | ⏳ Planifié |
 | **17** | DÈS, DEPUIS, AUSSITÔT, À PEINE | *À venir* | — | ⏳ Planifié |
 | **✦** | Récréation n° 2 & Sondage-test n° 2 | *À venir* | — | ⏳ Planifié |

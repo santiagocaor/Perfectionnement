@@ -1,0 +1,1080 @@
+{
+  "id": "b-06",
+  "subtitulo_es": "Expresar la duración (*pendant, en, pour*), el momento futuro (*dans*) y el tiempo que cuesta algo (*mettre, passer, falloir*)",
+  "minutos": 45,
+  "tags": [
+    "durée",
+    "pendant",
+    "en",
+    "dans",
+    "dans les",
+    "pour",
+    "mettre à",
+    "mettre pour",
+    "passer à",
+    "il m'a fallu",
+    "ça m'a pris",
+    "ça m'a demandé",
+    "action continue",
+    "résultat",
+    "délai"
+  ],
+  "tachados": [
+    {
+      "libro": "Ils ont fait 8 km pendant 2 h",
+      "patrones": [
+        "km pendant",
+        "kilomètres pendant"
+      ]
+    },
+    {
+      "libro": "Il a eu 2 bronchites pendant 3 mois",
+      "patrones": [
+        "bronchites pendant"
+      ]
+    }
+  ],
+  "intro": [
+    "«Vuelvo **en** dos horas» y «lo terminé **en** dos horas». En español, la misma palabra. En francés, dos ideas distintas: *je reviens dans deux heures* dice **cuándo**, y *je l'ai fini en deux heures* dice **cuánto tiempo costó**. Si las confundes, dices que tu viaje de vuelta dura dos horas.",
+    "«Por» también engaña: «trabajé por tres horas» es *pendant trois heures*, pero «un contrato por tres meses» es *pour trois mois*. Lo que decide es el verbo: ¿dura, llega a un resultado o fija un plazo?"
+  ],
+  "regla": {
+    "titulo": "Las 4 preguntas que resuelven la duda",
+    "puntos": [
+      "**¿La acción continúa y continúa?** *Pendant*: *il a marché pendant trois heures*.",
+      "**¿Hay un resultado, y dices cuánto costó?** *En*: *il a traversé la ville en trois heures*.",
+      "**¿Es un momento futuro, contado desde ahora?** *Dans*: *je pars dans trois jours*.",
+      "**¿Es una duración prevista de antemano?** *Pour*: *je pars pour trois jours*."
+    ]
+  },
+  "contraste_raiz": {
+    "texto": "El mismo «en» y el mismo «por» del español, dos soluciones cada uno:",
+    "pares": [
+      {
+        "es": "Vuelvo **en** una hora.",
+        "fr": "Je reviens **dans** une heure."
+      },
+      {
+        "es": "Lo arreglé **en** una hora.",
+        "fr": "Je l'ai réparé **en** une heure."
+      },
+      {
+        "es": "Esperé **por** una hora.",
+        "fr": "J'ai attendu **pendant** une heure."
+      },
+      {
+        "es": "Me contrataron **por** un año.",
+        "fr": "On m'a embauché **pour** un an."
+      }
+    ]
+  },
+  "tabla": [
+    {
+      "caso": "La acción se desarrolla",
+      "estructura": "pendant",
+      "color": 1,
+      "criterio": "Verbos que duran: *marcher, voyager, réfléchir, attendre*",
+      "fr": "Nous avons bavardé **pendant** deux heures.",
+      "es": "Charlamos durante dos horas."
+    },
+    {
+      "caso": "La acción llega a un resultado",
+      "estructura": "en",
+      "color": 2,
+      "criterio": "Verbos que acaban: *trouver, obtenir, finir*. = *mettre deux heures pour*",
+      "fr": "Elle a trouvé un emploi **en** deux semaines.",
+      "es": "Encontró empleo en dos semanas."
+    },
+    {
+      "caso": "Dos cantidades relacionadas",
+      "estructura": "en",
+      "color": 2,
+      "criterio": "Tantos kilómetros, páginas o kilos en tanto tiempo. *Pendant* es imposible",
+      "fr": "Il a lu quatre livres **en** un mois.",
+      "es": "Leyó cuatro libros en un mes."
+    },
+    {
+      "caso": "Sin preposición",
+      "estructura": "(pendant)",
+      "color": 1,
+      "criterio": "Se puede quitar delante de un número: *il a dormi huit heures*",
+      "fr": "J'ai travaillé dix jours sans pause.",
+      "es": "Trabajé diez días sin descanso.",
+      "audio": "pendant"
+    },
+    {
+      "caso": "Con negación",
+      "estructura": "ne… pas pendant",
+      "color": 1,
+      "criterio": "Aquí *pendant* es obligatorio",
+      "fr": "Il n'a pas plu **pendant** deux mois.",
+      "es": "No llovió durante dos meses."
+    },
+    {
+      "caso": "Un momento futuro",
+      "estructura": "dans",
+      "color": 2,
+      "criterio": "Contado desde ahora. No antes de esa fecha",
+      "fr": "Le film commence **dans** dix minutes.",
+      "es": "La película empieza en diez minutos."
+    },
+    {
+      "caso": "Un plazo máximo",
+      "estructura": "dans les",
+      "color": 2,
+      "criterio": "El periodo que empieza ahora: en cualquier momento antes del final",
+      "fr": "Répondez **dans les** trois jours.",
+      "es": "Responda en un plazo de tres días."
+    },
+    {
+      "caso": "Una duración prevista",
+      "estructura": "pour",
+      "color": 1,
+      "criterio": "Verbos puntuales: *partir, s'engager, louer*. Contratos, viajes, préstamos",
+      "fr": "Elle est partie **pour** un mois.",
+      "es": "Se fue por un mes."
+    },
+    {
+      "caso": "El tiempo que cuesta lograrlo",
+      "estructura": "mettre… à",
+      "color": 2,
+      "criterio": "Importa el resultado. = *pour arriver à*",
+      "fr": "J'ai **mis** une heure **à** m'endormir.",
+      "es": "Tardé una hora en dormirme.",
+      "audio": "mettre une heure à"
+    },
+    {
+      "caso": "El tiempo del proceso",
+      "estructura": "mettre… pour",
+      "color": 2,
+      "criterio": "Es la forma habitual con *combien*",
+      "fr": "Tu as **mis** combien de temps **pour** venir ?",
+      "es": "¿Cuánto tardaste en venir?",
+      "audio": "mettre combien de temps pour"
+    },
+    {
+      "caso": "En qué se fue el tiempo",
+      "estructura": "passer… à",
+      "color": 1,
+      "criterio": "Siempre *à* + infinitivo",
+      "fr": "Il a **passé** la nuit **à** réviser.",
+      "es": "Se pasó la noche repasando.",
+      "audio": "passer la nuit à"
+    },
+    {
+      "caso": "El tiempo necesario",
+      "estructura": "il m'a fallu",
+      "color": 2,
+      "criterio": "Impersonal: solo existe con *il*. *Il faut, il faudra, il a fallu*",
+      "fr": "**Il m'a fallu** un an pour l'oublier.",
+      "es": "Necesité un año para olvidarlo."
+    },
+    {
+      "caso": "El tiempo que toma algo",
+      "estructura": "ça m'a pris",
+      "color": 2,
+      "criterio": "También *ça m'a demandé*",
+      "fr": "**Ça m'a pris** toute la matinée.",
+      "es": "Me llevó toda la mañana.",
+      "audio": "ça m'a pris, ça m'a demandé"
+    }
+  ],
+  "modulos": [
+    {
+      "titulo": "*Pendant* vs. *En*",
+      "grupos": [
+        {
+          "idea": "__Pendant__: ves la acción por dentro.",
+          "ejemplos": [
+            {
+              "fr": "J'ai cherché mes clés **pendant** une heure.",
+              "es": "Busqué mis llaves durante una hora.",
+              "nota": "Buscar, buscar y buscar."
+            }
+          ]
+        },
+        {
+          "idea": "__En__: ves la acción terminada.",
+          "ejemplos": [
+            {
+              "fr": "J'ai retrouvé mes clés **en** une minute.",
+              "es": "Encontré mis llaves en un minuto.",
+              "nota": "Resultado."
+            },
+            {
+              "fr": "Il s'est habillé **en** cinq minutes.",
+              "es": "Se vistió en cinco minutos.",
+              "nota": "Ya está vestido."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*En* vs. *Dans*",
+      "grupos": [
+        {
+          "idea": "__En__: cuánto tiempo cuesta.",
+          "ejemplos": [
+            {
+              "fr": "Je peux finir ce rapport **en** deux jours.",
+              "es": "Puedo terminar este informe en dos días.",
+              "nota": "Trabajo dos días en él."
+            }
+          ]
+        },
+        {
+          "idea": "__Dans__: cuándo empieza u ocurre.",
+          "ejemplos": [
+            {
+              "fr": "Je finirai ce rapport **dans** deux jours.",
+              "es": "Terminaré este informe dentro de dos días.",
+              "nota": "Hoy es lunes: lo termino el miércoles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Dans* vs. *Dans les*",
+      "grupos": [
+        {
+          "idea": "__Dans__: una fecha.",
+          "ejemplos": [
+            {
+              "fr": "Le plombier passe **dans** trois jours.",
+              "es": "El fontanero viene dentro de tres días.",
+              "nota": "Ni antes ni mucho después."
+            }
+          ]
+        },
+        {
+          "idea": "__Dans les__: un plazo.",
+          "ejemplos": [
+            {
+              "fr": "Le plombier passe **dans les** trois jours.",
+              "es": "El fontanero viene en los próximos tres días.",
+              "nota": "Quizá mañana mismo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Pendant* vs. *Pour*",
+      "grupos": [
+        {
+          "idea": "__Pendant__: lo que duró de verdad.",
+          "ejemplos": [
+            {
+              "fr": "J'ai habité à Oslo **pendant** deux ans.",
+              "es": "Viví en Oslo dos años.",
+              "nota": "*Habiter* dura."
+            }
+          ]
+        },
+        {
+          "idea": "__Pour__: lo que estaba previsto.",
+          "ejemplos": [
+            {
+              "fr": "Je suis parti à Oslo **pour** deux ans.",
+              "es": "Me fui a Oslo por dos años.",
+              "nota": "*Partir* es un instante; los dos años son el plan."
+            },
+            {
+              "fr": "Finalement, je suis resté **pendant** dix ans !",
+              "es": "¡Al final me quedé diez años!",
+              "nota": "La realidad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Mettre* vs. *Passer*",
+      "grupos": [
+        {
+          "idea": "__Mettre__: el tiempo necesario para conseguir algo.",
+          "ejemplos": [
+            {
+              "fr": "Elle a **mis** deux heures **à** ouvrir ce meuble.",
+              "es": "Tardó dos horas en abrir este mueble.",
+              "nota": "Al final lo consiguió."
+            }
+          ]
+        },
+        {
+          "idea": "__Passer__: cómo se ocupó el tiempo.",
+          "ejemplos": [
+            {
+              "fr": "Elle a **passé** deux heures **à** regarder la mer.",
+              "es": "Se pasó dos horas mirando el mar.",
+              "nota": "No hay resultado."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Il m'a fallu* vs. *Ça m'a pris*",
+      "grupos": [
+        {
+          "idea": "__Il m'a fallu__: con *il* impersonal.",
+          "ejemplos": [
+            {
+              "fr": "**Il nous a fallu** trois jours pour tout repeindre.",
+              "es": "Necesitamos tres días para volver a pintarlo todo.",
+              "nota": "La persona va en el pronombre: *nous*."
+            }
+          ]
+        },
+        {
+          "idea": "__Ça m'a pris__: con *ça*, más corriente al hablar.",
+          "ejemplos": [
+            {
+              "fr": "**Ça nous a pris** trois jours.",
+              "es": "Nos llevó tres días.",
+              "nota": "*Ça nous a demandé* insiste en el esfuerzo."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pares": [
+    {
+      "titulo": "Duración vs. Resultado",
+      "a": {
+        "fr": "Il s'est entraîné **pendant** un an.",
+        "es": "Se entrenó durante un año.",
+        "nota": "actividad"
+      },
+      "b": {
+        "fr": "Il est devenu champion **en** un an.",
+        "es": "Se hizo campeón en un año.",
+        "nota": "resultado"
+      }
+    },
+    {
+      "titulo": "Firmar vs. Vivir",
+      "a": {
+        "fr": "J'ai loué ce studio **pour** six mois.",
+        "es": "Alquilé este estudio por seis meses.",
+        "nota": "firmé el contrato"
+      },
+      "b": {
+        "fr": "J'ai loué ce studio **pendant** six mois.",
+        "es": "Tuve alquilado este estudio seis meses.",
+        "nota": "viví en él"
+      }
+    },
+    {
+      "titulo": "Tiempo necesario vs. Fecha",
+      "a": {
+        "fr": "Nous traversons le désert **en** deux jours.",
+        "es": "Cruzamos el desierto en dos días.",
+        "nota": "el viaje dura dos días"
+      },
+      "b": {
+        "fr": "Nous traversons le désert **dans** deux jours.",
+        "es": "Cruzamos el desierto dentro de dos días.",
+        "nota": "salimos pasado mañana"
+      }
+    },
+    {
+      "titulo": "Duración prevista vs. Fecha",
+      "a": {
+        "fr": "Ils partent **pour** une semaine.",
+        "es": "Se van por una semana.",
+        "nota": "vuelven a los siete días"
+      },
+      "b": {
+        "fr": "Ils partent **dans** une semaine.",
+        "es": "Se van dentro de una semana.",
+        "nota": "salen a los siete días"
+      }
+    }
+  ],
+  "extra": [
+    {
+      "fr": "Votre commande arrivera **dans les** quarante-huit heures.",
+      "es": "Su pedido llegará en un plazo de cuarenta y ocho horas.",
+      "nota": "mensajería"
+    },
+    {
+      "fr": "Le projet a été réalisé **en** six mois par quatre personnes.",
+      "es": "El proyecto fue realizado en seis meses por cuatro personas.",
+      "nota": "informe"
+    },
+    {
+      "fr": "J'en ai **pour** cinq minutes, attends-moi !",
+      "es": "Termino en cinco minutos, ¡espérame!",
+      "nota": "conversación"
+    },
+    {
+      "fr": "Prenez ce sirop **pendant** une semaine.",
+      "es": "Tome este jarabe durante una semana.",
+      "nota": "médico"
+    }
+  ],
+  "alertas": [
+    {
+      "titulo": "Usar *pendant* con dos cantidades",
+      "mal": [
+        "Ils ont fait 8 km pendant 2 h.",
+        "Elle a eu 2 bronchites pendant 3 mois."
+      ],
+      "bien": "Ils ont fait huit kilomètres en deux heures.",
+      "es": "Hicieron ocho kilómetros en dos horas.",
+      "por_que": "Si relacionas una cantidad con un tiempo, solo *en*."
+    },
+    {
+      "titulo": "Traducir «vuelvo en dos horas» con *en*",
+      "mal": [
+        "Attends-moi, je reviens en deux heures."
+      ],
+      "bien": "Attends-moi, je reviens dans deux heures.",
+      "es": "Espérame, vuelvo en dos horas.",
+      "por_que": "Un momento futuro pide *dans*. *En deux heures* sería lo que dura el camino."
+    },
+    {
+      "titulo": "Traducir «por» con *pour* en una actividad",
+      "mal": [
+        "J'ai étudié le piano pour dix ans."
+      ],
+      "bien": "J'ai étudié le piano pendant dix ans.",
+      "es": "Estudié piano por diez años.",
+      "por_que": "*Étudier* dura: *pendant*. *Pour* solo cuando la duración se fija de antemano."
+    },
+    {
+      "titulo": "Decir *tarder* por «tardar»",
+      "mal": [
+        "J'ai tardé deux heures à venir."
+      ],
+      "bien": "J'ai mis deux heures pour venir.",
+      "es": "Tardé dos horas en venir.",
+      "por_que": "Para medir el tiempo, *mettre*. *Tarder* existe, pero significa «demorarse»: *ne tarde pas !*"
+    },
+    {
+      "titulo": "Usar *en* después de *mettre*",
+      "mal": [
+        "J'ai mis une heure en trouver l'adresse."
+      ],
+      "bien": "J'ai mis une heure à trouver l'adresse.",
+      "es": "Tardé una hora en encontrar la dirección.",
+      "por_que": "«Tardar en» es *mettre… à* o *mettre… pour*."
+    },
+    {
+      "titulo": "Poner un gerundio después de *passer*",
+      "mal": [
+        "Il passe ses journées jouant aux cartes."
+      ],
+      "bien": "Il passe ses journées à jouer aux cartes.",
+      "es": "Se pasa los días jugando a las cartas.",
+      "por_que": "«Pasar el día haciendo» es *passer la journée à faire*, con infinitivo."
+    },
+    {
+      "titulo": "Conjugar *falloir* con *je*",
+      "mal": [
+        "J'ai fallu trois jours pour finir."
+      ],
+      "bien": "Il m'a fallu trois jours pour finir.",
+      "es": "Necesité tres días para terminar.",
+      "por_que": "*Falloir* solo tiene la persona *il*. Tú apareces en *me, te, lui, nous*."
+    }
+  ],
+  "fonetica": {
+    "titulo": "Alerta fonética: *en*, *dans*, *pendant*",
+    "intro": "*En*, *dans* y las dos sílabas de *pendant* tienen la misma vocal nasal, [ɑ̃]. Delante de vocal aparecen los enlaces.",
+    "items": [
+      {
+        "texto": "Pendant deux ans",
+        "ipa": "[pɑ̃dɑ̃ dø‿zɑ̃]",
+        "es": "durante dos años",
+        "nota": "La *t* final de *pendant* no suena aquí."
+      },
+      {
+        "texto": "En une heure",
+        "ipa": "[ɑ̃‿nyn œʁ]",
+        "es": "en una hora",
+        "nota": "La *n* de *en* suena delante de vocal."
+      },
+      {
+        "texto": "En trois heures",
+        "ipa": "[ɑ̃ tʁwɑ‿zœʁ]",
+        "es": "en tres horas",
+        "nota": "La *s* de *trois* suena [z]."
+      },
+      {
+        "texto": "Dans un an",
+        "ipa": "[dɑ̃‿zɛ̃‿nɑ̃]",
+        "es": "dentro de un año",
+        "nota": "Dos enlaces seguidos."
+      },
+      {
+        "texto": "Dans les dix jours",
+        "ipa": "[dɑ̃ le di ʒuʁ]",
+        "es": "en un plazo de diez días",
+        "nota": "La *x* de *dix* no suena delante de consonante."
+      },
+      {
+        "texto": "Il m'a fallu",
+        "ipa": "[il ma faly]",
+        "es": "necesité",
+        "nota": "La *u* francesa: labios redondos y lengua delante."
+      }
+    ]
+  },
+  "formulas": [
+    {
+      "emoji": "⚡",
+      "titulo": "Con *en*",
+      "items": [
+        {
+          "fr": "en un clin d'œil",
+          "es": "en un abrir y cerrar de ojos",
+          "nota": "muy rápido"
+        },
+        {
+          "fr": "en un rien de temps",
+          "es": "en un momento, sin darse cuenta",
+          "nota": "corriente"
+        },
+        {
+          "fr": "en deux temps, trois mouvements",
+          "es": "en un periquete",
+          "nota": "familiar"
+        }
+      ]
+    },
+    {
+      "emoji": "🔜",
+      "titulo": "Con *dans*",
+      "items": [
+        {
+          "fr": "dans un instant",
+          "es": "en un momento",
+          "nota": "enseguida"
+        },
+        {
+          "fr": "dans les plus brefs délais",
+          "es": "lo antes posible",
+          "nota": "cartas y correos formales"
+        },
+        {
+          "fr": "dans l'immédiat",
+          "es": "por ahora, de momento",
+          "nota": "*rien de prévu dans l'immédiat*"
+        }
+      ]
+    },
+    {
+      "emoji": "📌",
+      "titulo": "Con *pour*",
+      "items": [
+        {
+          "fr": "pour l'instant, pour le moment",
+          "es": "por ahora",
+          "nota": "las dos se usan mucho"
+        },
+        {
+          "fr": "pour toujours",
+          "es": "para siempre",
+          "nota": "duración sin final"
+        },
+        {
+          "fr": "en avoir pour",
+          "es": "tener para un rato, tardar",
+          "nota": "*j'en ai pour une heure*"
+        }
+      ]
+    },
+    {
+      "emoji": "⏱️",
+      "titulo": "Con *temps*",
+      "items": [
+        {
+          "fr": "prendre son temps",
+          "es": "tomarse su tiempo",
+          "nota": "sin prisa"
+        },
+        {
+          "fr": "y mettre le temps",
+          "es": "tardar lo suyo",
+          "nota": "*il y a mis le temps*"
+        },
+        {
+          "fr": "pendant ce temps",
+          "es": "mientras tanto",
+          "nota": "dos acciones a la vez"
+        }
+      ]
+    }
+  ],
+  "libro": {
+    "pagina": "43",
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "menu_book",
+        "titulo": "Exercice 1 : Lisez, observez",
+        "consigna": "Lee el texto *Retour au pays natal* en el libro. Luego, sin mirarlo, recupera las palabras en negrita.",
+        "items": [
+          {
+            "n": "1a",
+            "fr": "bavarder [[pendant]] des heures",
+            "es": "charlar durante horas",
+            "por_que": "La acción continúa: *pendant*."
+          },
+          {
+            "n": "1b",
+            "fr": "manger des gâteaux [[pendant]] une semaine",
+            "es": "comer pasteles durante una semana",
+            "por_que": "La acción se repite toda la semana: *pendant*."
+          },
+          {
+            "n": "1c",
+            "fr": "cinq kilos [[en]] huit jours",
+            "es": "cinco kilos en ocho días",
+            "por_que": "Dos cantidades: *en*."
+          },
+          {
+            "n": "1d",
+            "fr": "mettre des mois [[pour]] les perdre",
+            "es": "tardar meses en perderlos",
+            "por_que": "El proceso: *mettre… pour*."
+          },
+          {
+            "n": "1e",
+            "fr": "venir [[dans]] un an",
+            "es": "venir dentro de un año",
+            "por_que": "Un momento futuro: *dans*."
+          },
+          {
+            "n": "1f",
+            "fr": "venir [[pour]] une longue période",
+            "es": "venir por una larga temporada",
+            "por_que": "Una duración prevista: *pour*."
+          },
+          {
+            "n": "1g",
+            "fr": "louer un appartement [[pour]] trois mois",
+            "es": "alquilar un piso por tres meses",
+            "por_que": "La duración del contrato: *pour*."
+          },
+          {
+            "n": "1h",
+            "fr": "confirmer [[dans les]] semaines qui viennent",
+            "es": "confirmar en las próximas semanas",
+            "por_que": "El periodo que empieza ahora: *dans les*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "edit_note",
+        "titulo": "Exercice 2 : Pendant, en, dans, pour",
+        "consigna": "Completa con *pendant, en, dans* o *pour*. El número 1 (*pendant dix ans*) está resuelto en el libro.",
+        "items": [
+          {
+            "n": "2",
+            "fr": "un contrat de location [[pour]] deux ans",
+            "es": "un contrato de alquiler por dos años",
+            "por_que": "La duración del contrato: *pour*."
+          },
+          {
+            "n": "3",
+            "fr": "s'engager dans l'armée [[pour]] cinq ans",
+            "es": "alistarse en el ejército por cinco años",
+            "por_que": "*S'engager* es puntual y la duración está prevista: *pour*."
+          },
+          {
+            "n": "4",
+            "fr": "jouer [[pendant]] six heures, sans interruption",
+            "es": "actuar seis horas sin interrupción",
+            "por_que": "La acción continúa: *pendant*."
+          },
+          {
+            "n": "5",
+            "fr": "dépenser son salaire [[en]] une semaine",
+            "es": "gastarse el sueldo en una semana",
+            "por_que": "Hay un resultado: ya no queda nada."
+          },
+          {
+            "n": "6",
+            "fr": "la prochaine réunion [[dans]] un mois",
+            "es": "la próxima reunión, dentro de un mes",
+            "por_que": "Un momento futuro: *dans*."
+          },
+          {
+            "n": "7",
+            "fr": "huit cents kilomètres [[en]] trois heures",
+            "es": "ochocientos kilómetros en tres horas",
+            "por_que": "Dos cantidades: *en*."
+          },
+          {
+            "n": "8",
+            "fr": "six épisodes [[en]] deux mois",
+            "es": "seis episodios en dos meses",
+            "por_que": "Dos cantidades: *en*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "forest",
+        "titulo": "Exercice 3 : Le poumon de la terre",
+        "consigna": "Completa el texto del libro y fíjate en el verbo de cada hueco. Los dos primeros (*a étudié pendant, a perdu en*) están resueltos.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "a fonctionné [[pendant]] des années",
+            "es": "funcionó durante años",
+            "por_que": "*Fonctionner* dura: *pendant*."
+          },
+          {
+            "n": "b",
+            "fr": "a gagné une fortune [[en]] deux ans",
+            "es": "ganó una fortuna en dos años",
+            "por_que": "*Gagner* da un resultado: *en*."
+          },
+          {
+            "n": "c",
+            "fr": "a détruit [[en]] quelques décennies",
+            "es": "destruyó en unas décadas",
+            "por_que": "*Détruire* da un resultado: *en*."
+          },
+          {
+            "n": "d",
+            "fr": "avait élaboré [[pendant]] des siècles",
+            "es": "había elaborado durante siglos",
+            "por_que": "Aquí importa el largo proceso, frente a la destrucción rápida: *pendant*."
+          },
+          {
+            "n": "e",
+            "fr": "seront attribuées [[pour]] une période de quatre ans",
+            "es": "se adjudicarán por un periodo de cuatro años",
+            "por_que": "La duración del contrato: *pour*."
+          },
+          {
+            "n": "f",
+            "fr": "sera contrôlée [[pendant]] toute la période",
+            "es": "se controlará durante todo el periodo",
+            "por_que": "*Contrôler* aquí dura: *pendant*."
+          },
+          {
+            "n": "g",
+            "fr": "on connaîtra la réponse [[dans]] quelques années",
+            "es": "se sabrá la respuesta dentro de unos años",
+            "por_que": "Un momento futuro: *dans*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "recycling",
+        "titulo": "Exercice 4 : Verbes et prépositions",
+        "consigna": "Vuelve a usar los verbos y las preposiciones del ejercicio 3. Los verbos van en *passé composé*, salvo en los números 5 (presente pasivo), 8 (infinitivo) y 9 (futuro). El número 1 está resuelto en el libro.",
+        "items": [
+          {
+            "n": "2a",
+            "fr": "il [[a perdu]] six parapluies",
+            "es": "perdió seis paraguas",
+            "por_que": "*Perdre*: resultado."
+          },
+          {
+            "n": "2b",
+            "fr": "six parapluies [[en]] un an",
+            "es": "seis paraguas en un año",
+            "por_que": "Dos cantidades: *en*."
+          },
+          {
+            "n": "3a",
+            "fr": "le feu [[a détruit]] mille hectares",
+            "es": "el fuego destruyó mil hectáreas",
+            "por_que": "*Détruire*: resultado."
+          },
+          {
+            "n": "3b",
+            "fr": "mille hectares [[en]] quelques jours",
+            "es": "mil hectáreas en unos días",
+            "por_que": "Dos cantidades: *en*."
+          },
+          {
+            "n": "4a",
+            "fr": "le métro [[a fonctionné]] sans interruption",
+            "es": "el metro funcionó sin interrupción",
+            "por_que": "*Fonctionner*: acción continua."
+          },
+          {
+            "n": "4b",
+            "fr": "sans interruption [[pendant]] trois jours",
+            "es": "sin interrupción durante tres días",
+            "por_que": "La acción continúa: *pendant*."
+          },
+          {
+            "n": "5a",
+            "fr": "une bourse [[est attribuée]] aux meilleurs",
+            "es": "se concede una beca a los mejores",
+            "por_que": "*Chaque année*: presente. *Bourse* es femenino: *attribuée*."
+          },
+          {
+            "n": "5b",
+            "fr": "[[pour]] une période de six mois",
+            "es": "por un periodo de seis meses",
+            "por_que": "Una duración prevista: *pour*."
+          },
+          {
+            "n": "6a",
+            "fr": "la police [[a étudié]] un plan",
+            "es": "la policía estudió un plan",
+            "por_que": "*Étudier*: acción continua."
+          },
+          {
+            "n": "6b",
+            "fr": "un plan étudié [[pendant]] plusieurs jours",
+            "es": "un plan estudiado durante varios días",
+            "por_que": "La acción continúa: *pendant*."
+          },
+          {
+            "n": "7a",
+            "fr": "mon fils [[a gagné]] mille euros",
+            "es": "mi hijo ganó mil euros",
+            "por_que": "*Gagner*: resultado."
+          },
+          {
+            "n": "7b",
+            "fr": "mille euros [[en]] une semaine",
+            "es": "mil euros en una semana",
+            "por_que": "Dos cantidades: *en*."
+          },
+          {
+            "n": "8a",
+            "fr": "il faut [[contrôler]] les effets",
+            "es": "hay que controlar los efectos",
+            "por_que": "Después de *il faut*, infinitivo."
+          },
+          {
+            "n": "8b",
+            "fr": "contrôler [[pendant]] des mois",
+            "es": "controlar durante meses",
+            "por_que": "La acción continúa: *pendant*."
+          },
+          {
+            "n": "9a",
+            "fr": "on [[connaîtra]] les résultats",
+            "es": "se sabrán los resultados",
+            "por_que": "El examen aún no está corregido: futuro."
+          },
+          {
+            "n": "9b",
+            "fr": "les résultats [[dans]] un mois",
+            "es": "los resultados, dentro de un mes",
+            "por_que": "Un momento futuro: *dans*."
+          }
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "forum",
+        "titulo": "Exercice 5 : Faites des dialogues",
+        "fr": "Faites des dialogues avec les situations du livre : posez la question avec « mettre », puis répondez de quatre façons différentes.",
+        "es": "Escriba diálogos con las situaciones del libro: haga la pregunta con *mettre* y responda de cuatro maneras distintas.",
+        "ayuda": "Rédigez ici vos dialogues (mettre, il m'a fallu, ça m'a pris, en)...",
+        "modelo_fr": "– Tu **as mis** combien de temps **pour** remplacer le fusible ? – **Il m'a fallu** dix minutes : je ne trouvais pas la lampe ! – Et pour imprimer les cinq cents pages ? – **Ça m'a pris** toute la matinée, l'imprimante est très lente. – Vous **avez mis** longtemps **pour** installer Windows ? – Non, nous avons fait ça **en** une heure. Mais ensuite, nous **avons passé** l'après-midi **à** chercher le mot de passe !",
+        "modelo_es": "– ¿Cuánto tardaste en cambiar el fusible? – Necesité diez minutos: ¡no encontraba la linterna! – ¿Y en imprimir las quinientas páginas? – Me llevó toda la mañana, la impresora es muy lenta. – ¿Tardaron mucho en instalar Windows? – No, lo hicimos en una hora. ¡Pero después nos pasamos la tarde buscando la contraseña!"
+      }
+    ]
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "checklist",
+        "titulo": "Exercice 1 : Discrimination binaire simple",
+        "consigna": "Choisissez l'option correcte entre les deux propositions.",
+        "consigna_es": "Elige la opción correcta entre las dos propuestas.",
+        "items": [
+          {
+            "fr": "Nous avons discuté [[pendant]] deux heures au téléphone.",
+            "es": "Hablamos por teléfono durante dos horas.",
+            "por_que": "*Discuter* dura: *pendant*.",
+            "opciones": "en / pendant"
+          },
+          {
+            "fr": "Il a terminé ce puzzle [[en]] une soirée.",
+            "es": "Terminó este puzle en una noche.",
+            "por_que": "*Terminer* da un resultado: *en*.",
+            "opciones": "pendant / en"
+          },
+          {
+            "fr": "Le docteur vous recevra [[dans]] dix minutes.",
+            "es": "El doctor lo recibirá en diez minutos.",
+            "por_que": "Un momento futuro: *dans*.",
+            "opciones": "en / dans"
+          },
+          {
+            "fr": "On m'a prêté cette voiture [[pour]] le week-end.",
+            "es": "Me prestaron este coche para el fin de semana.",
+            "por_que": "Una duración prevista: *pour*.",
+            "opciones": "en / pour"
+          },
+          {
+            "fr": "Elle a écrit trois chansons [[en]] deux jours.",
+            "es": "Escribió tres canciones en dos días.",
+            "por_que": "Dos cantidades: *en*.",
+            "opciones": "pendant / en"
+          },
+          {
+            "fr": "Il n'a pas fumé [[pendant]] dix ans.",
+            "es": "No fumó durante diez años.",
+            "por_que": "Con negación, *pendant* es obligatorio.",
+            "opciones": "pour / pendant"
+          },
+          {
+            "fr": "Envoyez le chèque [[dans les]] huit jours : après, ce sera trop tard.",
+            "es": "Envíe el cheque en un plazo de ocho días: después será demasiado tarde.",
+            "por_que": "Un plazo máximo: *dans les*.",
+            "opciones": "dans / dans les"
+          },
+          {
+            "fr": "J'ai mis vingt minutes [[à]] trouver une place.",
+            "es": "Tardé veinte minutos en encontrar aparcamiento.",
+            "por_que": "«Tardar en»: *mettre… à*.",
+            "opciones": "en / à"
+          },
+          {
+            "fr": "Elle a passé l'après-midi [[à jardiner]].",
+            "es": "Se pasó la tarde trabajando en el jardín.",
+            "por_que": "*Passer… à* + infinitivo.",
+            "opciones": "jardinant / à jardiner"
+          },
+          {
+            "fr": "[[Il m'a fallu]] une heure pour remplir ce formulaire.",
+            "es": "Necesité una hora para rellenar este formulario.",
+            "por_que": "*Falloir* solo existe con *il*.",
+            "opciones": "J'ai fallu / Il m'a fallu"
+          },
+          {
+            "fr": "Combien de temps as-tu [[mis]] pour venir ?",
+            "es": "¿Cuánto has tardado en venir?",
+            "por_que": "Para medir el tiempo, *mettre*.",
+            "opciones": "tardé / mis"
+          },
+          {
+            "fr": "Ce chauffeur a parcouru neuf cents kilomètres [[en]] une journée.",
+            "es": "Este conductor recorrió novecientos kilómetros en un día.",
+            "por_que": "Dos cantidades: *en*.",
+            "opciones": "pendant / en"
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "sync_alt",
+        "titulo": "Exercice 2 : Dites-le autrement",
+        "consigna": "Complétez la deuxième phrase : elle a le même sens que la première. Écrivez un seul mot.",
+        "consigna_es": "Completa la segunda frase para que diga lo mismo que la primera. Escribe una sola palabra.",
+        "items": [
+          {
+            "fr": "J'ai mis deux heures pour réparer le vélo. = Il m'a [[fallu]] deux heures.",
+            "es": "Tardé dos horas en arreglar la bici. = Necesité dos horas.",
+            "por_que": "*Il me faut*, *il m'a fallu*."
+          },
+          {
+            "fr": "Il m'a fallu un mois. = Ça m'a [[pris|demandé]] un mois.",
+            "es": "Necesité un mes. = Me llevó un mes.",
+            "por_que": "*Ça m'a pris* o *ça m'a demandé*."
+          },
+          {
+            "fr": "Elle a mis dix minutes pour s'habiller. = Elle s'est habillée [[en]] dix minutes.",
+            "es": "Tardó diez minutos en vestirse. = Se vistió en diez minutos.",
+            "por_que": "El tiempo que cuesta un resultado: *en*."
+          },
+          {
+            "fr": "Nous avons fini en une semaine. = Nous avons [[mis]] une semaine pour finir.",
+            "es": "Terminamos en una semana. = Tardamos una semana en terminar.",
+            "por_que": "*Mettre une semaine pour*."
+          },
+          {
+            "fr": "Ils ont marché du matin au soir. = Ils ont [[passé]] la journée à marcher.",
+            "es": "Caminaron de la mañana a la noche. = Se pasaron el día caminando.",
+            "por_que": "Cómo se ocupó el tiempo: *passer*."
+          },
+          {
+            "fr": "Il est 14 h et la banque ferme à 15 h. = La banque ferme [[dans]] une heure.",
+            "es": "Son las 14 h y el banco cierra a las 15 h. = El banco cierra en una hora.",
+            "por_que": "Un momento futuro: *dans*."
+          },
+          {
+            "fr": "Mon contrat dure un an. = On m'a embauché [[pour]] un an.",
+            "es": "Mi contrato dura un año. = Me contrataron por un año.",
+            "por_que": "Una duración prevista: *pour*."
+          },
+          {
+            "fr": "Il a plu de lundi à mercredi. = Il a plu [[pendant|durant]] trois jours.",
+            "es": "Llovió de lunes a miércoles. = Llovió durante tres días.",
+            "por_que": "La acción continúa: *pendant*. *Durant* es un sinónimo más formal."
+          },
+          {
+            "fr": "Vous avez dix jours pour payer. = Payez dans [[les]] dix jours.",
+            "es": "Tiene diez días para pagar. = Pague en un plazo de diez días.",
+            "por_que": "Un plazo máximo: *dans les*."
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "flight_takeoff",
+        "titulo": "Exercice 3 : Une année au Québec",
+        "consigna": "Complétez avec : **dans, en, pendant, pour**. Chaque mot sert plusieurs fois.",
+        "consigna_es": "Completa el texto con las palabras propuestas. Cada una se usa varias veces.",
+        "fr": "[[Dans]] deux semaines, je pars au Québec ! Une école de Montréal m'a engagée [[pour]] un an. Je n'ai pas perdu de temps : j'ai obtenu mon visa [[en]] dix jours et j'ai vendu tous mes meubles [[en]] un week-end. À l'annonce de mon départ, mes parents ont pleuré [[pendant]] toute la soirée. Je leur ai expliqué que je ne partais pas [[pour]] toujours. Ma sœur, elle, a hésité [[pendant]] des heures, puis elle a acheté un billet d'avion. Nous nous reverrons donc [[dans]] six mois, à Noël. On m'a dit que, là-bas, il peut neiger [[pendant]] cinq jours sans arrêt, et que la température peut baisser de vingt degrés [[en]] une nuit. Il me faut un bon manteau !",
+        "es": "¡Dentro de dos semanas me voy a Quebec! Una escuela de Montreal me ha contratado por un año. No he perdido el tiempo: conseguí el visado en diez días y vendí todos mis muebles en un fin de semana. Cuando anuncié mi marcha, mis padres lloraron durante toda la noche. Les expliqué que no me iba para siempre. Mi hermana dudó durante horas y luego compró un billete de avión. Así que volveremos a vernos dentro de seis meses, en Navidad. Me han dicho que allí puede nevar durante cinco días sin parar y que la temperatura puede bajar veinte grados en una noche. ¡Necesito un buen abrigo!",
+        "por_que": [
+          "Un momento futuro: *dans*.",
+          "La duración del contrato: *pour*.",
+          "*Obtenir* da un resultado: *en*.",
+          "*Vendre tous mes meubles* da un resultado: *en*.",
+          "*Pleurer* dura: *pendant*.",
+          "Una duración prevista: *partir pour toujours*.",
+          "*Hésiter* dura: *pendant*.",
+          "Un momento futuro: *dans*.",
+          "*Neiger* dura: *pendant*.",
+          "Dos cantidades, veinte grados y una noche: *en*."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "cabin",
+        "titulo": "Exercice 4 : La cabane de Victor",
+        "consigna": "Complétez avec : **à, a mis, a passé, dans, dans les, en, il a fallu, pendant, pour, prendre**.",
+        "consigna_es": "Completa el relato con las expresiones propuestas. Cada una se usa una sola vez.",
+        "fr": "Mon voisin Victor rêvait d'une cabane dans son grand chêne. Un magazine promettait : « Construisez votre cabane [[en]] deux jours ! » Victor y a cru. Il a loué des outils [[pour]] un week-end et il a appelé trois amis. Quelle erreur ! D'abord, ils n'ont rien compris au plan. Ensuite, [[il a fallu]] quatre heures pour monter les planches dans l'arbre. Le dimanche, il a plu [[pendant]] six heures, sans interruption. Le lundi, le magasin a téléphoné : « Rapportez les outils [[dans les]] vingt-quatre heures ou vous paierez un supplément ! » Victor a donc acheté les siens. Il [[a passé]] tous ses samedis de printemps [[à]] scier du bois. « Ça va [[prendre]] encore un peu de temps », répétait-il à sa femme. Finalement, il [[a mis]] cinq mois pour terminer. Mais quelle cabane ! Hier, il m'a annoncé avec un grand sourire : « L'inauguration a lieu [[dans]] dix jours exactement. Tu es invité ! »",
+        "es": "Mi vecino Victor soñaba con una cabaña en su gran roble. Una revista prometía: «¡Construya su cabaña en dos días!». Victor se lo creyó. Alquiló herramientas por un fin de semana y llamó a tres amigos. ¡Qué error! Primero, no entendieron nada del plano. Luego hicieron falta cuatro horas para subir las tablas al árbol. El domingo llovió durante seis horas sin parar. El lunes, la tienda llamó por teléfono: «¡Devuelva las herramientas en un plazo de veinticuatro horas o pagará un suplemento!». Así que Victor compró las suyas. Se pasó todos los sábados de primavera serrando madera. «Va a llevar todavía un poco de tiempo», le repetía a su mujer. Al final tardó cinco meses en terminar. ¡Pero qué cabaña! Ayer me anunció con una gran sonrisa: «La inauguración es dentro de diez días exactamente. ¡Estás invitado!».",
+        "por_que": [
+          "*Construire une cabane* da un resultado: *en*.",
+          "La duración del alquiler, fijada de antemano: *pour*.",
+          "El tiempo necesario, impersonal: *il a fallu*.",
+          "La lluvia dura: *pendant*.",
+          "Un plazo máximo: *dans les*.",
+          "En qué ocupó el tiempo: *passer*.",
+          "*Passer du temps à* + infinitivo.",
+          "*Ça va prendre du temps*.",
+          "El tiempo que costó terminar: *mettre… pour*.",
+          "Un momento futuro: *dans*."
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "draw",
+        "titulo": "Exercice 5 : Un projet difficile",
+        "fr": "Racontez un projet qui vous a demandé du temps : apprendre une langue, rénover un logement, préparer un voyage… Combien de temps avez-vous mis ? Que ferez-vous ensuite ?",
+        "es": "Cuente un proyecto que le haya exigido tiempo: aprender un idioma, reformar una vivienda, preparar un viaje… ¿Cuánto tardó? ¿Qué hará después?",
+        "ayuda": "Rédigez ici votre récit (pendant, en, dans, pour, mettre, il m'a fallu)...",
+        "modelo_fr": "J'ai appris à nager à quarante ans. Au début, je pensais réussir **en** un mois ! Je me suis inscrite à la piscine **pour** trois mois et j'ai eu peur de l'eau **pendant** trois semaines. J'**ai mis** longtemps **à** lâcher le bord. Ensuite, **il m'a fallu** dix leçons pour traverser le petit bassin. J'**ai passé** des soirées entières **à** regarder des vidéos de natation. Aujourd'hui, je fais un kilomètre **en** quarante minutes et, **dans** deux mois, je participerai à ma première course en mer. Ça m'**a pris** un an, mais je suis très fière !",
+        "modelo_es": "Aprendí a nadar a los cuarenta años. ¡Al principio pensaba conseguirlo en un mes! Me inscribí en la piscina por tres meses y tuve miedo al agua durante tres semanas. Tardé mucho en soltar el borde. Después necesité diez clases para cruzar la piscina pequeña. Me pasé noches enteras viendo vídeos de natación. Hoy nado un kilómetro en cuarenta minutos y, dentro de dos meses, participaré en mi primera carrera en el mar. Me llevó un año, ¡pero estoy muy orgullosa!"
+      }
+    ]
+  }
+}

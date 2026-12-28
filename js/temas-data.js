@@ -182,9 +182,9 @@ const COURS_DATA = {
           title: "PENDANT, EN, DANS, POUR",
           subtitle: "Le moment et la durée",
           page: "42",
-          status: "planned",
-          url: "Clases/b06-pendant-en-dans-pour.html",
-          tags: ["durée", "pendant", "en", "dans", "pour"]
+          status: "ready",
+          url: "Clases/b-le-moment/15-pendant-en-dans-pour/15-pendant-en-dans-pour.html",
+          tags: ["durée", "pendant", "en", "dans", "pour", "dans les", "mettre à", "mettre pour", "passer à", "il m'a fallu", "ça m'a pris", "ça m'a demandé", "action continue", "résultat", "délai"]
         },
         {
           id: "b-07",
