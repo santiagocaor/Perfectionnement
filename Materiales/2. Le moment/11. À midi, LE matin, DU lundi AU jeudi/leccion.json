@@ -1,0 +1,1327 @@
+{
+  "id": "b-02",
+  "subtitulo_es": "La hora, los momentos del día y los intervalos: *du matin, dans la matinée, en avance, de… à, jusqu'à*",
+  "minutos": 45,
+  "tags": [
+    "heure",
+    "midi",
+    "minuit",
+    "matin",
+    "matinée",
+    "soir",
+    "soirée",
+    "après-midi",
+    "avance",
+    "retard",
+    "en ce moment",
+    "même temps",
+    "intervalle",
+    "de à",
+    "du au",
+    "à partir de",
+    "jusqu'à",
+    "jours de la semaine"
+  ],
+  "tachados": [
+    {
+      "libro": "Il est dix-huit h. et quart",
+      "patrones": [
+        "dix-huit heures et quart",
+        "dix-huit h. et quart",
+        "quinze heures et quart",
+        "vingt heures et demie",
+        "treize heures et demie"
+      ]
+    },
+    {
+      "libro": "à 10 h le matin",
+      "patrones": [
+        "heures le matin",
+        "h le matin",
+        "heures le soir",
+        "heures l'après-midi"
+      ]
+    },
+    {
+      "libro": "Il est 2 h de la nuit",
+      "patrones": [
+        "heures de la nuit",
+        "h de la nuit"
+      ]
+    },
+    {
+      "libro": "je vous remercie en avance",
+      "patrones": [
+        "remercie en avance",
+        "remercier en avance",
+        "réserver en avance"
+      ]
+    },
+    {
+      "libro": "pendant le matin",
+      "patrones": [
+        "pendant le matin",
+        "pendant le soir"
+      ]
+    },
+    {
+      "libro": "dans le matin",
+      "patrones": [
+        "dans le matin",
+        "dans le soir"
+      ]
+    },
+    {
+      "libro": "au moment, j'étudie",
+      "patrones": [
+        "au moment, "
+      ]
+    },
+    {
+      "libro": "au même temps",
+      "patrones": [
+        "au même temps"
+      ]
+    },
+    {
+      "libro": "à partir de lundi à jeudi",
+      "patrones": [
+        "à partir de lundi à",
+        "à partir du lundi à",
+        "à partir du lundi au"
+      ]
+    }
+  ],
+  "intro": [
+    "«Por la mañana, a las diez de la mañana, durante la mañana». El español usa siempre «mañana». El francés cambia la palabra que la acompaña, y a veces la propia palabra: *le matin*, *à dix heures du matin*, *pendant la matinée*.",
+    "Con los intervalos pasa algo parecido. *De lundi à jeudi* habla de esta semana y *du lundi au jeudi*, de todas. Dos letras deciden si te vas de vacaciones una vez o siempre."
+  ],
+  "regla": {
+    "titulo": "Las 4 preguntas que resuelven la duda",
+    "puntos": [
+      "**¿Hay una hora delante?** Une el momento con *de*: *dix heures du matin*.",
+      "**¿Hay *pendant, dans, début* o *fin* delante?** Usa la forma larga: *la matinée, la soirée*.",
+      "**¿No hay nada delante?** Solo el artículo: *le matin, l'après-midi, le soir*.",
+      "**¿Es un intervalo?** *De… à* para una vez, *du… au* para una costumbre o entre dos fechas."
+    ]
+  },
+  "contraste_raiz": {
+    "texto": "La misma «mañana» del español, cuatro soluciones en francés:",
+    "pares": [
+      {
+        "es": "Corro **por la mañana**.",
+        "fr": "Je cours **le matin**."
+      },
+      {
+        "es": "Corro a las siete **de la mañana**.",
+        "fr": "Je cours à sept heures **du matin**."
+      },
+      {
+        "es": "Te llamo **durante la mañana**.",
+        "fr": "Je t'appelle **pendant la matinée**."
+      },
+      {
+        "es": "Te llamo **mañana por la mañana**.",
+        "fr": "Je t'appelle **demain matin**."
+      }
+    ]
+  },
+  "tabla": [
+    {
+      "caso": "Hora administrativa",
+      "estructura": "24 heures",
+      "color": 1,
+      "criterio": "Sobre 24 horas y con todos los números: *quinze, trente, quarante-cinq*. Trenes, citas, documentos",
+      "fr": "Le train part à **vingt heures quarante-cinq**.",
+      "es": "El tren sale a las veinte cuarenta y cinco."
+    },
+    {
+      "caso": "Hora corriente",
+      "estructura": "12 heures",
+      "color": 2,
+      "criterio": "Sobre 12 horas: *et quart, et demie, moins le quart*",
+      "fr": "On se retrouve à **sept heures et demie**.",
+      "es": "Quedamos a las siete y media."
+    },
+    {
+      "caso": "Las 12 del día o de la noche",
+      "estructura": "à midi / à minuit",
+      "color": 2,
+      "criterio": "Sin *heures*. *À midi* significa también «a la hora de comer»",
+      "fr": "Tu manges à la cantine **à midi** ?",
+      "es": "¿Comes en el comedor a mediodía?",
+      "audio": "à midi, à minuit"
+    },
+    {
+      "caso": "La hora y el momento del día",
+      "estructura": "du / de l'",
+      "color": 1,
+      "criterio": "*Du matin, de l'après-midi, du soir*",
+      "fr": "Elle a atterri à trois heures **de l'**après-midi.",
+      "es": "Aterrizó a las tres de la tarde.",
+      "audio": "du matin, de l'après-midi, du soir"
+    },
+    {
+      "caso": "De medianoche a mediodía",
+      "estructura": "du matin",
+      "color": 1,
+      "criterio": "También a la 1, a las 2 o a las 3",
+      "fr": "Il est rentré à deux heures **du matin**.",
+      "es": "Volvió a las dos de la madrugada."
+    },
+    {
+      "caso": "La tarde",
+      "estructura": "un / une après-midi",
+      "color": 2,
+      "criterio": "Vale en masculino y en femenino",
+      "fr": "Quelle **belle** après-midi !",
+      "es": "¡Qué tarde tan bonita!"
+    },
+    {
+      "caso": "Antes de lo previsto",
+      "estructura": "en avance",
+      "color": 1,
+      "criterio": "Una persona, un tren…",
+      "fr": "Le bus est passé **en avance**, je l'ai raté.",
+      "es": "El autobús pasó antes de tiempo y lo perdí."
+    },
+    {
+      "caso": "Después de lo previsto",
+      "estructura": "en retard",
+      "color": 1,
+      "criterio": "Lo contrario",
+      "fr": "Désolée, je suis **en retard**.",
+      "es": "Perdón, llego tarde."
+    },
+    {
+      "caso": "Con una duración",
+      "estructura": "d'avance / de retard",
+      "color": 1,
+      "criterio": "*Avoir* + duración + *d'avance* o *de retard*",
+      "fr": "L'avion a une heure **de retard**.",
+      "es": "El avión lleva una hora de retraso."
+    },
+    {
+      "caso": "Con anticipación",
+      "estructura": "à l'avance",
+      "color": 2,
+      "criterio": "Una acción que se hace antes: reservar, preparar, avisar",
+      "fr": "Préparez vos questions **à l'avance**.",
+      "es": "Prepare sus preguntas con antelación."
+    },
+    {
+      "caso": "De antemano",
+      "estructura": "d'avance / par avance",
+      "color": 2,
+      "criterio": "Sobre todo para dar las gracias",
+      "fr": "Merci **d'avance** pour votre aide.",
+      "es": "Gracias de antemano por su ayuda."
+    },
+    {
+      "caso": "Por la mañana, por la tarde, por la noche",
+      "estructura": "le matin, le soir",
+      "color": 2,
+      "criterio": "Solo el artículo: *l'après-midi*",
+      "fr": "**Le soir**, je lis une heure avant de dormir.",
+      "es": "Por la noche leo una hora antes de dormir."
+    },
+    {
+      "caso": "Principio, mitad o final, con artículo",
+      "estructura": "au début de la matinée",
+      "color": 1,
+      "criterio": "*Au milieu de la journée, à la fin de la soirée*",
+      "fr": "Il y a du monde **à la fin de la** journée.",
+      "es": "Hay mucha gente al final del día."
+    },
+    {
+      "caso": "Principio, mitad o final, sin artículo",
+      "estructura": "en début de matinée",
+      "color": 2,
+      "criterio": "*En milieu de journée, en fin de soirée*",
+      "fr": "Passez me voir **en fin de** matinée.",
+      "es": "Venga a verme al final de la mañana."
+    },
+    {
+      "caso": "Con *pendant* o *dans*",
+      "estructura": "la matinée, la soirée",
+      "color": 1,
+      "criterio": "Nunca *matin* ni *soir* solos",
+      "fr": "Le colis arrivera **dans la matinée**.",
+      "es": "El paquete llegará a lo largo de la mañana.",
+      "audio": "pendant la matinée, dans la soirée"
+    },
+    {
+      "caso": "Ahora, en esta época",
+      "estructura": "en ce moment",
+      "color": 1,
+      "criterio": "Con *ce*",
+      "fr": "**En ce moment**, les fraises sont délicieuses.",
+      "es": "En este momento las fresas están deliciosas."
+    },
+    {
+      "caso": "En el mismo instante",
+      "estructura": "au même moment",
+      "color": 2,
+      "criterio": "Un punto en el tiempo",
+      "fr": "Nous avons eu la même idée **au même moment**.",
+      "es": "Tuvimos la misma idea en el mismo momento."
+    },
+    {
+      "caso": "Al mismo tiempo",
+      "estructura": "en même temps",
+      "color": 1,
+      "criterio": "Dos acciones a la vez",
+      "fr": "Il chante et il danse **en même temps**.",
+      "es": "Canta y baila al mismo tiempo."
+    },
+    {
+      "caso": "Intervalo, una vez",
+      "estructura": "de… à",
+      "color": 1,
+      "criterio": "Esta semana: *de lundi à jeudi*",
+      "fr": "Je suis à Lille **de** mardi **à** jeudi.",
+      "es": "Estoy en Lille de martes a jueves.",
+      "audio": "de lundi à jeudi"
+    },
+    {
+      "caso": "Intervalo, costumbre o fechas",
+      "estructura": "du… au",
+      "color": 2,
+      "criterio": "Todas las semanas: *du lundi au jeudi*. Dos fechas: *du 15 au 19*",
+      "fr": "Le musée est ouvert **du** mardi **au** dimanche.",
+      "es": "El museo abre de martes a domingo.",
+      "audio": "du lundi au jeudi"
+    },
+    {
+      "caso": "Punto de partida",
+      "estructura": "à partir de",
+      "color": 1,
+      "criterio": "*À partir de demain, à partir du 3 mai*",
+      "fr": "Les soldes commencent **à partir de** mercredi.",
+      "es": "Las rebajas empiezan a partir del miércoles."
+    },
+    {
+      "caso": "Punto de llegada",
+      "estructura": "jusqu'à",
+      "color": 2,
+      "criterio": "*Jusqu'au soir*, pero *jusqu'en juin*, *jusqu'en 2010*",
+      "fr": "J'ai dormi **jusqu'à** dix heures.",
+      "es": "Dormí hasta las diez."
+    }
+  ],
+  "modulos": [
+    {
+      "titulo": "Hora administrativa vs. Hora corriente",
+      "grupos": [
+        {
+          "idea": "**Administrativa**: 24 horas y números.",
+          "ejemplos": [
+            {
+              "fr": "Votre rendez-vous est à **quinze heures trente**.",
+              "es": "Su cita es a las quince treinta.",
+              "nota": "Médico, estación, trabajo."
+            }
+          ]
+        },
+        {
+          "idea": "**Corriente**: 12 horas y fracciones.",
+          "ejemplos": [
+            {
+              "fr": "Je vais chercher les enfants à **quatre heures et demie**.",
+              "es": "Voy a buscar a los niños a las cuatro y media.",
+              "nota": "Con familia y amigos."
+            },
+            {
+              "fr": "Il est **midi et demi**, à table !",
+              "es": "Son las doce y media, ¡a la mesa!",
+              "nota": "*Demi* sin *-e*: *midi* es masculino, *heure* es femenino."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Le matin* vs. *La matinée*",
+      "grupos": [
+        {
+          "idea": "__Le matin__: el momento, sin más.",
+          "ejemplos": [
+            {
+              "fr": "**Le matin**, je bois un thé.",
+              "es": "Por la mañana bebo un té.",
+              "nota": "Costumbre."
+            },
+            {
+              "fr": "Le facteur passe **le matin**.",
+              "es": "El cartero pasa por la mañana.",
+              "nota": "Ni *par* ni *dans*."
+            }
+          ]
+        },
+        {
+          "idea": "__La matinée__: el espacio de tiempo, después de otra palabra.",
+          "ejemplos": [
+            {
+              "fr": "Nous avons discuté **pendant toute la soirée**.",
+              "es": "Charlamos durante toda la noche.",
+              "nota": "Con *pendant*."
+            },
+            {
+              "fr": "Je vous réponds **en début d'après-midi**.",
+              "es": "Le respondo a primera hora de la tarde.",
+              "nota": "*Après-midi* no cambia de forma."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*En avance* vs. *À l'avance*",
+      "grupos": [
+        {
+          "idea": "__En avance__: antes de la hora prevista.",
+          "ejemplos": [
+            {
+              "fr": "Tu es **en avance** : la porte est encore fermée.",
+              "es": "Llegas antes de tiempo: la puerta está todavía cerrada.",
+              "nota": "Se compara con un horario."
+            }
+          ]
+        },
+        {
+          "idea": "__À l'avance, d'avance, par avance__: con anticipación.",
+          "ejemplos": [
+            {
+              "fr": "Il faut acheter les billets **à l'avance**.",
+              "es": "Hay que comprar las entradas con antelación.",
+              "nota": "Se actúa antes de que haga falta."
+            },
+            {
+              "fr": "On vous demande de payer **d'avance**.",
+              "es": "Le piden que pague por adelantado.",
+              "nota": "También *par avance*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Moment* vs. *Temps*",
+      "grupos": [
+        {
+          "idea": "__En ce moment__: ahora, estos días.",
+          "ejemplos": [
+            {
+              "fr": "Elle est très fatiguée **en ce moment**.",
+              "es": "Últimamente está muy cansada.",
+              "nota": "Con *ce*."
+            }
+          ]
+        },
+        {
+          "idea": "__Au même moment__ y __en même temps__: cada nombre tiene su preposición.",
+          "ejemplos": [
+            {
+              "fr": "L'orage a éclaté et, **au même moment**, la lumière s'est éteinte.",
+              "es": "Estalló la tormenta y, en el mismo momento, se apagó la luz.",
+              "nota": "*Moment* con *au*."
+            },
+            {
+              "fr": "Ne criez pas tous **en même temps** !",
+              "es": "¡No griten todos al mismo tiempo!",
+              "nota": "*Temps* con *en*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*De… à* vs. *Du… au*",
+      "grupos": [
+        {
+          "idea": "__De… à__: una sola vez, o dos horas.",
+          "ejemplos": [
+            {
+              "fr": "Il sera absent **de** lundi **à** mercredi.",
+              "es": "Estará ausente de lunes a miércoles.",
+              "nota": "Esta semana."
+            },
+            {
+              "fr": "La pharmacie est ouverte **de** neuf heures **à** dix-neuf heures.",
+              "es": "La farmacia abre de nueve de la mañana a siete de la tarde.",
+              "nota": "Las horas no llevan artículo."
+            }
+          ]
+        },
+        {
+          "idea": "__Du… au__: todas las semanas, o dos fechas.",
+          "ejemplos": [
+            {
+              "fr": "Il travaille **du** lundi **au** mercredi.",
+              "es": "Trabaja de lunes a miércoles.",
+              "nota": "Es su horario habitual."
+            },
+            {
+              "fr": "Le salon se tient **du** 6 **au** 9 mars.",
+              "es": "La feria se celebra del 6 al 9 de marzo.",
+              "nota": "Las fechas llevan artículo."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pares": [
+    {
+      "titulo": "Esta semana vs. Todas las semanas",
+      "a": {
+        "fr": "Je suis en congé **de lundi à jeudi**.",
+        "es": "Estoy de vacaciones de lunes a jueves.",
+        "nota": "estos cuatro días"
+      },
+      "b": {
+        "fr": "Je travaille **du lundi au jeudi**.",
+        "es": "Trabajo de lunes a jueves.",
+        "nota": "siempre"
+      }
+    },
+    {
+      "titulo": "Un lunes vs. Los lunes",
+      "a": {
+        "fr": "On se voit **lundi**.",
+        "es": "Nos vemos el lunes.",
+        "nota": "el próximo, sin artículo"
+      },
+      "b": {
+        "fr": "On se voit **le lundi**.",
+        "es": "Nos vemos los lunes.",
+        "nota": "todos, con artículo en singular"
+      }
+    },
+    {
+      "titulo": "Estado vs. Duración",
+      "a": {
+        "fr": "Le train est **en retard**.",
+        "es": "El tren viene con retraso.",
+        "nota": "sin decir cuánto"
+      },
+      "b": {
+        "fr": "Le train a dix minutes **de retard**.",
+        "es": "El tren lleva diez minutos de retraso.",
+        "nota": "con la duración, *avoir* y *de*"
+      }
+    },
+    {
+      "titulo": "Llegar antes vs. Actuar antes",
+      "a": {
+        "fr": "Elle est arrivée **en avance**.",
+        "es": "Llegó antes de tiempo.",
+        "nota": "antes de la hora"
+      },
+      "b": {
+        "fr": "Elle a réservé **à l'avance**.",
+        "es": "Reservó con antelación.",
+        "nota": "con previsión"
+      }
+    },
+    {
+      "titulo": "Ahora vs. Entonces",
+      "a": {
+        "fr": "Il pleut beaucoup **en ce moment**.",
+        "es": "Últimamente llueve mucho.",
+        "nota": "presente"
+      },
+      "b": {
+        "fr": "**À ce moment-là**, il s'est mis à pleuvoir.",
+        "es": "En ese momento se puso a llover.",
+        "nota": "dentro de un relato"
+      }
+    }
+  ],
+  "extra": [
+    {
+      "fr": "Je vous rappelle **en début d'après-midi**.",
+      "es": "Le vuelvo a llamar a primera hora de la tarde.",
+      "nota": "fórmula habitual en el trabajo"
+    },
+    {
+      "fr": "**Merci d'avance** pour votre réponse.",
+      "es": "Gracias de antemano por su respuesta.",
+      "nota": "final de un correo electrónico"
+    },
+    {
+      "fr": "Le cabinet est fermé **du** 1er **au** 15 août.",
+      "es": "La consulta está cerrada del 1 al 15 de agosto.",
+      "nota": "cartel en la puerta"
+    },
+    {
+      "fr": "Le métro circule **jusqu'à** une heure **du matin**.",
+      "es": "El metro funciona hasta la una de la madrugada.",
+      "nota": "transporte"
+    }
+  ],
+  "alertas": [
+    {
+      "titulo": "Mezclar las dos formas de decir la hora",
+      "mal": [
+        "Il est dix-huit heures et quart."
+      ],
+      "bien": "Il est dix-huit heures quinze.",
+      "es": "Son las dieciocho quince.",
+      "por_que": "*Et quart, et demie, moins le quart* solo van con la hora de 12 horas: *il est six heures et quart*."
+    },
+    {
+      "titulo": "Unir la hora y el momento sin *de*",
+      "mal": [
+        "Je pars à 10 h le matin."
+      ],
+      "bien": "Je pars à 10 h du matin.",
+      "es": "Salgo a las 10 de la mañana.",
+      "por_que": "Con una hora delante, *du matin, de l'après-midi, du soir*."
+    },
+    {
+      "titulo": "Decir «de la noche» después de medianoche",
+      "mal": [
+        "Il est 2 h de la nuit."
+      ],
+      "bien": "Il est 2 h du matin.",
+      "es": "Son las 2 de la madrugada.",
+      "por_que": "De medianoche a mediodía, siempre *du matin*. El francés no tiene una palabra única para «madrugada»."
+    },
+    {
+      "titulo": "Dar las gracias con *en avance*",
+      "mal": [
+        "Je vous remercie en avance."
+      ],
+      "bien": "Je vous remercie d'avance.",
+      "es": "Le doy las gracias de antemano.",
+      "por_que": "*En avance* es llegar antes de la hora. Para agradecer, *d'avance* o *par avance*."
+    },
+    {
+      "titulo": "Usar *matin* después de *pendant* o *dans*",
+      "mal": [
+        "Appelez-moi pendant le matin.",
+        "Je passerai dans le matin."
+      ],
+      "bien": "Appelez-moi pendant la matinée, je passerai dans la soirée.",
+      "es": "Llámeme durante la mañana, pasaré por la noche.",
+      "por_que": "Con *pendant* y *dans*, la forma larga: *la matinée, la journée, la soirée*."
+    },
+    {
+      "titulo": "Olvidar *ce* en «en este momento»",
+      "mal": [
+        "Au moment, j'étudie."
+      ],
+      "bien": "En ce moment, j'étudie.",
+      "es": "En este momento estoy estudiando.",
+      "por_que": "*Au moment* solo existe con una continuación: *au moment de partir*."
+    },
+    {
+      "titulo": "Traducir «al mismo tiempo» palabra por palabra",
+      "mal": [
+        "Ils sont partis au même temps."
+      ],
+      "bien": "Ils sont partis en même temps.",
+      "es": "Se fueron al mismo tiempo.",
+      "por_que": "*En même temps*, pero *au même moment*."
+    },
+    {
+      "titulo": "Cerrar *à partir de* con *à*",
+      "mal": [
+        "On est en vacances à partir de lundi à jeudi."
+      ],
+      "bien": "On est en vacances de lundi à jeudi.",
+      "es": "Estamos de vacaciones de lunes a jueves.",
+      "por_que": "*À partir de* solo se cierra con *jusqu'à*: *à partir de lundi jusqu'à jeudi*."
+    },
+    {
+      "titulo": "Traducir «por la mañana» con *par*",
+      "mal": [
+        "Je travaille par le matin."
+      ],
+      "bien": "Je travaille le matin.",
+      "es": "Trabajo por la mañana.",
+      "por_que": "Solo el artículo. Y después de *hier* o *demain*, nada: *demain matin, hier soir*."
+    }
+  ],
+  "fonetica": {
+    "titulo": "Alerta fonética: el número delante de *heures*",
+    "intro": "La *h* de *heure* es muda, así que la consonante final del número se une a la vocal.",
+    "items": [
+      {
+        "texto": "Deux heures",
+        "ipa": "[dø‿zœʁ]",
+        "es": "las dos",
+        "nota": "La *x* suena [z]. Igual en *six heures* y *dix heures*."
+      },
+      {
+        "texto": "Neuf heures",
+        "ipa": "[nœ‿vœʁ]",
+        "es": "las nueve",
+        "nota": "La *f* suena [v]. Solo ocurre delante de *heures* y de *ans*."
+      },
+      {
+        "texto": "Huit heures",
+        "ipa": "[ɥi‿tœʁ]",
+        "es": "las ocho",
+        "nota": "La *t* suena."
+      },
+      {
+        "texto": "Vingt heures",
+        "ipa": "[vɛ̃‿tœʁ]",
+        "es": "las veinte horas",
+        "nota": "Aquí también suena la *t*."
+      },
+      {
+        "texto": "Sept heures et demie",
+        "ipa": "[sɛ‿tœʁ e dəmi]",
+        "es": "las siete y media",
+        "nota": "*Et* nunca se une a la palabra siguiente."
+      },
+      {
+        "texto": "Moins le quart",
+        "ipa": "[mwɛ̃ lə kaʁ]",
+        "es": "menos cuarto",
+        "nota": "La *t* final no suena."
+      },
+      {
+        "texto": "En avance",
+        "ipa": "[ɑ̃‿navɑ̃s]",
+        "es": "antes de tiempo",
+        "nota": "La *n* se une a la vocal."
+      }
+    ]
+  },
+  "formulas": [
+    {
+      "emoji": "⏰",
+      "titulo": "Decir la hora con más precisión",
+      "items": [
+        {
+          "fr": "à huit heures pile",
+          "es": "a las ocho en punto",
+          "nota": "lengua corriente"
+        },
+        {
+          "fr": "vers huit heures",
+          "es": "hacia las ocho",
+          "nota": "aproximadamente"
+        },
+        {
+          "fr": "être à l'heure",
+          "es": "ser puntual, llegar a la hora",
+          "nota": "ni *en avance* ni *en retard*"
+        }
+      ]
+    },
+    {
+      "emoji": "🌅",
+      "titulo": "Partes del día",
+      "items": [
+        {
+          "fr": "au petit matin",
+          "es": "de madrugada, al amanecer",
+          "nota": "muy temprano"
+        },
+        {
+          "fr": "en pleine nuit",
+          "es": "en plena noche",
+          "nota": "en el momento más oscuro"
+        },
+        {
+          "fr": "demain matin, hier soir",
+          "es": "mañana por la mañana, ayer por la noche",
+          "nota": "sin artículo"
+        },
+        {
+          "fr": "ce matin, ce soir",
+          "es": "esta mañana, esta noche",
+          "nota": "el día de hoy"
+        }
+      ]
+    },
+    {
+      "emoji": "🏃",
+      "titulo": "Con *avance* y *retard*",
+      "items": [
+        {
+          "fr": "prendre du retard",
+          "es": "retrasarse, acumular retraso",
+          "nota": "un proyecto, un tren"
+        },
+        {
+          "fr": "avoir une longueur d'avance",
+          "es": "llevar ventaja",
+          "nota": "sentido figurado"
+        },
+        {
+          "fr": "tôt ou tard",
+          "es": "tarde o temprano",
+          "nota": "invariable"
+        }
+      ]
+    },
+    {
+      "emoji": "⌛",
+      "titulo": "Con *moment* y *temps*",
+      "items": [
+        {
+          "fr": "pour le moment",
+          "es": "por ahora",
+          "nota": "la situación puede cambiar"
+        },
+        {
+          "fr": "à tout moment",
+          "es": "en cualquier momento",
+          "nota": "puede ocurrir ya"
+        },
+        {
+          "fr": "de temps en temps",
+          "es": "de vez en cuando",
+          "nota": "sin regularidad"
+        }
+      ]
+    }
+  ],
+  "libro": {
+    "pagina": "35",
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "menu_book",
+        "titulo": "Exercice 1 : Lisez, observez",
+        "consigna": "Lee el texto *Tremblement de terre* en el libro. Luego, sin mirarlo, recupera las expresiones en negrita.",
+        "items": [
+          {
+            "n": "1a",
+            "fr": "à trois heures [[du matin]]",
+            "es": "a las tres de la madrugada",
+            "por_que": "De medianoche a mediodía: *du matin*."
+          },
+          {
+            "n": "1b",
+            "fr": "être prévenus [[à l'avance]]",
+            "es": "ser avisados con antelación",
+            "por_que": "Con anticipación: *à l'avance*."
+          },
+          {
+            "n": "1c",
+            "fr": "se retrouver [[en même temps]] sur la place",
+            "es": "encontrarse al mismo tiempo en la plaza",
+            "por_que": "*Temps* con *en*."
+          },
+          {
+            "n": "1d",
+            "fr": "rentrer en fin [[de matinée]]",
+            "es": "volver al final de la mañana",
+            "por_que": "Después de *en fin*, la forma larga y sin artículo."
+          },
+          {
+            "n": "1e",
+            "fr": "vers deux heures [[de l'après-midi]]",
+            "es": "hacia las dos de la tarde",
+            "por_que": "Una hora y su momento: *de*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "schedule",
+        "titulo": "Exercice 2 : Deux façons de dire l'heure",
+        "consigna": "Escribe la hora con letras: primero la administrativa y luego la corriente. El número 1 está resuelto en el libro.",
+        "items": [
+          {
+            "n": "2a",
+            "fr": "3 h 45, administrative → [[trois heures quarante-cinq]]",
+            "es": "las tres cuarenta y cinco",
+            "por_que": "Todos los números: *quarante-cinq*."
+          },
+          {
+            "n": "2b",
+            "fr": "3 h 45, courante → [[quatre heures moins le quart|quatre heures moins le quart du matin]]",
+            "es": "las cuatro menos cuarto",
+            "por_que": "Se parte de la hora siguiente y se resta: *moins le quart*."
+          },
+          {
+            "n": "3a",
+            "fr": "23 h 30, administrative → [[vingt-trois heures trente]]",
+            "es": "las veintitrés treinta",
+            "por_que": "Sobre 24 horas, con *trente*."
+          },
+          {
+            "n": "3b",
+            "fr": "23 h 30, courante → [[onze heures et demie|onze heures et demie du soir]]",
+            "es": "las once y media",
+            "por_que": "Sobre 12 horas. *Demie* con *-e*, porque *heure* es femenino."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "wb_twilight",
+        "titulo": "Exercice 3 : Matin ou matinée",
+        "consigna": "Completa con *matin* o *matinée* y añade el artículo y la preposición si hacen falta. El primer hueco (*Le matin*) está resuelto en el libro.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "se lever à six heures [[du matin]]",
+            "es": "levantarse a las seis de la mañana",
+            "por_que": "Hay una hora delante: *du matin*."
+          },
+          {
+            "n": "b",
+            "fr": "demain, pendant [[la matinée]]",
+            "es": "mañana, durante la mañana",
+            "por_que": "Con *pendant*, la forma larga."
+          },
+          {
+            "n": "c",
+            "fr": "un rendez-vous à neuf heures [[du matin]]",
+            "es": "una cita a las nueve de la mañana",
+            "por_que": "Hay una hora delante: *du matin*."
+          },
+          {
+            "n": "d",
+            "fr": "un autre en fin [[de matinée]]",
+            "es": "otra al final de la mañana",
+            "por_que": "*En fin de*, sin artículo."
+          },
+          {
+            "n": "e",
+            "fr": "appelle-moi dans [[la matinée]]",
+            "es": "llámame a lo largo de la mañana",
+            "por_que": "Con *dans*, la forma larga."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "event_available",
+        "titulo": "Exercice 4 : Avance, moment, temps",
+        "consigna": "Completa con las palabras que faltan. El número 1 está resuelto en el libro con *à l'avance*. Para «llegar antes de la hora», lo más corriente es *arriver en avance*, como explica la teoría.",
+        "items": [
+          {
+            "n": "2",
+            "fr": "une demi-heure [[d']]avance",
+            "es": "media hora de adelanto",
+            "por_que": "Con una duración: *d'avance*."
+          },
+          {
+            "n": "3",
+            "fr": "remercier [[d'|par ]]avance",
+            "es": "dar las gracias de antemano",
+            "por_que": "*D'avance* o *par avance*, nunca *en*."
+          },
+          {
+            "n": "4",
+            "fr": "réserver [[à l'|d'|par ]]avance",
+            "es": "reservar con antelación",
+            "por_que": "Lo más natural es *à l'avance*. *D'avance* y *par avance* también significan «con anticipación»."
+          },
+          {
+            "n": "5",
+            "fr": "vivre seul [[en ce]] moment",
+            "es": "vivir solo en este momento",
+            "por_que": "Ahora, en esta época: con *ce*."
+          },
+          {
+            "n": "6",
+            "fr": "parler tous [[en]] même temps",
+            "es": "hablar todos al mismo tiempo",
+            "por_que": "*Temps* con *en*."
+          },
+          {
+            "n": "7",
+            "fr": "Au Brésil, [[en ce]] moment",
+            "es": "en Brasil, en este momento",
+            "por_que": "Igual que en el 5."
+          },
+          {
+            "n": "8",
+            "fr": "arriver [[au]] même moment",
+            "es": "llegar en el mismo momento",
+            "por_que": "*Moment* con *au*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "hotel",
+        "titulo": "Exercice 5 : L'hôtel, de… à",
+        "consigna": "Escribe el intervalo completo. El primero (*du lundi au samedi*) está resuelto en el libro. Puedes escribir las horas con letras o con cifras.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "ouvert : 8 h, 23 h → [[de huit heures à vingt-trois heures|de 8 h à 23 h|de 8h à 23h|de huit heures du matin à onze heures du soir]]",
+            "es": "abierto de 8 a 23 h",
+            "por_que": "Dos horas: *de… à*, sin artículo."
+          },
+          {
+            "n": "b",
+            "fr": "ouvert : avril, décembre → [[d'avril à décembre]]",
+            "es": "abierto de abril a diciembre",
+            "por_que": "Dos meses: *de… à*. *De* se elide delante de vocal."
+          },
+          {
+            "n": "c",
+            "fr": "fermé : 1er janvier, 30 mars → [[du premier janvier au 30 mars|du 1er janvier au 30 mars|du premier janvier au trente mars]]",
+            "es": "cerrado del 1 de enero al 30 de marzo",
+            "por_que": "Dos fechas: *du… au*."
+          },
+          {
+            "n": "d",
+            "fr": "fermé : 23 h, 7 h → [[de vingt-trois heures à sept heures du matin|de vingt-trois heures à sept heures|de 23 h à 7 h|de 23h à 7h|de onze heures du soir à sept heures du matin]]",
+            "es": "cerrado de 23 a 7 h",
+            "por_que": "Dos horas: *de… à*."
+          },
+          {
+            "n": "e",
+            "fr": "fermé : dimanche, lundi → [[du dimanche au lundi]]",
+            "es": "cerrado de domingo a lunes",
+            "por_que": "Todas las semanas: *du… au*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "hourglass_bottom",
+        "titulo": "Exercice 6 : Jusqu'à, jusqu'au, jusqu'en",
+        "consigna": "Continúa la frase del libro (*J'ai travaillé…*) con *jusqu'à*, *jusqu'au* o *jusqu'en* y la palabra indicada. *Jusqu'à onze heures* está resuelto.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "soir → [[jusqu'au soir]]",
+            "es": "hasta la noche",
+            "por_que": "*À + le soir* = *au soir*."
+          },
+          {
+            "n": "b",
+            "fr": "12 avril → [[jusqu'au 12 avril|jusqu'au douze avril]]",
+            "es": "hasta el 12 de abril",
+            "por_que": "Una fecha lleva *le*: *au 12 avril*."
+          },
+          {
+            "n": "c",
+            "fr": "2010 → [[jusqu'en 2010|jusqu'en deux mille dix]]",
+            "es": "hasta 2010",
+            "por_que": "Se dice *en 2010*, luego *jusqu'en 2010*."
+          },
+          {
+            "n": "d",
+            "fr": "printemps → [[jusqu'au printemps]]",
+            "es": "hasta la primavera",
+            "por_que": "Se dice *au printemps*. Con las otras: *jusqu'en été, jusqu'en hiver*."
+          },
+          {
+            "n": "e",
+            "fr": "mois d'août → [[jusqu'au mois d'août]]",
+            "es": "hasta el mes de agosto",
+            "por_que": "*Au mois d'août*. Con el mes solo: *jusqu'en août*."
+          },
+          {
+            "n": "f",
+            "fr": "petit matin → [[jusqu'au petit matin]]",
+            "es": "hasta la madrugada",
+            "por_que": "*Au petit matin* = al amanecer."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "school",
+        "titulo": "Exercice 7 : Rythmes scolaires",
+        "consigna": "Repaso de las lecciones 10 y 11. Completa los huecos del texto en orden. El primer intervalo (*de 8 h à 13 h*) está resuelto en el libro.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "travailler [[de]] 9 h…",
+            "es": "trabajar de 9…",
+            "por_que": "Principio del intervalo: *de*."
+          },
+          {
+            "n": "b",
+            "fr": "… [[à|jusqu'à]] 15 h",
+            "es": "… a 15 h",
+            "por_que": "Final del intervalo: *à*. *De… jusqu'à* también es correcto."
+          },
+          {
+            "n": "c",
+            "fr": "rester à l'école [[jusqu'à]] 16 h 30",
+            "es": "quedarse en la escuela hasta las 16:30",
+            "por_que": "Solo se da el final: *jusqu'à*."
+          },
+          {
+            "n": "d",
+            "fr": "des vacances [[en|à l']] automne",
+            "es": "vacaciones en otoño",
+            "por_que": "Una estación con vocal: *en*. *À l'automne* también existe."
+          },
+          {
+            "n": "e",
+            "fr": "[[à]] Noël",
+            "es": "en Navidad",
+            "por_que": "Las fiestas: *à Noël, à Pâques*."
+          },
+          {
+            "n": "f",
+            "fr": "[[en]] février",
+            "es": "en febrero",
+            "por_que": "Un mes: *en*."
+          },
+          {
+            "n": "g",
+            "fr": "et [[au]] printemps",
+            "es": "y en primavera",
+            "por_que": "La excepción de las estaciones: *au*."
+          },
+          {
+            "n": "h",
+            "fr": "[[du]] 30 juin…",
+            "es": "del 30 de junio…",
+            "por_que": "Entre dos fechas: *du… au*."
+          },
+          {
+            "n": "i",
+            "fr": "… [[au|jusqu'au]] 3 septembre",
+            "es": "… al 3 de septiembre",
+            "por_que": "Final del intervalo con fecha: *au*."
+          },
+          {
+            "n": "j",
+            "fr": "leur origine [[dans le]] passé",
+            "es": "su origen en el pasado",
+            "por_que": "Tiempo real: *dans le passé*. Lección 10."
+          },
+          {
+            "n": "k",
+            "fr": "ralentir son activité [[en|l'|pendant l'|durant l']] été",
+            "es": "reducir su actividad en verano",
+            "por_que": "*En été*. *L'été* y *pendant l'été* también son correctos."
+          },
+          {
+            "n": "l",
+            "fr": "la reprendre [[au début de l'|en début d']]automne",
+            "es": "retomarla a principios de otoño",
+            "por_que": "Escribe juntos los dos espacios del libro: *au début de l'* o *en début d'*."
+          }
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "draw",
+        "titulo": "Exercice 7 (suite) : Commentez",
+        "fr": "Comparez le rythme scolaire français avec celui de votre pays : les horaires, les vacances, la rentrée. Lequel préférez-vous ?",
+        "es": "Compare el ritmo escolar francés con el de su país: los horarios, las vacaciones, el comienzo del curso. ¿Cuál prefiere?",
+        "ayuda": "Rédigez ici votre commentaire (de… à, du… au, jusqu'à, en, à partir de, en fin de)...",
+        "modelo_fr": "Au Pérou, beaucoup d'élèves ont cours **de** huit heures **à** quatorze heures, **du** lundi **au** vendredi. Ils déjeunent donc chez eux, plus tard qu'en France, et ils sont libres **en fin d'après-midi**. Les grandes vacances commencent **en** décembre et durent **jusqu'en** mars, car c'est l'été **à ce moment-là**. Je préfère cet horaire : quand on reste à l'école **jusqu'à** seize heures trente, on n'apprend plus rien **en fin de journée**. En revanche, j'aime l'idée des petites pauses tous les deux mois.",
+        "modelo_es": "En Perú, muchos alumnos tienen clase de ocho de la mañana a dos de la tarde, de lunes a viernes. Por eso comen en casa, más tarde que en Francia, y están libres al final de la tarde. Las vacaciones largas empiezan en diciembre y duran hasta marzo, porque en ese momento es verano. Prefiero este horario: cuando uno se queda en la escuela hasta las cuatro y media, ya no aprende nada al final del día. En cambio, me gusta la idea de las pausas cortas cada dos meses."
+      }
+    ]
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "checklist",
+        "titulo": "Exercice 1 : Discrimination binaire simple",
+        "consigna": "Choisissez l'option correcte entre les deux propositions.",
+        "consigna_es": "Elige la opción correcta entre las dos propuestas.",
+        "items": [
+          {
+            "fr": "Le vol décolle à dix-huit heures [[quinze]].",
+            "es": "El vuelo despega a las dieciocho quince.",
+            "por_que": "Hora sobre 24: solo números.",
+            "opciones": "et quart / quinze"
+          },
+          {
+            "fr": "Le bébé s'est réveillé à trois heures [[du matin]].",
+            "es": "El bebé se despertó a las tres de la madrugada.",
+            "por_que": "De medianoche a mediodía: *du matin*.",
+            "opciones": "de la nuit / du matin"
+          },
+          {
+            "fr": "Elle finit son travail à cinq heures [[de l'après-midi]].",
+            "es": "Termina su trabajo a las cinco de la tarde.",
+            "por_que": "Una hora y su momento: *de*.",
+            "opciones": "l'après-midi / de l'après-midi"
+          },
+          {
+            "fr": "Je vous remercie [[d'avance]] de votre réponse.",
+            "es": "Le agradezco de antemano su respuesta.",
+            "por_que": "De antemano: *d'avance*.",
+            "opciones": "en avance / d'avance"
+          },
+          {
+            "fr": "Le plombier passera dans [[la matinée]].",
+            "es": "El fontanero pasará a lo largo de la mañana.",
+            "por_que": "Con *dans*, la forma larga.",
+            "opciones": "le matin / la matinée"
+          },
+          {
+            "fr": "[[En ce moment]], je cherche un nouvel appartement.",
+            "es": "En este momento estoy buscando un piso nuevo.",
+            "por_que": "Con *ce*.",
+            "opciones": "Au moment / En ce moment"
+          },
+          {
+            "fr": "Il conduit et il téléphone [[en même temps]] : c'est dangereux.",
+            "es": "Conduce y habla por teléfono al mismo tiempo: es peligroso.",
+            "por_que": "*Temps* con *en*.",
+            "opciones": "au même temps / en même temps"
+          },
+          {
+            "fr": "La route est fermée à partir de lundi [[jusqu'à]] jeudi.",
+            "es": "La carretera está cerrada desde el lunes hasta el jueves.",
+            "por_que": "*À partir de* solo se cierra con *jusqu'à*.",
+            "opciones": "à / jusqu'à"
+          },
+          {
+            "fr": "Le train a vingt minutes [[de retard]].",
+            "es": "El tren lleva veinte minutos de retraso.",
+            "por_que": "Con *avoir* y una duración: *de retard*.",
+            "opciones": "en retard / de retard"
+          },
+          {
+            "fr": "On se voit demain [[matin]] ?",
+            "es": "¿Nos vemos mañana por la mañana?",
+            "por_que": "Después de *demain*, sin artículo.",
+            "opciones": "le matin / matin"
+          },
+          {
+            "fr": "Il est midi et [[demi]].",
+            "es": "Son las doce y media.",
+            "por_que": "*Midi* es masculino: *demi*, sin *-e*.",
+            "opciones": "demie / demi"
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "forum",
+        "titulo": "Exercice 2 : Questions et réponses",
+        "consigna": "Complétez avec : **à l'avance, à partir de, au, d'avance, du, en avance, en ce moment, en même temps, jusqu'à, jusqu'en, la matinée, le matin**.",
+        "consigna_es": "Completa con las expresiones propuestas. Cada una se usa una sola vez.",
+        "items": [
+          {
+            "fr": "Le film commence dans vingt minutes. – Parfait, nous sommes [[en avance]].",
+            "es": "La película empieza dentro de veinte minutos. – Perfecto, llegamos antes de tiempo.",
+            "por_que": "Antes de la hora prevista: *en avance*."
+          },
+          {
+            "fr": "Le car est déjà là ? – Oui, il a dix minutes [[d'avance]].",
+            "es": "¿Ya está aquí el autocar? – Sí, lleva diez minutos de adelanto.",
+            "por_que": "Con *avoir* y una duración: *d'avance*."
+          },
+          {
+            "fr": "Faut-il réserver ? – Oui, deux mois [[à l'avance]] : c'est toujours complet.",
+            "es": "¿Hay que reservar? – Sí, con dos meses de antelación: siempre está lleno.",
+            "por_que": "Con anticipación: *à l'avance*."
+          },
+          {
+            "fr": "Quand fais-tu du sport ? – [[Le matin]], avant d'aller au travail.",
+            "es": "¿Cuándo haces deporte? – Por la mañana, antes de ir al trabajo.",
+            "por_que": "Una costumbre: solo el artículo."
+          },
+          {
+            "fr": "Quand puis-je vous rappeler ? – Pendant [[la matinée]], si possible.",
+            "es": "¿Cuándo puedo volver a llamarle? – Durante la mañana, si es posible.",
+            "por_que": "Con *pendant*, la forma larga."
+          },
+          {
+            "fr": "Que lis-tu [[en ce moment]] ? – Un roman policier.",
+            "es": "¿Qué estás leyendo en este momento? – Una novela policíaca.",
+            "por_que": "Ahora, estos días."
+          },
+          {
+            "fr": "Comment apprend-elle l'anglais ? – Elle cuisine et elle écoute la radio [[en même temps]].",
+            "es": "¿Cómo aprende inglés? – Cocina y escucha la radio al mismo tiempo.",
+            "por_que": "Dos acciones a la vez: *en même temps*."
+          },
+          {
+            "fr": "La bibliothèque est ouverte le week-end ? – Non, seulement du lundi [[au]] vendredi.",
+            "es": "¿La biblioteca abre el fin de semana? – No, solo de lunes a viernes.",
+            "por_que": "Todas las semanas: *du… au*."
+          },
+          {
+            "fr": "Quand serez-vous en congé ? – [[Du]] 3 au 17 août.",
+            "es": "¿Cuándo estará de vacaciones? – Del 3 al 17 de agosto.",
+            "por_que": "Entre dos fechas: *du… au*."
+          },
+          {
+            "fr": "Tu travailles tard ce soir ? – [[Jusqu'à]] minuit, malheureusement.",
+            "es": "¿Trabajas hasta tarde esta noche? – Hasta medianoche, por desgracia.",
+            "por_que": "Punto de llegada: *jusqu'à*."
+          },
+          {
+            "fr": "Vous avez habité longtemps à Nantes ? – Oui, [[jusqu'en]] 2015.",
+            "es": "¿Vivieron mucho tiempo en Nantes? – Sí, hasta 2015.",
+            "por_que": "Con un año: *jusqu'en*."
+          },
+          {
+            "fr": "Quand peut-on s'inscrire ? – [[À partir de]] lundi : le site n'est pas encore ouvert.",
+            "es": "¿Cuándo se puede uno inscribir? – A partir del lunes: la página todavía no está abierta.",
+            "por_que": "Punto de partida: *à partir de*."
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "radio",
+        "titulo": "Exercice 3 : Une voix dans la nuit",
+        "consigna": "Complétez avec : **à, au, d', de, du, en, jusqu'à, la matinée, le matin**. Certaines expressions servent plusieurs fois.",
+        "consigna_es": "Completa el texto con las expresiones propuestas. Algunas se usan varias veces.",
+        "fr": "Je présente les informations sur une petite radio de Bordeaux, [[du]] lundi [[au]] vendredi. Mon réveil sonne à trois heures et demie [[du]] matin, quand mes voisins dorment encore. J'arrive toujours au studio avec dix minutes [[d']]avance, car je déteste être [[en]] retard. [[De]] cinq heures [[à|jusqu'à]] neuf heures, je suis à l'antenne. Pendant [[la matinée]], nous préparons les émissions du lendemain, et tout le monde parle [[en]] même temps. En fin [[de]] matinée, je rentre chez moi. Je déjeune [[à]] midi, puis je dors [[jusqu'à]] quatre heures de l'après-midi. Mes amis me plaignent, mais moi, j'adore travailler [[le matin]] : la ville est calme. Et [[en]] ce moment, avec les beaux jours, je vois le soleil se lever sur la Garonne.",
+        "es": "Presento las noticias en una pequeña radio de Burdeos, de lunes a viernes. Mi despertador suena a las tres y media de la madrugada, cuando mis vecinos todavía duermen. Siempre llego al estudio con diez minutos de adelanto, porque detesto llegar tarde. De cinco a nueve estoy en antena. Durante la mañana preparamos los programas del día siguiente, y todo el mundo habla al mismo tiempo. Al final de la mañana vuelvo a casa. Como a mediodía y luego duermo hasta las cuatro de la tarde. Mis amigos me compadecen, pero a mí me encanta trabajar por la mañana: la ciudad está tranquila. Y ahora, con el buen tiempo, veo salir el sol sobre el Garona.",
+        "por_que": [
+          "Todas las semanas: *du… au*.",
+          "Final de ese intervalo: *au*.",
+          "Una hora y su momento: *du matin*.",
+          "Con una duración: *d'avance*.",
+          "Después de lo previsto: *en retard*.",
+          "Entre dos horas: *de… à*.",
+          "Final de ese intervalo: *à*. *Jusqu'à* también es correcto.",
+          "Con *pendant*, la forma larga.",
+          "*Temps* con *en*.",
+          "*En fin de*, sin artículo.",
+          "*À midi*, sin *heures*.",
+          "Solo se da el final: *jusqu'à*.",
+          "Sin nada delante: *le matin*.",
+          "*En ce moment*: estos días."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "celebration",
+        "titulo": "Exercice 4 : La fête surprise",
+        "consigna": "Complétez avec : **à l'avance, au même moment, d'avance, de l'après-midi, début, du matin, du soir, en ce moment, en retard, jusqu'à, la soirée, le quart**.",
+        "consigna_es": "Completa el relato con las expresiones propuestas. Cada una se usa una sola vez.",
+        "fr": "Pour les soixante ans de mon père, nous avions tout organisé deux mois [[à l'avance]]. Le plan était simple : ma mère devait l'emmener au cinéma, puis le ramener à la maison à sept heures [[du soir]] précises. Mes frères et moi, nous sommes arrivés à deux heures [[de l'après-midi]] pour décorer le salon. En [[début]] de soirée, tout était prêt : trente invités attendaient dans le noir, sans un bruit. À sept heures, personne. À huit heures, toujours personne. « Ils sont [[en retard]] », a murmuré ma sœur. À neuf heures moins [[le quart]], la sonnette a retenti et, [[au même moment]], mon téléphone a vibré. À la porte, c'était le voisin. Au téléphone, c'était ma mère : « Le film était complet, alors nous sommes au restaurant. [[En ce moment]], ton père choisit son dessert. Je te rappelle dans [[la soirée]] ! » Elle avait oublié la fête ! Nous avons mangé le gâteau sans eux et nous avons dansé [[jusqu'à]] minuit. Quand mes parents sont enfin rentrés, à une heure [[du matin]], mon père a éclaté de rire : « L'année prochaine, je vous préviens [[d'avance]] : on fête mon anniversaire au restaurant ! »",
+        "es": "Para los sesenta años de mi padre lo habíamos organizado todo con dos meses de antelación. El plan era sencillo: mi madre tenía que llevarlo al cine y luego traerlo a casa a las siete de la tarde en punto. Mis hermanos y yo llegamos a las dos de la tarde para decorar el salón. A primera hora de la noche todo estaba listo: treinta invitados esperaban a oscuras, sin hacer ruido. A las siete, nadie. A las ocho, nadie todavía. «Llegan tarde», murmuró mi hermana. A las nueve menos cuarto sonó el timbre y, en el mismo momento, vibró mi teléfono. En la puerta estaba el vecino. Al teléfono, mi madre: «No quedaban entradas para la película, así que estamos en el restaurante. En este momento tu padre está eligiendo el postre. ¡Te llamo a lo largo de la noche!». ¡Se había olvidado de la fiesta! Nos comimos el pastel sin ellos y bailamos hasta medianoche. Cuando mis padres volvieron por fin, a la una de la madrugada, mi padre se echó a reír: «El año que viene, se lo aviso de antemano: ¡celebramos mi cumpleaños en el restaurante!».",
+        "por_que": [
+          "Con dos meses de anticipación: *à l'avance*.",
+          "Las siete, por la tarde: *du soir*.",
+          "Una hora y su momento: *de l'après-midi*.",
+          "*En début de soirée*, sin artículo.",
+          "Después de lo previsto: *en retard*.",
+          "Hora corriente: *moins le quart*.",
+          "Un instante preciso: *au même moment*.",
+          "Ahora mismo: *en ce moment*.",
+          "Con *dans*, la forma larga: *la soirée*.",
+          "Punto de llegada: *jusqu'à*.",
+          "Después de medianoche: *du matin*.",
+          "Avisar de antemano: *prévenir d'avance*."
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "draw",
+        "titulo": "Exercice 5 : Ma semaine idéale",
+        "fr": "Décrivez votre semaine idéale : à quelle heure vous levez-vous, que faites-vous le matin, pendant la journée et en fin de soirée ? Quels jours travaillez-vous ? Êtes-vous plutôt en avance ou en retard ?",
+        "es": "Describa su semana ideal: ¿a qué hora se levanta, qué hace por la mañana, durante el día y al final de la noche? ¿Qué días trabaja? ¿Suele llegar antes de tiempo o tarde?",
+        "ayuda": "Rédigez ici votre texte (le matin, du matin, la matinée, du… au, jusqu'à, en avance)...",
+        "modelo_fr": "Dans ma semaine idéale, je travaille **du** mardi **au** jeudi, **de** dix heures **à** seize heures. **Le matin**, je me lève sans réveil et je bois mon café sur le balcon. Je fais le plus difficile **en début de matinée**, quand personne ne m'appelle. **À midi**, je déjeune avec une amie : elle est toujours **en retard**, et moi, j'ai toujours dix minutes **d'avance**. **À partir du** jeudi soir, je ne regarde plus mes messages. Je lis **jusqu'à** une heure **du matin** et, **pendant la journée**, je marche dans la forêt. **En ce moment**, c'est un rêve ; un jour, ce sera mon emploi du temps !",
+        "modelo_es": "En mi semana ideal trabajo de martes a jueves, de diez a cuatro. Por la mañana me levanto sin despertador y bebo el café en el balcón. Hago lo más difícil a primera hora de la mañana, cuando nadie me llama. A mediodía como con una amiga: ella siempre llega tarde y yo siempre llevo diez minutos de adelanto. A partir del jueves por la noche ya no miro mis mensajes. Leo hasta la una de la madrugada y, durante el día, camino por el bosque. Ahora mismo es un sueño; ¡un día será mi horario!"
+      }
+    ]
+  }
+}
