@@ -54,7 +54,7 @@
 
 19\. **LES enfants, DES enfants, DE beaux enfants** - L'article pluriel
 
-20\. **LE directeur DE LA banque / UN directeur DE banque** - Le complément du nom
+20\. **LE directeur DE LA banque, UN directeur DE banque** - Le complément du nom
 
 21\. **Le nord DE LA France, l'histoire DE France** - Le complément du nom : difficultés
 
