@@ -11,5 +11,5 @@ Leçons interactives sur la durée, la simultanéité, la fréquence et la chron
 | **14** | **Ce JOUR-LÀ, la VEILLE, le LENDEMAIN** | [`14-ce-jour-la-la-veille-le-lendemain.html`](14-ce-jour-la-la-veille-le-lendemain/14-ce-jour-la-la-veille-le-lendemain.html) | — | ✅ Prêt |
 | **15** | **PENDANT, EN, DANS, POUR** | [`15-pendant-en-dans-pour.html`](15-pendant-en-dans-pour/15-pendant-en-dans-pour.html) | — | ✅ Prêt |
 | **16** | **IL Y A, DEPUIS, ÇA FAIT que** | [`16-il-y-a-depuis-ca-fait-que.html`](16-il-y-a-depuis-ca-fait-que/16-il-y-a-depuis-ca-fait-que.html) | — | ✅ Prêt |
-| **17** | DÈS, DEPUIS, AUSSITÔT, À PEINE | *À venir* | — | ⏳ Planifié |
+| **17** | **DÈS, DEPUIS, AUSSITÔT, À PEINE** | [`17-des-depuis-aussitot-a-peine.html`](17-des-depuis-aussitot-a-peine/17-des-depuis-aussitot-a-peine.html) | — | ✅ Prêt |
 | **✦** | Récréation n° 2 & Sondage-test n° 2 | *À venir* | — | ⏳ Planifié |

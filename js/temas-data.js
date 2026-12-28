@@ -200,11 +200,11 @@ const COURS_DATA = {
           id: "b-08",
           num: "17",
           title: "DÈS, DEPUIS, AUSSITÔT, À PEINE",
-          subtitle: "La simultanéité et la durée (+ Tableau)",
-          page: "46-48",
-          status: "planned",
-          url: "Clases/b08-des-depuis-aussitot-a-peine.html",
-          tags: ["simultanéité", "dès", "aussitôt", "tableau"]
+          subtitle: "La simultanéité et la durée",
+          page: "46-49",
+          status: "ready",
+          url: "Clases/b-le-moment/17-des-depuis-aussitot-a-peine/17-des-depuis-aussitot-a-peine.html",
+          tags: ["simultanéité", "dès", "aussitôt", "tableau", "durée", "dès que", "depuis", "depuis que", "aussitôt que", "sitôt", "à peine", "désormais", "dorénavant", "d'ores et déjà", "de la peine", "la peine de", "futur antérieur", "questions"]
         },
         {
           id: "b-rec-2",

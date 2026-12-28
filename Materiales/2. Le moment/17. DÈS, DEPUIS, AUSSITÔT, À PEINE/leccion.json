@@ -1,0 +1,1444 @@
+{
+  "id": "b-08",
+  "subtitulo_es": "El comienzo (*dès, depuis*), lo inmediato (*dès que, aussitôt que, à peine*) y un resumen de todas las expresiones de duración",
+  "minutos": 60,
+  "tags": [
+    "simultanéité",
+    "durée",
+    "dès",
+    "dès que",
+    "depuis",
+    "depuis que",
+    "aussitôt que",
+    "sitôt",
+    "à peine",
+    "désormais",
+    "dorénavant",
+    "d'ores et déjà",
+    "de la peine",
+    "la peine de",
+    "futur antérieur",
+    "tableau",
+    "questions"
+  ],
+  "tachados": [
+    {
+      "libro": "Je travaille dès 3 mois",
+      "patrones": [
+        "dès 3 mois",
+        "dès trois mois"
+      ]
+    },
+    {
+      "libro": "J'ai appelé mes parents depuis mon arrivée",
+      "patrones": [
+        "appelé mes parents depuis"
+      ]
+    },
+    {
+      "libro": "depuis que j'avais 3 ans",
+      "patrones": [
+        "depuis que j'avais"
+      ]
+    },
+    {
+      "libro": "depuis que j'étais petit",
+      "patrones": [
+        "depuis que j'étais"
+      ]
+    }
+  ],
+  "intro": [
+    "«Trabajo **desde** el alba». En español, «desde» marca el comienzo y nada más. El francés te obliga a elegir: *dès l'aube* subraya el instante en que empiezas («ya desde el alba»), y *depuis l'aube* cuenta todo el tiempo que llevas trabajando.",
+    "La otra dificultad es «en cuanto». El español pide subjuntivo: «en cuanto **llegues**». El francés, **futuro**: *dès que tu arriveras*. Esta lección cierra el tema de la duración: los módulos 6 y 7 resumen todas las palabras de las lecciones 15, 16 y 17."
+  ],
+  "regla": {
+    "titulo": "Las 4 preguntas que resuelven la duda",
+    "puntos": [
+      "**¿Importa el instante en que empieza?** *Dès*: *je t'ai appelé dès mon arrivée*.",
+      "**¿Importa el tiempo que dura desde entonces?** *Depuis*: *je suis malade depuis mon arrivée*.",
+      "**¿Es «en cuanto»?** *Dès que* o *aussitôt que*. Si hablas del futuro, verbo en futuro.",
+      "**¿Hay una cantidad de tiempo?** Solo *depuis*: *je travaille depuis trois mois*."
+    ]
+  },
+  "contraste_raiz": {
+    "texto": "El mismo «desde» del español, y el subjuntivo que desaparece:",
+    "pares": [
+      {
+        "es": "Se levanta **desde** las cinco.",
+        "fr": "Il se lève **dès** cinq heures."
+      },
+      {
+        "es": "Está despierto **desde** las cinco.",
+        "fr": "Il est réveillé **depuis** cinq heures."
+      },
+      {
+        "es": "**En cuanto llegues**, llámame.",
+        "fr": "**Dès que** tu **arriveras**, appelle-moi."
+      },
+      {
+        "es": "Nado **desde que tenía** tres años.",
+        "fr": "Je nage **depuis que** j'**ai** trois ans."
+      }
+    ]
+  },
+  "tabla": [
+    {
+      "caso": "Punto de partida, sin duración",
+      "estructura": "dès",
+      "color": 1,
+      "criterio": "El instante mismo. Imposible con una cantidad de tiempo",
+      "fr": "Il pleut **dès** le mois d'octobre.",
+      "es": "Llueve ya desde el mes de octubre."
+    },
+    {
+      "caso": "Punto de partida y duración",
+      "estructura": "depuis",
+      "color": 2,
+      "criterio": "La situación continúa",
+      "fr": "Il pleut **depuis** le mois d'octobre.",
+      "es": "Llueve desde octubre."
+    },
+    {
+      "caso": "En cuanto, cada vez que",
+      "estructura": "dès que",
+      "color": 1,
+      "criterio": "Dos hechos casi simultáneos",
+      "fr": "**Dès que** le soleil brille, elle sort.",
+      "es": "En cuanto brilla el sol, sale."
+    },
+    {
+      "caso": "Desde que",
+      "estructura": "depuis que",
+      "color": 2,
+      "criterio": "Una situación que empezó con un hecho",
+      "fr": "**Depuis qu'**il est à la retraite, il peint.",
+      "es": "Desde que está jubilado, pinta."
+    },
+    {
+      "caso": "En cuanto, en el futuro",
+      "estructura": "dès que + futur",
+      "color": 1,
+      "criterio": "Futuro simple, o futuro anterior si una acción termina antes que la otra",
+      "fr": "Je sortirai **dès que** j'**aurai fini**.",
+      "es": "Saldré en cuanto haya terminado.",
+      "audio": "dès que j'aurai fini"
+    },
+    {
+      "caso": "Desde una edad",
+      "estructura": "depuis que j'ai 3 ans",
+      "color": 2,
+      "criterio": "Verbo en presente. Mejor aún, sin verbo: *depuis l'âge de 3 ans*",
+      "fr": "Elle danse **depuis l'âge de** six ans.",
+      "es": "Baila desde los seis años.",
+      "audio": "depuis que j'ai trois ans, depuis l'âge de trois ans"
+    },
+    {
+      "caso": "De ahora en adelante",
+      "estructura": "désormais",
+      "color": 1,
+      "criterio": "O *dorénavant*. Lenguaje cuidado",
+      "fr": "**Désormais**, l'entrée sera gratuite.",
+      "es": "De ahora en adelante, la entrada será gratuita.",
+      "audio": "désormais, dorénavant"
+    },
+    {
+      "caso": "Ya desde ahora",
+      "estructura": "d'ores et déjà",
+      "color": 1,
+      "criterio": "Lenguaje cuidado: *maintenant* + *déjà*",
+      "fr": "Le spectacle est **d'ores et déjà** complet.",
+      "es": "El espectáculo ya está completo."
+    },
+    {
+      "caso": "En cuanto, por escrito",
+      "estructura": "aussitôt que",
+      "color": 1,
+      "criterio": "También *sitôt que*. A menudo con *passé simple*",
+      "fr": "**Aussitôt que** le roi entra, tous se levèrent.",
+      "es": "En cuanto entró el rey, todos se levantaron.",
+      "audio": "aussitôt que, sitôt que"
+    },
+    {
+      "caso": "Apenas… cuando",
+      "estructura": "à peine… que",
+      "color": 2,
+      "criterio": "La segunda parte se une con *que*, no con *quand*",
+      "fr": "Il était **à peine** sorti **qu'**il se mit à pleuvoir.",
+      "es": "Apenas había salido cuando se puso a llover.",
+      "audio": "à peine sorti que"
+    },
+    {
+      "caso": "Apenas, al principio de la frase",
+      "estructura": "À peine était-il",
+      "color": 2,
+      "criterio": "Lenguaje cuidado: el sujeto va detrás del verbo",
+      "fr": "**À peine était-il** sorti qu'il se mit à pleuvoir.",
+      "es": "Apenas había salido cuando se puso a llover."
+    },
+    {
+      "caso": "Apenas + participio",
+      "estructura": "à peine arrivé",
+      "color": 2,
+      "criterio": "Forma breve, con verbos que se conjugan con *être*",
+      "fr": "**À peine rentrée**, elle alluma la radio.",
+      "es": "Nada más volver, encendió la radio.",
+      "audio": "à peine arrivé, à peine rentrée"
+    },
+    {
+      "caso": "Una cantidad pequeña",
+      "estructura": "à peine",
+      "color": 1,
+      "criterio": "= *presque pas*, *pas plus de*",
+      "fr": "Le trajet dure **à peine** dix minutes.",
+      "es": "El trayecto dura apenas diez minutos."
+    },
+    {
+      "caso": "La tristeza",
+      "estructura": "de la peine",
+      "color": 1,
+      "criterio": "*Avoir de la peine*, *faire de la peine à quelqu'un*",
+      "fr": "Son départ m'a fait **de la peine**.",
+      "es": "Su marcha me dio pena."
+    },
+    {
+      "caso": "La dificultad",
+      "estructura": "de la peine à",
+      "color": 2,
+      "criterio": "*Avoir de la peine à* + infinitivo",
+      "fr": "J'ai **de la peine à** lire sans lunettes.",
+      "es": "Me cuesta leer sin gafas."
+    },
+    {
+      "caso": "Lo que no hace falta",
+      "estructura": "pas la peine",
+      "color": 1,
+      "criterio": "*Ce n'est pas la peine de* + infinitivo",
+      "fr": "Ce n'est **pas la peine** d'attendre.",
+      "es": "No hace falta esperar."
+    },
+    {
+      "caso": "Lo que merece la pena",
+      "estructura": "la peine de",
+      "color": 1,
+      "criterio": "*Ça vaut la peine de* + infinitivo",
+      "fr": "Ce musée vaut **la peine** d'être vu.",
+      "es": "Este museo merece ser visto.",
+      "audio": "ça vaut la peine de"
+    }
+  ],
+  "modulos": [
+    {
+      "titulo": "*Dès* vs. *Depuis*",
+      "grupos": [
+        {
+          "idea": "__Dès__: el instante.",
+          "ejemplos": [
+            {
+              "fr": "J'ai compris **dès** la première page.",
+              "es": "Lo entendí desde la primera página.",
+              "nota": "En ese mismo momento."
+            },
+            {
+              "fr": "Vous pouvez vous inscrire **dès** lundi.",
+              "es": "Pueden inscribirse a partir del lunes.",
+              "nota": "También para el futuro."
+            }
+          ]
+        },
+        {
+          "idea": "__Depuis__: el tiempo que sigue.",
+          "ejemplos": [
+            {
+              "fr": "Je lis **depuis** ce matin.",
+              "es": "Leo desde esta mañana.",
+              "nota": "Y sigo leyendo."
+            },
+            {
+              "fr": "J'ai ce chat **depuis** huit ans.",
+              "es": "Tengo este gato desde hace ocho años.",
+              "nota": "Con una cantidad, solo *depuis*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Dès que* vs. *Depuis que*",
+      "grupos": [
+        {
+          "idea": "__Dès que__: «en cuanto», «cada vez que».",
+          "ejemplos": [
+            {
+              "fr": "J'ai mal au dos **dès que** je cours.",
+              "es": "Me duele la espalda en cuanto corro.",
+              "nota": "Empieza al correr."
+            }
+          ]
+        },
+        {
+          "idea": "__Depuis que__: «desde que».",
+          "ejemplos": [
+            {
+              "fr": "J'ai mal au dos **depuis que** j'ai couru dimanche.",
+              "es": "Me duele la espalda desde que corrí el domingo.",
+              "nota": "El dolor no se ha ido."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Dès que* y el futuro",
+      "grupos": [
+        {
+          "idea": "**Dos hechos a la vez**: futuro y futuro.",
+          "ejemplos": [
+            {
+              "fr": "**Dès que** le feu **sera** vert, tu avanceras.",
+              "es": "En cuanto el semáforo se ponga en verde, avanzarás.",
+              "nota": "En español, subjuntivo; en francés, nunca."
+            }
+          ]
+        },
+        {
+          "idea": "**Un hecho termina antes**: futuro anterior y futuro.",
+          "ejemplos": [
+            {
+              "fr": "**Aussitôt que** j'**aurai mangé**, je partirai.",
+              "es": "En cuanto haya comido, me iré.",
+              "nota": "Primero como; después salgo."
+            },
+            {
+              "fr": "Elle t'écrira **dès qu'**elle **sera rentrée**.",
+              "es": "Te escribirá en cuanto haya vuelto.",
+              "nota": "*Rentrer* se conjuga con *être*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Los tres modelos de *à peine*",
+      "grupos": [
+        {
+          "idea": "**Dentro de la frase**: orden normal.",
+          "ejemplos": [
+            {
+              "fr": "Le film avait **à peine** commencé **qu'**il dormait déjà.",
+              "es": "La película apenas había empezado cuando él ya dormía.",
+              "nota": "Corriente."
+            }
+          ]
+        },
+        {
+          "idea": "**Al principio**: inversión.",
+          "ejemplos": [
+            {
+              "fr": "**À peine** le film **avait-il** commencé **qu'**il dormait déjà.",
+              "es": "Apenas había empezado la película cuando él ya dormía.",
+              "nota": "Cuidado. Con un nombre se añade *il*."
+            }
+          ]
+        },
+        {
+          "idea": "**Sin auxiliar**: solo participio.",
+          "ejemplos": [
+            {
+              "fr": "**À peine assis**, il s'endormit.",
+              "es": "Nada más sentarse, se quedó dormido.",
+              "nota": "Las dos acciones tienen el mismo sujeto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*À peine* vs. *De la peine* vs. *La peine*",
+      "grupos": [
+        {
+          "idea": "__À peine__: muy poco, casi nada.",
+          "ejemplos": [
+            {
+              "fr": "On l'entend **à peine**.",
+              "es": "Apenas se le oye.",
+              "nota": "Cantidad."
+            }
+          ]
+        },
+        {
+          "idea": "__De la peine__: tristeza; con *à*, dificultad.",
+          "ejemplos": [
+            {
+              "fr": "Elle a **de la peine** pour lui.",
+              "es": "Siente pena por él.",
+              "nota": "Tristeza."
+            },
+            {
+              "fr": "Il a **de la peine à** marcher.",
+              "es": "Le cuesta andar.",
+              "nota": "Dificultad."
+            }
+          ]
+        },
+        {
+          "idea": "__La peine de__: el esfuerzo.",
+          "ejemplos": [
+            {
+              "fr": "Ça vaut **la peine d'**essayer.",
+              "es": "Vale la pena intentarlo.",
+              "nota": "Merece el esfuerzo."
+            },
+            {
+              "fr": "Ce n'est pas **la peine de** crier.",
+              "es": "No hace falta gritar.",
+              "nota": "Es inútil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Resumen: qué tiempo verbal admite cada palabra",
+      "grupos": [
+        {
+          "idea": "__Dans__: presente o futuro, nunca pasado.",
+          "ejemplos": [
+            {
+              "fr": "Le musée rouvrira **dans** un mois.",
+              "es": "El museo volverá a abrir dentro de un mes.",
+              "nota": "Lección 15."
+            }
+          ]
+        },
+        {
+          "idea": "__En, pour, pendant__: todos los tiempos.",
+          "ejemplos": [
+            {
+              "fr": "Autrefois, on allait à Lyon **en** six heures.",
+              "es": "Antes se iba a Lyon en seis horas.",
+              "nota": "Lección 15."
+            }
+          ]
+        },
+        {
+          "idea": "__Il y a__: solo pasado.",
+          "ejemplos": [
+            {
+              "fr": "**Il y a** un siècle, cette rue était un canal.",
+              "es": "Hace un siglo, esta calle era un canal.",
+              "nota": "Lección 16. También con imperfecto."
+            }
+          ]
+        },
+        {
+          "idea": "__Depuis__ y __depuis que__: presente, *passé composé* negativo o de cambio, imperfecto en un relato.",
+          "ejemplos": [
+            {
+              "fr": "Elle n'a plus toussé **depuis qu'**elle a changé d'air.",
+              "es": "No ha vuelto a toser desde que cambió de aires.",
+              "nota": "Lecciones 16 y 17."
+            }
+          ]
+        },
+        {
+          "idea": "__Dès que__: los mismos tiempos en las dos partes, o uno anterior.",
+          "ejemplos": [
+            {
+              "fr": "Le bébé souriait **dès qu'**il voyait sa mère.",
+              "es": "El bebé sonreía en cuanto veía a su madre.",
+              "nota": "Costumbre en el pasado."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Resumen: las seis preguntas sobre la duración",
+      "grupos": [
+        {
+          "idea": "**La situación sigue**.",
+          "ejemplos": [
+            {
+              "fr": "**Depuis combien de temps** attendez-vous ? – Depuis dix minutes.",
+              "es": "¿Cuánto lleva esperando? – Diez minutos.",
+              "nota": "También *ça fait combien de temps que…*"
+            }
+          ]
+        },
+        {
+          "idea": "**El hecho pasó**.",
+          "ejemplos": [
+            {
+              "fr": "**Il y a combien de temps que** vous avez déménagé ? – Il y a un an.",
+              "es": "¿Cuánto hace que se mudó? – Hace un año.",
+              "nota": "O al final: *vous avez déménagé il y a combien de temps ?*"
+            }
+          ]
+        },
+        {
+          "idea": "**El tiempo necesario**.",
+          "ejemplos": [
+            {
+              "fr": "Vous **mettez combien de temps pour** venir ? – Une heure.",
+              "es": "¿Cuánto tarda en venir? – Una hora.",
+              "nota": "También *il vous faut combien de temps ?*"
+            }
+          ]
+        },
+        {
+          "idea": "**La duración terminada**.",
+          "ejemplos": [
+            {
+              "fr": "**Pendant combien de temps** avez-vous joué au tennis ? – Six ans.",
+              "es": "¿Cuánto tiempo jugó al tenis? – Seis años.",
+              "nota": "*Pendant* se puede quitar."
+            }
+          ]
+        },
+        {
+          "idea": "**El momento futuro**.",
+          "ejemplos": [
+            {
+              "fr": "**Dans combien de temps** le film commence-t-il ? – Dans un quart d'heure.",
+              "es": "¿Dentro de cuánto empieza la película? – Dentro de un cuarto de hora.",
+              "nota": "¿Cuándo?"
+            }
+          ]
+        },
+        {
+          "idea": "**La duración prevista**.",
+          "ejemplos": [
+            {
+              "fr": "**Pour combien de temps** louez-vous ce studio ? – Pour un an.",
+              "es": "¿Por cuánto tiempo alquila este estudio? – Por un año.",
+              "nota": "¿Cuánto durará?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pares": [
+    {
+      "titulo": "Costumbre vs. Situación",
+      "a": {
+        "fr": "Je me couche **dès** neuf heures.",
+        "es": "Me acuesto ya a las nueve.",
+        "nota": "el momento, cada día"
+      },
+      "b": {
+        "fr": "Je suis couché **depuis** neuf heures.",
+        "es": "Estoy acostado desde las nueve.",
+        "nota": "el tiempo que llevo"
+      }
+    },
+    {
+      "titulo": "Efecto inmediato vs. Efecto continuo",
+      "a": {
+        "fr": "Cette ville m'a plu **dès que** j'y suis arrivée.",
+        "es": "Esta ciudad me gustó en cuanto llegué.",
+        "nota": "un flechazo"
+      },
+      "b": {
+        "fr": "Cette ville me plaît **depuis que** j'y habite.",
+        "es": "Esta ciudad me gusta desde que vivo en ella.",
+        "nota": "y hasta hoy"
+      }
+    },
+    {
+      "titulo": "Una palabra vs. Dos palabras",
+      "a": {
+        "fr": "Il est parti **aussitôt**.",
+        "es": "Se fue enseguida.",
+        "nota": "una palabra: enseguida"
+      },
+      "b": {
+        "fr": "Il est parti **aussi tôt** que moi.",
+        "es": "Se fue tan temprano como yo.",
+        "nota": "dos palabras: comparación"
+      }
+    },
+    {
+      "titulo": "Poco vs. Dificultad",
+      "a": {
+        "fr": "Il parle **à peine**.",
+        "es": "Apenas habla.",
+        "nota": "habla muy poco"
+      },
+      "b": {
+        "fr": "Il a **de la peine à** parler.",
+        "es": "Le cuesta hablar.",
+        "nota": "es difícil para él"
+      }
+    }
+  ],
+  "extra": [
+    {
+      "fr": "Je vous rappelle **dès que possible**.",
+      "es": "Le vuelvo a llamar en cuanto pueda.",
+      "nota": "trabajo"
+    },
+    {
+      "fr": "**Dorénavant**, merci d'utiliser l'entrée principale.",
+      "es": "De ahora en adelante, utilicen la entrada principal, por favor.",
+      "nota": "aviso"
+    },
+    {
+      "fr": "Ne m'accompagne pas, ce n'est **pas la peine**.",
+      "es": "No me acompañes, no hace falta.",
+      "nota": "conversación"
+    },
+    {
+      "fr": "Vous pouvez **d'ores et déjà** réserver vos places.",
+      "es": "Ya pueden reservar sus entradas.",
+      "nota": "anuncio"
+    }
+  ],
+  "alertas": [
+    {
+      "titulo": "Usar *dès* con una cantidad de tiempo",
+      "mal": [
+        "Je travaille dès 3 mois."
+      ],
+      "bien": "Je travaille depuis trois mois.",
+      "es": "Trabajo desde hace tres meses.",
+      "por_que": "*Dès* marca un instante. *Dès 3 mois* solo podría significar «desde los tres meses de edad»."
+    },
+    {
+      "titulo": "Usar *depuis* con una acción única",
+      "mal": [
+        "J'ai appelé mes parents depuis mon arrivée."
+      ],
+      "bien": "J'ai appelé mes parents dès mon arrivée.",
+      "es": "Llamé a mis padres nada más llegar.",
+      "por_que": "Con *depuis*, parece que no has dejado de llamarlos desde entonces. Una sola llamada, en ese instante: *dès*."
+    },
+    {
+      "titulo": "Usar el imperfecto con la edad",
+      "mal": [
+        "Je joue du piano depuis que j'avais 3 ans.",
+        "Je fais du football depuis que j'étais petit."
+      ],
+      "bien": "Je joue du piano depuis que j'ai trois ans.",
+      "es": "Toco el piano desde que tenía tres años.",
+      "por_que": "Si todavía lo haces, presente: *depuis que j'ai, depuis que je suis petit*. Lo más elegante, sin verbo: *depuis l'âge de trois ans, depuis mon enfance*."
+    },
+    {
+      "titulo": "Usar el subjuntivo después de *dès que*",
+      "mal": [
+        "Je t'appellerai dès que j'aie des nouvelles."
+      ],
+      "bien": "Je t'appellerai dès que j'aurai des nouvelles.",
+      "es": "Te llamaré en cuanto tenga noticias.",
+      "por_que": "«En cuanto tenga» es futuro en francés: *dès que j'aurai*."
+    },
+    {
+      "titulo": "Unir *à peine* con *quand*",
+      "mal": [
+        "Il était à peine arrivé quand il dut repartir."
+      ],
+      "bien": "Il était à peine arrivé qu'il dut repartir.",
+      "es": "Apenas había llegado cuando tuvo que irse.",
+      "por_que": "*Quand* se oye al hablar, pero el modelo correcto por escrito es *à peine… que*."
+    },
+    {
+      "titulo": "Traducir «me da pena» sin pensar",
+      "mal": [
+        "Ça me donne de la peine."
+      ],
+      "bien": "Ça me fait de la peine.",
+      "es": "Me da pena.",
+      "por_que": "La tristeza se dice *faire de la peine*; *donner de la peine* es costar esfuerzo. Y si «pena» es vergüenza, como en buena parte de América, usa *j'ai honte* o *ça me gêne*."
+    },
+    {
+      "titulo": "Olvidar *de* en «vale la pena»",
+      "mal": [
+        "Ça vaut la peine essayer."
+      ],
+      "bien": "Ça vaut la peine d'essayer.",
+      "es": "Vale la pena intentarlo.",
+      "por_que": "En francés, el infinitivo necesita *de*. Y el sujeto se dice: *ça vaut*, o *cela vaut* por escrito."
+    }
+  ],
+  "fonetica": {
+    "titulo": "Alerta fonética: *dès* no es *des*",
+    "intro": "El acento grave cambia el sonido, y dos expresiones cuidadas esconden un enlace.",
+    "items": [
+      {
+        "texto": "Dès",
+        "ipa": "[dɛ]",
+        "es": "desde, a partir de",
+        "nota": "Vocal abierta. *Des*, el artículo, es [de]."
+      },
+      {
+        "texto": "Dès qu'il arrive",
+        "ipa": "[dɛ kil aʁiv]",
+        "es": "en cuanto llega",
+        "nota": "*Que* pierde la *e* delante de vocal."
+      },
+      {
+        "texto": "Aussitôt",
+        "ipa": "[osito]",
+        "es": "enseguida",
+        "nota": "La *t* final no suena. *Aussi tôt* se pronuncia igual."
+      },
+      {
+        "texto": "À peine",
+        "ipa": "[a pɛn]",
+        "es": "apenas",
+        "nota": "La *n* suena; la *e* final, no."
+      },
+      {
+        "texto": "Désormais",
+        "ipa": "[dezɔʁmɛ]",
+        "es": "de ahora en adelante",
+        "nota": "La *s* entre vocales suena [z]."
+      },
+      {
+        "texto": "D'ores et déjà",
+        "ipa": "[dɔʁ‿ze deʒa]",
+        "es": "ya desde ahora",
+        "nota": "La *s* de *ores* se une a *et*."
+      }
+    ]
+  },
+  "formulas": [
+    {
+      "emoji": "🚀",
+      "titulo": "Con *dès*",
+      "items": [
+        {
+          "fr": "dès maintenant",
+          "es": "desde ahora mismo",
+          "nota": "neutro"
+        },
+        {
+          "fr": "dès le début",
+          "es": "desde el principio",
+          "nota": "muy frecuente"
+        },
+        {
+          "fr": "dès lors",
+          "es": "desde entonces; por lo tanto",
+          "nota": "formal, dos sentidos"
+        }
+      ]
+    },
+    {
+      "emoji": "⚡",
+      "titulo": "Con *sitôt* y *aussitôt*",
+      "items": [
+        {
+          "fr": "sitôt dit, sitôt fait",
+          "es": "dicho y hecho",
+          "nota": "la acción sigue a la palabra"
+        },
+        {
+          "fr": "aussitôt après",
+          "es": "inmediatamente después",
+          "nota": "*aussitôt après le repas*"
+        },
+        {
+          "fr": "pas de sitôt",
+          "es": "no tan pronto, en mucho tiempo",
+          "nota": "*il ne reviendra pas de sitôt*"
+        }
+      ]
+    },
+    {
+      "emoji": "😮‍💨",
+      "titulo": "Con *peine*",
+      "items": [
+        {
+          "fr": "à grand-peine",
+          "es": "a duras penas",
+          "nota": "con mucha dificultad"
+        },
+        {
+          "fr": "peine perdue",
+          "es": "esfuerzo inútil",
+          "nota": "exclamación"
+        },
+        {
+          "fr": "se donner la peine de",
+          "es": "tomarse la molestia de",
+          "nota": "*donnez-vous la peine d'entrer*, muy cortés"
+        }
+      ]
+    },
+    {
+      "emoji": "🗓️",
+      "titulo": "Con *ici* y *là*",
+      "items": [
+        {
+          "fr": "d'ici là",
+          "es": "de aquí a entonces",
+          "nota": "plazo futuro"
+        },
+        {
+          "fr": "jusque-là",
+          "es": "hasta entonces",
+          "nota": "límite"
+        },
+        {
+          "fr": "d'ici peu",
+          "es": "dentro de poco",
+          "nota": "corriente"
+        }
+      ]
+    }
+  ],
+  "libro": {
+    "pagina": "47-49",
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "menu_book",
+        "titulo": "Page 47, exercice 1 : Lisez, observez",
+        "consigna": "Lee el texto *Allergie ?* en el libro. Luego, sin mirarlo, recupera las palabras en negrita.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "[[dès]] les premiers jours du printemps",
+            "es": "ya desde los primeros días de la primavera",
+            "por_que": "El instante en que empieza: *dès*."
+          },
+          {
+            "n": "b",
+            "fr": "[[dès qu']]il y a un chien",
+            "es": "en cuanto hay un perro",
+            "por_que": "Cada vez, inmediatamente: *dès que*."
+          },
+          {
+            "n": "c",
+            "fr": "[[depuis que]] je suis petite",
+            "es": "desde que soy pequeña",
+            "por_que": "Una situación que continúa, con verbo en presente."
+          },
+          {
+            "n": "d",
+            "fr": "[[à peine]] arrivée dans la maison",
+            "es": "nada más llegar a la casa",
+            "por_que": "*À peine* + participio."
+          },
+          {
+            "n": "e",
+            "fr": "[[dès que]] je serai majeure",
+            "es": "en cuanto sea mayor de edad",
+            "por_que": "«En cuanto sea»: *dès que* + futuro."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "edit_note",
+        "titulo": "Page 47, exercice 2 : Depuis, dès",
+        "consigna": "Completa con *depuis* o *dès*. El número 1 (*depuis notre rencontre*) está resuelto en el libro.",
+        "items": [
+          {
+            "n": "2",
+            "fr": "[[dès]] l'âge de 12 ans, commencer à fumer",
+            "es": "empezar a fumar a los doce años",
+            "por_que": "*Commencer* es un instante: *dès*."
+          },
+          {
+            "n": "3",
+            "fr": "[[depuis]] l'âge de 12 ans, fumer encore",
+            "es": "seguir fumando desde los doce años",
+            "por_que": "La situación continúa: *depuis*."
+          },
+          {
+            "n": "4",
+            "fr": "[[dès]] le matin, se mettre au travail",
+            "es": "ponerse a trabajar ya por la mañana",
+            "por_que": "*Se mettre à* es un instante: *dès*."
+          },
+          {
+            "n": "5",
+            "fr": "[[depuis]] ce matin, ne rien manger",
+            "es": "no comer nada desde esta mañana",
+            "por_que": "La situación continúa: *depuis*."
+          },
+          {
+            "n": "6",
+            "fr": "[[depuis]] mon arrivée, dormir mal",
+            "es": "dormir mal desde que llegué",
+            "por_que": "La situación continúa: *depuis*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "lightbulb",
+        "titulo": "Page 47, exercice 3 : Depuis que, dès que",
+        "consigna": "El libro pide terminar las frases libremente. Aquí tienes un final posible para cada una: elige *depuis que* o *dès que*.",
+        "items": [
+          {
+            "n": "2",
+            "fr": "le chien aboie [[dès que]] quelqu'un sonne",
+            "es": "el perro ladra en cuanto alguien llama",
+            "por_que": "Dos hechos seguidos: *dès que*."
+          },
+          {
+            "n": "3",
+            "fr": "acheter une voiture [[dès que]] j'aurai trouvé un emploi",
+            "es": "comprar un coche en cuanto encuentre trabajo",
+            "por_que": "Un futuro inmediato: *dès que* + futuro anterior."
+          },
+          {
+            "n": "4",
+            "fr": "meilleure mine [[depuis que]] tu dors mieux",
+            "es": "mejor cara desde que duermes mejor",
+            "por_que": "La situación continúa: *depuis que*."
+          },
+          {
+            "n": "5",
+            "fr": "servir le café [[dès que]] le dessert est fini",
+            "es": "servir el café en cuanto se acabe el postre",
+            "por_que": "Dos hechos seguidos: *dès que*."
+          },
+          {
+            "n": "6",
+            "fr": "plus de migraine [[depuis que]] je porte des lunettes",
+            "es": "sin migrañas desde que llevo gafas",
+            "por_que": "La situación continúa: *depuis que*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "extension",
+        "titulo": "Page 47, exercice 4 : Depuis que, dès que + verbes",
+        "consigna": "Une cada principio con una expresión de la lista del libro. Escribe *depuis que* o *dès que*, el sujeto y el verbo. El número 1 (*dès qu'ils voient un radar*) está resuelto.",
+        "items": [
+          {
+            "n": "2",
+            "fr": "plus de poisson [[depuis que j'ai avalé]] une arête",
+            "es": "nada de pescado desde que me tragué una espina",
+            "por_que": "La consecuencia continúa: *depuis que* + *passé composé*."
+          },
+          {
+            "n": "3",
+            "fr": "ma mère éternue [[dès qu'elle voit]] un chat",
+            "es": "mi madre estornuda en cuanto ve un gato",
+            "por_que": "Cada vez, inmediatamente: *dès que*."
+          },
+          {
+            "n": "4",
+            "fr": "Anna a perdu 5 kilos [[depuis qu'elle fait]] un régime",
+            "es": "Anna ha perdido cinco kilos desde que está a dieta",
+            "por_que": "La dieta continúa: *depuis que* + presente."
+          },
+          {
+            "n": "5",
+            "fr": "les chevaux marchent [[dès qu'ils naissent|dès leur naissance|dès la naissance|dès qu'ils sont nés]]",
+            "es": "los caballos andan en cuanto nacen",
+            "por_que": "El instante de nacer. También *dès leur naissance*, sin verbo."
+          },
+          {
+            "n": "6",
+            "fr": "le chat rentre [[dès qu'il commence]] à pleuvoir",
+            "es": "el gato entra en cuanto empieza a llover",
+            "por_que": "*Il* es aquí el sujeto impersonal de *pleuvoir*."
+          },
+          {
+            "n": "7",
+            "fr": "on circule mieux [[depuis qu'on a élargi|depuis que l'on a élargi|depuis qu'ils ont élargi]] la chaussée",
+            "es": "se circula mejor desde que ensancharon la calzada",
+            "por_que": "El resultado continúa: *depuis que*."
+          },
+          {
+            "n": "8",
+            "fr": "la maladie régresse [[depuis qu'on a découvert|depuis que l'on a découvert]] un vaccin",
+            "es": "la enfermedad retrocede desde que se descubrió una vacuna",
+            "por_que": "El efecto continúa: *depuis que*."
+          },
+          {
+            "n": "9",
+            "fr": "les voleurs ont fui [[dès qu'ils ont entendu]] l'alarme",
+            "es": "los ladrones huyeron en cuanto oyeron la alarma",
+            "por_que": "Dos hechos seguidos en el pasado: *dès que* + *passé composé*."
+          },
+          {
+            "n": "10",
+            "fr": "les fusibles sautent [[dès qu'on branche|dès que l'on branche|dès que je branche|dès que tu branches|dès que vous branchez]] la prise",
+            "es": "los fusibles saltan en cuanto se conecta el enchufe",
+            "por_que": "Cada vez, inmediatamente: *dès que*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "update",
+        "titulo": "Page 47, exercice 5 : Dès que, aussitôt que",
+        "consigna": "Primero termina una acción y después empieza la otra: escribe el verbo en futuro anterior, con su sujeto. El modelo (*dès que j'aurai dîné*) está en el libro.",
+        "items": [
+          {
+            "n": "2",
+            "fr": "lire le courrier : l'archiver dès que [[je l'aurai lu]]",
+            "es": "el correo: archivarlo en cuanto lo haya leído",
+            "por_que": "*Avoir* en futuro + participio. *Le* va delante del auxiliar."
+          },
+          {
+            "n": "3",
+            "fr": "finir mon roman : te le prêter aussitôt que [[je l'aurai fini|je l'aurai terminé]]",
+            "es": "mi novela: prestártela en cuanto la haya terminado",
+            "por_que": "*Roman* es masculino: *fini*, sin *-e*."
+          },
+          {
+            "n": "4",
+            "fr": "emménager : faire une fête dès que [[j'aurai emménagé]]",
+            "es": "hacer una fiesta en cuanto me haya mudado",
+            "por_que": "*Emménager* se conjuga con *avoir*."
+          },
+          {
+            "n": "5",
+            "fr": "recevoir : partir aussitôt que [[j'aurai reçu]] mon visa",
+            "es": "irme en cuanto haya recibido el visado",
+            "por_que": "*Reçu* lleva cedilla."
+          },
+          {
+            "n": "6",
+            "fr": "s'habiller : sortir dès que [[je me serai habillé|je me serai habillée]]",
+            "es": "salir en cuanto me haya vestido",
+            "por_que": "Verbo pronominal: *être* en futuro. *Habillée* si habla una mujer."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "sentiment_dissatisfied",
+        "titulo": "Page 47, exercice 6 : La peine, à peine, de la peine",
+        "consigna": "Completa con *la peine (de)*, *à peine* o *de la peine (à)*. El número 1 (*de la peine*) está resuelto en el libro.",
+        "items": [
+          {
+            "n": "2",
+            "fr": "distrait, il a [[de la peine à]] se concentrer",
+            "es": "distraído, le cuesta concentrarse",
+            "por_que": "La dificultad: *de la peine à* + infinitivo."
+          },
+          {
+            "n": "3",
+            "fr": "ne vous dérangez pas : ce n'est pas [[la peine]]",
+            "es": "no se moleste: no hace falta",
+            "por_que": "No es necesario: *pas la peine*."
+          },
+          {
+            "n": "4",
+            "fr": "la nuit tombe : on y voit [[à peine]]",
+            "es": "anochece: apenas se ve",
+            "por_que": "Muy poco: *à peine*."
+          },
+          {
+            "n": "5",
+            "fr": "restez : il est [[à peine]] 10 h",
+            "es": "quédense: apenas son las diez",
+            "por_que": "Todavía es temprano: *à peine*."
+          },
+          {
+            "n": "6",
+            "fr": "après l'accident, elle a [[de la peine à]] marcher",
+            "es": "después del accidente, le cuesta andar",
+            "por_que": "La dificultad: *de la peine à*."
+          },
+          {
+            "n": "7",
+            "fr": "un bon spectacle : ça vaut [[la peine d']]y aller",
+            "es": "un buen espectáculo: vale la pena ir",
+            "por_que": "*Valoir la peine de*, con *d'* delante de vocal."
+          },
+          {
+            "n": "8",
+            "fr": "[[à peine]] Jean était-il arrivé qu'il dut repartir",
+            "es": "apenas había llegado Jean cuando tuvo que irse",
+            "por_que": "*À peine* al principio, con inversión y *que*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "mail",
+        "titulo": "Page 49, exercice 1 : La lettre de Marie Brunel",
+        "consigna": "Completa la carta del libro con *il y a, ça fait (que), dans, depuis, dès que, pour, pendant* o *en*. Si hay dos posibilidades, la página acepta ambas.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "ne plus écrire [[depuis]] longtemps",
+            "es": "no escribir desde hace mucho",
+            "por_que": "La ausencia continúa: *depuis*."
+          },
+          {
+            "n": "b",
+            "fr": "je suis tombée [[il y a]] trois jours",
+            "es": "me caí hace tres días",
+            "por_que": "Un hecho puntual: *il y a*."
+          },
+          {
+            "n": "c",
+            "fr": "il pleut [[depuis]] une semaine",
+            "es": "llueve desde hace una semana",
+            "por_que": "Presente: la situación continúa."
+          },
+          {
+            "n": "d",
+            "fr": "le chien n'est pas sorti [[depuis]] trois jours",
+            "es": "el perro no ha salido desde hace tres días",
+            "por_que": "La ausencia continúa: *depuis*."
+          },
+          {
+            "n": "e",
+            "fr": "[[dès qu'|aussitôt qu'|sitôt qu']]il voit papa, il se précipite",
+            "es": "en cuanto ve a papá, se lanza hacia él",
+            "por_que": "Cada vez, inmediatamente."
+          },
+          {
+            "n": "f",
+            "fr": "[[ça fait|il y a|voilà|cela fait]] 21 140 jours…",
+            "es": "hace 21 140 días…",
+            "por_que": "Duración al principio, con *que* a continuación."
+          },
+          {
+            "n": "g",
+            "fr": "… [[que]] nous vivons ensemble",
+            "es": "… que vivimos juntos",
+            "por_que": "*Ça fait… que*."
+          },
+          {
+            "n": "h",
+            "fr": "on s'est mariés [[il y a]] 58 ans",
+            "es": "nos casamos hace 58 años",
+            "por_que": "*Se marier* es el hecho: *il y a*."
+          },
+          {
+            "n": "i",
+            "fr": "[[dans]] deux ans, les noces de diamant",
+            "es": "dentro de dos años, las bodas de diamante",
+            "por_que": "Un momento futuro: *dans*."
+          },
+          {
+            "n": "j",
+            "fr": "vivre ensemble [[pendant]] 58 ans",
+            "es": "vivir juntos durante 58 años",
+            "por_que": "La acción continúa: *pendant*."
+          },
+          {
+            "n": "k",
+            "fr": "deux séparations [[en]] 58 ans",
+            "es": "dos separaciones en 58 años",
+            "por_que": "Dos cantidades: *en*."
+          },
+          {
+            "n": "l",
+            "fr": "se marier [[pour]] cinq ou six ans",
+            "es": "casarse por cinco o seis años",
+            "por_que": "Una duración prevista: *pour*."
+          },
+          {
+            "n": "m",
+            "fr": "se marier [[pour]] la vie",
+            "es": "casarse para toda la vida",
+            "por_que": "Una duración prevista: *pour*."
+          },
+          {
+            "n": "n",
+            "fr": "on mange [[dans]] cinq minutes",
+            "es": "comemos dentro de cinco minutos",
+            "por_que": "Un momento futuro: *dans*."
+          },
+          {
+            "n": "o",
+            "fr": "Paul a arrêté de fumer [[depuis|il y a]] un mois",
+            "es": "Paul dejó de fumar hace un mes",
+            "por_que": "La situación actual o el hecho: los dos."
+          },
+          {
+            "n": "p",
+            "fr": "prendre 6 kilos [[en]] un mois",
+            "es": "engordar seis kilos en un mes",
+            "por_que": "Dos cantidades: *en*."
+          },
+          {
+            "n": "q",
+            "fr": "partir en Inde [[pour]] six mois",
+            "es": "irse a la India por seis meses",
+            "por_que": "Una duración prevista: *pour*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "help",
+        "titulo": "Page 49, exercice 2 : Questions et réponses",
+        "consigna": "Escribe la pregunta con *combien de temps* y completa la respuesta, según la carta. El número 1 (*depuis combien de temps*) está resuelto en el libro.",
+        "items": [
+          {
+            "n": "2a",
+            "fr": "[[il y a combien de temps que|ça fait combien de temps que]] Marie est tombée ?",
+            "es": "¿cuánto hace que se cayó Marie?",
+            "por_que": "Un hecho, con *que* y sin inversión."
+          },
+          {
+            "n": "2b",
+            "fr": "– Elle est tombée [[il y a]] trois jours.",
+            "es": "– Se cayó hace tres días.",
+            "por_que": "Un hecho puntual: *il y a*."
+          },
+          {
+            "n": "3a",
+            "fr": "[[dans combien de temps]] fêteront-ils leurs noces de diamant ?",
+            "es": "¿dentro de cuánto celebrarán sus bodas de diamante?",
+            "por_que": "El verbo está en futuro: *dans*."
+          },
+          {
+            "n": "3b",
+            "fr": "– [[dans]] deux ans",
+            "es": "– dentro de dos años",
+            "por_que": "La misma palabra en la pregunta y en la respuesta."
+          },
+          {
+            "n": "4a",
+            "fr": "[[depuis combien de temps]] le chien n'est-il pas sorti ?",
+            "es": "¿desde hace cuánto no sale el perro?",
+            "por_que": "La ausencia continúa: *depuis*."
+          },
+          {
+            "n": "4b",
+            "fr": "– [[depuis]] trois jours",
+            "es": "– desde hace tres días",
+            "por_que": "La misma palabra en la pregunta y en la respuesta."
+          },
+          {
+            "n": "5a",
+            "fr": "[[depuis combien de temps]] Paul a-t-il arrêté de fumer ?",
+            "es": "¿desde hace cuánto dejó de fumar Paul?",
+            "por_que": "Un cambio cuyo resultado dura. Sin inversión, también *il y a combien de temps que Paul a arrêté*."
+          },
+          {
+            "n": "5b",
+            "fr": "– Il a arrêté [[depuis|il y a]] un mois.",
+            "es": "– Lo dejó hace un mes.",
+            "por_que": "La situación actual o el hecho: los dos."
+          },
+          {
+            "n": "6a",
+            "fr": "la durée du voyage : [[pour combien de temps]] part-il ?",
+            "es": "la duración del viaje: ¿por cuánto tiempo se va?",
+            "por_que": "Una duración prevista: *pour*."
+          },
+          {
+            "n": "6b",
+            "fr": "– [[pour]] six mois",
+            "es": "– por seis meses",
+            "por_que": "La misma palabra en la pregunta y en la respuesta."
+          }
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "draw",
+        "titulo": "Page 49, exercice 3 : La Saint-Valentin",
+        "fr": "Faites une recherche et écrivez un article sur la fête des amoureux dans différents pays.",
+        "es": "Investigue y escriba un artículo sobre la fiesta de los enamorados en distintos países.",
+        "ayuda": "Rédigez ici votre article (depuis, dès, dès que, pendant, à peine)...",
+        "modelo_fr": "La fête des amoureux change de visage selon les pays. En Finlande, le 14 février est la fête de l'amitié : **dès** le matin, on envoie une carte à ses amis. En Catalogne, on attend le 23 avril, jour de la Sant Jordi : **depuis** près d'un siècle, on s'offre ce jour-là une rose et un livre, et les rues sont pleines **dès que** les libraires installent leurs tables. Au pays de Galles, on fête sainte Dwynwen le 25 janvier. **Pendant** des siècles, les jeunes hommes y ont sculpté des cuillères en bois pour leur fiancée. L'amour vaut bien **la peine de** travailler un peu !",
+        "modelo_es": "La fiesta de los enamorados cambia de cara según los países. En Finlandia, el 14 de febrero es la fiesta de la amistad: ya desde la mañana se envía una tarjeta a los amigos. En Cataluña se espera al 23 de abril, día de Sant Jordi: desde hace casi un siglo, ese día se regalan una rosa y un libro, y las calles se llenan en cuanto los libreros montan sus mesas. En Gales se celebra santa Dwynwen el 25 de enero. Durante siglos, los jóvenes tallaron allí cucharas de madera para su prometida. ¡Bien vale la pena trabajar un poco por amor!"
+      }
+    ]
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "checklist",
+        "titulo": "Exercice 1 : Discrimination binaire simple",
+        "consigna": "Choisissez l'option correcte entre les deux propositions.",
+        "consigna_es": "Elige la opción correcta entre las dos propuestas.",
+        "items": [
+          {
+            "fr": "Je me lève [[dès]] l'aube, sans réveil.",
+            "es": "Me levanto al alba, sin despertador.",
+            "por_que": "*Se lever* es un instante: *dès*.",
+            "opciones": "depuis / dès"
+          },
+          {
+            "fr": "J'attends un appel important [[depuis]] deux heures.",
+            "es": "Espero una llamada importante desde hace dos horas.",
+            "por_que": "Una cantidad de tiempo: solo *depuis*.",
+            "opciones": "dès / depuis"
+          },
+          {
+            "fr": "Appelle-moi [[dès que]] tu seras arrivé.",
+            "es": "Llámame en cuanto hayas llegado.",
+            "por_que": "«En cuanto»: *dès que* + futuro.",
+            "opciones": "depuis que / dès que"
+          },
+          {
+            "fr": "Il est plus heureux [[depuis qu']]il vit au bord de la mer.",
+            "es": "Es más feliz desde que vive a la orilla del mar.",
+            "por_que": "La situación continúa: *depuis que*.",
+            "opciones": "dès qu' / depuis qu'"
+          },
+          {
+            "fr": "Je t'écrirai dès que [[j'aurai]] des nouvelles.",
+            "es": "Te escribiré en cuanto tenga noticias.",
+            "por_que": "Futuro, nunca subjuntivo.",
+            "opciones": "j'aie / j'aurai"
+          },
+          {
+            "fr": "Je skie depuis que [[j'ai]] cinq ans.",
+            "es": "Esquío desde que tenía cinco años.",
+            "por_que": "Todavía esquío: presente.",
+            "opciones": "j'avais / j'ai"
+          },
+          {
+            "fr": "Il fait [[à peine]] cinq degrés dehors.",
+            "es": "Fuera hay apenas cinco grados.",
+            "por_que": "Una cantidad pequeña: *à peine*.",
+            "opciones": "de la peine / à peine"
+          },
+          {
+            "fr": "Depuis son opération, elle a [[de la peine à]] monter l'escalier.",
+            "es": "Desde la operación, le cuesta subir la escalera.",
+            "por_que": "La dificultad: *de la peine à*.",
+            "opciones": "à peine de / de la peine à"
+          },
+          {
+            "fr": "Il fait beau : ce n'est pas [[la peine de]] prendre un parapluie.",
+            "es": "Hace buen tiempo: no hace falta llevar paraguas.",
+            "por_que": "No es necesario: *pas la peine de*.",
+            "opciones": "à peine de / la peine de"
+          },
+          {
+            "fr": "À peine [[était-il]] assis que le téléphone sonna.",
+            "es": "Apenas se había sentado cuando sonó el teléfono.",
+            "por_que": "*À peine* al principio: inversión.",
+            "opciones": "il était / était-il"
+          },
+          {
+            "fr": "[[Aussitôt]] que le rideau se lève, le public se tait.",
+            "es": "En cuanto se levanta el telón, el público se calla.",
+            "por_que": "«En cuanto»: una sola palabra.",
+            "opciones": "Aussi tôt / Aussitôt"
+          },
+          {
+            "fr": "[[Désormais]], les bureaux fermeront à dix-sept heures.",
+            "es": "De ahora en adelante, las oficinas cerrarán a las cinco de la tarde.",
+            "por_que": "A partir de ahora: *désormais*.",
+            "opciones": "Depuis / Désormais"
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "forum",
+        "titulo": "Exercice 2 : Questions et réponses",
+        "consigna": "Complétez avec : **à peine, combien de temps, dans combien de temps, de la peine, depuis combien de temps, dès, il y a combien de temps que, la peine, pendant combien de temps, pour combien de temps**.",
+        "consigna_es": "Completa con las expresiones propuestas. Cada una se usa una sola vez.",
+        "items": [
+          {
+            "fr": "[[Depuis combien de temps]] jouez-vous du saxophone ? – Depuis dix ans.",
+            "es": "¿Cuánto lleva tocando el saxofón? – Diez años.",
+            "por_que": "Presente y respuesta con *depuis*."
+          },
+          {
+            "fr": "[[Dans combien de temps]] serons-nous arrivés ? – Dans une petite heure.",
+            "es": "¿Dentro de cuánto llegaremos? – En menos de una hora.",
+            "por_que": "Futuro y respuesta con *dans*."
+          },
+          {
+            "fr": "[[Pour combien de temps]] partez-vous ? – Pour trois semaines.",
+            "es": "¿Por cuánto tiempo se va? – Por tres semanas.",
+            "por_que": "Una duración prevista: *pour*."
+          },
+          {
+            "fr": "[[Pendant combien de temps|Combien de temps]] a-t-il vécu à Rome ? – Pendant quatre ans, puis il est rentré.",
+            "es": "¿Cuánto tiempo vivió en Roma? – Cuatro años; luego volvió.",
+            "por_que": "Una duración terminada: *pendant*."
+          },
+          {
+            "fr": "[[Il y a combien de temps que]] vous avez déménagé ? – C'était il y a deux ans.",
+            "es": "¿Cuánto hace que se mudaron? – Fue hace dos años.",
+            "por_que": "Un hecho del pasado, con *que* y sin inversión."
+          },
+          {
+            "fr": "[[Combien de temps]] mettez-vous pour aller au travail ? – Vingt minutes.",
+            "es": "¿Cuánto tarda en ir al trabajo? – Veinte minutos.",
+            "por_que": "*Mettre* no necesita preposición en la pregunta."
+          },
+          {
+            "fr": "Quand puis-je reprendre le sport ? – [[Dès]] la semaine prochaine, si tout va bien.",
+            "es": "¿Cuándo puedo volver a hacer deporte? – Ya la semana que viene, si todo va bien.",
+            "por_que": "Un punto de partida: *dès*."
+          },
+          {
+            "fr": "Il y avait du monde au concert ? – Non, [[à peine]] dix personnes.",
+            "es": "¿Había gente en el concierto? – No, apenas diez personas.",
+            "por_que": "Una cantidad pequeña: *à peine*."
+          },
+          {
+            "fr": "Pourquoi Léa pleure-t-elle ? – Elle a [[de la peine]] : son amie est partie.",
+            "es": "¿Por qué llora Léa? – Está triste: su amiga se ha ido.",
+            "por_que": "La tristeza: *de la peine*."
+          },
+          {
+            "fr": "Faut-il réserver ? – Non, ce n'est pas [[la peine]].",
+            "es": "¿Hay que reservar? – No, no hace falta.",
+            "por_que": "No es necesario: *pas la peine*."
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "agriculture",
+        "titulo": "Exercice 3 : Julien et ses chèvres",
+        "consigna": "Complétez avec : **depuis, depuis que, dès, dès que**. Chaque expression sert plusieurs fois.",
+        "consigna_es": "Completa el texto con las expresiones propuestas. Cada una se usa varias veces.",
+        "fr": "[[Depuis]] huit mois, Julien, un ancien comptable, élève des chèvres dans les Alpes. Chaque matin, [[dès]] six heures, il entre dans l'étable. [[Dès que]] la porte s'ouvre, les chèvres se précipitent vers lui. « Je respire mieux [[depuis que]] j'ai quitté Paris, dit-il. Je rêvais de cette vie [[depuis]] vingt ans ! » Ses amis lui rendent visite [[dès que]] le printemps arrive. [[Depuis que]] sa voisine Rosa lui a appris à faire du fromage, il en vend au marché. Samedi dernier, il a vendu son premier fromage [[dès]] l'ouverture, à une dame très pressée. [[Dès que]] ses économies le permettront, il achètera dix chèvres de plus.",
+        "es": "Desde hace ocho meses, Julien, un antiguo contable, cría cabras en los Alpes. Cada mañana, a las seis en punto, entra en el establo. En cuanto se abre la puerta, las cabras corren hacia él. «Respiro mejor desde que dejé París —dice—. ¡Soñaba con esta vida desde hacía veinte años!». Sus amigos lo visitan en cuanto llega la primavera. Desde que su vecina Rosa le enseñó a hacer queso, lo vende en el mercado. El sábado pasado vendió su primer queso nada más abrir, a una señora con mucha prisa. En cuanto sus ahorros se lo permitan, comprará diez cabras más.",
+        "por_que": [
+          "Una cantidad de tiempo: *depuis*.",
+          "*Entrer* es un instante: *dès*.",
+          "Dos hechos seguidos: *dès que*.",
+          "La situación continúa: *depuis que*.",
+          "Una cantidad de tiempo: *depuis*.",
+          "Cada año, inmediatamente: *dès que*.",
+          "La situación continúa: *depuis que*.",
+          "El instante de la apertura: *dès*.",
+          "«En cuanto… permitan»: *dès que* + futuro."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "piano",
+        "titulo": "Exercice 4 : Le piano de monsieur Morel",
+        "consigna": "Complétez avec : **à peine, d'ores et déjà, de la peine à, depuis, depuis que, dès, dès que, désormais, la peine de, sitôt dit**.",
+        "consigna_es": "Completa el relato con las expresiones propuestas. Cada una se usa una sola vez.",
+        "fr": "[[Depuis que]] monsieur Morel avait un piano, tout l'immeuble souffrait. Il s'installait devant son clavier [[dès]] sept heures du matin et il jouait très mal. Les voisins avaient [[de la peine à]] rester polis. « Ce n'est pas [[la peine de]] crier, dit un jour Nina, une étudiante du troisième étage. Je vais lui donner des cours ! » [[Sitôt dit]], sitôt fait : elle monta l'escalier et frappa à la porte. [[À peine]] monsieur Morel avait-il ouvert qu'elle lui proposa une leçon par semaine. Il accepta en rougissant. [[Dès que]] Nina posait les mains sur le clavier, l'immeuble entier se taisait pour écouter. Un an plus tard, une affiche apparut dans l'entrée : « [[Désormais]], monsieur Morel donnera un concert chaque premier dimanche du mois. Attention, les dix premières places sont [[d'ores et déjà]] réservées. » Et qui occupait la première chaise ? La voisine du dessous, celle qui ne dormait plus [[depuis]] des mois !",
+        "es": "Desde que el señor Morel tenía un piano, todo el edificio sufría. Se sentaba al teclado ya a las siete de la mañana y tocaba muy mal. A los vecinos les costaba seguir siendo amables. «No hace falta gritar —dijo un día Nina, una estudiante del tercer piso—. ¡Voy a darle clases!». Dicho y hecho: subió la escalera y llamó a la puerta. Apenas había abierto el señor Morel cuando ella le propuso una clase por semana. Él aceptó, sonrojándose. En cuanto Nina ponía las manos en el teclado, el edificio entero callaba para escuchar. Un año más tarde apareció un cartel en la entrada: «De ahora en adelante, el señor Morel dará un concierto cada primer domingo de mes. Atención: los diez primeros asientos ya están reservados». ¿Y quién ocupaba la primera silla? La vecina de abajo, ¡la que llevaba meses sin dormir!",
+        "por_que": [
+          "La situación continúa: *depuis que*.",
+          "*S'installer* es un instante: *dès*.",
+          "La dificultad: *de la peine à*.",
+          "No es necesario: *pas la peine de*.",
+          "«Dicho y hecho»: *sitôt dit, sitôt fait*.",
+          "Al principio de la frase, con inversión y *que*.",
+          "Cada vez, inmediatamente: *dès que*.",
+          "De ahora en adelante: *désormais*.",
+          "Ya desde ahora: *d'ores et déjà*.",
+          "Una cantidad de tiempo: *depuis*."
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "draw",
+        "titulo": "Exercice 5 : Un nouveau départ",
+        "fr": "Racontez un changement dans votre vie : un déménagement, un métier, une rencontre… Que faites-vous depuis ce jour ? Que ferez-vous dès que vous aurez le temps ?",
+        "es": "Cuente un cambio en su vida: una mudanza, un oficio, un encuentro… ¿Qué hace desde ese día? ¿Qué hará en cuanto tenga tiempo?",
+        "ayuda": "Rédigez ici votre texte (dès, depuis que, dès que, à peine, la peine de)...",
+        "modelo_fr": "J'ai adopté un chien il y a six mois. **Dès** le premier soir, il a choisi son fauteuil : le mien ! **Depuis qu'**il est là, je marche une heure par jour. **Dès que** je prends mon manteau, il court vers la porte. Au début, j'avais **de la peine à** me lever si tôt, mais ça vaut vraiment **la peine de** voir le soleil se lever sur la rivière. **Désormais**, je connais tous mes voisins. **Dès que** j'**aurai** quelques jours libres, nous irons à la mer. J'aurai **à peine** ouvert la portière qu'il sera déjà dans l'eau !",
+        "modelo_es": "Adopté un perro hace seis meses. Ya la primera noche eligió su sillón: ¡el mío! Desde que está aquí, camino una hora al día. En cuanto tomo el abrigo, corre hacia la puerta. Al principio me costaba levantarme tan temprano, pero de verdad vale la pena ver salir el sol sobre el río. Ahora ya conozco a todos mis vecinos. En cuanto tenga unos días libres, iremos al mar. ¡Apenas habré abierto la puerta del coche cuando él ya estará en el agua!"
+      }
+    ]
+  }
+}
