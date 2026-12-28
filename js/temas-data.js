@@ -192,9 +192,9 @@ const COURS_DATA = {
           title: "IL Y A, DEPUIS, ÇA FAIT que",
           subtitle: "L'origine et la durée",
           page: "44",
-          status: "planned",
-          url: "Clases/b07-il-y-a-depuis-ca-fait-que.html",
-          tags: ["origine", "durée", "depuis", "il y a"]
+          status: "ready",
+          url: "Clases/b-le-moment/16-il-y-a-depuis-ca-fait-que/16-il-y-a-depuis-ca-fait-que.html",
+          tags: ["origine", "durée", "depuis", "il y a", "ça fait que", "il y a que", "voilà que", "depuis combien de temps", "passé composé", "passé durable", "il y avait", "ça faisait", "récit au passé"]
         },
         {
           id: "b-08",
