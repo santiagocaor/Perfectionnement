@@ -5,7 +5,7 @@ Leçons interactives sur les articles, nominalisations, quantification et adject
 | N° | Sujet | Fichier interactif | Ressources complémentaires | Statut |
 | :--- | :--- | :--- | :--- | :---: |
 | **18** | **UNE femme, LA femme** | [`18-une-femme-la-femme.html`](18-une-femme-la-femme/18-une-femme-la-femme.html) | — | ✅ Prêt |
-| **19** | LES enfants, DES enfants, DE beaux enfants | *À venir* | — | ⏳ Planifié |
+| **19** | **LES enfants, DES enfants, DE beaux enfants** | [`19-les-enfants-des-enfants-de-beaux-enfants.html`](19-les-enfants-des-enfants-de-beaux-enfants/19-les-enfants-des-enfants-de-beaux-enfants.html) | — | ✅ Prêt |
 | **20** | LE directeur DE LA banque / UN directeur DE banque | *À venir* | — | ⏳ Planifié |
 | **21** | Le nord DE LA France, l'histoire DE France | *À venir* | — | ⏳ Planifié |
 | **22** | DU soleil, DE LA musique, DES vacances | *À venir* | — | ⏳ Planifié |
