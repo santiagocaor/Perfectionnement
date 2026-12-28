@@ -319,12 +319,12 @@ const COURS_DATA = {
         {
           id: "c-10",
           num: "27",
-          title: "LES YEUX NOIRS, DES YEUX MAGNIFIQUES...",
+          title: "LES YEUX NOIRS, DES YEUX MAGNIFIQUES",
           subtitle: "L'article et les parties du corps",
           page: "74",
-          status: "planned",
-          url: "Clases/c10-article-corps.html",
-          tags: ["corps", "adjectif", "articles"]
+          status: "ready",
+          url: "Clases/c-le-nom/27-les-yeux-noirs-des-yeux-magnifiques/27-les-yeux-noirs-des-yeux-magnifiques.html",
+          tags: ["corps", "adjectif", "articles", "article défini", "article indéfini", "parties du corps", "possessif", "description physique", "portrait", "avoir mal à", "se casser", "se laver", "se faire couper", "yeux", "cheveux", "vêtements", "expressions", "avoir le bras long"]
         },
         {
           id: "c-11",

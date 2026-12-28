@@ -68,7 +68,7 @@
 
 26\. **HAUSSE de la température, BAISSE des prix** - Nominalisations
 
-27\. **LES YEUX NOIRS, DES YEUX MAGNIFIQUES...** - L'article et les parties du corps
+27\. **LES YEUX NOIRS, DES YEUX MAGNIFIQUES** - L'article et les parties du corps
 
 28\. **UN PETIT commerçant, un commerçant PETIT...** - La place des adjectifs
 

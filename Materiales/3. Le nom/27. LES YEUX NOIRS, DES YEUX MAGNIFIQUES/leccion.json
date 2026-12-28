@@ -1,0 +1,531 @@
+{
+  "id": "c-10",
+  "subtitulo_es": "El artículo con las partes del cuerpo: *les yeux*, *des yeux*, *de beaux yeux* o *ses yeux*",
+  "minutos": 45,
+  "tags": ["article défini", "article indéfini", "parties du corps", "corps", "possessif", "description physique", "portrait", "avoir mal à", "se casser", "se laver", "se faire couper", "yeux", "cheveux", "vêtements", "expressions", "avoir le bras long"],
+  "tachados": [
+    { "libro": "Elle a mal à sa tête", "patrones": ["mal à sa", "mal à son", "mal à ses", "mal à ma", "mal à mon", "mal à mes"] },
+    { "libro": "Il s'est cassé sa jambe", "patrones": ["s'est cassé sa", "s'est cassé son", "me suis cassé ma", "me suis cassé mon"] },
+    { "libro": "Elle a les cheveux noirs frisés", "patrones": ["les cheveux noirs frisés"] },
+    { "libro": "Elle a les yeux bleus écartés", "patrones": ["les yeux bleus écartés"] }
+  ],
+  "intro": [
+    "Aquí el español ayuda mucho. Decimos «me duele la cabeza», no «me duele mi cabeza»; decimos «tiene los ojos negros», pero «tiene unos ojos preciosos». El francés razona casi igual: *j'ai mal à la tête*, *elle a les yeux noirs*, *elle a des yeux magnifiques*.",
+    "El error aparece donde las dos lenguas se separan. El español puede decir «tiene ojos verdes», sin artículo; el francés exige *les* o *des*. El español acepta «tiene los ojos azules y separados»; con dos adjetivos, el francés del libro pide *des*. Y si el adjetivo va delante, *des* se reduce a *de*: *de grands yeux*."
+  ],
+  "regla": {
+    "titulo": "Las 5 preguntas que resuelven la duda",
+    "puntos": [
+      "**¿La frase ya dice de quién es?** Si lo muestra el sujeto o un pronombre, usa *le, la, les*: *elle ferme les yeux*, *il lui prend la main*.",
+      "**¿La parte del cuerpo es el sujeto?** Entonces nada indica de quién es: usa *mon, ton, son*: *sa jambe est dans le plâtre*.",
+      "**¿Añades un detalle a un gesto?** El posesivo vuelve: *elle ferme **ses** yeux fatigués*.",
+      "**¿Describes un rasgo que todos reconocen, con un solo adjetivo?** Valen los dos artículos: *elle a **les** yeux noirs* o *elle a **des** yeux noirs*.",
+      "**¿Hay dos adjetivos, una opinión, una imagen o un adjetivo delante?** Solo *un, une, des*: *des yeux splendides*. Delante de un adjetivo, *des* pasa a *de*: *de grands yeux*."
+    ]
+  },
+  "contraste_raiz": {
+    "texto": "Cinco frases diarias en las que traducir palabra por palabra no funciona:",
+    "pares": [
+      { "es": "Tiene ojos verdes.", "fr": "Il a **les** yeux verts." },
+      { "es": "Tiene el pelo largo.", "fr": "Il a **les** cheveux longs." },
+      { "es": "Tiene los ojos grandes.", "fr": "Il a **de** grands yeux." },
+      { "es": "Me duelen las muelas.", "fr": "J'ai mal **aux** dents." },
+      { "es": "Se quita el abrigo.", "fr": "Il enlève **son** manteau." }
+    ]
+  },
+  "tabla": [
+    { "caso": "Sensación", "estructura": "avoir mal à + le, la, les", "audio": "avoir mal au dos, à la gorge, aux dents", "color": 1, "criterio": "El sujeto ya dice de quién es. Ojo a las contracciones *au* y *aux*", "fr": "J'ai mal **au** dos.", "es": "Me duele la espalda." },
+    { "caso": "Movimiento del cuerpo", "estructura": "verbe + le, la, les", "audio": "hausser les épaules", "color": 1, "criterio": "Quien hace el gesto es el dueño", "fr": "Il hausse **les** épaules.", "es": "Se encoge de hombros." },
+    { "caso": "Postura al hacer algo", "estructura": "les bras croisés", "color": 1, "criterio": "Nombre + adjetivo, sin preposición", "fr": "Elle attend **les** bras croisés.", "es": "Espera con los brazos cruzados." },
+    { "caso": "Verbo pronominal", "estructura": "se + verbe + le, la, les", "audio": "se tordre la cheville", "color": 1, "criterio": "*Me, te, se* indican de quién es", "fr": "Il s'est tordu **la** cheville.", "es": "Se torció el tobillo." },
+    { "caso": "Lo hace otra persona", "estructura": "se faire + infinitif", "audio": "se faire percer les oreilles", "color": 1, "criterio": "Peluquero, médico… El pronombre basta", "fr": "Elle s'est fait percer **les** oreilles.", "es": "Se ha hecho los agujeros en las orejas." },
+    { "caso": "Pronombre que indica el dueño", "estructura": "me, te, lui, leur", "color": 1, "criterio": "También con *le* y *la*: *on la prend par le bras*", "fr": "Le coiffeur **me** lave **les** cheveux.", "es": "El peluquero me lava el pelo." },
+    { "caso": "Por extensión, la ropa que llevas", "estructura": "la chemise, les poches", "color": 1, "criterio": "Cuando se describe cómo va alguien", "fr": "Il a **la** chemise qui sort **du** pantalon.", "es": "Lleva la camisa por fuera del pantalón." },
+    { "caso": "La parte del cuerpo es el sujeto", "estructura": "son, sa, ses", "color": 2, "criterio": "Nada más indica de quién es", "fr": "**Ses** mains tremblent.", "es": "Le tiemblan las manos." },
+    { "caso": "Gesto con un detalle añadido", "estructura": "son, sa, ses + précision", "audio": "ses mains glacées", "color": 2, "criterio": "Un adjetivo describe la parte del cuerpo: vuelve el posesivo", "fr": "Elle me tend **ses** mains **glacées**.", "es": "Me tiende las manos heladas." },
+    { "caso": "Descripción objetiva, opción 1", "estructura": "le, la, les", "color": 1, "criterio": "Forma, aspecto o color que todos reconocen", "fr": "Il a **les** cheveux roux.", "es": "Es pelirrojo." },
+    { "caso": "Descripción objetiva, opción 2", "estructura": "un, une, des", "color": 2, "criterio": "La misma descripción, con el indefinido", "fr": "Il a **des** cheveux roux.", "es": "Es pelirrojo." },
+    { "caso": "Dos adjetivos", "estructura": "un, une, des", "color": 2, "criterio": "Un retrato más personal: ya no es un rasgo estándar", "fr": "Il a **des** cheveux **gris ondulés**.", "es": "Tiene el pelo gris y ondulado." },
+    { "caso": "Descripción subjetiva", "estructura": "un, une, des", "color": 2, "criterio": "Una opinión: *superbe, splendide, fascinant, cruel*", "fr": "Ce sculpteur a **des** mains **superbes**.", "es": "Este escultor tiene unas manos preciosas." },
+    { "caso": "Complemento con imagen", "estructura": "un, une, des + nom + de…", "audio": "un cou de cygne", "color": 2, "criterio": "Comparación con un animal, una fruta, un personaje…", "fr": "Elle a **un** cou **de cygne**.", "es": "Tiene un cuello de cisne." },
+    { "caso": "Adjetivo delante, singular", "estructura": "un, une + adjectif + nom", "audio": "un grand front", "color": 2, "criterio": "*Petit, grand, gros, long, beau, joli*…", "fr": "Il a **un** grand front.", "es": "Tiene la frente ancha." },
+    { "caso": "Adjetivo delante, plural", "estructura": "de, d' + adjectif + nom", "audio": "de longs cils", "color": 2, "criterio": "*Des* + adjetivo = *de*", "fr": "Elle a **de** longs cils.", "es": "Tiene las pestañas largas." }
+  ],
+  "modulos": [
+    {
+      "titulo": "*La* vs. *Sa*",
+      "grupos": [
+        {
+          "idea": "**El dueño ya aparece** en el sujeto o en un pronombre: *le, la, les*.",
+          "ejemplos": [
+            { "fr": "Tourne **la** tête vers moi.", "es": "Gira la cabeza hacia mí.", "nota": "Solo puedes girar la tuya." },
+            { "fr": "Elle s'est brûlé **la** langue.", "es": "Se ha quemado la lengua.", "nota": "*S'* ya indica de quién es." },
+            { "fr": "Je lui ai tapé sur **l'**épaule.", "es": "Le di un toque en el hombro.", "nota": "*Lui* indica de quién es el hombro." }
+          ]
+        },
+        {
+          "idea": "**La parte del cuerpo es el sujeto**: *mon, ton, son*.",
+          "ejemplos": [
+            { "fr": "**Ton** genou est tout bleu !", "es": "¡Tienes la rodilla morada!", "nota": "Sin *ton*, no se sabría de quién es." },
+            { "fr": "**Son** visage me dit quelque chose.", "es": "Su cara me suena.", "nota": "*Le visage* no diría de quién." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "El gesto solo vs. El gesto con un detalle",
+      "grupos": [
+        {
+          "idea": "**Gesto simple**: artículo definido.",
+          "ejemplos": [
+            { "fr": "Il ouvre **la** bouche.", "es": "Abre la boca.", "nota": "Un movimiento, sin más." }
+          ]
+        },
+        {
+          "idea": "**Con una precisión** que describe esa parte del cuerpo: posesivo.",
+          "ejemplos": [
+            { "fr": "Il ouvre **sa** bouche **édentée**.", "es": "Abre su boca desdentada.", "nota": "La mirada se detiene en cómo es la boca. Es un uso sobre todo narrativo." },
+            { "fr": "Elle s'est fait couper **ses longs** cheveux.", "es": "Se ha cortado su larga melena.", "nota": "Aunque haya *s'*, el detalle hace volver el posesivo." }
+          ]
+        },
+        {
+          "idea": "**Derecha e izquierda** no son una descripción: solo dicen cuál de los dos. El artículo definido se queda. El libro no lo menciona.",
+          "ejemplos": [
+            { "fr": "Il lève **le** bras gauche.", "es": "Levanta el brazo izquierdo.", "nota": "*Gauche* identifica; no describe." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Les yeux noirs* vs. *Des yeux magnifiques*",
+      "grupos": [
+        {
+          "idea": "**Rasgo objetivo y estándar, un adjetivo**: los dos artículos son correctos.",
+          "ejemplos": [
+            { "fr": "Mon fils a **les** oreilles décollées.", "es": "Mi hijo tiene las orejas de soplillo.", "nota": "También *des oreilles décollées*." },
+            { "fr": "Elle a **le** visage ovale.", "es": "Tiene la cara ovalada.", "nota": "También *un visage ovale*." }
+          ]
+        },
+        {
+          "idea": "**Opinión, dos adjetivos o imagen**: solo el indefinido.",
+          "ejemplos": [
+            { "fr": "Tu as **des** yeux fascinants.", "es": "Tienes unos ojos fascinantes.", "nota": "Una opinión. El español también dice «unos»." },
+            { "fr": "Elle a **un** visage ovale très pâle.", "es": "Tiene la cara ovalada y muy pálida.", "nota": "Dos adjetivos: el definido ya no vale." },
+            { "fr": "Ce bébé a **des** joues de hamster.", "es": "Este bebé tiene mofletes de hámster.", "nota": "Una imagen con *de*." }
+          ]
+        },
+        {
+          "idea": "**Matiz de uso.** Con dos adjetivos unidos por *et*, muchos francófonos dicen también *les cheveux longs et bouclés*. La norma del libro es *des*, y con ella siempre aciertas.",
+          "ejemplos": [
+            { "fr": "Il a **des** cheveux longs et bouclés.", "es": "Tiene el pelo largo y rizado.", "nota": "La forma que pide el libro." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Des* vs. *De*",
+      "grupos": [
+        {
+          "idea": "**Adjetivo detrás del nombre**: *des*.",
+          "ejemplos": [
+            { "fr": "Elle a **des** mains minuscules.", "es": "Tiene unas manos minúsculas.", "nota": "*Minuscules* va detrás." }
+          ]
+        },
+        {
+          "idea": "**Adjetivo delante del nombre**: *de*, o *d'* si empieza por vocal.",
+          "ejemplos": [
+            { "fr": "Elle a **de** petites mains.", "es": "Tiene las manos pequeñas.", "nota": "En la lengua oral se oye *des petites mains*. En un texto cuidado, *de*." },
+            { "fr": "Il a **d'**énormes pieds.", "es": "Tiene unos pies enormes.", "nota": "*Énorme* empieza por vocal." }
+          ]
+        },
+        {
+          "idea": "**En singular** no cambia nada: *un, une*.",
+          "ejemplos": [
+            { "fr": "Il a **une** petite bouche.", "es": "Tiene la boca pequeña.", "nota": "El español dice «la»; aquí el francés no puede decir *la*." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Un rasgo vs. Un estado pasajero",
+      "grupos": [
+        {
+          "idea": "**Cómo es una persona**: *les* o *des*, según las reglas anteriores.",
+          "ejemplos": [
+            { "fr": "Il a **des** mains énormes.", "es": "Tiene unas manos enormes.", "nota": "Siempre las tiene así." }
+          ]
+        },
+        {
+          "idea": "**Cómo está en este momento**: lo natural es el definido, como en español. El libro no lo trata.",
+          "ejemplos": [
+            { "fr": "Tu as **les** mains froides.", "es": "Tienes las manos frías.", "nota": "Ahora mismo." },
+            { "fr": "J'ai **le** nez bouché.", "es": "Tengo la nariz tapada.", "nota": "Estoy resfriado." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "El cuerpo vs. La ropa",
+      "grupos": [
+        {
+          "idea": "**Describir cómo va alguien**: la ropa funciona como el cuerpo.",
+          "ejemplos": [
+            { "fr": "Il dort **les** chaussures aux pieds.", "es": "Duerme con los zapatos puestos.", "nota": "Una postura, sin preposición delante." }
+          ]
+        },
+        {
+          "idea": "**Ponerse o quitarse ropa**: lo habitual es el posesivo. Aquí el español engaña.",
+          "ejemplos": [
+            { "fr": "Mets **tes** gants, il gèle.", "es": "Ponte los guantes, está helando.", "nota": "«Los» en español, *tes* en francés." },
+            { "fr": "Elle enlève **ses** chaussures dans l'entrée.", "es": "Se quita los zapatos en la entrada.", "nota": "Sin pronombre y con posesivo." }
+          ]
+        }
+      ]
+    }
+  ],
+  "pares": [
+    {
+      "titulo": "El dueño ya aparece vs. No aparece",
+      "a": { "fr": "J'ai mal **au** genou.", "es": "Me duele la rodilla.", "nota": "*J'* ya dice de quién es" },
+      "b": { "fr": "**Mon** genou est enflé.", "es": "Tengo la rodilla hinchada.", "nota": "la rodilla es el sujeto" }
+    },
+    {
+      "titulo": "Un adjetivo vs. Dos adjetivos",
+      "a": { "fr": "Il a **les** yeux verts.", "es": "Tiene los ojos verdes.", "nota": "rasgo estándar; también *des yeux verts*" },
+      "b": { "fr": "Il a **des** yeux verts très clairs.", "es": "Tiene los ojos verdes, muy claros.", "nota": "un retrato más preciso: solo *des*" }
+    },
+    {
+      "titulo": "Detrás del nombre vs. Delante",
+      "a": { "fr": "Elle a **le** nez fin.", "es": "Tiene la nariz fina.", "nota": "adjetivo detrás" },
+      "b": { "fr": "Elle a **un** joli nez.", "es": "Tiene una nariz bonita.", "nota": "adjetivo delante: solo *un*" }
+    },
+    {
+      "titulo": "Tú mismo vs. El peluquero",
+      "a": { "fr": "Je me suis coupé **les** cheveux.", "es": "Me he cortado el pelo yo mismo.", "nota": "con mis propias tijeras" },
+      "b": { "fr": "Je me suis **fait** couper **les** cheveux.", "es": "Me he cortado el pelo en la peluquería.", "nota": "lo hizo otra persona" }
+    },
+    {
+      "titulo": "Creerse importante vs. Tener la cabeza grande",
+      "a": { "fr": "Il a **la** grosse tête.", "es": "Es un creído.", "nota": "expresión fija: conserva *la* aunque el adjetivo vaya delante" },
+      "b": { "fr": "Il a **une** grosse tête.", "es": "Tiene la cabeza grande.", "nota": "descripción física" }
+    },
+    {
+      "titulo": "Dar la mano vs. Echar una mano",
+      "a": { "fr": "Elle m'a donné **la** main.", "es": "Me dio la mano.", "nota": "un gesto" },
+      "b": { "fr": "Elle m'a donné **un coup de** main.", "es": "Me echó una mano.", "nota": "una ayuda" }
+    }
+  ],
+  "extra": [
+    { "fr": "Docteur, j'ai mal **à la** gorge et j'ai **le** nez qui coule.", "es": "Doctor, me duele la garganta y me gotea la nariz.", "nota": "en la consulta" },
+    { "fr": "Samedi, je vais me faire couper **les** cheveux.", "es": "El sábado voy a cortarme el pelo.", "nota": "al pedir cita en la peluquería" },
+    { "fr": "Il s'est coincé **les** doigts dans la porte.", "es": "Se ha pillado los dedos con la puerta.", "nota": "un accidente en casa" },
+    { "fr": "En réunion, elle garde toujours **la** tête froide.", "es": "En las reuniones siempre mantiene la cabeza fría.", "nota": "en el trabajo" },
+    { "fr": "Qui est cette femme **aux** cheveux gris ?", "es": "¿Quién es esa mujer de pelo gris?", "nota": "para identificar a alguien: *à* + *les* = *aux*" }
+  ],
+  "alertas": [
+    {
+      "titulo": "Usar el posesivo con *avoir mal à*",
+      "mal": ["J'ai mal à ma tête."],
+      "bien": "J'ai mal à la tête.",
+      "es": "Me duele la cabeza.",
+      "por_que": "El sujeto ya dice de quién es la cabeza. El posesivo sobra, igual que en español."
+    },
+    {
+      "titulo": "Repetir el dueño con un verbo pronominal",
+      "mal": ["Elle s'est cassé son bras."],
+      "bien": "Elle s'est cassé le bras.",
+      "es": "Se ha roto el brazo.",
+      "por_que": "*S'* ya indica de quién es el brazo."
+    },
+    {
+      "titulo": "Usar *les* con dos adjetivos",
+      "mal": ["Elle a les cheveux noirs frisés.", "Elle a les yeux bleus écartés."],
+      "bien": "Elle a des cheveux noirs frisés.",
+      "es": "Tiene el pelo negro y rizado.",
+      "por_que": "Dos adjetivos hacen un retrato personal, no un rasgo estándar: *des*. Lo mismo con los ojos: *des yeux bleus écartés*."
+    },
+    {
+      "titulo": "Usar *les* para dar una opinión",
+      "mal": ["Ta sœur a les yeux magnifiques."],
+      "bien": "Ta sœur a des yeux magnifiques.",
+      "es": "Tu hermana tiene unos ojos preciosos.",
+      "por_que": "*Magnifiques* es un juicio personal. Como en español: «unos ojos preciosos»."
+    },
+    {
+      "titulo": "Quitar el artículo",
+      "mal": ["Il a yeux verts."],
+      "bien": "Il a les yeux verts.",
+      "es": "Tiene ojos verdes.",
+      "por_que": "El español puede omitir el artículo; el francés necesita *les* o *des*."
+    },
+    {
+      "titulo": "Dejar *des* delante del adjetivo",
+      "mal": ["Elle a des grands yeux."],
+      "bien": "Elle a de grands yeux.",
+      "es": "Tiene los ojos grandes.",
+      "por_que": "*Des* + adjetivo = *de*. Al hablar se oye *des*, pero la norma escrita es *de*."
+    },
+    {
+      "titulo": "Olvidar la contracción con *mal à*",
+      "mal": ["J'ai mal à les pieds."],
+      "bien": "J'ai mal aux pieds.",
+      "es": "Me duelen los pies.",
+      "por_que": "*À + les* = *aux*; *à + le* = *au*: *j'ai mal au ventre*."
+    },
+    {
+      "titulo": "Olvidar *me, te, se*",
+      "mal": ["Je lave les mains avant de manger."],
+      "bien": "Je me lave les mains avant de manger.",
+      "es": "Me lavo las manos antes de comer.",
+      "por_que": "Con *les mains*, el pronombre es lo que dice de quién son. Sin él, parecen las de otra persona."
+    },
+    {
+      "titulo": "Hacer la concordancia de más",
+      "mal": ["Elle s'est lavée les mains."],
+      "bien": "Elle s'est lavé les mains.",
+      "es": "Se ha lavado las manos.",
+      "por_que": "Lo que se lava son *les mains*, y va detrás del verbo: el participio no cambia. En cambio, *elle s'est lavée* (entera) sí concuerda."
+    },
+    {
+      "titulo": "Traducir «el pelo» en singular",
+      "mal": ["Il a le cheveu court."],
+      "bien": "Il a les cheveux courts.",
+      "es": "Tiene el pelo corto.",
+      "por_que": "La melena entera es *les cheveux*, en plural. *Un cheveu* es un solo pelo."
+    }
+  ],
+  "fonetica": {
+    "titulo": "Alerta fonética: *les yeux*, *des yeux*, *de beaux yeux*",
+    "intro": "Delante de *yeux* siempre hay enlace con [z]. Lo que distingue *les, des* y *de* es solo el principio, así que pronúncialo con claridad. Después, algunas partes del cuerpo con letras mudas.",
+    "items": [
+      { "texto": "les yeux", "ipa": "[le.z‿jø]", "es": "los ojos", "nota": "Labios muy redondeados al final: [ø]." },
+      { "texto": "des yeux", "ipa": "[de.z‿jø]", "es": "unos ojos", "nota": "Solo cambia la primera consonante." },
+      { "texto": "de beaux yeux", "ipa": "[də.bo.z‿jø]", "es": "unos ojos bonitos", "nota": "*De* suena [də], no [de]. El enlace lo hace la *x* de *beaux*." },
+      { "texto": "un œil", "ipa": "[œ̃.n‿œj]", "es": "un ojo", "nota": "El singular no se parece al plural." },
+      { "texto": "les cheveux", "ipa": "[le.ʃə.vø]", "es": "el pelo", "nota": "Al hablar rápido, [leʃ.vø]. No lo confundas con *les chevaux* («los caballos»), que termina en [o]." },
+      { "texto": "les sourcils", "ipa": "[le.suʁ.si]", "es": "las cejas", "nota": "La *l* no suena." },
+      { "texto": "l'estomac", "ipa": "[lɛs.tɔ.ma]", "es": "el estómago", "nota": "La *c* no suena." },
+      { "texto": "un os", "ipa": "[œ̃.n‿ɔs]", "es": "un hueso", "nota": "En singular, la *s* suena." },
+      { "texto": "des os", "ipa": "[de.z‿o]", "es": "huesos", "nota": "En plural, la *s* final ya no suena." }
+    ]
+  },
+  "formulas": [
+    {
+      "emoji": "🧍",
+      "titulo": "Expresiones fijas con *le, la, les*",
+      "items": [
+        { "fr": "avoir **la** main verte", "es": "tener buena mano con las plantas", "nota": "literalmente, «la mano verde»" },
+        { "fr": "avoir **la** tête sur **les** épaules", "es": "tener la cabeza en su sitio", "nota": "ser una persona sensata" },
+        { "fr": "avoir **les** pieds sur terre", "es": "tener los pies en el suelo", "nota": "ser realista" },
+        { "fr": "avoir **les** dents longues", "es": "ser muy ambicioso", "nota": "suele ser una crítica" },
+        { "fr": "avoir **la** langue bien pendue", "es": "tener mucha labia, hablar mucho", "nota": "familiar" },
+        { "fr": "avoir **les** yeux plus gros que **le** ventre", "es": "llenar antes el ojo que la tripa", "nota": "al servirse demasiada comida" }
+      ]
+    },
+    {
+      "emoji": "🦢",
+      "titulo": "Retratos con imagen: *un, une, des*",
+      "items": [
+        { "fr": "**une** taille de guêpe", "es": "una cintura de avispa", "nota": "*la taille* es aquí la cintura" },
+        { "fr": "**un** cœur d'or", "es": "un corazón de oro", "nota": "una persona muy buena" },
+        { "fr": "**une** tête de mule", "es": "un cabezota", "nota": "se dice de una persona terca" },
+        { "fr": "**une** mémoire d'éléphant", "es": "una memoria de elefante", "nota": "no olvida nada" },
+        { "fr": "**une** voix de velours", "es": "una voz aterciopelada", "nota": "*le velours* es el terciopelo" },
+        { "fr": "**des** jambes de coton", "es": "las piernas flojas", "nota": "por miedo o cansancio" }
+      ]
+    },
+    {
+      "emoji": "🙌",
+      "titulo": "Gestos frecuentes",
+      "items": [
+        { "fr": "froncer **les** sourcils", "es": "fruncir el ceño", "nota": "en francés se fruncen las cejas" },
+        { "fr": "se serrer **la** main", "es": "darse la mano", "nota": "para saludarse" },
+        { "fr": "croiser **les** doigts", "es": "cruzar los dedos", "nota": "para pedir suerte" },
+        { "fr": "lever **les** yeux au ciel", "es": "poner los ojos en blanco", "nota": "por impaciencia" },
+        { "fr": "se gratter **la** tête", "es": "rascarse la cabeza", "nota": "con pronombre" },
+        { "fr": "se moucher", "es": "sonarse la nariz", "nota": "el verbo ya incluye la nariz" }
+      ]
+    },
+    {
+      "emoji": "💬",
+      "titulo": "Con un pronombre: *me, te, lui*",
+      "items": [
+        { "fr": "Tu me casses **les** pieds !", "es": "¡Me estás dando la lata!", "nota": "familiar" },
+        { "fr": "Ça m'a coûté **les** yeux de **la** tête.", "es": "Me ha costado un ojo de la cara.", "nota": "en francés, los dos ojos" },
+        { "fr": "Ça me met **l'**eau à **la** bouche.", "es": "Se me hace la boca agua.", "nota": "ante un buen plato" },
+        { "fr": "Il s'est creusé **la** tête toute la nuit.", "es": "Se estrujó el cerebro toda la noche.", "nota": "pensar mucho" }
+      ]
+    }
+  ],
+  "libro": {
+    "pagina": "75",
+    "ejercicios": [
+      {
+        "tipo": "frases", "icono": "visibility", "titulo": "Page 75 – Exercice 1 : Les yeux bleus",
+        "consigna": "Lee el texto del libro, tápalo y recupera las palabras destacadas, en el mismo orden.",
+        "items": [
+          { "fr": "lui caresser [[les]] cheveux", "es": "acariciarle el pelo", "por_que": "*Lui* indica de quién es el pelo." },
+          { "fr": "avoir [[les|des]] cheveux blonds", "es": "tener el pelo rubio", "por_que": "Un rasgo objetivo con un adjetivo. El texto usa *les*; *des* también sería correcto." },
+          { "fr": "[[des]] cheveux blonds, légers…", "es": "un pelo rubio, ligero…", "por_que": "Varios adjetivos: solo *des*." },
+          { "fr": "lever [[la]] tête", "es": "levantar la cabeza", "por_que": "Movimiento del cuerpo." },
+          { "fr": "le regarder dans [[les]] yeux", "es": "mirarlo a los ojos", "por_que": "El pronombre *le* indica de quién son los ojos." },
+          { "fr": "avoir [[des]] yeux bleus, lumineux…", "es": "tener unos ojos azules, luminosos…", "por_que": "Varios adjetivos, y además una impresión personal." },
+          { "fr": "avoir [[de]] beaux yeux", "es": "tener unos ojos bonitos", "por_que": "El adjetivo va delante: *des* → *de*." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "face", "titulo": "Page 75 – Exercice 2 : *Des*, *les* ou les deux",
+        "consigna": "Escribe *des* si es el único posible. Si valen los dos artículos, escribe *les/des*, con la barra. Los dos primeros (*ronds, cruels*) están resueltos en el libro.",
+        "items": [
+          { "n": "3", "fr": "[[les/des|des/les]] yeux gris", "audio": "les yeux gris, des yeux gris", "es": "los ojos grises", "por_que": "Un color: valen los dos artículos." },
+          { "n": "4", "fr": "[[des]] yeux étonnés", "es": "unos ojos de asombro", "por_que": "Una expresión de la mirada, interpretada por quien la ve; no es un rasgo estándar." },
+          { "n": "5", "fr": "[[des]] yeux bleus très doux", "es": "unos ojos azules muy dulces", "por_que": "Dos adjetivos, y uno de ellos es una opinión." },
+          { "n": "6", "fr": "[[les/des|des/les]] yeux en amande", "audio": "les yeux en amande, des yeux en amande", "es": "los ojos almendrados", "por_que": "Una forma que todos reconocen: valen los dos." },
+          { "n": "7", "fr": "[[des]] yeux fascinants", "es": "unos ojos fascinantes", "por_que": "Una opinión." },
+          { "n": "8", "fr": "[[des]] yeux de biche", "es": "unos ojos de gacela", "por_que": "Una imagen: siempre el indefinido. *La biche* es la cierva." },
+          { "n": "9", "fr": "[[des]] yeux immenses", "es": "unos ojos inmensos", "por_que": "Una exageración personal, no una medida objetiva." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "swap_horiz", "titulo": "Page 75 – Exercice 3 : *Des* ou *de*",
+        "consigna": "En la primera frase, escribe *des* o *de*. En la segunda, coloca el adjetivo delante del nombre, como en el modelo. *Cheveux magnifiques* está resuelto en el libro.",
+        "items": [
+          { "n": "2a", "fr": "Elle avait [[des]] jambes superbes.", "es": "Tenía unas piernas estupendas.", "por_que": "Adjetivo detrás: *des*." },
+          { "n": "2b", "fr": "Vraiment [[de superbes jambes]].", "es": "Unas piernas realmente estupendas.", "por_que": "Adjetivo delante: *de*." },
+          { "n": "3a", "fr": "Elle avait [[de|des]] petits pieds adorables.", "es": "Tenía unos piececitos adorables.", "por_que": "*Petits* va delante: la regla de la página 74 pide *de*. El solucionario da *des petits pieds*, muy corriente al hablar, y también se acepta." },
+          { "n": "3b", "fr": "Vraiment [[d'adorables petits pieds]].", "es": "Unos piececitos realmente adorables.", "por_que": "*Adorables* pasa delante de *petits* y empieza por vocal: *d'*." },
+          { "n": "4a", "fr": "Elle avait [[des]] oreilles ravissantes.", "es": "Tenía unas orejas preciosas.", "por_que": "Adjetivo detrás: *des*." },
+          { "n": "4b", "fr": "Vraiment [[de ravissantes oreilles]].", "es": "Unas orejas realmente preciosas.", "por_que": "Adjetivo delante: *de*." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "healing", "titulo": "Page 75 – Exercice 4 : Se couper, se casser…",
+        "consigna": "Completa con el verbo y el artículo: *se casser, se frotter, se laver, se raser, se ronger, se sécher, se serrer*. Cada verbo se usa una vez. El número 1 está resuelto en el libro.",
+        "items": [
+          { "n": "2", "fr": "depuis qu'il [[s'est rasé la|se rase la]] barbe", "es": "desde que se afeitó la barba", "por_que": "Un cambio ya hecho: *passé composé*. *Se rase la*, como costumbre, también es posible." },
+          { "n": "3", "fr": "le pied plâtré : vous [[vous êtes cassé le]] pied ?", "es": "el pie enyesado: ¿se ha roto el pie?", "por_que": "Dos *vous*: el sujeto y el pronombre. *Cassé* no cambia, porque *le pied* va detrás." },
+          { "n": "4", "fr": "pense à [[te laver les]] dents", "es": "acuérdate de lavarte los dientes", "por_que": "El infinitivo conserva el pronombre de la persona: *te*. También se dice *se brosser les dents*, pero ese verbo no está en la lista." },
+          { "n": "5", "fr": "un enfant nerveux : il [[se ronge les]] ongles", "es": "un niño nervioso: se come las uñas", "por_que": "«Comerse las uñas» = *se ronger les ongles*." },
+          { "n": "6", "fr": "pour se saluer, on [[se serre la]] main", "es": "para saludarse, nos damos la mano", "por_que": "*La main*, en singular: cada uno da una." },
+          { "n": "7", "fr": "le bébé a sommeil, il [[se frotte le]] nez", "es": "el bebé tiene sueño, se frota la nariz", "por_que": "*Nez* es masculino: *le*." },
+          { "n": "8", "fr": "après la piscine, je [[me sèche les]] cheveux", "es": "después de la piscina, me seco el pelo", "por_que": "*Cheveux* va en plural. *Se laver* ya se usa con los dientes." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "accessibility_new", "titulo": "Page 75 – Exercice 5 : Pour avoir une belle silhouette",
+        "consigna": "Completa los consejos con el artículo y una de estas palabras: *pointe des pieds, sourcils, tête, torse, ventre*. El primero (*les épaules*) está resuelto en el libro.",
+        "items": [
+          { "fr": "rentrez [[le ventre]]", "es": "meta la tripa", "por_que": "Movimiento del cuerpo: artículo definido, no *votre*." },
+          { "fr": "bombez [[le torse]]", "es": "saque pecho", "por_que": "*Bomber le torse* = «sacar pecho»." },
+          { "fr": "marchez [[la tête]] haute", "es": "camine con la cabeza alta", "por_que": "Una postura: nombre + adjetivo, sin preposición." },
+          { "fr": "juchez-vous sur [[la pointe des pieds]]", "es": "póngase de puntillas", "por_que": "*Se jucher* es subirse a un lugar alto. Lo más corriente es *se mettre sur la pointe des pieds*." },
+          { "fr": "ne froncez pas [[les sourcils]]", "es": "no frunza el ceño", "por_que": "El español dice «el ceño»; el francés, *les sourcils*." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "theater_comedy", "titulo": "Page 75 – Exercice 6 : Attribuez un sens aux expressions",
+        "consigna": "Completa con la expresión de la lista del libro que corresponde a cada situación y conjuga el verbo si hace falta. El número 1 está resuelto en el libro.",
+        "items": [
+          { "n": "2", "fr": "très généreuse : elle [[a le cœur sur la main]]", "es": "muy generosa: es todo corazón", "por_que": "*Avoir le cœur sur la main*: darlo todo a los demás." },
+          { "n": "3", "fr": "un homme influent : il [[a le bras long]]", "es": "un hombre influyente: tiene mucha mano", "por_que": "*Avoir le bras long*: tener contactos e influencia." },
+          { "n": "4", "fr": "vite en colère : il a [[un caractère de cochon]]", "es": "se enfada enseguida: tiene un genio de mil demonios", "por_que": "Una imagen con *de*: *un*, no *le*." },
+          { "n": "5", "fr": "trop de dépenses : on devra [[se serrer la ceinture]]", "es": "demasiados gastos: habrá que apretarse el cinturón", "por_que": "Igual que en español. Una prenda, con el definido por extensión." },
+          { "n": "6", "fr": "trop de champagne : le lendemain, elle [[a eu la gueule de bois|avait la gueule de bois]]", "es": "demasiado champán: al día siguiente tuvo resaca", "por_que": "*Avoir la gueule de bois*: tener resaca. *Avait* también es correcto." },
+          { "n": "7", "fr": "une lourde erreur : tu [[te mets le doigt dans l'œil]]", "es": "un grave error: estás muy equivocado", "por_que": "*Se mettre le doigt dans l'œil*: equivocarse del todo." },
+          { "n": "8", "fr": "très paresseux : il a [[un poil dans la main]]", "es": "muy perezoso: es un vago", "por_que": "Un pelo en la palma, de no usar nunca la mano." },
+          { "n": "9", "fr": "trop réfléchir : arrête de [[te casser la tête]]", "es": "pensar demasiado: deja de romperte la cabeza", "por_que": "Se habla a *tu*: *te*, no *se*." }
+        ]
+      }
+    ]
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases", "icono": "checklist", "titulo": "Exercice 1 : Discrimination binaire simple",
+        "consigna": "Choisissez l'option correcte entre les deux propositions.",
+        "consigna_es": "Elige la opción correcta entre las dos propuestas.",
+        "items": [
+          { "fr": "J'ai mal [[au ventre]] depuis ce matin.", "opciones": "à mon ventre / au ventre", "es": "Me duele la barriga desde esta mañana.", "por_que": "*J'* ya dice de quién es." },
+          { "fr": "Elle s'est cassé [[le poignet]] au ski.", "opciones": "son poignet / le poignet", "es": "Se rompió la muñeca esquiando.", "por_que": "*S'* indica de quién es la muñeca." },
+          { "fr": "Regarde le témoin : [[ses]] mains tremblent.", "opciones": "les / ses", "es": "Mira al testigo: le tiemblan las manos.", "por_que": "*Mains* es el sujeto: hace falta el posesivo." },
+          { "fr": "Ton frère a [[des]] yeux splendides.", "opciones": "les / des", "es": "Tu hermano tiene unos ojos espléndidos.", "por_que": "*Splendides* es una opinión." },
+          { "fr": "Notre guide a [[des]] cheveux roux très courts.", "opciones": "les / des", "es": "Nuestro guía es pelirrojo y tiene el pelo muy corto.", "por_que": "Dos adjetivos: *roux* y *courts*." },
+          { "fr": "Cette danseuse a [[de]] longues jambes.", "opciones": "des / de", "es": "Esta bailarina tiene las piernas largas.", "por_que": "El adjetivo va delante: *des* → *de*." },
+          { "fr": "Ma grand-mère a [[une]] mémoire d'éléphant.", "opciones": "la / une", "es": "Mi abuela tiene una memoria de elefante.", "por_que": "Una imagen con *de*: indefinido." },
+          { "fr": "Lucie s'est [[brossé]] les dents.", "opciones": "brossée / brossé", "es": "Lucie se ha cepillado los dientes.", "por_que": "*Les dents* va detrás del verbo: el participio no cambia." },
+          { "fr": "Tu [[te laves]] les mains avant de cuisiner ?", "opciones": "laves / te laves", "es": "¿Te lavas las manos antes de cocinar?", "por_que": "El pronombre dice de quién son las manos." },
+          { "fr": "Mon voisin a [[les cheveux longs]].", "opciones": "le cheveu long / les cheveux longs", "es": "Mi vecino tiene el pelo largo.", "por_que": "«El pelo» de la cabeza es *les cheveux*, en plural." },
+          { "fr": "Ne me touche pas, j'ai [[les mains]] sales.", "opciones": "mains / les mains", "es": "No me toques, tengo las manos sucias.", "por_que": "El francés no puede dejar el nombre sin artículo." },
+          { "fr": "Le vieil homme ferme [[ses]] yeux fatigués.", "opciones": "les / ses", "es": "El anciano cierra sus ojos cansados.", "por_que": "Un gesto con un detalle: vuelve el posesivo." }
+        ]
+      },
+      {
+        "tipo": "frases", "icono": "edit", "titulo": "Exercice 2 : Le petit mot qui manque",
+        "consigna": "Complétez avec un article, *de*, *au* ou un possessif.",
+        "consigna_es": "Completa con un artículo, *de*, *au* o un posesivo. Usa el posesivo solo cuando la regla lo pida.",
+        "items": [
+          { "fr": "Levez [[la]] main si vous connaissez la réponse.", "es": "Levanten la mano si saben la respuesta.", "por_que": "Movimiento del cuerpo." },
+          { "fr": "Les deux capitaines se serrent [[la]] main avant le match.", "es": "Los dos capitanes se dan la mano antes del partido.", "por_que": "Verbo pronominal, y *main* en singular." },
+          { "fr": "J'ai trop porté de cartons : j'ai mal [[au]] dos.", "es": "He cargado demasiadas cajas: me duele la espalda.", "por_que": "*À + le* = *au*." },
+          { "fr": "Quand je suis rentré, [[mes]] pieds étaient gelés.", "es": "Cuando volví a casa, tenía los pies helados.", "por_que": "*Pieds* es el sujeto del verbo *étaient*." },
+          { "fr": "Mon mari dort toujours [[la]] bouche ouverte.", "es": "Mi marido siempre duerme con la boca abierta.", "por_que": "Una postura: nombre + adjetivo, sin preposición." },
+          { "fr": "Ce pianiste a [[de]] très belles mains.", "es": "Este pianista tiene unas manos muy bonitas.", "por_que": "*Belles* va delante del nombre; *très* no cambia nada." },
+          { "fr": "Ma tante a [[des]] cheveux blancs très fins.", "es": "Mi tía tiene el pelo blanco y muy fino.", "por_que": "Dos adjetivos: solo *des*." },
+          { "fr": "Le clown a [[un]] gros nez rouge.", "es": "El payaso tiene una gran nariz roja.", "por_que": "*Gros* va delante del nombre: indefinido." },
+          { "fr": "Une infirmière l'a pris par [[le]] bras pour l'aider à marcher.", "es": "Una enfermera lo tomó del brazo para ayudarlo a caminar.", "por_que": "*L'* indica de quién es el brazo." },
+          { "fr": "Depuis son régime, elle a [[une]] taille de guêpe.", "es": "Desde que hizo dieta, tiene cintura de avispa.", "por_que": "Una imagen con *de*." },
+          { "fr": "Elle s'est fait couper [[ses]] longs cheveux noirs : je ne l'ai pas reconnue !", "es": "Se ha cortado su larga melena negra: ¡no la reconocí!", "por_que": "Sin detalle sería *les cheveux*. *Longs* y *noirs* hacen volver el posesivo." }
+        ]
+      },
+      {
+        "tipo": "texto", "icono": "self_improvement", "titulo": "Exercice 3 : Pause bien-être au bureau",
+        "consigna": "Complétez les consignes de l'animatrice avec un article, *de, à la, aux* ou un possessif.",
+        "consigna_es": "Completa las instrucciones de la monitora con un artículo, *de, à la, aux* o un posesivo. Usa el posesivo solo cuando la regla lo pida.",
+        "fr": "Bonjour à tous ! Laissez vos dossiers cinq minutes. Asseyez-vous au bord de la chaise, [[le]] dos droit. Fermez [[les]] yeux et respirez lentement par [[le]] nez. Haussez [[les]] épaules, puis relâchez-les. Maintenant, tournez [[la]] tête à droite, puis à gauche. Doucement, Paul ! Si vous avez mal [[aux]] genoux, restez assis ; les autres, levez-vous. Vous passez vos journées devant un écran : le soir, beaucoup d'entre vous ont mal [[à la]] tête. Alors, frottez-vous [[les]] mains et posez-les, bien chaudes, sur vos paupières. Karim, vous êtes tout pâle et [[votre]] front est brûlant : rentrez chez vous, c'est un ordre ! Pour les autres, on recommence demain. Dans six mois, vous aurez [[un]] dos de danseur et [[de]] belles épaules. Merci, et bon après-midi !",
+        "es": "¡Buenos días a todos! Dejen sus expedientes cinco minutos. Siéntense en el borde de la silla, con la espalda recta. Cierren los ojos y respiren despacio por la nariz. Encojan los hombros y luego relájenlos. Ahora giren la cabeza a la derecha y luego a la izquierda. ¡Despacio, Paul! Si les duelen las rodillas, quédense sentados; los demás, levántense. Pasan el día delante de una pantalla: por la noche, a muchos de ustedes les duele la cabeza. Así que frótense las manos y pónganlas, bien calientes, sobre los párpados. Karim, está usted muy pálido y tiene la frente ardiendo: váyase a casa, ¡es una orden! Los demás, repetimos mañana. Dentro de seis meses tendrán una espalda de bailarín y unos hombros bonitos. ¡Gracias y buenas tardes!",
+        "por_que": [
+          "Postura: *le dos droit*, sin preposición.",
+          "Movimiento del cuerpo: definido.",
+          "*Respirer par le nez*: el sujeto ya dice de quién es.",
+          "Un gesto: *hausser les épaules*.",
+          "Un gesto: *tourner la tête*.",
+          "*Avoir mal à + les* = *aux*.",
+          "*Avoir mal à la tête*, nunca con posesivo.",
+          "*Vous*, detrás del imperativo, indica de quién son las manos.",
+          "*Front* es el sujeto de *est*: posesivo.",
+          "Una imagen: *un dos de danseur*.",
+          "*Belles* va delante del nombre: *des* → *de*."
+        ]
+      },
+      {
+        "tipo": "texto", "icono": "auto_stories", "titulo": "Exercice 4 : Le portrait-robot",
+        "consigna": "Complétez le récit avec un article, *de, aux* ou un possessif.",
+        "consigna_es": "Completa el relato con un artículo, *de, aux* o un posesivo.",
+        "fr": "Hier soir, le vélo de Mme Morel a disparu. Ce matin, au commissariat, un dessinateur lui demande de décrire le voleur. « Il avait [[des]] cheveux bruns bouclés, commence-t-elle, et [[un]] petit nez. Et puis [[des]] yeux magnifiques, je dois l'avouer. — Magnifiques, ça ne m'aide pas, madame, soupire le dessinateur en levant [[les]] yeux au ciel. — Disons qu'il avait [[des]] yeux de chat. Ah, et il boitait : il s'était tordu [[la]] cheville en courant. — Comment le savez-vous ? — Il me l'a dit ! Il était très poli. Il m'a serré [[la]] main et m'a demandé le chemin de la gare. [[Ses]] doigts étaient glacés, alors je lui ai prêté mes gants. — Et ensuite ? — Ensuite, il est parti sur mon vélo, [[les]] cheveux au vent. » Le dessinateur pose son crayon et se gratte [[la]] tête. « Madame, vous ne lui avez pas prêté votre vélo, aussi ? » Mme Morel réfléchit, puis rougit jusqu'[[aux]] oreilles. Au même instant, la porte s'ouvre. Un jeune homme entre en boitant. Il a [[de]] longues mains couvertes de graisse. « Bonjour, madame. Je vous rapporte votre vélo. J'ai aussi réparé les freins. » Le dessinateur regarde le visiteur, puis son dessin. Il reprend son crayon et corrige un seul détail : les yeux. Magnifiques, en effet.",
+        "es": "Anoche desapareció la bicicleta de la señora Morel. Esta mañana, en la comisaría, un dibujante le pide que describa al ladrón. «Tenía el pelo castaño y rizado», empieza ella, «y la nariz pequeña. Y además unos ojos preciosos, debo reconocerlo». «Preciosos no me ayuda, señora», suspira el dibujante poniendo los ojos en blanco. «Digamos que tenía ojos de gato. Ah, y cojeaba: se había torcido el tobillo corriendo». «¿Cómo lo sabe?». «¡Me lo dijo él! Era muy educado. Me dio la mano y me preguntó el camino a la estación. Tenía los dedos helados, así que le presté mis guantes». «¿Y después?». «Después se fue en mi bici, con el pelo al viento». El dibujante deja el lápiz y se rasca la cabeza. «Señora, ¿no le prestaría también la bicicleta?». La señora Morel lo piensa y se pone roja hasta las orejas. En ese mismo instante se abre la puerta. Entra un joven cojeando. Tiene las manos largas, cubiertas de grasa. «Buenos días, señora. Le traigo su bicicleta. También he arreglado los frenos». El dibujante mira al visitante y luego su dibujo. Vuelve a tomar el lápiz y corrige un solo detalle: los ojos. Preciosos, en efecto.",
+        "por_que": [
+          "Dos adjetivos, *bruns* y *bouclés*: solo *des*.",
+          "*Petit* va delante del nombre: *un*.",
+          "Una opinión: *des yeux magnifiques*.",
+          "Un gesto: *lever les yeux au ciel*.",
+          "Una imagen: *des yeux de chat*.",
+          "Verbo pronominal: *se tordre la cheville*.",
+          "*M'* indica de quién es la mano.",
+          "*Doigts* es el sujeto: posesivo.",
+          "Una postura, sin preposición: *les cheveux au vent*.",
+          "Verbo pronominal: *se gratter la tête*.",
+          "*Jusqu'à + les* = *jusqu'aux*. *Rougir jusqu'aux oreilles* es una expresión fija.",
+          "*Longues* va delante del nombre: *de*."
+        ]
+      },
+      {
+        "tipo": "redaccion", "icono": "edit_note", "titulo": "Exercice 5 : Un portrait en mouvement",
+        "fr": "Décrivez une personne que vous admirez : son physique, ses gestes, son caractère. Racontez aussi un petit accident qui lui est arrivé. Employez au moins huit parties du corps.",
+        "es": "Describa a una persona que admira: su físico, sus gestos y su carácter. Cuente también un pequeño accidente que le ocurrió. Use al menos ocho partes del cuerpo.",
+        "ayuda": "Rédigez ici votre portrait (il a les cheveux..., elle a de grands..., il marche la tête..., elle s'est cassé...)...",
+        "modelo_fr": "Mon professeur de tango s'appelle Raúl. Il a soixante-dix ans, **les** cheveux blancs et **un** grand nez droit. Il a **des** mains magnifiques et **des** yeux noirs très vifs. Quand il entre dans la salle, il marche **la** tête haute et il serre **la** main à chaque élève. Il répète toujours : « Fermez **les** yeux et écoutez ! » Un soir, il a glissé sur le parquet et il s'est cassé **le** poignet. **Son** bras est resté un mois dans le plâtre, mais il n'a pas annulé un seul cours. Quand je danse mal, il se cache **le** visage et il rit. Il a parfois **un** caractère difficile, mais il a surtout **un** cœur d'or.",
+        "modelo_es": "Mi profesor de tango se llama Raúl. Tiene setenta años, el pelo blanco y una nariz grande y recta. Tiene unas manos preciosas y unos ojos negros muy vivos. Cuando entra en la sala, camina con la cabeza alta y le da la mano a cada alumno. Siempre repite: «¡Cierren los ojos y escuchen!». Una noche resbaló en el parqué y se rompió la muñeca. Tuvo el brazo enyesado un mes, pero no canceló ni una sola clase. Cuando bailo mal, se tapa la cara y se ríe. A veces tiene un carácter difícil, pero sobre todo tiene un corazón de oro."
+      }
+    ]
+  }
+}
