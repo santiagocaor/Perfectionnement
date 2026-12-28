@@ -1,0 +1,552 @@
+{
+  "id": "c-07",
+  "subtitulo_es": "Expresiones con *faire, jouer, avoir* y *être*: qué artículo lleva cada una",
+  "minutos": 45,
+  "tags": ["articles", "partitif", "locutions", "expressions", "faire du", "jouer de", "jouer à", "avoir", "maladies", "sport", "musique", "avoir le temps", "avoir besoin de", "avoir envie de", "manquer de", "fou de joie"],
+  "tachados": [
+    { "libro": "faire l'ordre", "patrones": ["faire l'ordre", "fais l'ordre", "fait l'ordre"] },
+    { "libro": "Je n'ai pas de temps", "patrones": ["n'ai pas de temps", "n'a pas de temps"], "nota": "tachado cuando la frase termina ahí" }
+  ],
+  "intro": [
+    "En español, «hacer deporte», «tener fiebre», «tener gripe» y «tener tiempo» funcionan igual: el nombre va solo. En francés, cada expresión elige su artículo: *faire du sport, avoir de la fièvre, avoir la grippe, avoir le temps*.",
+    "El hispanohablante suele fallar de dos maneras. A veces no pone nada: ~~faire sport~~. Otras veces copia el artículo español: «tocar el piano» → ~~jouer le piano~~. La buena noticia es que no hay que memorizar cada caso por separado: casi todos caben en unos pocos grupos."
+  ],
+  "regla": {
+    "titulo": "Las 5 preguntas que resuelven la duda",
+    "puntos": [
+      "**¿Es una actividad (*faire, créer, produire, donner*)?** Usa el partitivo: *faire du sport, créer des emplois*.",
+      "**¿Es una tarea de la casa que se termina?** Usa *le, la, les*: *faire la cuisine*. Si nunca se termina, partitivo: *faire de l'ordre*.",
+      "**¿Es un problema de salud?** Reacción del cuerpo → *de la fièvre*. Órgano inflamado → *une otite*. Epidemia o enfermedad grave → *la grippe*.",
+      "**¿Es una sensación, como el hambre o el miedo?** El nombre va solo, como en español: *avoir faim*. Si añades un detalle, aparece *un* o *une*: *une faim de loup*.",
+      "**¿La expresión termina en *de*?** El partitivo desaparece: *avoir besoin de vacances, être fou de joie*."
+    ]
+  },
+  "contraste_raiz": {
+    "texto": "El español deja casi siempre el nombre solo. El francés elige:",
+    "pares": [
+      { "es": "Tengo fiebre.", "fr": "J'ai **de la** fièvre." },
+      { "es": "Tengo gripe.", "fr": "J'ai **la** grippe." },
+      { "es": "Tengo otitis.", "fr": "J'ai **une** otite." },
+      { "es": "Tengo hambre.", "fr": "J'ai **faim**." },
+      { "es": "Tengo ganas de sol.", "fr": "J'ai envie **de** soleil." }
+    ]
+  },
+  "tabla": [
+    { "caso": "Actividades", "estructura": "faire du, de la, des", "color": 1, "criterio": "Una actividad, sin medirla", "fr": "Elle fait **des** études de droit.", "es": "Estudia Derecho." },
+    { "caso": "Dar, crear, producir", "estructura": "donner du", "color": 1, "criterio": "*Donner, créer, produire* + partitivo", "fr": "Ce festival crée **des** emplois et donne **de l'**énergie à la ville.", "es": "Este festival crea empleo y da energía a la ciudad." },
+    { "caso": "Todos los deportes", "estructura": "faire du", "color": 1, "criterio": "Sirve siempre", "fr": "Nous faisons **du** ski en février.", "es": "Esquiamos en febrero." },
+    { "caso": "Juegos y deportes de equipo", "estructura": "jouer au", "color": 2, "criterio": "*Jouer à* + *le, la, les*", "fr": "Ils jouent **aux** cartes tous les soirs.", "es": "Juegan a las cartas todas las noches." },
+    { "caso": "Deportes individuales y de combate", "estructura": "faire de la", "color": 1, "criterio": "Solo *faire*, nunca *jouer*", "fr": "Mon frère fait **de l'**escrime.", "es": "Mi hermano practica esgrima." },
+    { "caso": "Instrumento: la actividad", "estructura": "faire du", "color": 1, "criterio": "Algo que practicas o estudias", "fr": "Lucie fait **du** violon le mercredi.", "es": "Lucie practica violín los miércoles." },
+    { "caso": "Instrumento: el arte", "estructura": "jouer du", "color": 1, "criterio": "*Jouer de* + *le, la, les*", "fr": "Ce musicien joue **de la** trompette.", "es": "Este músico toca la trompeta." },
+    { "caso": "Tarea que se termina", "estructura": "faire la, les", "color": 2, "criterio": "Llega un momento en que está hecha", "fr": "Qui fait **la** vaisselle ce soir ?", "es": "¿Quién friega los platos esta noche?" },
+    { "caso": "Tarea que nunca se termina", "estructura": "faire de l', du", "color": 1, "criterio": "Siempre se puede ordenar un poco más", "fr": "J'ai fait **du** rangement dans le garage.", "es": "Estuve ordenando el garaje." },
+    { "caso": "La compra", "estructura": "faire les courses", "color": 2, "criterio": "También *faire des courses*; pero solo *faire des achats*", "fr": "On fait **les** courses le vendredi soir.", "es": "Hacemos la compra los viernes por la noche." },
+    { "caso": "Reacción del cuerpo", "estructura": "avoir de la fièvre", "color": 1, "criterio": "Fiebre, asma, alergias: partitivo", "fr": "Le bébé a **de la** température.", "es": "El bebé tiene fiebre." },
+    { "caso": "Órgano inflamado", "estructura": "avoir une otite", "color": 2, "criterio": "Un problema localizado: *un, une*", "fr": "Paul a **une** angine : il ne peut plus parler.", "es": "Paul tiene anginas: ya no puede hablar." },
+    { "caso": "Epidemia o enfermedad grave", "estructura": "avoir la grippe", "color": 2, "criterio": "Una enfermedad que todos conocen: *le, la*", "fr": "Trois élèves ont **la** rougeole.", "es": "Tres alumnos tienen sarampión." },
+    { "caso": "Carácter y aspecto", "estructura": "avoir du charme", "color": 1, "criterio": "Cualidad física o moral: partitivo", "fr": "Votre fille a **de la** patience.", "es": "Su hija tiene paciencia." },
+    { "caso": "Dolor o carencia", "estructura": "avoir faim", "color": 2, "criterio": "Sin artículo: *peur, mal, sommeil, faim, soif, froid*", "fr": "J'ai **froid** et j'ai **mal** à la gorge.", "es": "Tengo frío y me duele la garganta." },
+    { "caso": "Con un detalle", "estructura": "avoir une faim de loup", "color": 2, "criterio": "El detalle pide *un* o *une*", "fr": "Il a **un** courage extraordinaire.", "es": "Tiene un valor extraordinario." },
+    { "caso": "Tiempo para una acción concreta", "estructura": "avoir le temps de", "color": 2, "criterio": "El tiempo justo que hace falta", "fr": "Tu as **le** temps **de** m'aider ?", "es": "¿Tienes tiempo de ayudarme?" },
+    { "caso": "Una cantidad de tiempo", "estructura": "avoir du temps pour", "color": 1, "criterio": "Tiempo en general, sin medir", "fr": "Il faut **du** temps **pour** changer une habitude.", "es": "Hace falta tiempo para cambiar una costumbre." },
+    { "caso": "No tener tiempo", "estructura": "ne pas avoir le temps", "color": 2, "criterio": "La frase termina ahí: se mantiene *le*", "fr": "Désolé, je n'ai pas **le** temps.", "es": "Lo siento, no tengo tiempo." },
+    { "caso": "Expresiones que terminan en *de*", "estructura": "avoir besoin de", "color": 1, "criterio": "*De* + *du, de la, de l', des* = *de*", "fr": "Cette plante a besoin **de** lumière et manque **d'**eau.", "es": "Esta planta necesita luz y le falta agua." },
+    { "caso": "*De* = «con» o «por»", "estructura": "être fou de joie", "color": 1, "criterio": "Causa o contenido: nombre sin artículo", "fr": "Le village est entouré **de** montagnes.", "es": "El pueblo está rodeado de montañas." }
+  ],
+  "modulos": [
+    {
+      "titulo": "*Jouer à* vs. *Jouer de*",
+      "grupos": [
+        {
+          "idea": "**Jouer à**: juegos y deportes de equipo. *À + le = au*, *à + les = aux*.",
+          "ejemplos": [
+            { "fr": "Les enfants jouent **au** ballon.", "es": "Los niños juegan a la pelota.", "nota": "Como «jugar a» en español." },
+            { "fr": "Elle joue **au** tennis avec sa sœur.", "es": "Juega al tenis con su hermana.", "nota": "También con deportes de raqueta, aunque no sean de equipo. El libro no lo precisa." }
+          ]
+        },
+        {
+          "idea": "**Jouer de**: instrumentos de música. *De + le = du*.",
+          "ejemplos": [
+            { "fr": "Elle joue **du** saxophone.", "es": "Toca el saxofón.", "nota": "El español usa otro verbo: «tocar»." },
+            { "fr": "Tu joues **de l'**harmonica ?", "es": "¿Tocas la armónica?", "nota": "Delante de vocal o *h* muda: *de l'*." }
+          ]
+        },
+        {
+          "idea": "**Faire de**: sirve para todo lo que se practica: cualquier deporte o instrumento.",
+          "ejemplos": [
+            { "fr": "Je fais **du** yoga et **de la** natation.", "es": "Hago yoga y natación.", "nota": "Son actividades individuales: aquí *jouer* es imposible." },
+            { "fr": "Il a fait **du** judo pendant dix ans.", "es": "Practicó judo durante diez años.", "nota": "Deporte de combate: solo *faire*." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Tarea que se termina vs. Tarea sin fin",
+      "grupos": [
+        {
+          "idea": "**Le, la, les**: la tarea tiene un final. Después puedes decir «ya está».",
+          "ejemplos": [
+            { "fr": "J'ai fait **le** lit et **la** lessive.", "es": "Hice la cama y la colada.", "nota": "Dos tareas terminadas." },
+            { "fr": "C'est lui qui fait **les** comptes du magasin.", "es": "Es él quien lleva las cuentas de la tienda.", "nota": "Las cuentas se cierran." }
+          ]
+        },
+        {
+          "idea": "**Du, de la, de l'**: dedicas un rato, pero siempre queda algo por hacer.",
+          "ejemplos": [
+            { "fr": "Je fais **de l'**ordre dans mon bureau.", "es": "Estoy poniendo orden en mi despacho.", "nota": "El orden perfecto no llega nunca." },
+            { "fr": "Dimanche, on a fait **du** bricolage.", "es": "El domingo hicimos bricolaje.", "nota": "Una actividad, no un resultado." }
+          ]
+        },
+        {
+          "idea": "**Las compras** admiten dos formas, salvo con *achats*.",
+          "ejemplos": [
+            { "fr": "Je vais faire **les** courses au supermarché.", "es": "Voy a hacer la compra al supermercado.", "nota": "La compra habitual de la casa. *Faire des courses* también es correcto." },
+            { "fr": "Elle fait **des** achats en ligne.", "es": "Hace compras por internet.", "nota": "Con *achats*, solo *des*." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "La salud: *de la* vs. *une* vs. *la*",
+      "grupos": [
+        {
+          "idea": "**Partitivo**: el cuerpo reacciona. Es un síntoma o un terreno sensible.",
+          "ejemplos": [
+            { "fr": "Au printemps, j'ai **des** allergies.", "es": "En primavera tengo alergias.", "nota": "Reacción del cuerpo." },
+            { "fr": "Mon père a **de l'**hypertension.", "es": "Mi padre tiene hipertensión.", "nota": "El español deja el nombre solo." }
+          ]
+        },
+        {
+          "idea": "**Un, une**: una parte del cuerpo está inflamada. Muchas de estas palabras terminan en *-ite*.",
+          "ejemplos": [
+            { "fr": "Elle a **une** bronchite.", "es": "Tiene bronquitis.", "nota": "*-ite* corresponde a «-itis»." },
+            { "fr": "J'ai attrapé **un** rhume.", "es": "Pillé un resfriado.", "nota": "Aquí coincide con el español." }
+          ]
+        },
+        {
+          "idea": "**Le, la**: una epidemia o una enfermedad grave, conocida por todos.",
+          "ejemplos": [
+            { "fr": "Mon fils a **la** varicelle.", "es": "Mi hijo tiene varicela.", "nota": "Todos saben qué enfermedad es." },
+            { "fr": "Il a **un** cancer de la peau.", "es": "Tiene un cáncer de piel.", "nota": "Con un detalle, *un*. En la lengua actual también se oye *avoir un cancer* sin más." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Sin detalle vs. Con un detalle",
+      "grupos": [
+        {
+          "idea": "**Sin detalle**: la expresión conserva su forma fija.",
+          "ejemplos": [
+            { "fr": "Les enfants ont **sommeil**.", "es": "Los niños tienen sueño.", "nota": "Sensación: sin artículo." },
+            { "fr": "Cette maison a **du** charme.", "es": "Esta casa tiene encanto.", "nota": "Cualidad: partitivo." }
+          ]
+        },
+        {
+          "idea": "**Con un detalle**: dices qué tipo de hambre o de encanto. Aparece *un* o *une*.",
+          "ejemplos": [
+            { "fr": "J'ai **une** soif terrible.", "es": "Tengo una sed terrible.", "nota": "*Terrible* describe la sed." },
+            { "fr": "Cette maison a **un** charme discret.", "es": "Esta casa tiene un encanto discreto.", "nota": "*Discret* describe el encanto." }
+          ]
+        },
+        {
+          "idea": "**Atención**: *très, trop* y *si* no son un detalle de este tipo. El nombre sigue solo.",
+          "ejemplos": [
+            { "fr": "J'ai **très faim**.", "es": "Tengo mucha hambre.", "nota": "En francés cuidado se dice *très*, no *beaucoup*. El libro no lo trata aquí." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "El partitivo que desaparece vs. El artículo que se queda",
+      "grupos": [
+        {
+          "idea": "**De + du, de la, de l', des = de**. El partitivo desaparece, y la frase se parece al español.",
+          "ejemplos": [
+            { "fr": "Il manque **de** patience.", "es": "Le falta paciencia.", "nota": "*Avoir de la patience*, pero *manquer de patience*." },
+            { "fr": "J'ai envie **de** fraises.", "es": "Me apetecen fresas.", "nota": "*Manger des fraises*, pero *avoir envie de fraises*." }
+          ]
+        },
+        {
+          "idea": "**Le, la, les** no desaparecen, porque señalan algo concreto.",
+          "ejemplos": [
+            { "fr": "J'ai besoin **du** dossier rouge.", "es": "Necesito la carpeta roja.", "nota": "Una carpeta concreta: *de + le = du*." }
+          ]
+        },
+        {
+          "idea": "**Un, une** tampoco desaparecen.",
+          "ejemplos": [
+            { "fr": "J'ai envie **d'un** café.", "es": "Me apetece un café.", "nota": "Una taza: *de + un = d'un*." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "En la negación: lo que cambia vs. lo que no",
+      "grupos": [
+        {
+          "idea": "**El partitivo cambia**: pasa a ser *de*, como en la lección 23.",
+          "ejemplos": [
+            { "fr": "Je ne fais pas **de** sport.", "es": "No hago deporte.", "nota": "*Du sport* → *pas de sport*." },
+            { "fr": "Elle n'a plus **de** fièvre.", "es": "Ya no tiene fiebre.", "nota": "*De la fièvre* → *plus de fièvre*." }
+          ]
+        },
+        {
+          "idea": "**Le, la, les se quedan.**",
+          "ejemplos": [
+            { "fr": "Rassurez-vous, il n'a pas **la** grippe.", "es": "Tranquilícese, no tiene gripe.", "nota": "*La grippe* no cambia." },
+            { "fr": "Il ne joue pas **aux** échecs.", "es": "No juega al ajedrez.", "nota": "*Aux* contiene *les*: no cambia." }
+          ]
+        }
+      ]
+    }
+  ],
+  "pares": [
+    {
+      "titulo": "Tiempo para algo concreto vs. Tiempo disponible",
+      "a": { "fr": "J'ai **le** temps **de** déjeuner.", "es": "Tengo tiempo de comer.", "nota": "los minutos necesarios para esa acción" },
+      "b": { "fr": "J'ai **du** temps **pour** mes enfants.", "es": "Tengo tiempo para mis hijos.", "nota": "una cantidad de tiempo libre" }
+    },
+    {
+      "titulo": "Dolor vs. Dificultad",
+      "a": { "fr": "J'ai **mal** au genou.", "es": "Me duele la rodilla.", "nota": "sin artículo: dolor" },
+      "b": { "fr": "J'ai **du mal** à marcher.", "es": "Me cuesta andar.", "nota": "con *du*: dificultad. El libro no lo menciona" }
+    },
+    {
+      "titulo": "Encanto vs. Un encanto especial",
+      "a": { "fr": "Il a **du** charme.", "es": "Tiene encanto.", "nota": "sin detalle: partitivo" },
+      "b": { "fr": "Il a **un** charme fou.", "es": "Tiene un encanto increíble.", "nota": "*fou* es un detalle: *un*" }
+    },
+    {
+      "titulo": "Dinero en general vs. Un dinero concreto",
+      "a": { "fr": "J'ai besoin **d'**argent.", "es": "Necesito dinero.", "nota": "el partitivo desaparece" },
+      "b": { "fr": "J'ai besoin **de l'**argent que je t'ai prêté.", "es": "Necesito el dinero que te presté.", "nota": "ese dinero: *de + l'*" }
+    },
+    {
+      "titulo": "Que falte algo vs. Perder un transporte",
+      "a": { "fr": "Je manque **de** temps.", "es": "Me falta tiempo.", "nota": "*manquer de* = no tener suficiente" },
+      "b": { "fr": "J'ai manqué **le** train.", "es": "Perdí el tren.", "nota": "sin *de*, *manquer* = «perder»" }
+    },
+    {
+      "titulo": "Un resfriado vs. La gripe",
+      "a": { "fr": "Elle a **un** rhume.", "es": "Tiene un resfriado.", "nota": "la nariz inflamada" },
+      "b": { "fr": "Elle a **la** grippe.", "es": "Tiene gripe.", "nota": "una epidemia" }
+    }
+  ],
+  "extra": [
+    { "fr": "Notre société fait **des** affaires avec le Canada.", "es": "Nuestra empresa hace negocios con Canadá.", "nota": "en una reunión" },
+    { "fr": "Vous avez **le** temps de prendre un café ?", "es": "¿Tiene tiempo de tomar un café?", "nota": "invitación entre compañeros" },
+    { "fr": "Notre équipe manque **de** personnel.", "es": "A nuestro equipo le falta personal.", "nota": "en el trabajo" },
+    { "fr": "Depuis quand avez-vous **de la** fièvre ?", "es": "¿Desde cuándo tiene fiebre?", "nota": "en la consulta del médico" },
+    { "fr": "Chut ! Ne faites pas **de** bruit.", "es": "¡Chis! No hagan ruido.", "nota": "negación: *du bruit* pasa a *de bruit*" }
+  ],
+  "alertas": [
+    {
+      "titulo": "Usar *l'* en *faire de l'ordre*",
+      "mal": ["Samedi, je vais faire l'ordre dans ma chambre."],
+      "bien": "Samedi, je vais faire de l'ordre dans ma chambre.",
+      "es": "El sábado voy a ordenar mi habitación.",
+      "por_que": "Ordenar es una tarea sin final: pide el partitivo, al contrario que *faire le lit* o *faire la cuisine*."
+    },
+    {
+      "titulo": "Decir *pas de temps* cuando la frase termina ahí",
+      "mal": ["– Tu viens ? – Je n'ai pas de temps."],
+      "bien": "– Tu viens ? – Je n'ai pas le temps.",
+      "es": "–¿Vienes? –No tengo tiempo.",
+      "por_que": "Se trata del tiempo necesario para una acción concreta (*le temps de venir*). La forma con *de* solo aparece si la frase continúa: *il n'y a pas de temps à perdre*."
+    },
+    {
+      "titulo": "No poner nada, como en español",
+      "mal": ["Je fais sport tous les jours."],
+      "bien": "Je fais du sport tous les jours.",
+      "es": "Hago deporte todos los días.",
+      "por_que": "Con *faire* + actividad hace falta el partitivo."
+    },
+    {
+      "titulo": "Traducir «tocar el piano» palabra por palabra",
+      "mal": ["Elle joue le piano.", "Elle touche le piano."],
+      "bien": "Elle joue du piano.",
+      "es": "Toca el piano.",
+      "por_que": "Los instrumentos se construyen con *jouer de*. *Toucher* es tocar con la mano."
+    },
+    {
+      "titulo": "Usar *jouer* con un deporte individual o de combate",
+      "mal": ["Il joue au judo."],
+      "bien": "Il fait du judo.",
+      "es": "Practica judo.",
+      "por_que": "*Jouer à* es para juegos, equipos y deportes de pelota o raqueta. Para el resto, solo *faire de*."
+    },
+    {
+      "titulo": "Decir «tengo gripe» sin artículo",
+      "mal": ["J'ai grippe."],
+      "bien": "J'ai la grippe.",
+      "es": "Tengo gripe.",
+      "por_que": "Las epidemias y las enfermedades graves llevan *le* o *la*."
+    },
+    {
+      "titulo": "Poner artículo a las sensaciones",
+      "mal": ["J'ai de la faim.", "J'ai du froid."],
+      "bien": "J'ai faim et j'ai froid.",
+      "es": "Tengo hambre y tengo frío.",
+      "por_que": "Aquí el francés funciona como el español: el nombre va solo."
+    },
+    {
+      "titulo": "Dejar el partitivo después de *de*",
+      "mal": ["J'ai besoin des vacances.", "Je manque de l'argent pour vivre."],
+      "bien": "J'ai besoin de vacances.",
+      "es": "Necesito vacaciones.",
+      "por_que": "*De + des = de*. Lo mismo ocurre con *manquer de*: *je manque d'argent pour vivre*. *J'ai besoin des vacances* solo sería posible si hablaras de unas vacaciones concretas."
+    },
+    {
+      "titulo": "Olvidar *un* o *une* cuando hay un detalle",
+      "mal": ["J'ai faim de loup."],
+      "bien": "J'ai une faim de loup.",
+      "es": "Tengo un hambre de lobo.",
+      "por_que": "*De loup* describe el hambre: hace falta el artículo indefinido."
+    }
+  ],
+  "fonetica": {
+    "titulo": "Alerta fonética: letras que no se oyen y letras que sí",
+    "intro": "Varias palabras de esta lección engañan al ojo. Escúchalas antes de repetirlas.",
+    "items": [
+      { "texto": "l'asthme", "ipa": "[lasm]", "es": "el asma", "nota": "La *th* no se pronuncia." },
+      { "texto": "l'eczéma", "ipa": "[lɛɡzema]", "es": "el eccema", "nota": "La *cz* suena [ɡz]." },
+      { "texto": "les mœurs", "ipa": "[le mœʁs]", "es": "las costumbres", "nota": "La *s* final suele oírse; también existe [mœʁ]." },
+      { "texto": "le temps", "ipa": "[lə tɑ̃]", "es": "el tiempo", "nota": "Ni la *p* ni la *s* suenan." },
+      { "texto": "la faim", "ipa": "[la fɛ̃]", "es": "el hambre", "nota": "Suena igual que *la fin* («el final»). No la confundas con *la femme* [la fam]." }
+    ]
+  },
+  "formulas": [
+    {
+      "emoji": "🎭",
+      "titulo": "*Être* + adjetivo + *de* + nombre",
+      "items": [
+        { "fr": "être mort de faim", "es": "estar muerto de hambre", "nota": "también *mort de fatigue, mort de peur*" },
+        { "fr": "être fou de joie", "es": "estar loco de alegría", "nota": "femenino: *folle de joie*" },
+        { "fr": "être vert de peur", "es": "estar blanco de miedo", "nota": "cambia el color: en francés es verde" },
+        { "fr": "être rouge de colère", "es": "estar rojo de ira", "nota": "también *rouge de honte*" },
+        { "fr": "être écrasé de travail", "es": "estar agobiado de trabajo", "nota": "literalmente, «aplastado»" },
+        { "fr": "être plein d'énergie", "es": "estar lleno de energía", "nota": "también *plein d'idées, plein d'espoir*" }
+      ]
+    },
+    {
+      "emoji": "🧹",
+      "titulo": "Tareas de la casa",
+      "items": [
+        { "fr": "faire le ménage", "es": "limpiar la casa", "nota": "la limpieza general" },
+        { "fr": "faire la poussière", "es": "quitar el polvo", "nota": "no significa «hacer polvo»" },
+        { "fr": "faire du jardinage", "es": "hacer trabajos de jardinería", "nota": "tarea sin final: partitivo" }
+      ]
+    },
+    {
+      "emoji": "😏",
+      "titulo": "*Avoir* + carácter",
+      "items": [
+        { "fr": "avoir du culot", "es": "tener cara, ser descarado", "nota": "familiar" },
+        { "fr": "avoir de la classe", "es": "tener clase", "nota": "igual que en español, más el partitivo" },
+        { "fr": "avoir de l'allure", "es": "tener buena presencia", "nota": "se dice de personas y de cosas" },
+        { "fr": "avoir un culot monstre", "es": "tener una cara increíble", "nota": "con detalle, *un*" }
+      ]
+    },
+    {
+      "emoji": "⏳",
+      "titulo": "Más expresiones con *temps*",
+      "items": [
+        { "fr": "prendre son temps", "es": "tomarse su tiempo", "nota": "posesivo, como en español" },
+        { "fr": "perdre du temps", "es": "perder tiempo", "nota": "una cantidad: partitivo" },
+        { "fr": "Il n'y a pas de temps à perdre.", "es": "No hay tiempo que perder.", "nota": "la frase continúa con *à*: por eso lleva *de*" }
+      ]
+    }
+  ],
+  "libro": {
+    "pagina": "67",
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "fitness_center",
+        "titulo": "Exercice 1 : Autoportrait",
+        "consigna": "Lee el texto en el libro y completa con: du, de la, de l', de, d', le, la, les. El primer hueco (*le sport*) está resuelto en el libro.",
+        "items": [
+          { "n": "a", "fr": "faire [[du]] basket", "es": "hacer baloncesto", "por_que": "*Faire de* + deporte: *de + le = du*." },
+          { "n": "b", "fr": "… ou [[de la]] natation", "es": "… o natación", "por_que": "Sigue dependiendo de *faire*." },
+          { "n": "c", "fr": "avoir besoin [[de]] sport", "es": "necesitar hacer deporte", "por_que": "*Besoin de* + *du* = *de*: el partitivo desaparece." },
+          { "n": "d", "fr": "donner [[de l']]énergie", "es": "dar energía", "por_que": "*Donner* + partitivo, delante de vocal." },
+          { "n": "e", "fr": "avoir [[du]] temps pour moi", "es": "tener tiempo para mí", "por_que": "*Avoir du temps pour*: una cantidad de tiempo." },
+          { "n": "f", "fr": "ne pas pouvoir faire [[de]] sport", "es": "no poder hacer deporte", "por_que": "Negación: *du* se convierte en *de*." },
+          { "n": "g", "fr": "faire [[de la]] musique", "es": "hacer música", "por_que": "Una actividad: partitivo." },
+          { "n": "h", "fr": "jouer [[de la]] clarinette", "es": "tocar el clarinete", "por_que": "*Jouer de* + instrumento. *Clarinette* es femenino." },
+          { "n": "i", "fr": "faire [[de l']]ordre", "es": "poner orden", "por_que": "Tarea sin final: partitivo." },
+          { "n": "j", "fr": "faire [[des|les]] courses", "es": "hacer la compra", "por_que": "Las dos formas son correctas. El solucionario da *des*, aunque la consigna solo propone *les*." },
+          { "n": "k", "fr": "ne pas avoir [[le]] temps de faire autre chose", "es": "no tener tiempo de hacer otra cosa", "por_que": "*Avoir le temps de*: *le* no cambia en la negación." },
+          { "n": "l", "fr": "avoir besoin [[de]] mouvement", "es": "necesitar movimiento", "por_que": "*De + du = de*." },
+          { "n": "m", "fr": "manquer [[d']]air", "es": "faltarle a uno el aire", "por_que": "*De + de l' = de*, con elisión." }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "menu_book",
+        "titulo": "Exercice 2 : Les éléments manquants",
+        "consigna": "Lee las frases en el libro y completa con el artículo o la preposición que falta.",
+        "items": [
+          { "n": "1", "fr": "manquer [[de]] fer", "es": "tener falta de hierro", "por_que": "*Manquer de*: el partitivo desaparece." },
+          { "n": "2a", "fr": "avoir [[de la]] classe", "es": "tener clase", "por_que": "Una cualidad: partitivo." },
+          { "n": "2b", "fr": "beaucoup [[de]] charme", "es": "mucho encanto", "por_que": "Una cantidad: *de* (lección 23)." },
+          { "n": "3", "fr": "avoir [[de l']]eczéma", "es": "tener eccema", "por_que": "Reacción del cuerpo: partitivo." },
+          { "n": "4", "fr": "ne pas avoir eu [[le]] temps de terminer", "es": "no haber tenido tiempo de terminar", "por_que": "*Avoir le temps de* + infinitivo." },
+          { "n": "5a", "fr": "avoir [[un]] rhume", "es": "tener un resfriado", "por_que": "Órgano inflamado: *un*." },
+          { "n": "5b", "fr": "… et [[une]] otite", "es": "… y otitis", "por_que": "La misma razón. Las palabras en *-ite* de este grupo son femeninas." },
+          { "n": "6a", "fr": "il faut [[du]] temps pour…", "es": "hace falta tiempo para…", "por_que": "*Du temps pour*: una cantidad sin precisar." },
+          { "n": "6b", "fr": "bien faire [[la]] cuisine", "es": "cocinar bien", "por_que": "Actividad doméstica con final: *la*." },
+          { "n": "7", "fr": "être mort [[de]] trac", "es": "estar muerto de nervios", "por_que": "*Mort de* + nombre sin artículo." },
+          { "n": "8", "fr": "faire [[des]] études", "es": "cursar estudios", "por_que": "*Faire* + actividad: partitivo." },
+          { "n": "9", "fr": "savoir jouer [[du]] piano", "es": "saber tocar el piano", "por_que": "*Jouer de* + instrumento." },
+          { "n": "10", "fr": "être fou [[de]] joie", "es": "estar loco de alegría", "por_que": "Causa: *de* + nombre sin artículo." },
+          { "n": "11", "fr": "être entourée [[d']]arbres", "es": "estar rodeada de árboles", "por_que": "*De* = «con», delante de vocal." },
+          { "n": "12", "fr": "donner [[du]] travail", "es": "dar trabajo", "por_que": "*Donner* + partitivo." },
+          { "n": "13", "fr": "dépenser [[un]] argent fou", "es": "gastar una barbaridad de dinero", "por_que": "*Fou* es un detalle: *de l'* se convierte en *un*." }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "restaurant",
+        "titulo": "Exercice 3 : Au restaurant",
+        "consigna": "Ejercicio de síntesis: repasa las lecciones 18 a 24. Lee el diálogo en el libro y completa.",
+        "items": [
+          { "n": "Serveur 1", "fr": "un peu [[de]] feu", "es": "un poco de fuego", "por_que": "Una cantidad." },
+          { "n": "Serveur 2", "fr": "une corbeille [[de]] pain", "es": "una cesta de pan", "por_que": "Un recipiente que mide." },
+          { "n": "Serveur 3", "fr": "un peu [[de]] beurre", "es": "un poco de mantequilla", "por_que": "Una cantidad." },
+          { "n": "Serveur 4", "fr": "et puis [[de la]] musique", "es": "y además, música", "por_que": "Sin cantidad: partitivo." },
+          { "n": "Serveur 5", "fr": "adoucir [[les]] mœurs", "es": "suavizar las costumbres", "por_que": "Una verdad general, y un proverbio: *la musique adoucit les mœurs*." },
+          { "n": "Cliente 2a", "fr": "il y a [[de l']]ambiance", "es": "hay buen ambiente", "por_que": "Expresión con partitivo. Con un detalle: *une bonne ambiance*." },
+          { "n": "Cliente 2b", "fr": "avoir [[du]] charme", "es": "tener encanto", "por_que": "Una cualidad: partitivo." },
+          { "n": "Cliente 2c", "fr": "… et [[de l']]humour", "es": "… y sentido del humor", "por_que": "Una cualidad. La *h* es muda." },
+          { "n": "Cliente 1a", "fr": "[[le]] poisson (du menu)", "es": "el pescado (del menú)", "por_que": "Es el pescado del que habla el menú: ya conocido.", "audio": "le poisson" },
+          { "n": "Cliente 1b", "fr": "c'est [[du]] cabillaud", "es": "es bacalao fresco", "por_que": "Identificas una materia: partitivo." },
+          { "n": "Cliente 1c", "fr": "servi avec [[des]] épinards", "es": "servido con espinacas", "por_que": "Plural sin precisar." },
+          { "n": "Cliente 1d", "fr": "prendre [[le|un]] steak du Chef", "es": "pedir el filete del Chef", "por_que": "Un plato de la carta: *le*, como en el solucionario. *Un* (una ración) también es posible." },
+          { "n": "Cliente 1e", "fr": "beaucoup [[de]] frites", "es": "muchas patatas fritas", "por_que": "Una cantidad." },
+          { "n": "Cliente 1f", "fr": "avoir [[une]] faim de loup", "es": "tener un hambre de lobo", "por_que": "*De loup* es un detalle: *une*." },
+          { "n": "Cliente 2d", "fr": "tout a changé : [[le]] cadre", "es": "todo ha cambiado: el decorado", "por_que": "El de este restaurante: conocido." },
+          { "n": "Cliente 2e", "fr": "… [[la]] musique", "es": "… la música", "por_que": "La de este restaurante." },
+          { "n": "Cliente 2f", "fr": "… [[la]] carte", "es": "… la carta", "por_que": "La de este restaurante." },
+          { "n": "Cliente 2g", "fr": "[[les]] banquettes sont moelleuses", "es": "los asientos son mullidos", "por_que": "Los de esta sala: concretos." },
+          { "n": "Cliente 2h", "fr": "y passer [[l'|un|une]] après-midi", "es": "pasar allí la tarde", "por_que": "*L'* = la tarde entera, como en el solucionario. *Un* o *une après-midi* (los dos géneros existen) = una tarde cualquiera." },
+          { "n": "Cliente 1g", "fr": "[[des]] jeunes ont repris ce local", "es": "unos jóvenes se han quedado con este local", "por_que": "Aparecen por primera vez en la conversación." },
+          { "n": "Cliente 1h", "fr": "avant, c'était [[une]] brasserie tristounette", "es": "antes era una cervecería tristona", "por_que": "*C'était* + tipo de lugar: *une*." },
+          { "n": "Cliente 1i", "fr": "avec [[des]] serveurs amorphes", "es": "con camareros sin energía", "por_que": "Plural sin precisar." },
+          { "n": "Cliente 1j", "fr": "c'est [[du]] Schubert", "es": "es de Schubert", "por_que": "Una parte de su obra: partitivo (lección 22)." },
+          { "n": "Cliente 2i", "fr": "quand elle mange [[du]] pain", "es": "cuando come pan", "por_que": "Una parte: partitivo." },
+          { "n": "Cliente 2j", "fr": "elle laisse [[la]] croûte", "es": "deja la corteza", "por_que": "La de ese pan: conocida." },
+          { "n": "Cliente 2k", "fr": "quand elle mange [[des]] œufs", "es": "cuando come huevos", "por_que": "Plural sin precisar." },
+          { "n": "Cliente 2l", "fr": "elle laisse [[le]] jaune", "es": "deja la yema", "por_que": "La de esos huevos." },
+          { "n": "Cliente 2m", "fr": "ne porter que [[du]] blanc", "es": "vestir solo de blanco", "por_que": "*Ne… que* = «solo»: el partitivo se queda (lección 23)." },
+          { "n": "Cliente 2n", "fr": "elle ne se teint plus [[les]] cheveux", "es": "ya no se tiñe el pelo", "por_que": "Parte del cuerpo: *les*, que no cambia en la negación." },
+          { "n": "Cliente 2o", "fr": "remplacer son canari par [[une]] colombe", "es": "sustituir su canario por una paloma blanca", "por_que": "Un animal nuevo en la historia." }
+        ]
+      }
+    ]
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "checklist",
+        "titulo": "Exercice 1 : Discrimination binaire simple",
+        "consigna": "Choisissez l'option correcte entre les deux propositions.",
+        "consigna_es": "Elige la opción correcta entre las dos propuestas.",
+        "items": [
+          { "fr": "Avant l'arrivée des invités, je fais [[de l']]ordre dans le salon.", "es": "Antes de que lleguen los invitados, pongo orden en el salón.", "por_que": "Tarea sin final: partitivo.", "opciones": "l' / de l'" },
+          { "fr": "– On prend un verre ? – Désolé, je n'ai pas [[le]] temps.", "es": "–¿Tomamos algo? –Lo siento, no tengo tiempo.", "por_que": "La frase termina ahí: *le* se queda.", "opciones": "le / de" },
+          { "fr": "Ma cousine joue [[de la]] guitare dans un groupe de rock.", "es": "Mi prima toca la guitarra en un grupo de rock.", "por_que": "*Jouer de* + instrumento.", "opciones": "la / de la" },
+          { "fr": "Le soir, ils jouent [[aux]] échecs.", "es": "Por la noche juegan al ajedrez.", "por_que": "*Jouer à* + juego: *à + les = aux*.", "opciones": "aux / les" },
+          { "fr": "Elle [[fait de la]] boxe depuis cinq ans.", "es": "Practica boxeo desde hace cinco años.", "por_que": "Deporte de combate: solo *faire de*.", "opciones": "joue à la / fait de la" },
+          { "fr": "La moitié de la classe a [[la]] grippe.", "es": "La mitad de la clase tiene gripe.", "por_que": "Una epidemia: *la*.", "opciones": "la / de la" },
+          { "fr": "Tu es tout rouge. Tu as [[de la]] fièvre ?", "es": "Estás muy rojo. ¿Tienes fiebre?", "por_que": "Reacción del cuerpo: partitivo. En la lengua familiar se oye también *avoir la fièvre*, pero la norma del libro es esta.", "opciones": "la / de la" },
+          { "fr": "Il est quatorze heures et j'ai [[faim]].", "es": "Son las dos de la tarde y tengo hambre.", "por_que": "Una sensación: sin artículo.", "opciones": "de la faim / faim" },
+          { "fr": "Après dix kilomètres à pied, nous avions [[une]] faim de loup.", "es": "Después de diez kilómetros a pie, teníamos un hambre de lobo.", "por_que": "*De loup* es un detalle: *une*.", "opciones": "une / de la" },
+          { "fr": "Après cet hiver gris, j'ai envie [[de]] soleil.", "es": "Después de este invierno gris, tengo ganas de sol.", "por_que": "*De + du = de*.", "opciones": "du / de" },
+          { "fr": "Il faut [[du]] temps pour connaître quelqu'un.", "es": "Hace falta tiempo para conocer a alguien.", "por_que": "*Du temps pour*: una cantidad sin precisar.", "opciones": "le / du" },
+          { "fr": "Quand elle a lu la lettre, elle était folle [[de]] joie.", "es": "Cuando leyó la carta, estaba loca de alegría.", "por_que": "*Fou de* + nombre sin artículo.", "opciones": "de / de la" },
+          { "fr": "Je fais rarement [[des]] achats en ligne.", "es": "Pocas veces hago compras por internet.", "por_que": "Con *achats*, solo *des*.", "opciones": "les / des" }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "edit",
+        "titulo": "Exercice 2 : Le mot juste",
+        "consigna": "Complétez avec : **du, de la, de l', des, un, une, le, la, au, de, d'**.",
+        "consigna_es": "Completa con las palabras propuestas. Algunas se usan varias veces.",
+        "items": [
+          { "fr": "Ma fille fait [[de la]] danse deux fois par semaine.", "es": "Mi hija hace danza dos veces por semana.", "por_que": "*Faire de* + actividad." },
+          { "fr": "Mon grand-père jouait [[de l']]accordéon dans les fêtes de village.", "es": "Mi abuelo tocaba el acordeón en las fiestas de pueblo.", "por_que": "*Jouer de* + instrumento, delante de vocal." },
+          { "fr": "Il respire mal quand il court : il a [[de l']]asthme.", "es": "Respira mal cuando corre: tiene asma.", "por_que": "Reacción del cuerpo: partitivo." },
+          { "fr": "Elle tousse toute la nuit : elle a [[une]] bronchite.", "es": "Tose toda la noche: tiene bronquitis.", "por_que": "Órgano inflamado: *une*." },
+          { "fr": "Ses deux enfants ont [[la]] varicelle.", "es": "Sus dos hijos tienen varicela.", "por_que": "Enfermedad epidémica: *la*." },
+          { "fr": "L'an dernier, l'usine a créé [[des]] emplois.", "es": "El año pasado, la fábrica creó empleo.", "por_que": "*Créer* + partitivo, en plural." },
+          { "fr": "Ce candidat est sérieux, mais il manque [[d']]expérience.", "es": "Este candidato es serio, pero le falta experiencia.", "por_que": "*Manquer de*, con elisión." },
+          { "fr": "Je n'ai pas eu [[le]] temps de vous répondre hier.", "es": "Ayer no tuve tiempo de responderle.", "por_que": "*Avoir le temps de* + infinitivo." },
+          { "fr": "C'est ton tour de faire [[la]] vaisselle.", "es": "Te toca fregar los platos.", "por_que": "Tarea que se termina: *la*." },
+          { "fr": "Cette entreprise fait [[du]] commerce avec l'Asie.", "es": "Esta empresa comercia con Asia.", "por_que": "*Faire* + actividad: partitivo." },
+          { "fr": "Cette actrice a [[un]] charme incroyable.", "es": "Esta actriz tiene un encanto increíble.", "por_que": "*Incroyable* es un detalle: *un*." },
+          { "fr": "Le directeur est devenu rouge [[de]] colère.", "es": "El director se puso rojo de ira.", "por_que": "Causa: *de* + nombre sin artículo." },
+          { "fr": "Le samedi, nous jouons [[au]] rugby.", "es": "Los sábados jugamos al rugby.", "por_que": "*Jouer à* + deporte de equipo: *à + le = au*." }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "waving_hand",
+        "titulo": "Exercice 3 : Le nouveau voisin",
+        "consigna": "Complétez le message avec : **du, de la, de l', des, un, une, le, la, au, de, d'**. Certains mots servent plusieurs fois.",
+        "consigna_es": "Completa el mensaje con las palabras propuestas. Algunas se usan varias veces.",
+        "fr": "Bonjour à tous ! Je m'appelle Karim et je suis votre nouveau voisin du troisième étage. Je fais [[de la]] photo pour un magazine et, le soir, je joue [[du]] violon : dites-moi si je vous dérange. Le samedi, je joue [[au]] football dans le parc avec des amis. J'ai [[des]] allergies, alors je n'ai pas de chat, mais j'adore les chiens. Si vous m'entendez tousser, ne vous inquiétez pas : j'ai [[un]] rhume, rien de grave. J'ai besoin [[d']]aide pour monter une grande armoire. Est-ce que quelqu'un a [[le]] temps de passer dimanche matin ? Pour vous remercier, je ferai [[la]] cuisine, et j'espère que vous aurez [[une]] faim de loup ! Mon appartement est encore plein [[de]] cartons. Je fais [[de l']]ordre petit à petit, mais il me faut [[du]] temps pour tout installer. À bientôt !",
+        "es": "¡Hola a todos! Me llamo Karim y soy su nuevo vecino del tercer piso. Hago fotografía para una revista y por la noche toco el violín: díganme si les molesto. Los sábados juego al fútbol en el parque con unos amigos. Tengo alergias, así que no tengo gato, pero me encantan los perros. Si me oyen toser, no se preocupen: tengo un resfriado, nada grave. Necesito ayuda para montar un armario grande. ¿Alguien tiene tiempo de pasarse el domingo por la mañana? Para darles las gracias, cocinaré, ¡y espero que tengan un hambre de lobo! Mi piso todavía está lleno de cajas. Voy poniendo orden poco a poco, pero necesito tiempo para instalarlo todo. ¡Hasta pronto!",
+        "por_que": [
+          "*Faire de* + actividad.",
+          "*Jouer de* + instrumento: *de + le = du*.",
+          "*Jouer à* + deporte de equipo.",
+          "Reacción del cuerpo: partitivo plural.",
+          "Órgano inflamado: *un*.",
+          "*Besoin de*: el partitivo desaparece, con elisión.",
+          "*Avoir le temps de* + infinitivo.",
+          "Actividad doméstica con final: *la*.",
+          "*De loup* es un detalle: *une*.",
+          "*Plein de* + nombre sin artículo.",
+          "Tarea sin final: partitivo.",
+          "*Du temps pour*: una cantidad sin precisar."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "piano",
+        "titulo": "Exercice 4 : La grippe d'Odette",
+        "consigna": "Complétez avec : **de travail, le temps, de la fièvre, la grippe, du piano, d'amis, du temps, une faim de loup, du courage, de joie**.",
+        "consigna_es": "Completa el relato con las expresiones propuestas. Cada una se usa una sola vez.",
+        "fr": "Écrasée [[de travail]], Jeanne n'a jamais [[le temps]] d'aller voir sa grand-mère. Un soir, une voisine l'appelle : « Odette a [[de la fièvre]], presque trente-neuf. Le médecin est formel : elle a [[la grippe]], comme la moitié de l'immeuble. » Jeanne saute dans le premier train. Quand elle arrive, la maison sent la soupe et quelqu'un joue [[du piano]]. C'est Odette, en robe de chambre, entourée [[d'amis]] qui chantent. « Mais tu devrais être au lit ! – Ma chérie, à mon âge, guérir prend [[du temps]]. Autant le passer en musique ! » Jeanne éclate de rire. Comme elle n'a rien mangé depuis le matin, elle a [[une faim de loup]] : elle finit la soupe. Puis Odette lui fait une place à côté d'elle. Jeanne n'a pas joué depuis dix ans, et il lui faut [[du courage]] pour poser les mains sur le clavier. Les premières notes sont fausses, mais Odette est folle [[de joie]]. Dans le train du retour, Jeanne ouvre son agenda et, à la page de chaque dimanche, elle écrit un seul mot : « Odette ».",
+        "es": "Agobiada de trabajo, Jeanne nunca tiene tiempo de ir a ver a su abuela. Una noche la llama una vecina: «Odette tiene fiebre, casi treinta y nueve. El médico lo tiene claro: tiene gripe, como la mitad del edificio». Jeanne se sube al primer tren. Cuando llega, la casa huele a sopa y alguien toca el piano. Es Odette, en bata, rodeada de amigos que cantan. «¡Pero si deberías estar en la cama! –Cariño, a mi edad, curarse lleva tiempo. ¡Mejor pasarlo con música!» Jeanne se echa a reír. Como no ha comido nada desde la mañana, tiene un hambre de lobo: se termina la sopa. Luego Odette le hace sitio a su lado. Jeanne no toca desde hace diez años, y necesita valor para poner las manos en el teclado. Las primeras notas suenan mal, pero Odette está loca de alegría. En el tren de vuelta, Jeanne abre su agenda y, en la página de cada domingo, escribe una sola palabra: «Odette».",
+        "por_que": [
+          "*Écrasé de* + nombre sin artículo.",
+          "*Avoir le temps de*: *le* no cambia, ni siquiera con *jamais*.",
+          "Reacción del cuerpo; los treinta y nueve grados lo confirman.",
+          "Una epidemia: *la*.",
+          "*Jouer de* + instrumento. El teclado aparece después.",
+          "*Entouré de* = «rodeado de», con elisión.",
+          "*Prendre du temps*: una cantidad sin precisar.",
+          "Hambre con un detalle: *une*.",
+          "Una cualidad: partitivo.",
+          "*Fou de* + nombre sin artículo."
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "draw",
+        "titulo": "Exercice 5 : Mon autoportrait",
+        "fr": "Faites votre autoportrait : vos activités (sport, musique, tâches de la maison), votre caractère, votre santé, ce qui vous manque et ce dont vous avez besoin. Employez au moins une expression avec être… de (fou de joie, mort de faim…).",
+        "es": "Haga su autorretrato: sus actividades (deporte, música, tareas de la casa), su carácter, su salud, lo que le falta y lo que necesita. Use al menos una expresión con être… de (fou de joie, mort de faim…).",
+        "ayuda": "Rédigez ici votre texte (faire du, jouer du, jouer au, avoir le temps de, manquer de, avoir besoin de, être fou de)...",
+        "modelo_fr": "Je fais **de la** natation le mardi et je joue **aux** cartes avec mes voisins le jeudi. Je joue aussi **de la** guitare, mais assez mal. À la maison, je fais **la** cuisine avec plaisir ; en revanche, je n'ai jamais **le** temps de faire **du** rangement. Mes amis disent que j'ai **de l'**humour et **un** caractère de cochon ! Je suis rarement malade : au printemps, j'ai **des** allergies, et l'hiver dernier, j'ai eu **la** grippe. En ce moment, je suis écrasé **de** travail et je manque **de** sommeil. J'ai besoin **de** vacances et j'ai envie **de** soleil. Si mon chef me donnait une semaine de congé, je serais fou **de** joie.",
+        "modelo_es": "Los martes hago natación y los jueves juego a las cartas con mis vecinos. También toco la guitarra, pero bastante mal. En casa cocino con mucho gusto; en cambio, nunca tengo tiempo de ordenar. Mis amigos dicen que tengo sentido del humor ¡y un carácter de mil demonios! Rara vez estoy enfermo: en primavera tengo alergias y el invierno pasado tuve gripe. Ahora mismo estoy agobiado de trabajo y me falta sueño. Necesito vacaciones y tengo ganas de sol. Si mi jefe me diera una semana libre, estaría loco de alegría."
+      }
+    ]
+  }
+}
