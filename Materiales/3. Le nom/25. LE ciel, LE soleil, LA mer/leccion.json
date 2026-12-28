@@ -1,0 +1,600 @@
+{
+  "id": "c-08",
+  "subtitulo_es": "¿*Le* o *la*? Las terminaciones que indican el género del nombre",
+  "minutos": 45,
+  "tags": ["genre", "masculin", "féminin", "le ou la", "un ou une", "terminaisons", "suffixes", "-age", "-tion", "-eur", "-ette", "double genre", "homophones", "le poste", "la poste", "le tour", "la tour", "accord de l'adjectif"],
+  "tachados": [],
+  "intro": [
+    "El género de los objetos y de las ideas es arbitrario: nada en el sol explica que sea masculino. Con las personas suele seguir el sexo (*un voisin, une voisine*); con las cosas hay que saberlo. Por suerte, el final de la palabra da muchas pistas.",
+    "Como hispanohablante, tienes ventaja: el francés y el español coinciden a menudo. *Le ciel* y *le soleil* son masculinos, como en español. El problema es que esa confianza falla sin avisar: «el mar» es *la mer*, «el color» es *la couleur* y «la leche» es *le lait*. Además, una *-e* final no significa femenino: se dice *le problème, le musée*."
+  ],
+  "regla": {
+    "titulo": "Las 5 preguntas que resuelven la duda",
+    "puntos": [
+      "**¿Cómo termina la palabra?** *-age, -ment, -eau* → masculino. *-té, -tion, -ance, -ure* → femenino.",
+      "**¿Es una idea o una sensación en *-eur*?** Femenino, aunque en español sea masculino: «el calor» → *la chaleur*.",
+      "**¿Solo ves una *-e* final?** No prueba nada: *un problème, un groupe, un risque* son masculinos.",
+      "**¿Dudas de una excepción?** Prueba con el español: casi todas las excepciones del libro tienen el mismo género en las dos lenguas. «La playa» → *la plage*.",
+      "**¿Empieza por vocal?** *L'* esconde el género. Aprende la palabra con *un* o *une*: *une image, un agenda*."
+    ]
+  },
+  "contraste_raiz": {
+    "texto": "Cinco palabras diarias en las que el instinto español falla:",
+    "pares": [
+      { "es": "el mar", "fr": "**la** mer" },
+      { "es": "el color", "fr": "**la** couleur" },
+      { "es": "el método", "fr": "**la** méthode" },
+      { "es": "la leche", "fr": "**le** lait" },
+      { "es": "la mezcla", "fr": "**le** mélange" }
+    ]
+  },
+  "tabla": [
+    { "caso": "Masculino, como «-aje»", "estructura": "le … ‑age", "audio": "le garage", "color": 1, "criterio": "Salvo: *la plage, la cage, la page, la nage, l'image*", "fr": "**Le** chauffage est en panne.", "es": "La calefacción está averiada." },
+    { "caso": "Masculino, como «-miento» o «-mento»", "estructura": "le … ‑ment", "audio": "le gouvernement", "color": 1, "criterio": "Acciones, resultados y cosas", "fr": "Ils cherchent **un** logement au centre-ville.", "es": "Buscan una vivienda en el centro." },
+    { "caso": "Masculino: muchos objetos", "estructura": "le … ‑eau", "audio": "le bureau", "color": 1, "criterio": "Salvo: *l'eau, la peau*", "fr": "Pose **le** plateau sur la table.", "es": "Pon la bandeja en la mesa." },
+    { "caso": "Masculino, como «-ario»", "estructura": "le … ‑aire", "audio": "le salaire", "color": 1, "criterio": "Salvo: *la grammaire, une affaire*", "fr": "Il faut remplir **un** formulaire en ligne.", "es": "Hay que rellenar un formulario en línea." },
+    { "caso": "Masculino: vocal final que se oye", "estructura": "le … ‑o, ‑é, ‑u, ‑i, ‑a", "audio": "le métro, le dé, le revenu, le suivi, le panorama", "color": 1, "criterio": "Salvo algunas abreviaturas: *la météo, la photo*", "fr": "**Le** menu est affiché à l'entrée.", "es": "El menú está expuesto en la entrada." },
+    { "caso": "Masculino: aparatos", "estructura": "le … ‑scope, ‑phone", "audio": "le caméscope, le téléphone", "color": 1, "criterio": "Como «-scopio» y «-fono»", "fr": "**Le** microphone ne marche plus.", "es": "El micrófono ya no funciona." },
+    { "caso": "Masculino: final en -l", "estructura": "le … ‑al, ‑ail, ‑eil, ‑euil", "audio": "le cheval, le travail, le réveil, le fauteuil", "color": 1, "criterio": "No los confundas con *-aille*", "fr": "**Le** journal est sur **le** fauteuil.", "es": "El periódico está en el sillón." },
+    { "caso": "Masculino: muchos nombres en -e", "estructura": "un … ‑e", "audio": "un problème, un système, un rôle", "color": 1, "criterio": "Muy frecuentes: *un exemple, un groupe, un modèle, un musée, un risque, un rêve, un siècle, un texte*", "fr": "Quel est **le** programme de la soirée ?", "es": "¿Cuál es el programa de la noche?" },
+    { "caso": "Femenino, como «-dad»", "estructura": "la … ‑té", "audio": "la société", "color": 2, "criterio": "Salvo: *le côté, le comité, le pâté, l'été, le décolleté*", "fr": "**La** qualité du son est excellente.", "es": "La calidad del sonido es excelente." },
+    { "caso": "Femenino, como «-ción» y «-sión»", "estructura": "la … ‑tion, ‑sion", "audio": "la solution, la décision", "color": 2, "criterio": "Acciones y resultados", "fr": "Vous avez pris **une** bonne décision.", "es": "Ha tomado una buena decisión." },
+    { "caso": "Femenino, como «-ancia» y «-encia»", "estructura": "la … ‑ance, ‑ence", "audio": "la connaissance, la présence", "color": 2, "criterio": "Salvo: *le silence*", "fr": "J'ai **une** confiance totale en elle.", "es": "Tengo una confianza total en ella." },
+    { "caso": "Femenino: objetos y cualidades", "estructura": "la … ‑ette, ‑esse", "audio": "la bicyclette, la politesse", "color": 2, "criterio": "Salvo: *le squelette*", "fr": "J'ai acheté **une** casquette pour l'été.", "es": "He comprado una gorra para el verano." },
+    { "caso": "Femenino, como «-ura»", "estructura": "la … ‑ure", "audio": "la culture", "color": 2, "criterio": "Salvo productos químicos (*le bromure, le cyanure*) y *le murmure, le parjure*", "fr": "**La** confiture est dans le placard.", "es": "La mermelada está en el armario." },
+    { "caso": "Femenino: vocal + -de", "estructura": "la … ‑ode, ‑ade, ‑ude", "audio": "la méthode, la salade, la certitude", "color": 2, "criterio": "Salvo: *le grade, le jade, le stade, le prélude, l'interlude*", "fr": "Nous avons fait **une** promenade en forêt.", "es": "Dimos un paseo por el bosque." },
+    { "caso": "Femenino: final en -lle", "estructura": "la … ‑aille", "audio": "la bataille", "color": 2, "criterio": "Compara: *le travail*, pero *la taille*", "fr": "Quelle est **la** taille de ce pull ?", "es": "¿Cuál es la talla de este jersey?" },
+    { "caso": "Femenino: ideas y sensaciones", "estructura": "la … ‑eur", "audio": "la douleur, la couleur, la peur", "color": 2, "criterio": "Casi siempre «el …-or» en español. Salvo: *le bonheur, le malheur*", "fr": "**La** chaleur est insupportable aujourd'hui.", "es": "Hoy el calor es insoportable." },
+    { "caso": "Doble género, masculino", "estructura": "le poste, le tour, le mode", "color": 1, "criterio": "Empleo, vuelta, manera. También *le voile, le manche, le livre*", "fr": "Je ne trouve pas **le** mode d'emploi.", "es": "No encuentro las instrucciones de uso." },
+    { "caso": "Doble género, femenino", "estructura": "la poste, la tour, la mode", "color": 2, "criterio": "Correos, torre, moda. También *la voile, la manche, la livre*", "fr": "Elle suit **la** mode de très près.", "es": "Sigue la moda muy de cerca." },
+    { "caso": "Suenan igual, masculino", "estructura": "le foie, le cours, le court", "color": 1, "criterio": "Hígado, clase, pista de tenis: cambia la ortografía", "fr": "Je prends **un** cours de danse le lundi.", "es": "Los lunes voy a una clase de baile." },
+    { "caso": "Suenan igual, femenino", "estructura": "la foi, la fois, la cour", "color": 2, "criterio": "Fe, vez, patio: cambia la ortografía", "fr": "C'est **la** première fois que je viens ici.", "es": "Es la primera vez que vengo aquí." }
+  ],
+  "modulos": [
+    {
+      "titulo": "El calor vs. *La chaleur*",
+      "grupos": [
+        {
+          "idea": "**Ideas, sensaciones y cualidades** en *-eur*: femeninas. En español casi todas terminan en «-or» y son masculinas.",
+          "ejemplos": [
+            { "fr": "J'aime **la** couleur de ce mur.", "es": "Me gusta el color de esta pared.", "nota": "«El color» → *la couleur*." },
+            { "fr": "J'ai **une** douleur au genou.", "es": "Tengo un dolor en la rodilla.", "nota": "«Un dolor» → *une douleur*." },
+            { "fr": "C'est **une** erreur de ma part.", "es": "Es un error mío.", "nota": "«Un error» → *une erreur*." }
+          ]
+        },
+        {
+          "idea": "**Dos excepciones**: *le bonheur, le malheur*. No vienen de «-or», sino de *heur*, una palabra antigua que significaba «suerte».",
+          "ejemplos": [
+            { "fr": "**Le** bonheur est dans les petites choses.", "es": "La felicidad está en las pequeñas cosas.", "nota": "Aquí el español es femenino." }
+          ]
+        },
+        {
+          "idea": "**Oficios de hombre y máquinas** en *-eur*: masculinos, como en español. El libro no los trata aquí.",
+          "ejemplos": [
+            { "fr": "**L'**ordinateur du directeur est tout **neuf**.", "es": "El ordenador del director es nuevecito.", "nota": "*Un ordinateur, un moteur, un vendeur*." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Excepciones como en español vs. Excepciones distintas",
+      "grupos": [
+        {
+          "idea": "**Casi todas las excepciones del libro coinciden con el español.** Si dudas, traduce la palabra.",
+          "ejemplos": [
+            { "fr": "Tourne **la** page, s'il te plaît.", "es": "Pasa la página, por favor.", "nota": "*-age*, pero femenino: como «la página», «la playa», «la jaula» y «la imagen»." },
+            { "fr": "**Le** silence de la nuit m'aide à dormir.", "es": "El silencio de la noche me ayuda a dormir.", "nota": "*-ence*, pero masculino: como «el silencio»." },
+            { "fr": "La pharmacie est de l'autre **côté** de la rue.", "es": "La farmacia está al otro lado de la calle.", "nota": "*-té*, pero masculino (*le côté*): como «el lado», «el comité» y «el verano»." },
+            { "fr": "Le match a lieu dans **un** stade neuf.", "es": "El partido se juega en un estadio nuevo.", "nota": "*-ade*, pero masculino: como «el estadio»." }
+          ]
+        },
+        {
+          "idea": "**Tres no coinciden**: *une affaire, le bonheur, le malheur*.",
+          "ejemplos": [
+            { "fr": "C'est **une** affaire délicate.", "es": "Es un asunto delicado.", "nota": "«Un asunto» → *une affaire*." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "La *-e* que engaña vs. La terminación que ayuda",
+      "grupos": [
+        {
+          "idea": "**Una *-e* sola no indica el género.** Muchos nombres de uso diario en *-e* son masculinos, y casi siempre también lo son en español.",
+          "ejemplos": [
+            { "fr": "J'ai fait **un** rêve étrange.", "es": "Tuve un sueño extraño.", "nota": "«Un sueño» → *un rêve*." },
+            { "fr": "Il a joué **un** rôle important.", "es": "Desempeñó un papel importante.", "nota": "«Un papel» → *un rôle*." },
+            { "fr": "C'est **un** mélange de coton et de lin.", "es": "Es una mezcla de algodón y lino.", "nota": "La excepción de la lista: «una mezcla» es femenino en español." }
+          ]
+        },
+        {
+          "idea": "**Mira más letras.** *-ette, -esse, -ance, -ure* o *-ade* sí indican femenino.",
+          "ejemplos": [
+            { "fr": "Le problème est **réglé**. Voilà **la** solution.", "es": "El problema está resuelto. Aquí está la solución.", "nota": "*Le problème* no sigue a su *-e*; *la solution* sí sigue a *-tion*." },
+            { "fr": "Il a **une** patience infinie.", "es": "Tiene una paciencia infinita.", "nota": "*-ence*: femenino." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*-té* vs. *-é*",
+      "grupos": [
+        {
+          "idea": "**-té**, cuando corresponde a «-dad» o «-tad»: femenino.",
+          "ejemplos": [
+            { "fr": "**La** liberté a un prix.", "es": "La libertad tiene un precio.", "nota": "«-tad» → *-té*." },
+            { "fr": "Il y a **une** grande quantité de neige.", "es": "Hay una gran cantidad de nieve.", "nota": "«-dad» → *-té*." }
+          ]
+        },
+        {
+          "idea": "**-é**, con otra letra delante: masculino en general.",
+          "ejemplos": [
+            { "fr": "Je vais **au** marché le dimanche.", "es": "Los domingos voy al mercado.", "nota": "*-ché*: masculino." },
+            { "fr": "Je ne trouve pas **la** clé du garage.", "es": "No encuentro la llave del garaje.", "nota": "Excepción muy frecuente que el libro no menciona: *la clé*." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "El artículo que muestra el género vs. El que lo esconde",
+      "grupos": [
+        {
+          "idea": "**Le, la, un, une, ce, cette** muestran el género.",
+          "ejemplos": [
+            { "fr": "**Cette** image est très **belle**.", "es": "Esta imagen es muy bonita.", "nota": "*Cette* y *belle*: femenino." }
+          ]
+        },
+        {
+          "idea": "**L'** y los plurales lo esconden. Entonces lo muestra el adjetivo.",
+          "ejemplos": [
+            { "fr": "L'eau est **froide**.", "es": "El agua está fría.", "nota": "Femenino, igual que «el agua fría»." },
+            { "fr": "L'été **dernier**, il a plu tous les jours.", "es": "El verano pasado llovió todos los días.", "nota": "Masculino: *dernier*, no *dernière*." }
+          ]
+        },
+        {
+          "idea": "**Mon, ton, son** también engañan: delante de vocal se usan con nombres femeninos.",
+          "ejemplos": [
+            { "fr": "**Mon** équipe est **prête**.", "es": "Mi equipo está listo.", "nota": "*Une équipe* es femenino, a pesar de *mon*." }
+          ]
+        }
+      ]
+    }
+  ],
+  "pares": [
+    {
+      "titulo": "El empleo vs. Correos",
+      "a": { "fr": "Il a trouvé **un poste** à Lyon.", "es": "Encontró un puesto en Lyon.", "nota": "un empleo" },
+      "b": { "fr": "Il va **à la poste**.", "es": "Va a Correos.", "nota": "cartas y paquetes" }
+    },
+    {
+      "titulo": "La vuelta vs. La torre",
+      "a": { "fr": "On fait **le tour** du lac.", "es": "Damos la vuelta al lago.", "nota": "un recorrido" },
+      "b": { "fr": "On visite **la tour** du château.", "es": "Visitamos la torre del castillo.", "nota": "una construcción" }
+    },
+    {
+      "titulo": "La manera vs. La moda",
+      "a": { "fr": "Quel est **le mode** de paiement ?", "es": "¿Cuál es la forma de pago?", "nota": "una manera de hacer algo" },
+      "b": { "fr": "Il travaille dans **la mode**.", "es": "Trabaja en la moda.", "nota": "la ropa y las tendencias" }
+    },
+    {
+      "titulo": "El velo vs. La vela",
+      "a": { "fr": "La mariée porte **un voile**.", "es": "La novia lleva un velo.", "nota": "una tela fina" },
+      "b": { "fr": "Le bateau a **une voile** rouge.", "es": "El barco tiene una vela roja.", "nota": "la vela del barco. La vela de cera es *une bougie*" }
+    },
+    {
+      "titulo": "El mango vs. La manga",
+      "a": { "fr": "**Le manche** du couteau est cassé.", "es": "El mango del cuchillo está roto.", "nota": "por donde se agarra" },
+      "b": { "fr": "**La manche** du manteau est tachée.", "es": "La manga del abrigo está manchada.", "nota": "por donde pasa el brazo" }
+    },
+    {
+      "titulo": "El libro vs. La libra",
+      "a": { "fr": "Ce **livre** coûte dix euros.", "es": "Este libro cuesta diez euros.", "nota": "para leer: *un livre*" },
+      "b": { "fr": "Ça coûte **une livre** à Londres.", "es": "Eso cuesta una libra en Londres.", "nota": "la moneda. También es medio kilo: *une livre de cerises*" }
+    }
+  ],
+  "extra": [
+    { "fr": "**La** réunion commence dans **le** bureau du fond.", "es": "La reunión empieza en el despacho del fondo.", "nota": "en el trabajo: *-ion* y *-eau*" },
+    { "fr": "Vous avez **une** assurance pour **le** voyage ?", "es": "¿Tiene un seguro para el viaje?", "nota": "en la agencia: «un seguro» → *une assurance*" },
+    { "fr": "Il y a **une** odeur bizarre dans **le** couloir.", "es": "Hay un olor raro en el pasillo.", "nota": "en casa: «un olor» → *une odeur*" },
+    { "fr": "J'ai reçu **une** facture avec **une** erreur.", "es": "He recibido una factura con un error.", "nota": "al reclamar" },
+    { "fr": "**Le** début du film est lent, mais **la** fin est superbe.", "es": "El principio de la película es lento, pero el final es magnífico.", "nota": "entre amigos: «el final» → *la fin*" }
+  ],
+  "alertas": [
+    {
+      "titulo": "Copiar el masculino de «el color»",
+      "mal": ["J'aime le couleur de ta chemise."],
+      "bien": "J'aime la couleur de ta chemise.",
+      "es": "Me gusta el color de tu camisa.",
+      "por_que": "Las ideas y sensaciones en *-eur* son femeninas: *la couleur, la chaleur, la valeur, une odeur*."
+    },
+    {
+      "titulo": "Copiar el masculino de «el mar»",
+      "mal": ["Cet été, nous allons au mer."],
+      "bien": "Cet été, nous allons à la mer.",
+      "es": "Este verano vamos al mar.",
+      "por_que": "*La mer* es femenino. Suena igual que *la mère*, y eso ayuda a recordarlo."
+    },
+    {
+      "titulo": "Creer que toda *-e* final es femenina",
+      "mal": ["C'est une grande problème."],
+      "bien": "C'est un grand problème.",
+      "es": "Es un gran problema.",
+      "por_que": "*Problème, système, programme* y *phénomène* son masculinos, igual que en español."
+    },
+    {
+      "titulo": "Decir *une* con *mélange*",
+      "mal": ["Cette ville est une mélange de cultures."],
+      "bien": "Cette ville est un mélange de cultures.",
+      "es": "Esta ciudad es una mezcla de culturas.",
+      "por_que": "«La mezcla» es femenino en español, pero *mélange* es masculino en francés."
+    },
+    {
+      "titulo": "Copiar el femenino de «la leche»",
+      "mal": ["La lait est dans le frigo."],
+      "bien": "Le lait est dans le frigo.",
+      "es": "La leche está en la nevera.",
+      "por_que": "*Lait* es masculino. También cambian *le sel* («la sal») y *le miel* («la miel»)."
+    },
+    {
+      "titulo": "Copiar el masculino de «el método»",
+      "mal": ["Ce méthode est efficace."],
+      "bien": "Cette méthode est efficace.",
+      "es": "Este método es eficaz.",
+      "por_que": "Los nombres en *-ode* suelen ser femeninos: *la méthode, la période*."
+    },
+    {
+      "titulo": "Olvidar la concordancia cuando *l'* o *notre* esconden el género",
+      "mal": ["Notre équipe est prêt."],
+      "bien": "Notre équipe est prête.",
+      "es": "Nuestro equipo está listo.",
+      "por_que": "«El equipo» es masculino, pero *une équipe* es femenino. El adjetivo tiene que mostrarlo."
+    },
+    {
+      "titulo": "Poner *agenda* en femenino",
+      "mal": ["J'ai acheté une nouvelle agenda."],
+      "bien": "J'ai acheté un nouvel agenda.",
+      "es": "He comprado una agenda nueva.",
+      "por_que": "Los nombres en *-a* suelen ser masculinos: *un agenda, un pyjama, le cinéma*. Delante de vocal, *nouveau* se convierte en *nouvel*."
+    },
+    {
+      "titulo": "Confundir *le poste* con *la poste*",
+      "mal": ["Je vais au poste pour envoyer un colis."],
+      "bien": "Je vais à la poste pour envoyer un colis.",
+      "es": "Voy a Correos para enviar un paquete.",
+      "por_que": "*Le poste* es un empleo. Y cuidado: *aller au poste* se entiende como «ir a la comisaría»."
+    },
+    {
+      "titulo": "Escribir *cours* sin *-s*",
+      "mal": ["Je suis un cour de français."],
+      "bien": "Je suis un cours de français.",
+      "es": "Sigo un curso de francés.",
+      "por_que": "*Un cours* (clase) lleva siempre *-s*, también en singular. *La cour* es el patio."
+    }
+  ],
+  "fonetica": {
+    "titulo": "Alerta fonética: palabras que suenan igual",
+    "intro": "En la primera serie, las tres palabras suenan [fwa]; en la segunda, [kuʁ]. El oído solo tiene el artículo y el contexto para distinguirlas. Al final, compara *un* y *une* delante de vocal.",
+    "items": [
+      { "texto": "le foie", "ipa": "[lə fwa]", "es": "el hígado", "nota": "Un órgano. Lleva *-e*, pero es masculino." },
+      { "texto": "la foi", "ipa": "[la fwa]", "es": "la fe", "nota": "Sin *-e*, pero femenino." },
+      { "texto": "la fois", "ipa": "[la fwa]", "es": "la vez", "nota": "La *-s* no suena." },
+      { "texto": "le cours", "ipa": "[lə kuʁ]", "es": "la clase, el curso", "nota": "La *-s* no suena." },
+      { "texto": "la cour", "ipa": "[la kuʁ]", "es": "el patio", "nota": "El de un edificio o el de una escuela." },
+      { "texto": "le court", "ipa": "[lə kuʁ]", "es": "la pista de tenis", "nota": "La *-t* no suena." },
+      { "texto": "la mer", "ipa": "[la mɛʁ]", "es": "el mar", "nota": "Suena igual que *la mère* («la madre») y *le maire* («el alcalde»)." },
+      { "texto": "un agenda", "ipa": "[œ̃.n‿a.ʒɛ̃.da]", "es": "una agenda", "nota": "Vocal nasal más una *n* de enlace. La sílaba *-gen-* suena [ʒɛ̃]." },
+      { "texto": "une image", "ipa": "[y.n‿i.maʒ]", "es": "una imagen", "nota": "Labios redondos: [y]. Así se oye que es femenino." }
+    ]
+  },
+  "formulas": [
+    {
+      "emoji": "🔁",
+      "titulo": "Masculino en español, femenino en francés",
+      "items": [
+        { "fr": "**une** voiture", "es": "un coche", "nota": "*-ure*: femenino" },
+        { "fr": "**une** dent", "es": "un diente", "nota": "*une dent blanche*" },
+        { "fr": "**une** minute", "es": "un minuto", "nota": "también *une seconde*" },
+        { "fr": "**une** habitude", "es": "un hábito, una costumbre", "nota": "*-ude*: femenino" },
+        { "fr": "**une** étude", "es": "un estudio", "nota": "*-ude*: femenino" },
+        { "fr": "**une** annonce", "es": "un anuncio", "nota": "*une petite annonce* es un anuncio por palabras" },
+        { "fr": "**la** planète", "es": "el planeta", "nota": "*notre planète est fragile*" },
+        { "fr": "**la** limite", "es": "el límite", "nota": "*la date limite* es la fecha límite" }
+      ]
+    },
+    {
+      "emoji": "🔄",
+      "titulo": "Femenino en español, masculino en francés",
+      "items": [
+        { "fr": "**le** sel", "es": "la sal", "nota": "*le sel et le poivre*" },
+        { "fr": "**le** sang", "es": "la sangre", "nota": "la *-g* no suena" },
+        { "fr": "**le** nez", "es": "la nariz", "nota": "la *-z* no suena" },
+        { "fr": "**le** doute", "es": "la duda", "nota": "*sans aucun doute* = «sin ninguna duda»" },
+        { "fr": "**un** mensonge", "es": "una mentira", "nota": "termina en *-e*, pero es masculino" },
+        { "fr": "**le** ménage", "es": "la limpieza de la casa", "nota": "*-age*: masculino" }
+      ]
+    },
+    {
+      "emoji": "✂️",
+      "titulo": "Abreviaturas: el género de la palabra completa",
+      "items": [
+        { "fr": "**la** photo", "es": "la foto", "nota": "de *la photographie*" },
+        { "fr": "**la** météo", "es": "el pronóstico del tiempo", "nota": "de *la météorologie*" },
+        { "fr": "**la** radio", "es": "la radio; la radiografía", "nota": "también es la prueba médica" },
+        { "fr": "**la** moto", "es": "la moto", "nota": "de *la motocyclette*" },
+        { "fr": "**le** métro", "es": "el metro", "nota": "de *le chemin de fer métropolitain*: masculino" }
+      ]
+    },
+    {
+      "emoji": "🎭",
+      "titulo": "Expresiones con nombres de esta lección",
+      "items": [
+        { "fr": "être à la mode", "es": "estar de moda", "nota": "femenino: *la mode*" },
+        { "fr": "faire de la voile", "es": "practicar la vela", "nota": "femenino: *la voile*" },
+        { "fr": "faire le tour du monde", "es": "dar la vuelta al mundo", "nota": "masculino: *le tour*" },
+        { "fr": "C'est une autre paire de manches.", "es": "Eso es harina de otro costal.", "nota": "femenino: *la manche*" },
+        { "fr": "Il était une fois…", "es": "Érase una vez…", "nota": "así empiezan los cuentos" }
+      ]
+    }
+  ],
+  "libro": {
+    "pagina": "69",
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "menu_book",
+        "titulo": "Exercice 1 : Les mots et les choses",
+        "consigna": "El libro pide leer y observar el poema de Jean Lécuyer. Después de leerlo, recupera los artículos destacados.",
+        "items": [
+          { "n": "a", "fr": "[[la]] femme", "es": "la mujer", "por_que": "Una persona: el género sigue el sexo." },
+          { "n": "b", "fr": "[[un]] arbre", "es": "un árbol", "por_que": "Masculino, como en español. El juego está en comparar a una mujer con un nombre masculino; en portugués, «árvore» es femenino." },
+          { "n": "c", "fr": "[[la]] mer", "es": "el mar", "por_que": "Femenino en francés. En italiano («il mare») es masculino: por eso el marino italiano ve en él a un padre." },
+          { "n": "d", "fr": "[[la]] terre", "es": "la tierra", "por_que": "Femenino, como en español." },
+          { "n": "e", "fr": "c'est [[la]] Mère", "es": "es la Madre", "por_que": "*Mer* y *mère* suenan igual: ese es el chiste del psicoanalista." }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "format_quote",
+        "titulo": "Exercice 2 : Proverbes et citations",
+        "consigna": "Reconstruye los proverbios con las palabras del libro. Añade siempre el artículo. El principio del número 1 (*la prudence*) está resuelto en el libro.",
+        "items": [
+          { "n": "1", "fr": "la mère de [[la sûreté]]", "es": "la madre de la seguridad", "por_que": "*-té*: femenino. El proverbio aconseja ser prudente para estar seguro. Hoy, «seguridad» se dice más a menudo *la sécurité*." },
+          { "n": "2", "fr": "une hirondelle ne fait pas [[le printemps]]", "es": "una golondrina no hace verano", "por_que": "Las cuatro estaciones son masculinas. En español el proverbio habla del verano; en francés, de la primavera." },
+          { "n": "3", "fr": "le nerf de [[la guerre]]", "es": "el nervio de la guerra", "por_que": "Femenino, como en español." },
+          { "n": "4a", "fr": "[[la beauté]] plaît aux yeux", "es": "la belleza agrada a los ojos", "por_que": "*-té*: femenino. Es lo que se ve." },
+          { "n": "4b", "fr": "[[la douceur]] charme l'âme", "es": "la dulzura cautiva el alma", "por_que": "Cualidad en *-eur*: femenino." },
+          { "n": "5a", "fr": "[[la guérison]] est moins rapide", "es": "la curación es menos rápida", "por_que": "*-ison*: femenino, como *la maison, la raison*." },
+          { "n": "5b", "fr": "… que [[la blessure]]", "es": "… que la herida", "por_que": "*-ure*: femenino. Herir es rápido; curar, no." }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "new_releases",
+        "titulo": "Exercice 3 : C'est nouveau",
+        "consigna": "Completa con *un nouveau* o *une nouvelle*. Las dos primeras palabras (*médicament, invention*) están resueltas en el libro.",
+        "items": [
+          { "n": "3", "fr": "[[un nouveau]] téléphone", "es": "un teléfono nuevo", "por_que": "*-phone*: masculino." },
+          { "n": "4", "fr": "[[un nouveau]] bureau", "es": "un despacho nuevo", "por_que": "*-eau*: masculino." },
+          { "n": "5", "fr": "[[une nouvelle]] société", "es": "una empresa nueva", "por_que": "*-té*: femenino." },
+          { "n": "6", "fr": "[[une nouvelle]] recette", "es": "una receta nueva", "por_que": "*-ette*: femenino." },
+          { "n": "7", "fr": "[[une nouvelle]] méthode", "es": "un método nuevo", "por_que": "*-ode*: femenino, al contrario que en español." },
+          { "n": "8", "fr": "[[un nouveau]] groupe", "es": "un grupo nuevo", "por_que": "Masculino en *-e*." },
+          { "n": "9", "fr": "[[un nouveau]] modèle", "es": "un modelo nuevo", "por_que": "Masculino en *-e*." },
+          { "n": "10", "fr": "[[un nouveau]] rôle", "es": "un papel nuevo", "por_que": "Masculino en *-e*." },
+          { "n": "11", "fr": "[[un nouveau]] texte", "es": "un texto nuevo", "por_que": "Masculino en *-e*." },
+          { "n": "12", "fr": "[[une nouvelle]] édition", "es": "una edición nueva", "por_que": "*-tion*: femenino." },
+          { "n": "13", "fr": "[[un nouveau]] parti", "es": "un partido nuevo", "por_que": "*-i*: masculino. No lo confundas con *une partie* (una parte, una partida)." },
+          { "n": "14", "fr": "[[une nouvelle]] affaire", "es": "un asunto nuevo", "por_que": "Excepción de *-aire*: femenino." },
+          { "n": "15", "fr": "[[un nouveau]] phénomène", "es": "un fenómeno nuevo", "por_que": "Masculino en *-e*." },
+          { "n": "16", "fr": "[[un nouveau]] problème", "es": "un problema nuevo", "por_que": "Masculino en *-e*." },
+          { "n": "17", "fr": "[[un nouveau]] système", "es": "un sistema nuevo", "por_que": "Masculino en *-e*." },
+          { "n": "18", "fr": "[[une nouvelle]] saveur", "es": "un sabor nuevo", "por_que": "Sensación en *-eur*: femenino." },
+          { "n": "19", "fr": "[[une nouvelle]] couleur", "es": "un color nuevo", "por_que": "*-eur*: femenino." },
+          { "n": "20", "fr": "[[une nouvelle]] grammaire", "es": "una gramática nueva", "por_que": "Excepción de *-aire*: femenino, como en español." }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "swap_horiz",
+        "titulo": "Exercice 4 : Un, une, le, la",
+        "consigna": "Lee las frases en el libro y completa con: un, une, le, la.",
+        "items": [
+          { "n": "1a", "fr": "faire [[le]] tour de…", "es": "dar la vuelta a…", "por_que": "*Faire le tour de*: un recorrido. Masculino.", "audio": "faire le tour" },
+          { "n": "1b", "fr": "[[la]] tour Eiffel", "es": "la torre Eiffel", "por_que": "Una construcción: femenino." },
+          { "n": "2a", "fr": "[[un]] poste de conseiller", "es": "un puesto de asesor", "por_que": "Un empleo: masculino. *Un*, porque aparece por primera vez." },
+          { "n": "2b", "fr": "à [[la]] poste de son quartier", "es": "en la oficina de Correos de su barrio", "por_que": "Correos: femenino." },
+          { "n": "3a", "fr": "donner [[un|le]] cours de tai-chi", "es": "dar una clase de taichí", "por_que": "*Un cours*, con *-s*: una clase. El solucionario da *un*; *le cours* también es posible si todos lo conocen." },
+          { "n": "3b", "fr": "dans [[la]] cour de l'immeuble", "es": "en el patio del edificio", "por_que": "El patio: femenino." },
+          { "n": "4a", "fr": "[[la]] voile d'un bateau", "es": "la vela de un barco", "por_que": "La vela: femenino." },
+          { "n": "4b", "fr": "agiter [[un]] voile de couleur", "es": "agitar un velo de color", "por_que": "Una tela: masculino. *Un*: todavía no se ha hablado de él." },
+          { "n": "5", "fr": "[[le]] mode d'emploi", "es": "las instrucciones de uso", "por_que": "La manera de usar algo: masculino." },
+          { "n": "6", "fr": "une victime de [[la]] mode", "es": "una víctima de la moda", "por_que": "Las tendencias: femenino." },
+          { "n": "7a", "fr": "[[le]] manche de la casserole", "es": "el mango del cazo", "por_que": "Por donde se agarra: masculino." },
+          { "n": "7b", "fr": "avec [[la|une]] manche de mon pyjama", "es": "con la manga de mi pijama", "por_que": "La manga: femenino. El solucionario da *la*; *une* también es correcto, porque un pijama tiene dos." }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "spellcheck",
+        "titulo": "Exercice 5 : Articles et terminaisons",
+        "consigna": "Lee las frases en el libro. Escribe el artículo que falta o **solo la terminación** del adjetivo. El principio del número 1 está resuelto en el libro.",
+        "items": [
+          { "n": "1a", "fr": "sur [[la]] gestion", "es": "sobre la gestión", "por_que": "*-tion*: femenino." },
+          { "n": "1b", "fr": "gestion financ[[ière]]", "es": "gestión financiera", "por_que": "*Financier* → *financière*." },
+          { "n": "2a", "fr": "[[un]] virage", "es": "una curva", "por_que": "*-age*: masculino, aunque «curva» sea femenino." },
+          { "n": "2b", "fr": "virage danger[[eux]]", "es": "curva peligrosa", "por_que": "Concuerda con *virage*, masculino." },
+          { "n": "2c", "fr": "à [[la]] sortie", "es": "a la salida", "por_que": "*-ie*: femenino en general." },
+          { "n": "2d", "fr": "la sortie de [[la]] ville", "es": "la salida de la ciudad", "por_que": "Femenino, como en español." },
+          { "n": "3a", "fr": "c'est [[un|le]] groupe…", "es": "es un grupo…", "por_que": "Masculino en *-e*. El solucionario da *un*; *le* también es posible si ya se conoce al comprador.", "audio": "c'est un groupe" },
+          { "n": "3b", "fr": "groupe franç[[ais]]", "es": "grupo francés", "por_que": "Concuerda con *groupe*, masculino." },
+          { "n": "3c", "fr": "racheter [[la]] société…", "es": "comprar la empresa…", "por_que": "*-té*: femenino. *La*, porque el nombre de la empresa la identifica.", "audio": "racheter la société" },
+          { "n": "3d", "fr": "société italien[[ne]]", "es": "empresa italiana", "por_que": "*Italien* → *italienne*, con doble *n*." },
+          { "n": "4a", "fr": "proposer [[une]] approche", "es": "proponer un enfoque", "por_que": "Femenino, aunque «enfoque» sea masculino." },
+          { "n": "4b", "fr": "approche origin[[ale]]", "es": "enfoque original", "por_que": "*Original* → *originale*. No lo confundas con *originel*, «del origen»." },
+          { "n": "4c", "fr": "une approche de [[la]] biologie", "es": "un enfoque de la biología", "por_que": "*-ie*: femenino en las ciencias." },
+          { "n": "5a", "fr": "c'est [[le|un]] parti…", "es": "es el partido…", "por_que": "*-i*: masculino. El solucionario da *le*; *un* también es posible si el partido no se conoce.", "audio": "c'est le parti" },
+          { "n": "5b", "fr": "parti conservat[[eur]]", "es": "partido conservador", "por_que": "Concuerda con *parti*. En femenino: *conservatrice*." },
+          { "n": "5c", "fr": "[[l']]année…", "es": "el año…", "por_que": "Delante de vocal, *l'*: el género queda escondido.", "audio": "l'année" },
+          { "n": "5d", "fr": "année dern[[ière]]", "es": "año pasado", "por_que": "*Année* es femenino: el adjetivo lo muestra." },
+          { "n": "6a", "fr": "[[une]] partie de bowling", "es": "una partida de bolos", "por_que": "*-ie*: femenino." },
+          { "n": "6b", "fr": "partie très amus[[ante]]", "es": "partida muy divertida", "por_que": "Concuerda con *partie*." },
+          { "n": "7a", "fr": "[[une]] estimation", "es": "una estimación", "por_que": "*-tion*: femenino." },
+          { "n": "7b", "fr": "estimation approximati[[ve]]", "es": "estimación aproximada", "por_que": "*Approximatif* → *approximative*." },
+          { "n": "7c", "fr": "la peinture de [[la]] cage d'escalier", "es": "la pintura del hueco de la escalera", "por_que": "Excepción de *-age*: femenino." },
+          { "n": "8a", "fr": "[[un]] contraste", "es": "un contraste", "por_que": "Masculino en *-e*, como en español." },
+          { "n": "8b", "fr": "contraste surpren[[ant]]", "es": "contraste sorprendente", "por_que": "Concuerda con *contraste*." },
+          { "n": "8c", "fr": "[[le]] caractère de Max", "es": "el carácter de Max", "por_que": "Masculino, como en español. *Le*, porque es el suyo." },
+          { "n": "8d", "fr": "caractère réserv[[é]]", "es": "carácter reservado", "por_que": "Masculino: *-é*, sin *-e* añadida." }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "checklist",
+        "titulo": "Exercice 6 : Un ou une",
+        "consigna": "Completa con *un* o *une*. La primera palabra (*bicyclette*) está resuelta en el libro.",
+        "items": [
+          { "fr": "[[une]] voiture", "es": "un coche", "por_que": "*-ure*: femenino." },
+          { "fr": "[[un]] virage", "es": "una curva", "por_que": "*-age*: masculino." },
+          { "fr": "[[une]] collision", "es": "una colisión", "por_que": "*-sion*: femenino." },
+          { "fr": "[[une]] ambulance", "es": "una ambulancia", "por_que": "*-ance*: femenino." },
+          { "fr": "[[un]] musée", "es": "un museo", "por_que": "Masculino en *-e*, como en español." },
+          { "fr": "[[une]] exposition", "es": "una exposición", "por_que": "*-tion*: femenino." },
+          { "fr": "[[un]] tableau", "es": "un cuadro", "por_que": "*-eau*: masculino." },
+          { "fr": "[[une]] reproduction", "es": "una reproducción", "por_que": "*-tion*: femenino. El solucionario olvida esta palabra." },
+          { "fr": "[[une]] image", "es": "una imagen", "por_que": "Excepción de *-age*: femenino, como en español." },
+          { "fr": "[[un]] bateau", "es": "un barco", "por_que": "*-eau*: masculino." },
+          { "fr": "[[un]] voyage", "es": "un viaje", "por_que": "*-age*: masculino." },
+          { "fr": "[[une]] plage", "es": "una playa", "por_que": "Excepción de *-age*: femenino, como en español." },
+          { "fr": "[[un]] village", "es": "un pueblo", "por_que": "*-age*: masculino." },
+          { "fr": "[[un]] rêve", "es": "un sueño", "por_que": "Masculino en *-e*." },
+          { "fr": "[[un]] nuage", "es": "una nube", "por_que": "*-age*: masculino, al contrario que en español." },
+          { "fr": "[[un]] bureau", "es": "un despacho, una oficina", "por_que": "*-eau*: masculino." },
+          { "fr": "[[un]] téléphone", "es": "un teléfono", "por_que": "*-phone*: masculino." },
+          { "fr": "[[une]] conversation", "es": "una conversación", "por_que": "*-tion*: femenino." },
+          { "fr": "[[un]] agenda", "es": "una agenda", "por_que": "*-a*: masculino, al contrario que en español." },
+          { "fr": "[[un]] problème", "es": "un problema", "por_que": "Masculino en *-e*." },
+          { "fr": "[[une]] affaire", "es": "un asunto", "por_que": "Excepción de *-aire*: femenino." },
+          { "fr": "[[un]] risque", "es": "un riesgo", "por_que": "Masculino en *-e*." },
+          { "fr": "[[une]] erreur", "es": "un error", "por_que": "*-eur*: femenino." },
+          { "fr": "[[un]] système", "es": "un sistema", "por_que": "Masculino en *-e*." },
+          { "fr": "[[un]] modèle", "es": "un modelo", "por_que": "Masculino en *-e*." },
+          { "fr": "[[une]] solution", "es": "una solución", "por_que": "*-tion*: femenino." },
+          { "fr": "[[un]] texte", "es": "un texto", "por_que": "Masculino en *-e*." },
+          { "fr": "[[un]] rôle", "es": "un papel", "por_que": "Masculino en *-e*." }
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "history_edu",
+        "titulo": "Exercice 6 (suite) : Imaginez des phrases",
+        "fr": "Imaginez des phrases avec des mots de la liste, au choix.",
+        "es": "Imagine frases con palabras de la lista, a su elección.",
+        "ayuda": "Rédigez ici vos phrases (un agenda, une affaire, un nuage, une erreur...)...",
+        "modelo_fr": "Il n'y avait pas **un** nuage quand nous sommes arrivés au village. J'ai noté le rendez-vous dans **un** agenda, puis j'ai perdu l'agenda : voilà **un** problème sans solution ! Hier soir, j'ai eu **une** longue conversation avec ma sœur au sujet d'**une** affaire de famille. Changer de système maintenant, c'est **un** risque ; ne rien faire serait **une** erreur.",
+        "modelo_es": "No había ni una nube cuando llegamos al pueblo. Anoté la cita en una agenda y luego perdí la agenda: ¡menudo problema sin solución! Anoche tuve una larga conversación con mi hermana sobre un asunto de familia. Cambiar de sistema ahora es un riesgo; no hacer nada sería un error."
+      }
+    ]
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "checklist",
+        "titulo": "Exercice 1 : Discrimination binaire simple",
+        "consigna": "Choisissez l'option correcte entre les deux propositions.",
+        "consigna_es": "Elige la opción correcta entre las dos propuestas.",
+        "items": [
+          { "fr": "J'adore [[la]] couleur de ta voiture.", "es": "Me encanta el color de tu coche.", "por_que": "*-eur*: femenino.", "opciones": "le / la" },
+          { "fr": "En août, toute la famille part [[à la]] mer.", "es": "En agosto, toda la familia se va al mar.", "por_que": "*La mer* es femenino.", "opciones": "au / à la" },
+          { "fr": "Il y a [[un]] problème avec ma carte bancaire.", "es": "Hay un problema con mi tarjeta bancaria.", "por_que": "Masculino, a pesar de la *-e*.", "opciones": "un / une" },
+          { "fr": "Je mets toujours [[du]] lait dans mon café.", "es": "Siempre pongo leche en el café.", "por_que": "*Le lait* es masculino: *du lait*.", "opciones": "du / de la" },
+          { "fr": "[[Cette]] méthode donne de bons résultats.", "es": "Este método da buenos resultados.", "por_que": "*-ode*: femenino.", "opciones": "Ce / Cette" },
+          { "fr": "[[Le]] silence de la forêt me repose.", "es": "El silencio del bosque me relaja.", "por_que": "Excepción de *-ence*: masculino, como en español.", "opciones": "Le / La" },
+          { "fr": "On se retrouve sur [[la]] plage à dix heures.", "es": "Quedamos en la playa a las diez.", "por_que": "Excepción de *-age*: femenino, como en español.", "opciones": "le / la" },
+          { "fr": "Sa cuisine est [[un]] mélange de tradition et d'audace.", "es": "Su cocina es una mezcla de tradición y audacia.", "por_que": "*Mélange* es masculino.", "opciones": "un / une" },
+          { "fr": "Elle a obtenu [[un]] poste de comptable à Lille.", "es": "Ha conseguido un puesto de contable en Lille.", "por_que": "Un empleo: masculino.", "opciones": "un / une" },
+          { "fr": "Zut, j'ai taché [[la]] manche de ma chemise !", "es": "¡Vaya, me he manchado la manga de la camisa!", "por_que": "La manga: femenino.", "opciones": "le / la" },
+          { "fr": "Notre équipe est [[prête]] pour le match.", "es": "Nuestro equipo está listo para el partido.", "por_que": "*Une équipe* es femenino.", "opciones": "prêt / prête" },
+          { "fr": "Vous avez fait [[une]] erreur dans l'adresse.", "es": "Ha cometido un error en la dirección.", "por_que": "*-eur*: femenino.", "opciones": "un / une" },
+          { "fr": "Je ne retrouve plus mon [[nouvel]] agenda.", "es": "No encuentro mi agenda nueva.", "por_que": "*Un agenda* es masculino. Delante de vocal: *nouvel*.", "opciones": "nouvel / nouvelle" }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "edit",
+        "titulo": "Exercice 2 : Le genre caché",
+        "consigna": "Accordez l'adjectif entre parenthèses. Attention : l'article ne montre pas le genre du nom.",
+        "consigna_es": "Haz concordar el adjetivo entre paréntesis. Cuidado: el artículo no muestra el género del nombre.",
+        "items": [
+          { "fr": "L'eau de la piscine est trop [[froide]] (froid).", "audio": "L'eau de la piscine est trop froide.", "es": "El agua de la piscina está demasiado fría.", "por_que": "Excepción de *-eau*: *l'eau* es femenino." },
+          { "fr": "L'image est un peu [[floue]] (flou).", "audio": "L'image est un peu floue.", "es": "La imagen está un poco borrosa.", "por_que": "Excepción de *-age*: *une image*." },
+          { "fr": "L'odeur du pain chaud est [[délicieuse]] (délicieux).", "audio": "L'odeur du pain chaud est délicieuse.", "es": "El olor del pan caliente es delicioso.", "por_que": "*-eur*: *une odeur*." },
+          { "fr": "Les couleurs de ce tapis sont très [[vives]] (vif).", "audio": "Les couleurs de ce tapis sont très vives.", "es": "Los colores de esta alfombra son muy vivos.", "por_que": "*Une couleur*. *Vif* → *vive*." },
+          { "fr": "Mon équipe est très [[motivée]] (motivé).", "audio": "Mon équipe est très motivée.", "es": "Mi equipo está muy motivado.", "por_que": "*Une équipe*: *mon* no indica masculino, solo evita el choque de vocales." },
+          { "fr": "Les voyages en autocar sont trop [[longs]] (long).", "audio": "Les voyages en autocar sont trop longs.", "es": "Los viajes en autocar son demasiado largos.", "por_que": "*-age*: *un voyage*." },
+          { "fr": "Les plages du nord sont presque [[désertes]] (désert).", "audio": "Les plages du nord sont presque désertes.", "es": "Las playas del norte están casi desiertas.", "por_que": "Excepción de *-age*: *une plage*." },
+          { "fr": "L'affaire est [[close]] (clos) depuis hier.", "audio": "L'affaire est close depuis hier.", "es": "El asunto está cerrado desde ayer.", "por_que": "Excepción de *-aire*: *une affaire*. *Clos* → *close*." },
+          { "fr": "Les murmures de la salle sont devenus [[gênants]] (gênant).", "audio": "Les murmures de la salle sont devenus gênants.", "es": "Los murmullos de la sala se volvieron molestos.", "por_que": "Excepción de *-ure*: *un murmure*, como en español." },
+          { "fr": "Tes dents sont bien [[blanches]] (blanc).", "audio": "Tes dents sont bien blanches.", "es": "Tienes los dientes muy blancos.", "por_que": "*Une dent* es femenino, al contrario que en español." },
+          { "fr": "L'été a été [[pluvieux]] (pluvieux) en Bretagne.", "audio": "L'été a été pluvieux en Bretagne.", "es": "El verano fue lluvioso en Bretaña.", "por_que": "Excepción de *-té*: *un été*. El adjetivo no cambia." },
+          { "fr": "Les problèmes du chantier sont enfin [[réglés]] (réglé).", "audio": "Les problèmes du chantier sont enfin réglés.", "es": "Los problemas de la obra están por fin resueltos.", "por_que": "*Un problème*: masculino plural." },
+          { "fr": "Ces décisions sont trop [[tardives]] (tardif).", "audio": "Ces décisions sont trop tardives.", "es": "Estas decisiones llegan demasiado tarde.", "por_que": "*-sion*: *une décision*. *Tardif* → *tardive*." }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "home",
+        "titulo": "Exercice 3 : Le nouvel appartement",
+        "consigna": "Complétez le message avec : **un, une, le, la**. Chaque mot sert plusieurs fois.",
+        "consigna_es": "Completa el mensaje con las palabras propuestas. Cada una se usa varias veces.",
+        "fr": "Salut Nadia ! Ça y est, j'ai trouvé [[un]] appartement à dix minutes du port. De ma fenêtre, on voit [[la]] mer et, le soir, [[le]] soleil qui se couche juste en face. Il y a quand même [[un]] problème : [[la]] couleur des murs est horrible ! Samedi, je vais tout repeindre avec [[un]] mélange de blanc et de gris. Pour le plafond, j'ai besoin d'[[une]] échelle : tu pourrais me prêter la tienne ? Quand [[le]] travail sera fini, nous descendrons à [[la]] plage manger une glace. Attention, il est difficile de se garer : [[le]] stationnement est interdit devant l'immeuble. Pour entrer, tape [[le]] code 4512, puis monte au troisième. Appelle-moi si tu te perds, il y a souvent [[une]] erreur sur les plans en ligne. À samedi !",
+        "es": "¡Hola, Nadia! Por fin he encontrado un piso a diez minutos del puerto. Desde mi ventana se ve el mar y, por la tarde, el sol que se pone justo enfrente. De todos modos hay un problema: ¡el color de las paredes es horrible! El sábado voy a pintarlo todo con una mezcla de blanco y gris. Para el techo necesito una escalera: ¿podrías prestarme la tuya? Cuando el trabajo esté terminado, bajaremos a la playa a comer un helado. Cuidado, es difícil aparcar: está prohibido estacionar delante del edificio. Para entrar, marca el código 4512 y sube al tercero. Llámame si te pierdes, suele haber un error en los mapas en línea. ¡Hasta el sábado!",
+        "por_que": [
+          "*-ment*: masculino. *Un*, porque es información nueva.",
+          "*La mer*: femenino, al contrario que en español.",
+          "Masculino, como en español. Solo hay uno: *le*.",
+          "Masculino en *-e*.",
+          "*-eur*: femenino. Es la de esas paredes: *la*.",
+          "Masculino, aunque «mezcla» sea femenino.",
+          "Femenino, como «una escalera». *Une*: una cualquiera.",
+          "*-ail*: masculino. Es el trabajo del que se habla.",
+          "Excepción de *-age*: femenino. La que está cerca del puerto.",
+          "*-ment*: masculino. Una prohibición general: *le*.",
+          "Masculino, como «el código». El número lo identifica.",
+          "*-eur*: femenino. *Il y a* introduce algo nuevo: *une*."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "auto_stories",
+        "titulo": "Exercice 4 : Le voile de 1961",
+        "consigna": "Complétez avec : **le poste, la poste, le tour, la tour, le mode, la mode, le voile, la voile, le manche, la manche**.",
+        "consigna_es": "Completa el relato con las expresiones propuestas. Cada una se usa una sola vez.",
+        "fr": "À soixante ans, Suzanne a quitté [[le poste]] de comptable qu'elle occupait depuis toujours et a ouvert un petit atelier de couture. Elle ne suit pas [[la mode]] : elle répare ce que les autres jettent. Un matin d'avril, elle va à [[la poste]] retirer un colis. À l'intérieur, sous du papier de soie, elle découvre [[le voile]] déchiré d'une mariée et une lettre : « Ma grand-mère l'a porté en 1961. Je me marie samedi. Pouvez-vous le sauver ? » La lettre précise même [[le mode]] de paiement : une place à la table des mariés. Suzanne travaille trois nuits. Dans un coin du tissu, elle trouve trois lettres brodées : les initiales de sa propre mère, couturière elle aussi. Le samedi, elle apporte elle-même le paquet. Au pied de [[la tour]] du vieux port, un cuisinier fait sauter des crêpes. Il tient sa poêle par [[le manche]] et chante à pleine voix. Un bateau entre dans la baie, [[la voile]] gonflée par le vent : c'est la mariée qui arrive. Suzanne lui pose le tissu sur les cheveux, puis veut repartir discrètement. La jeune femme la retient par [[la manche]] : « Restez ! Vous êtes de la famille. » Le soir, toutes les deux font [[le tour]] du port à pied, en parlant de deux femmes qui, un jour de 1961, s'étaient peut-être souri.",
+        "es": "A los sesenta años, Suzanne dejó el puesto de contable que ocupaba desde siempre y abrió un pequeño taller de costura. No sigue la moda: repara lo que otros tiran. Una mañana de abril va a Correos a recoger un paquete. Dentro, bajo papel de seda, descubre el velo rasgado de una novia y una carta: «Mi abuela lo llevó en 1961. Me caso el sábado. ¿Puede salvarlo?». La carta precisa incluso la forma de pago: un sitio en la mesa de los novios. Suzanne trabaja tres noches. En una esquina de la tela encuentra tres letras bordadas: las iniciales de su propia madre, también costurera. El sábado lleva ella misma el paquete. Al pie de la torre del puerto viejo, un cocinero da la vuelta a unas crepes en el aire. Sujeta la sartén por el mango y canta a pleno pulmón. Un barco entra en la bahía con la vela hinchada por el viento: es la novia, que llega. Suzanne le coloca la tela sobre el pelo y luego quiere marcharse discretamente. La joven la retiene por la manga: «¡Quédese! Usted es de la familia». Por la noche, las dos dan la vuelta al puerto a pie, hablando de dos mujeres que, un día de 1961, quizá se habían sonreído.",
+        "por_que": [
+          "Un empleo: masculino.",
+          "Las tendencias: femenino. *Suivre la mode* = «seguir la moda».",
+          "Correos: femenino. Allí se recoge un paquete.",
+          "La tela que lleva la novia: masculino.",
+          "La manera de pagar: masculino.",
+          "Una construcción: femenino.",
+          "La parte por la que se agarra la sartén: masculino.",
+          "El viento hincha la vela del barco: femenino.",
+          "La parte de la ropa que cubre el brazo: femenino.",
+          "*Faire le tour de* = «dar la vuelta a»: masculino."
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "draw",
+        "titulo": "Exercice 5 : Un lieu que j'aime",
+        "fr": "Décrivez un lieu que vous aimez (une plage, un musée, un bureau, un marché…) : ses couleurs, ses odeurs, ce qu'on y voit et ce qu'on y fait. Employez au moins huit noms de la leçon et accordez les adjectifs.",
+        "es": "Describa un lugar que le guste (una playa, un museo, un despacho, un mercado…): sus colores, sus olores, lo que se ve y lo que se hace allí. Use al menos ocho nombres de la lección y haga concordar los adjetivos.",
+        "ayuda": "Rédigez ici votre texte (la couleur, une odeur, le silence, un mélange, la mer, un tableau...)...",
+        "modelo_fr": "Mon lieu préféré est **un petit musée** au bord de **la mer**. À l'entrée, on sent **une odeur délicieuse** de bois et de café. Dans la première salle, **un grand tableau** montre **une plage déserte** et **le soleil** qui se lève. J'aime **la couleur** du ciel, **un mélange** de rose et de gris. **Le silence** est presque total : on entend seulement les vagues. À l'étage, il y a **un vieux fauteuil**, et je m'y installe souvent avec **un livre**. **La première fois**, le gardien m'a raconté **une histoire étrange** de bateau disparu ; depuis, il me garde la place. **Le seul problème**, c'est l'horaire : **le musée** ferme à dix-sept heures, au moment où **la lumière** devient **belle**.",
+        "modelo_es": "Mi lugar preferido es un pequeño museo a la orilla del mar. En la entrada se nota un olor delicioso a madera y café. En la primera sala, un gran cuadro muestra una playa desierta y el sol que sale. Me gusta el color del cielo, una mezcla de rosa y gris. El silencio es casi total: solo se oyen las olas. En el piso de arriba hay un sillón viejo, y suelo instalarme en él con un libro. La primera vez, el vigilante me contó una historia extraña de un barco desaparecido; desde entonces me guarda el sitio. El único problema es el horario: el museo cierra a las cinco de la tarde, cuando la luz se vuelve bonita."
+      }
+    ]
+  }
+}
