@@ -232,9 +232,9 @@ const COURS_DATA = {
           title: "UNE femme, LA femme",
           subtitle: "L'article défini et l'article indéfini",
           page: "54",
-          status: "planned",
-          url: "Clases/c01-article-defini-indefini.html",
-          tags: ["articles", "défini", "indéfini"]
+          status: "ready",
+          url: "Clases/c-le-nom/18-une-femme-la-femme/18-une-femme-la-femme.html",
+          tags: ["articles", "défini", "indéfini", "article défini", "article indéfini", "un", "une", "le", "la", "les", "l'", "élision", "liaison", "h aspiré", "h muet", "valeur générale", "déterminants"]
         },
         {
           id: "c-02",

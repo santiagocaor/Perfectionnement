@@ -1,3 +1,18 @@
 ﻿# Chapitre C · Le nom
 
 Leçons interactives sur les articles, nominalisations, quantification et adjectifs.
+
+| N° | Sujet | Fichier interactif | Ressources complémentaires | Statut |
+| :--- | :--- | :--- | :--- | :---: |
+| **18** | **UNE femme, LA femme** | [`18-une-femme-la-femme.html`](18-une-femme-la-femme/18-une-femme-la-femme.html) | — | ✅ Prêt |
+| **19** | LES enfants, DES enfants, DE beaux enfants | *À venir* | — | ⏳ Planifié |
+| **20** | LE directeur DE LA banque / UN directeur DE banque | *À venir* | — | ⏳ Planifié |
+| **21** | Le nord DE LA France, l'histoire DE France | *À venir* | — | ⏳ Planifié |
+| **22** | DU soleil, DE LA musique, DES vacances | *À venir* | — | ⏳ Planifié |
+| **23** | Un kilo DE sucre, 200 g de sucre, PAS DE sucre... | *À venir* | — | ⏳ Planifié |
+| **24** | Faire DU judo, avoir LA grippe, être fou DE joie... | *À venir* | — | ⏳ Planifié |
+| **25** | LE ciel, LE soleil, LA mer | *À venir* | — | ⏳ Planifié |
+| **26** | HAUSSE de la température, BAISSE des prix... | *À venir* | — | ⏳ Planifié |
+| **27** | LES YEUX NOIRS, DES YEUX MAGNIFIQUES... | *À venir* | — | ⏳ Planifié |
+| **28** | UN PETIT commerçant, un commerçant PETIT... | *À venir* | — | ⏳ Planifié |
+| **✦** | Récréation n° 3 & Sondage-test n° 3 | *À venir* | — | ⏳ Planifié |
