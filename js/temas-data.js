@@ -279,12 +279,12 @@ const COURS_DATA = {
         {
           id: "c-06",
           num: "23",
-          title: "Un kilo DE sucre, 200 g de sucre, PAS DE sucre...",
+          title: "Un kilo DE sucre, 200 g DE sucre, PAS DE sucre",
           subtitle: "La quantification",
           page: "64",
-          status: "planned",
-          url: "Clases/c06-quantification.html",
-          tags: ["quantité", "mesure", "pas de"]
+          status: "ready",
+          url: "Clases/c-le-nom/23-un-kilo-de-sucre-200-g-de-sucre-pas-de-sucre/23-un-kilo-de-sucre-200-g-de-sucre-pas-de-sucre.html",
+          tags: ["quantité", "mesure", "pas de", "quantification", "partitif", "négation", "restriction", "ne que", "beaucoup de", "un peu de", "plus de", "guère", "jamais", "ni ni", "sans", "encore", "pas du tout", "rien du tout", "que de"]
         },
         {
           id: "c-07",

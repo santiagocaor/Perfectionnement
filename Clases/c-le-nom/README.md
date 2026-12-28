@@ -9,7 +9,7 @@ Leçons interactives sur les articles, nominalisations, quantification et adject
 | **20** | **LE directeur DE LA banque, UN directeur DE banque** | [`20-le-directeur-de-la-banque-un-directeur-de-banque.html`](20-le-directeur-de-la-banque-un-directeur-de-banque/20-le-directeur-de-la-banque-un-directeur-de-banque.html) | — | ✅ Prêt |
 | **21** | **Le nord DE LA France, l'histoire DE France** | [`21-le-nord-de-la-france-l-histoire-de-france.html`](21-le-nord-de-la-france-l-histoire-de-france/21-le-nord-de-la-france-l-histoire-de-france.html) | — | ✅ Prêt |
 | **22** | **DU soleil, DE LA musique, DES vacances** | [`22-du-soleil-de-la-musique-des-vacances.html`](22-du-soleil-de-la-musique-des-vacances/22-du-soleil-de-la-musique-des-vacances.html) | — | ✅ Prêt |
-| **23** | Un kilo DE sucre, 200 g de sucre, PAS DE sucre... | *À venir* | — | ⏳ Planifié |
+| **23** | **Un kilo DE sucre, 200 g DE sucre, PAS DE sucre** | [`23-un-kilo-de-sucre-200-g-de-sucre-pas-de-sucre.html`](23-un-kilo-de-sucre-200-g-de-sucre-pas-de-sucre/23-un-kilo-de-sucre-200-g-de-sucre-pas-de-sucre.html) | — | ✅ Prêt |
 | **24** | Faire DU judo, avoir LA grippe, être fou DE joie... | *À venir* | — | ⏳ Planifié |
 | **25** | LE ciel, LE soleil, LA mer | *À venir* | — | ⏳ Planifié |
 | **26** | HAUSSE de la température, BAISSE des prix... | *À venir* | — | ⏳ Planifié |
