@@ -81,7 +81,7 @@
     ]
   },
   "contraste_raiz": {
-    "texto": "Donde el español no pone nada, el francés pone *des* o *de*:",
+    "texto": "Lo que dice el español y lo que pide el francés:",
     "pares": [
       {
         "es": "Tengo amigos en Lyon.",
@@ -1307,11 +1307,11 @@
         "titulo": "Exercice 3 : Une fête au jardin",
         "consigna": "Complétez le message avec : **des, les, de, d'**. Certains mots servent plusieurs fois.",
         "consigna_es": "Completa el mensaje con las palabras propuestas. Algunas se usan varias veces.",
-        "fr": "Chers collègues, samedi, j'organise une fête dans mon nouveau jardin. J'ai invité [[des]] amis d'enfance, et vous, bien sûr ! J'ai déjà acheté [[des]] boissons fraîches et [[de]] jolies assiettes, mais j'ai encore besoin [[de]] chaises. Si vous en avez, apportez-les ! Au menu, il y aura [[des]] légumes grillés : mon mari adore [[les]] légumes. Moi, je raffole [[des]] desserts, alors ne soyez pas timides. Venez avec vos enfants : il y aura [[d']]autres petits invités. Un dernier détail : notre chien a peur [[des]] ballons. Merci de laisser [[les]] ballons de vos enfants à la maison. À samedi !",
+        "fr": "Chers collègues, samedi, j'organise une fête dans mon nouveau jardin. J'ai invité [[des]] amis d'enfance, et vous, bien sûr ! J'ai déjà acheté [[des|les]] boissons fraîches et [[de]] jolies assiettes, mais j'ai encore besoin [[de]] chaises. Si vous en avez, apportez-les ! Au menu, il y aura [[des]] légumes grillés : mon mari adore [[les]] légumes. Moi, je raffole [[des]] desserts, alors ne soyez pas timides. Venez avec vos enfants : il y aura [[d']]autres petits invités. Un dernier détail : notre chien a peur [[des]] ballons. Merci de laisser [[les]] ballons de vos enfants à la maison. À samedi !",
         "es": "Queridos compañeros: el sábado organizo una fiesta en mi nuevo jardín. He invitado a amigos de la infancia y, por supuesto, ¡a ustedes! Ya he comprado bebidas frías y platos bonitos, pero todavía necesito sillas. Si tienen, ¡tráiganlas! En el menú habrá verduras a la parrilla: a mi marido le encantan las verduras. A mí me vuelven loca los postres, así que no sean tímidos. Vengan con sus hijos: habrá otros pequeños invitados. Un último detalle: nuestro perro les tiene miedo a los globos. Por favor, dejen los globos de sus hijos en casa. ¡Hasta el sábado!",
         "por_que": [
           "Algunos amigos, sin decir cuáles.",
-          "Más de una. El adjetivo va detrás.",
+          "Más de una, sin precisar. También *les*, si piensas en todas las bebidas de la fiesta.",
           "Adjetivo delante: *de*.",
           "*Avoir besoin de + des* = *de*.",
           "Después de *il y aura*, algo nuevo.",
