@@ -60,7 +60,7 @@
 
 22\. **DU soleil, DE LA musique, DES vacances** - L'article partitif
 
-23\. **Un kilo DE sucre, 200 g de sucre, PAS DE sucre...** - La quantification
+23\. **Un kilo DE sucre, 200 g DE sucre, PAS DE sucre** - La quantification
 
 24\. **Faire DU judo, avoir LA grippe, être fou DE joie...** - Articles : difficultés
 

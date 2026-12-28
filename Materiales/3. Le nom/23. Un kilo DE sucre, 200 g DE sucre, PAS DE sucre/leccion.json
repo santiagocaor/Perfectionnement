@@ -1,0 +1,523 @@
+{
+  "id": "c-06",
+  "subtitulo_es": "La cantidad: cuándo *du, de la, des* se convierten en *de*, y cuándo no cambian",
+  "minutos": 45,
+  "tags": ["quantité", "mesure", "pas de", "quantification", "partitif", "négation", "restriction", "ne que", "beaucoup de", "un peu de", "plus de", "guère", "jamais", "ni ni", "sans", "encore", "pas du tout", "rien du tout", "que de"],
+  "tachados": [
+    { "libro": "sans faire du bruit", "patrones": ["sans faire du"] },
+    { "libro": "sans trouver du repos", "patrones": ["sans trouver du"] },
+    { "libro": "Pas de tout", "patrones": ["pas de tout"] },
+    { "libro": "Rien de tout", "patrones": ["rien de tout"] }
+  ],
+  "intro": [
+    "En la lección 22 viste que el francés pone *du, de la, des* donde el español no pone nada: *je mange du pain*. Ahora llega el paso siguiente: cuando dices **cuánto**, esas formas se reducen a *de*: *un morceau de pain, beaucoup de pain*. Y «nada» también es una cantidad: *pas de pain*.",
+    "El hispanohablante suele fallar en dos sentidos. A veces no pone nada, como en español: «no como pan» → ~~je ne mange pas pain~~. Otras veces, orgulloso de dominar el partitivo, lo deja en todas partes: ~~beaucoup du pain~~. Además, hay negaciones que no expresan cantidad cero, y en ellas *du* se queda: *ce n'est pas du pain*."
+  ],
+  "regla": {
+    "titulo": "Las 5 preguntas que resuelven la duda, y la forma",
+    "puntos": [
+      "**¿Digo solo qué es, o también cuánto hay?** ¿Qué? → *du, de la, de l', des*. ¿Cuánto? → *de*: *du lait*, pero *un verre de lait*.",
+      "**¿La cantidad es cero?** Después de *pas, plus, jamais, guère*, y de *sans* + infinitivo, usa *de*.",
+      "**¿La frase parece negativa, pero no lo es?** *Ne… que* significa «solo»: *du, de la, des* se quedan. Lo mismo con *encore* y con las peticiones amables (*vous n'auriez pas du…*).",
+      "**¿El verbo es *être*?** Identificas algo, no lo mides: *ce n'est pas du sucre*.",
+      "**¿Hay *ni… ni*, o *sans* delante de un nombre?** El nombre va solo, como en español: *ni sel ni poivre, sans sel*.",
+      "**Forma:** *de* pasa a *d'* delante de vocal o *h* muda, y no cambia en plural: *beaucoup d'amis, pas d'huile*."
+    ]
+  },
+  "contraste_raiz": {
+    "texto": "El español mantiene el nombre solo. El francés cambia según la cantidad:",
+    "pares": [
+      { "es": "Bebo leche.", "fr": "Je bois **du** lait." },
+      { "es": "Bebo mucha leche.", "fr": "Je bois beaucoup **de** lait." },
+      { "es": "No bebo leche.", "fr": "Je ne bois pas **de** lait." },
+      { "es": "Solo bebo leche.", "fr": "Je ne bois que **du** lait." },
+      { "es": "No es leche.", "fr": "Ce n'est pas **du** lait." }
+    ]
+  },
+  "tabla": [
+    { "caso": "Sin decir cuánto", "estructura": "du, de la, des", "color": 2, "criterio": "Responde a «¿qué?»", "fr": "J'achète **du** riz et **des** tomates.", "es": "Compro arroz y tomates." },
+    { "caso": "Peso", "estructura": "un kilo de", "color": 1, "criterio": "Responde a «¿cuánto?»", "fr": "Il faut trois cents grammes **de** farine.", "es": "Hacen falta trescientos gramos de harina." },
+    { "caso": "Medida", "estructura": "un litre de", "color": 1, "criterio": "Litros, metros, horas…", "fr": "J'ai mis deux litres **d'**huile dans le moteur.", "es": "Le puse dos litros de aceite al motor." },
+    { "caso": "Envase", "estructura": "un paquet de", "color": 1, "criterio": "El recipiente sirve de medida", "fr": "Prends une boîte **de** sardines.", "es": "Compra una lata de sardinas." },
+    { "caso": "Contenido de un vaso, un plato…", "estructura": "un verre de", "color": 1, "criterio": "La vajilla también mide", "fr": "Tu veux un bol **de** soupe ?", "es": "¿Quieres un tazón de sopa?" },
+    { "caso": "Adverbios de cantidad", "estructura": "beaucoup de", "color": 1, "criterio": "*Beaucoup, peu, un peu, trop, assez, combien…*", "fr": "Tu mets trop **de** sel.", "es": "Pones demasiada sal." },
+    { "caso": "Cantidad cero", "estructura": "ne… pas de", "color": 1, "criterio": "La cantidad es cero", "fr": "Nous n'avons pas **de** jardin.", "es": "No tenemos jardín.", "audio": "ne pas avoir de jardin" },
+    { "caso": "Ya no hay", "estructura": "ne… plus de", "color": 1, "criterio": "Había, y se acabó", "fr": "Il n'y a plus **de** lait.", "es": "Ya no queda leche.", "audio": "il n'y a plus de lait" },
+    { "caso": "Nunca", "estructura": "ne… jamais de", "color": 1, "criterio": "Cero, en todas las ocasiones", "fr": "Elle ne prend jamais **d'**ascenseur.", "es": "Nunca toma el ascensor.", "audio": "ne jamais prendre d'ascenseur" },
+    { "caso": "Casi nada", "estructura": "ne… guère de", "color": 1, "criterio": "«Apenas»; registro culto", "fr": "Nous n'avons guère **de** nouvelles.", "es": "Apenas tenemos noticias.", "audio": "ne guère avoir de nouvelles" },
+    { "caso": "Dos cosas negadas", "estructura": "pas de… ni de", "color": 1, "criterio": "Con *pas*, se repite *de*", "fr": "Je n'ai pas **de** chien ni **de** chat.", "es": "No tengo perro ni gato.", "audio": "pas de chien ni de chat" },
+    { "caso": "Ni una cosa ni la otra", "estructura": "ni… ni", "color": 2, "criterio": "Sin *pas*: nombre sin determinante", "fr": "Je n'ai **ni** chien **ni** chat.", "es": "No tengo ni perro ni gato.", "audio": "ni chien ni chat" },
+    { "caso": "Dos ausencias", "estructura": "sans… ni", "color": 2, "criterio": "Nombre sin determinante", "fr": "Il voyage **sans** valise **ni** sac.", "es": "Viaja sin maleta ni bolso.", "audio": "sans valise ni sac" },
+    { "caso": "*Sans* + infinitivo", "estructura": "sans faire de", "color": 1, "criterio": "La acción se niega: cantidad cero", "fr": "Elle est partie sans laisser **de** message.", "es": "Se fue sin dejar ningún mensaje." },
+    { "caso": "Restricción", "estructura": "ne… que du", "color": 2, "criterio": "«Solo»: no es una negación", "fr": "Il ne lit que **des** romans policiers.", "es": "Solo lee novelas policiacas.", "audio": "ne lire que des romans policiers" },
+    { "caso": "*Que* inicial: «solo»", "estructura": "Que du… !", "color": 2, "criterio": "Al hablar: «aquí solo hay…»", "fr": "Que **des** produits frais !", "es": "¡Solo productos frescos!", "audio": "Que des produits frais !" },
+    { "caso": "*Que* inicial: «cuánto»", "estructura": "Que de… !", "color": 1, "criterio": "Una gran cantidad sorprende", "fr": "Que **de** voitures ce matin !", "es": "¡Cuántos coches esta mañana!", "audio": "Que de voitures !" },
+    { "caso": "El verbo *être*", "estructura": "ce n'est pas du", "color": 2, "criterio": "Se niega qué es, no cuánto hay", "fr": "Ce n'est pas **de la** laine, mais **du** coton.", "es": "No es lana, sino algodón." },
+    { "caso": "Petición amable", "estructura": "vous n'auriez pas du", "color": 2, "criterio": "Forma negativa, pero pides algo", "fr": "Vous n'auriez pas **de l'**aspirine, par hasard ?", "es": "¿No tendría una aspirina, por casualidad?" },
+    { "caso": "*Encore* = «más»", "estructura": "encore du", "color": 2, "criterio": "Otra vez lo mismo, sin decir cuánto", "fr": "Tu veux encore **de la** salade ?", "es": "¿Quieres más ensalada?" },
+    { "caso": "En absoluto", "estructura": "pas du tout", "color": 2, "criterio": "Expresión fija", "fr": "Je ne suis pas fatigué **du tout**.", "es": "No estoy nada cansado." },
+    { "caso": "Nada de nada", "estructura": "rien du tout", "color": 2, "criterio": "Expresión fija", "fr": "Je n'ai **rien** entendu **du tout**.", "es": "No oí nada de nada." },
+    { "caso": "Partes de un grupo", "estructura": "la plupart des", "color": 2, "criterio": "Con *la plupart, la majorité* y *bien*, *des* se queda (lección 21)", "fr": "La plupart **des** clients paient par carte.", "es": "La mayoría de los clientes paga con tarjeta." }
+  ],
+  "modulos": [
+    {
+      "titulo": "¿Qué? vs. ¿Cuánto?",
+      "grupos": [
+        {
+          "idea": "**Partitivo**: respondes a *quoi ?* Dices qué cosa es, sin medirla.",
+          "ejemplos": [
+            { "fr": "– Tu bois quoi ? – **Du** thé.", "es": "–¿Qué bebes? –Té.", "nota": "Solo importa el producto." },
+            { "fr": "Il y a **de la** neige sur la route.", "es": "Hay nieve en la carretera.", "nota": "No se dice cuánta." }
+          ]
+        },
+        {
+          "idea": "**Cantidad + de**: respondes a *combien ?* La medida ocupa el lugar del artículo.",
+          "ejemplos": [
+            { "fr": "– Combien **de** thé ? – Deux tasses **de** thé.", "es": "–¿Cuánto té? –Dos tazas de té.", "nota": "*Combien* también es una palabra de cantidad: lleva *de*." },
+            { "fr": "Il y a trente centimètres **de** neige.", "es": "Hay treinta centímetros de nieve.", "nota": "Una medida exacta." }
+          ]
+        },
+        {
+          "idea": "**Atención**: *quelques* y *plusieurs* van directamente con el nombre, sin *de*.",
+          "ejemplos": [
+            { "fr": "J'ai **quelques** amis à Lyon.", "es": "Tengo algunos amigos en Lyon.", "nota": "Como «algunos» en español. Compáralo con *beaucoup d'amis*. El libro no lo trata aquí." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Ne… pas* vs. *Ne… que*",
+      "grupos": [
+        {
+          "idea": "**Ne… pas de**: cantidad cero.",
+          "ejemplos": [
+            { "fr": "Ma fille ne mange pas **de** pâtes.", "es": "Mi hija no come pasta.", "nota": "Cero pasta." },
+            { "fr": "Je n'ai pas **de** voiture.", "es": "No tengo coche.", "nota": "*Un* y *une* también pasan a *de*: *j'ai une voiture*." }
+          ]
+        },
+        {
+          "idea": "**Ne… que du, de la, des**: «solo». Hay una cantidad, así que el artículo no cambia.",
+          "ejemplos": [
+            { "fr": "Ma fille ne mange que **des** pâtes.", "es": "Mi hija solo come pasta.", "nota": "Come pasta, y nada más." },
+            { "fr": "Je n'ai qu'**une** voiture.", "es": "Solo tengo un coche.", "nota": "*Une* tampoco cambia." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Negar la cantidad vs. Negar la identidad",
+      "grupos": [
+        {
+          "idea": "**Con la mayoría de los verbos**, niegas que haya algo: *de*.",
+          "ejemplos": [
+            { "fr": "Il n'y a pas **de** beurre dans cette recette.", "es": "En esta receta no hay mantequilla.", "nota": "Cantidad cero." }
+          ]
+        },
+        {
+          "idea": "**Con être**, dices que la cosa es otra: el partitivo se queda.",
+          "ejemplos": [
+            { "fr": "Ce n'est pas **du** beurre, c'est de la margarine.", "es": "No es mantequilla, es margarina.", "nota": "Algo hay, pero no es mantequilla." }
+          ]
+        },
+        {
+          "idea": "**Con le, la, les**, nada cambia: ese artículo no expresa cantidad.",
+          "ejemplos": [
+            { "fr": "Je n'aime pas **le** beurre.", "es": "No me gusta la mantequilla.", "nota": "Hablas de la cosa en general, como en *j'aime le beurre*." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Sans* + nombre vs. *Sans* + infinitivo",
+      "grupos": [
+        {
+          "idea": "**Sans + nombre**: el nombre va solo, como en español.",
+          "ejemplos": [
+            { "fr": "Il conduit **sans** permis.", "es": "Conduce sin carné.", "nota": "Ni *de* ni artículo." },
+            { "fr": "Un hiver **sans** neige **ni** pluie.", "es": "Un invierno sin nieve ni lluvia.", "nota": "Con *ni*, tampoco." }
+          ]
+        },
+        {
+          "idea": "**Sans + infinitivo + de + nombre**: el nombre depende de un verbo negado.",
+          "ejemplos": [
+            { "fr": "Il conduit sans avoir **de** permis.", "es": "Conduce sin tener carné.", "nota": "Como en *il n'a pas de permis*." },
+            { "fr": "Elle parle sans faire **de** fautes.", "es": "Habla sin cometer errores.", "nota": "Aquí el español no pone nada, y por eso se olvida *de*." }
+          ]
+        },
+        {
+          "idea": "**Avec**: solo pierde el artículo con una cualidad o una actitud.",
+          "ejemplos": [
+            { "fr": "Elle travaille **avec** passion.", "es": "Trabaja con pasión.", "nota": "Manera de actuar: nombre solo." },
+            { "fr": "Je prends mon café avec **du** lait.", "es": "Tomo el café con leche.", "nota": "Una cosa concreta: partitivo." }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Negación real vs. Petición amable",
+      "grupos": [
+        {
+          "idea": "**Negación real**: informas de que no hay.",
+          "ejemplos": [
+            { "fr": "Je n'ai pas **de** stylo.", "es": "No tengo bolígrafo.", "nota": "Cantidad cero." }
+          ]
+        },
+        {
+          "idea": "**Petición amable**: la frase es negativa solo por cortesía. Esperas un sí.",
+          "ejemplos": [
+            { "fr": "Tu n'aurais pas **un** stylo ?", "es": "¿No tendrías un bolígrafo?", "nota": "Pides uno: *un* se queda." },
+            { "fr": "Vous n'auriez pas **de la** place pour deux personnes ?", "es": "¿No tendría sitio para dos personas?", "nota": "Lo mismo con el partitivo." }
+          ]
+        }
+      ]
+    }
+  ],
+  "pares": [
+    {
+      "titulo": "Nada de dulces vs. Solo dulces",
+      "a": { "fr": "Il ne mange pas **de** bonbons.", "es": "No come caramelos.", "nota": "cantidad cero" },
+      "b": { "fr": "Il ne mange que **des** bonbons.", "es": "Solo come caramelos.", "nota": "restricción: come caramelos y nada más" }
+    },
+    {
+      "titulo": "¡Cuántos turistas! vs. ¡Solo turistas!",
+      "a": { "fr": "Que **de** touristes !", "es": "¡Cuántos turistas!", "nota": "una gran cantidad" },
+      "b": { "fr": "Que **des** touristes !", "es": "¡Solo turistas!", "nota": "no hay nadie más" }
+    },
+    {
+      "titulo": "No hay plata vs. No es plata",
+      "a": { "fr": "Il n'y a pas **d'**argent dans ce bijou.", "es": "En esta joya no hay plata.", "nota": "cantidad cero" },
+      "b": { "fr": "Ce n'est pas **de l'**argent.", "es": "No es plata.", "nota": "es otro metal" }
+    },
+    {
+      "titulo": "Más café vs. Ya no hay café",
+      "a": { "fr": "Je voudrais encore **du** café.", "es": "Quisiera más café.", "nota": "*encore* = otra vez, más" },
+      "b": { "fr": "Je ne voudrais plus **de** café.", "es": "Ya no quisiera más café.", "nota": "*ne… plus* = cantidad cero a partir de ahora" }
+    },
+    {
+      "titulo": "Muchos libros vs. Muchos de esos libros",
+      "a": { "fr": "J'ai lu beaucoup **de** livres.", "es": "He leído muchos libros.", "nota": "libros en general: *de*" },
+      "b": { "fr": "J'ai lu beaucoup **des** livres que tu m'as prêtés.", "es": "He leído muchos de los libros que me prestaste.", "nota": "un grupo conocido: *de + les*. El libro no lo menciona" }
+    },
+    {
+      "titulo": "El contenido vs. El tipo de vaso",
+      "a": { "fr": "un verre **de** vin", "es": "una copa de vino", "nota": "la cantidad que bebes" },
+      "b": { "fr": "un verre **à** vin", "es": "una copa para vino", "nota": "el objeto, aunque esté vacío" }
+    }
+  ],
+  "extra": [
+    { "fr": "Il ne reste plus **de** places pour ce soir.", "es": "Ya no quedan entradas para esta noche.", "nota": "en la taquilla de un teatro" },
+    { "fr": "Nous avons reçu une centaine **de** candidatures.", "es": "Hemos recibido un centenar de solicitudes.", "nota": "en recursos humanos" },
+    { "fr": "Je voudrais une demi-livre **de** beurre, s'il vous plaît.", "es": "Quisiera media libra de mantequilla, por favor.", "nota": "*une livre* = 500 gramos" },
+    { "fr": "Le projet avance sans poser **de** problèmes.", "es": "El proyecto avanza sin dar problemas.", "nota": "en una reunión" },
+    { "fr": "Ça ne me dérange pas **du tout**.", "es": "No me molesta en absoluto.", "nota": "respuesta amable" }
+  ],
+  "alertas": [
+    {
+      "titulo": "Dejar *du* después de *sans faire*",
+      "mal": ["Il est rentré sans faire du bruit."],
+      "bien": "Il est rentré sans faire de bruit.",
+      "es": "Volvió a casa sin hacer ruido.",
+      "por_que": "*Sans* + infinitivo es una negación: la cantidad de ruido es cero."
+    },
+    {
+      "titulo": "Dejar *du* después de *sans trouver*",
+      "mal": ["Elle cherche partout sans trouver du repos."],
+      "bien": "Elle cherche partout sans trouver de repos.",
+      "es": "Busca por todas partes sin encontrar descanso.",
+      "por_que": "La misma razón, con cualquier infinitivo."
+    },
+    {
+      "titulo": "Decir *de* en *pas du tout*",
+      "mal": ["– Tu as froid ? – Pas de tout."],
+      "bien": "– Tu as froid ? – Pas du tout.",
+      "es": "–¿Tienes frío? –Para nada.",
+      "por_que": "Es una expresión fija. No niega una cantidad: refuerza el «no»."
+    },
+    {
+      "titulo": "Decir *de* en *rien du tout*",
+      "mal": ["– Qu'est-ce que tu as dit ? – Rien de tout."],
+      "bien": "– Qu'est-ce que tu as dit ? – Rien du tout.",
+      "es": "–¿Qué has dicho? –Nada de nada.",
+      "por_que": "La misma expresión, ahora con *rien*."
+    },
+    {
+      "titulo": "No poner nada, como en español",
+      "mal": ["Je ne mange pas viande."],
+      "bien": "Je ne mange pas de viande.",
+      "es": "No como carne.",
+      "por_que": "El español deja el nombre solo; el francés necesita *de* después de *pas*."
+    },
+    {
+      "titulo": "Olvidar *de* después de *beaucoup*",
+      "mal": ["Il a beaucoup amis.", "Il a beaucoup des amis."],
+      "bien": "Il a beaucoup d'amis.",
+      "es": "Tiene muchos amigos.",
+      "por_que": "«Mucho» va pegado al nombre; *beaucoup* necesita *de*, sin plural."
+    },
+    {
+      "titulo": "Tratar *ne… que* como una negación",
+      "mal": ["Je ne bois que de thé."],
+      "bien": "Je ne bois que du thé.",
+      "es": "Solo bebo té.",
+      "por_que": "*Ne… que* significa «solo». Bebes té: no es una cantidad cero."
+    },
+    {
+      "titulo": "Usar *de* después de *ce n'est pas*",
+      "mal": ["Ce n'est pas de vin."],
+      "bien": "Ce n'est pas du vin.",
+      "es": "No es vino.",
+      "por_que": "Con *être* se identifica una cosa; no se mide."
+    },
+    {
+      "titulo": "Poner artículo después de *ni… ni*",
+      "mal": ["Il ne mange ni du pain ni du fromage."],
+      "bien": "Il ne mange ni pain ni fromage.",
+      "es": "No come ni pan ni queso.",
+      "por_que": "El nombre va solo, como en español. *Le, la, les* sí se quedan: *je n'aime ni le pain ni le fromage*."
+    },
+    {
+      "titulo": "Usar *de* con los gustos",
+      "mal": ["Je n'aime pas de café."],
+      "bien": "Je n'aime pas le café.",
+      "es": "No me gusta el café.",
+      "por_que": "Solo cambian *un, une, du, de la, des*. *Le, la, les* no expresan cantidad y se quedan."
+    }
+  ],
+  "fonetica": {
+    "titulo": "Alerta fonética: los dos *plus*",
+    "intro": "Se escriben igual, pero significan casi lo contrario. Muchas veces solo la *s* final marca la diferencia, sobre todo al hablar, cuando *ne* desaparece. Pronuncia tú los ejemplos: la voz del navegador no siempre los distingue.",
+    "items": [
+      { "texto": "Il n'y a plus de pain.", "ipa": "[ply də pɛ̃]", "es": "Ya no hay pan.", "nota": "Negación: la *s* no se pronuncia." },
+      { "texto": "Il faut plus de pain.", "ipa": "[plys də pɛ̃]", "es": "Hace falta más pan.", "nota": "Cantidad mayor: la *s* suele pronunciarse, para evitar la duda." },
+      { "texto": "Pas d'argent", "ipa": "[pa daʁʒɑ̃]", "es": "nada de dinero", "nota": "*De* pierde la vocal y se une al nombre." },
+      { "texto": "Beaucoup d'hôtels", "ipa": "[boku dotɛl]", "es": "muchos hoteles", "nota": "La *p* final es muda; la *h* también." }
+    ]
+  },
+  "formulas": [
+    {
+      "emoji": "🥄",
+      "titulo": "Medidas de cocina y de compra",
+      "items": [
+        { "fr": "une tranche de jambon", "es": "una loncha de jamón", "nota": "también de pan o de tarta" },
+        { "fr": "une gousse d'ail", "es": "un diente de ajo", "nota": "no se dice «diente» en francés" },
+        { "fr": "une cuillerée de sucre", "es": "una cucharada de azúcar", "nota": "también *une cuillère de sucre*" },
+        { "fr": "une poignée de noix", "es": "un puñado de nueces", "nota": "lo que cabe en la mano" },
+        { "fr": "une tablette de chocolat", "es": "una tableta de chocolate", "nota": "también *une plaque de chocolat*" }
+      ]
+    },
+    {
+      "emoji": "👥",
+      "titulo": "Cantidades aproximadas",
+      "items": [
+        { "fr": "une foule de questions", "es": "un montón de preguntas", "nota": "*foule* = multitud" },
+        { "fr": "un tas de papiers", "es": "un montón de papeles", "nota": "familiar cuando significa «muchos»" },
+        { "fr": "une vingtaine d'élèves", "es": "unos veinte alumnos", "nota": "*-aine* = más o menos" },
+        { "fr": "des millions d'étoiles", "es": "millones de estrellas", "nota": "igual que en español" }
+      ]
+    },
+    {
+      "emoji": "🚫",
+      "titulo": "*Sans* y *ni… ni*: nombre solo",
+      "items": [
+        { "fr": "sans doute", "es": "probablemente", "nota": "«sin duda» se dice *sans aucun doute*" },
+        { "fr": "sans cesse", "es": "sin parar", "nota": "registro culto" },
+        { "fr": "sans faute", "es": "sin falta", "nota": "*à demain, sans faute !*" },
+        { "fr": "n'avoir ni queue ni tête", "es": "no tener ni pies ni cabeza", "nota": "literalmente, «ni cola ni cabeza»" }
+      ]
+    },
+    {
+      "emoji": "🤝",
+      "titulo": "*Avec* + actitud: nombre solo",
+      "items": [
+        { "fr": "avec plaisir", "es": "con mucho gusto", "nota": "para aceptar una invitación" },
+        { "fr": "avec soin", "es": "con cuidado, con esmero", "nota": "manera de trabajar" },
+        { "fr": "avec un soin extrême", "es": "con un cuidado extremo", "nota": "si añades un detalle, vuelve *un*" }
+      ]
+    }
+  ],
+  "libro": {
+    "pagina": "65",
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "menu_book",
+        "titulo": "Exercice 1 : Luxe",
+        "consigna": "Lee el poema en el libro y ciérralo. ¿Recuerdas las palabras destacadas?",
+        "items": [
+          { "n": "a", "fr": "[[des]] livres", "es": "libros", "por_que": "Se cuentan, pero no se dice cuántos." },
+          { "n": "b", "fr": "[[des]] fruits", "es": "fruta", "por_que": "La misma razón." },
+          { "n": "c", "fr": "[[du]] vin français", "es": "vino francés", "por_que": "Una materia sin medir. *Français* solo indica el tipo." },
+          { "n": "d", "fr": "[[du]] beau temps", "es": "buen tiempo", "por_que": "*Beau temps* funciona como un solo nombre: por eso no se dice *un*." },
+          { "n": "e", "fr": "[[un peu de]] musique", "es": "un poco de música", "por_que": "Es la única cantidad del poema: *de la* se convierte en *de*." }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "scale",
+        "titulo": "Exercice 2 : Du, de la, de l', des ou de ?",
+        "consigna": "Lee las frases en el libro y completa. Donde el libro deja el hueco vacío, elige entre las dos opciones.",
+        "items": [
+          { "n": "1", "fr": "beaucoup [[de]] monde", "es": "mucha gente", "por_que": "Adverbio de cantidad." },
+          { "n": "2", "fr": "une pincée [[de]] sel", "es": "una pizca de sal", "por_que": "Una medida." },
+          { "n": "3", "fr": "il n'y a plus [[de]] pain", "es": "ya no hay pan", "por_que": "Negación: cantidad cero." },
+          { "n": "4", "fr": "ne boire que [[de l']]eau", "es": "beber solo agua", "por_que": "*Ne… que* = «solo»: el partitivo se queda." },
+          { "n": "5", "fr": "le tube [[de]] dentifrice", "es": "el tubo de pasta de dientes", "por_que": "Un envase y su contenido." },
+          { "n": "6", "fr": "il ne reste guère [[de]] temps", "es": "apenas queda tiempo", "por_que": "*Guère* es una negación: casi cero." },
+          { "n": "7", "fr": "encore [[du]] café ?", "es": "¿más café?", "por_que": "*Encore* no mide: el partitivo se queda. Con medida cambia: *encore un peu de café*." },
+          { "n": "8", "fr": "n'avoir que [[des]] problèmes", "es": "no tener más que problemas", "por_que": "Restricción: «solo problemas»." },
+          { "n": "9", "fr": "ne pas manger [[de]] viande", "es": "no comer carne", "por_que": "Negación: cantidad cero." },
+          { "n": "10a", "fr": "c'est [[du]] cheval", "es": "es carne de caballo", "por_que": "Identificas una materia." },
+          { "n": "10b", "fr": "ce n'est pas [[du]] bœuf", "es": "no es carne de vaca", "por_que": "Con *être*, el partitivo se queda en la negación." },
+          { "n": "11", "fr": "agir avec [[sagesse]]", "es": "actuar con sensatez", "por_que": "*Avec* + cualidad: nombre solo. En el libro, el hueco queda vacío.", "opciones": "sagesse / de sagesse" },
+          { "n": "12", "fr": "la plupart [[des]] étudiants", "es": "la mayoría de los estudiantes", "por_que": "*La plupart* siempre lleva *des* con un nombre plural." },
+          { "n": "13", "fr": "bien [[des]] gens", "es": "mucha gente", "por_que": "*Bien* = «muchos»: lleva *des*, al revés que *beaucoup de*." },
+          { "n": "14", "fr": "la majorité [[des]] électeurs", "es": "la mayoría de los votantes", "por_que": "Parte de un grupo concreto: *de + les*." },
+          { "n": "15", "fr": "que [[de]] bruit !", "es": "¡cuánto ruido!", "por_que": "*Que* exclamativo expresa una gran cantidad." },
+          { "n": "16a", "fr": "vous avez [[des]] biscottes ?", "es": "¿tiene pan tostado?", "por_que": "Pregunta afirmativa, sin cantidad." },
+          { "n": "16b", "fr": "sans [[sel]]", "es": "sin sal", "por_que": "*Sans* + nombre: nada delante. En el libro, el hueco queda vacío.", "opciones": "de sel / sel" },
+          { "n": "17", "fr": "ne faire guère [[de]] progrès", "es": "apenas progresar", "por_que": "*Guère*: casi cero." },
+          { "n": "18", "fr": "vous n'auriez pas [[du]] feu ?", "es": "¿no tendría fuego?", "por_que": "Petición amable: no es una negación real." },
+          { "n": "19", "fr": "vivre sans [[espoir]]", "es": "vivir sin esperanza", "por_que": "*Sans* + nombre: nada delante. En el libro, el hueco queda vacío.", "opciones": "espoir / d'espoir" },
+          { "n": "20", "fr": "mais pas [[du]] tout !", "es": "¡claro que no!", "por_que": "Expresión fija: *pas du tout*." },
+          { "n": "21", "fr": "une quantité [[de]] choses", "es": "gran cantidad de cosas", "por_que": "Una palabra de cantidad." },
+          { "n": "22", "fr": "entrer sans faire [[de]] bruit", "es": "entrar sin hacer ruido", "por_que": "*Sans* + infinitivo: negación." },
+          { "n": "23", "fr": "des milliers [[de]] personnes", "es": "miles de personas", "por_que": "*Millier* es un nombre de cantidad." },
+          { "n": "24", "fr": "il ne reste plus que [[des]] pâtes", "es": "ya solo queda pasta", "por_que": "*Plus que* = «ya solo». Manda *que*: es una restricción." }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "favorite",
+        "titulo": "Exercice 3 : Mars et Vénus",
+        "consigna": "Lee el texto en el libro y completa. Haz la elisión cuando sea necesaria.",
+        "items": [
+          { "n": "Elle 1", "fr": "vouloir [[de l']]attention", "es": "querer atención", "por_que": "Una cantidad sin precisar, delante de vocal." },
+          { "n": "Elle 2", "fr": "vouloir [[de la]] compréhension", "es": "querer comprensión", "por_que": "Una actitud concreta: partitivo." },
+          { "n": "Elle 3", "fr": "vouloir [[des]] gestes rassurants", "es": "querer gestos tranquilizadores", "por_que": "Plural, sin decir cuántos." },
+          { "n": "Lui 1", "fr": "vouloir [[de l']]acceptation", "es": "querer aceptación", "por_que": "Partitivo delante de vocal." },
+          { "n": "Lui 2", "fr": "vouloir [[de l']]approbation", "es": "querer aprobación", "por_que": "Partitivo delante de vocal." },
+          { "n": "Lui 3", "fr": "vouloir [[des]] marques d'admiration", "es": "querer muestras de admiración", "por_que": "Plural, sin decir cuántas." },
+          { "n": "a", "fr": "que [[de]] malentendus !", "es": "¡cuántos malentendidos!", "por_que": "*Que* exclamativo: gran cantidad." },
+          { "n": "b", "fr": "que [[de]] souffrances !", "es": "¡cuánto sufrimiento!", "por_que": "La misma estructura." },
+          { "n": "c", "fr": "la plupart [[des]] femmes", "es": "la mayoría de las mujeres", "por_que": "*La plupart* lleva *des*." },
+          { "n": "d", "fr": "n'attendre que [[de l']]écoute", "es": "esperar solo que las escuchen", "por_que": "Restricción: el partitivo se queda." },
+          { "n": "e", "fr": "… et [[des]] gestes d'amour", "es": "… y gestos de amor", "por_que": "Sigue dependiendo de *ne… que*." },
+          { "n": "f", "fr": "ne pas donner [[de]] conseils", "es": "no dar consejos", "por_que": "Negación: cantidad cero." },
+          { "n": "g", "fr": "bien [[des]] hommes", "es": "muchos hombres", "por_que": "*Bien* = «muchos»: lleva *des*." },
+          { "n": "h", "fr": "proposer [[des]] solutions", "es": "proponer soluciones", "por_que": "Frase afirmativa, sin cantidad." },
+          { "n": "i", "fr": "un peu [[d']]attention", "es": "un poco de atención", "por_que": "Cantidad, con elisión. Aunque antes hay *ne… que*, manda *un peu*." },
+          { "n": "j", "fr": "la majorité [[des]] hommes", "es": "la mayoría de los hombres", "por_que": "Parte de un grupo: *de + les*." },
+          { "n": "k", "fr": "un besoin vital [[d']]acceptation", "es": "una necesidad vital de aceptación", "por_que": "*Besoin de*: la preposición *de* absorbe el partitivo." },
+          { "n": "l", "fr": "exprimer [[de l']]admiration", "es": "expresar admiración", "por_que": "Un sentimiento concreto: partitivo." },
+          { "n": "m", "fr": "éprouver [[de la]] gratitude", "es": "sentir gratitud", "por_que": "Con *éprouver*, partitivo (lección 22)." },
+          { "n": "n", "fr": "ressentir [[de la]] tendresse", "es": "sentir ternura", "por_que": "Con *ressentir*, partitivo." },
+          { "n": "o", "fr": "ressentir [[de l']]affection", "es": "sentir afecto", "por_que": "Lo mismo, delante de vocal." },
+          { "n": "p", "fr": "perdre [[de l']]assurance", "es": "perder seguridad en sí mismo", "por_que": "Pierden una parte de su seguridad, no toda." }
+        ]
+      }
+    ]
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "checklist",
+        "titulo": "Exercice 1 : Discrimination binaire simple",
+        "consigna": "Choisissez l'option correcte entre les deux propositions.",
+        "consigna_es": "Elige la opción correcta entre las dos propuestas.",
+        "items": [
+          { "fr": "Pour les crêpes, il me faut un litre [[de]] lait.", "es": "Para las crepes necesito un litro de leche.", "por_que": "Una medida: *du* se convierte en *de*.", "opciones": "du / de" },
+          { "fr": "Il a refermé la porte sans faire [[de]] bruit.", "es": "Cerró la puerta sin hacer ruido.", "por_que": "*Sans* + infinitivo: cantidad cero.", "opciones": "de / du" },
+          { "fr": "– Je vous dérange ? – Pas [[du]] tout, entrez !", "es": "–¿Le molesto? –En absoluto, ¡pase!", "por_que": "Expresión fija.", "opciones": "de / du" },
+          { "fr": "Mon fils ne lit que [[des]] bandes dessinées.", "es": "Mi hijo solo lee cómics.", "por_que": "*Ne… que* = «solo»: el artículo no cambia.", "opciones": "de / des" },
+          { "fr": "Désolée, nous n'avons plus [[de]] tables libres.", "es": "Lo siento, ya no tenemos mesas libres.", "por_que": "Negación con *plus*: cantidad cero.", "opciones": "de / des" },
+          { "fr": "Je prends toujours mon thé sans [[sucre]].", "es": "Siempre tomo el té sin azúcar.", "por_que": "*Sans* + nombre: nada delante.", "opciones": "de sucre / sucre" },
+          { "fr": "Ce sac n'est pas cher : ce n'est pas [[du]] cuir.", "es": "Este bolso no es caro: no es cuero.", "por_que": "Con *être* se identifica la materia.", "opciones": "du / de" },
+          { "fr": "Avant de dormir, elle ne boit ni [[thé]] ni café.", "es": "Antes de dormir no bebe ni té ni café.", "por_que": "*Ni… ni*: nombre sin determinante.", "opciones": "du thé / thé" },
+          { "fr": "Il a beaucoup [[d']]humour : on rit tout le temps avec lui.", "es": "Tiene mucho sentido del humor: con él nos reímos todo el tiempo.", "por_que": "*Beaucoup de*, con elisión: la *h* es muda.", "opciones": "de l' / d'" },
+          { "fr": "Pardon, vous n'auriez pas [[de la]] monnaie, s'il vous plaît ?", "es": "Perdone, ¿no tendría cambio, por favor?", "por_que": "Petición amable: el partitivo se queda.", "opciones": "de la / de" },
+          { "fr": "Ma sœur n'aime pas [[le]] fromage.", "es": "A mi hermana no le gusta el queso.", "por_que": "Un gusto: *le* no cambia en la negación.", "opciones": "de / le" },
+          { "fr": "Que [[de]] monde sur cette plage ! On ne peut plus avancer.", "es": "¡Cuánta gente en esta playa! Ya no se puede avanzar.", "por_que": "*Que* exclamativo: gran cantidad.", "opciones": "du / de" },
+          { "fr": "La plupart [[des]] magasins ferment à dix-neuf heures.", "es": "La mayoría de las tiendas cierra a las siete de la tarde.", "por_que": "*La plupart* lleva *des*.", "opciones": "de / des" },
+          { "fr": "– Qu'est-ce que tu as acheté ? – Rien [[du]] tout.", "es": "–¿Qué has comprado? –Nada de nada.", "por_que": "Expresión fija.", "opciones": "du / de" }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "edit",
+        "titulo": "Exercice 2 : Quelle quantité ?",
+        "consigna": "Complétez avec : **du, de la, de l', des, de, d'**.",
+        "consigna_es": "Completa con las palabras propuestas. Algunas se usan varias veces.",
+        "items": [
+          { "fr": "Ajoutez une cuillère [[de]] miel et mélangez.", "es": "Añada una cucharada de miel y mezcle.", "por_que": "Una medida." },
+          { "fr": "Je n'ai jamais [[de]] chance au jeu.", "es": "Nunca tengo suerte en el juego.", "por_que": "Negación con *jamais*." },
+          { "fr": "Cette bague est jaune, mais ce n'est pas [[de l']]or.", "es": "Este anillo es amarillo, pero no es oro.", "por_que": "Con *être*, el partitivo se queda." },
+          { "fr": "Dans le frigo, il n'y a que [[de la]] moutarde !", "es": "¡En el frigorífico solo hay mostaza!", "por_que": "*Ne… que* = «solo»: hay mostaza." },
+          { "fr": "Bien [[des]] parents s'inquiètent sans raison.", "es": "Muchos padres se preocupan sin motivo.", "por_que": "*Bien* = «muchos»: lleva *des*." },
+          { "fr": "Il a déménagé sans laisser [[d']]adresse.", "es": "Se mudó sin dejar ninguna dirección.", "por_que": "*Sans* + infinitivo, con elisión." },
+          { "fr": "Votre tarte est délicieuse ! Je peux avoir encore [[de la]] crème ?", "es": "¡Su tarta está deliciosa! ¿Puedo tomar más crema?", "por_que": "*Encore* = «más»: el partitivo se queda." },
+          { "fr": "Combien [[d']]heures dormez-vous par nuit ?", "es": "¿Cuántas horas duerme por noche?", "por_que": "*Combien de*, con elisión: la *h* es muda." },
+          { "fr": "Que [[d']]eau ! La rivière a monté de deux mètres.", "es": "¡Cuánta agua! El río ha subido dos metros.", "por_que": "*Que* exclamativo: gran cantidad." },
+          { "fr": "Le médecin n'a guère [[de]] temps pour chaque patient.", "es": "El médico apenas tiene tiempo para cada paciente.", "por_que": "*Guère*: casi cero." },
+          { "fr": "Des dizaines [[de]] touristes attendent devant le musée.", "es": "Decenas de turistas esperan delante del museo.", "por_que": "*Dizaine* es un nombre de cantidad." },
+          { "fr": "Pas de café pour moi, merci : je ne bois que [[du]] thé.", "es": "Para mí café no, gracias: solo bebo té.", "por_que": "Restricción: bebes té." },
+          { "fr": "Il me reste assez [[d']]argent pour prendre un taxi.", "es": "Me queda suficiente dinero para tomar un taxi.", "por_que": "*Assez de*, con elisión." },
+          { "fr": "Excusez-moi, vous n'auriez pas [[des]] ciseaux, par hasard ?", "es": "Disculpe, ¿no tendría unas tijeras, por casualidad?", "por_que": "Petición amable: *des* se queda." }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "shopping_cart",
+        "titulo": "Exercice 3 : La liste de courses",
+        "consigna": "Complétez le message avec : **du, de la, de l', des, de, d'**. Certains mots servent plusieurs fois.",
+        "consigna_es": "Completa el mensaje con las palabras propuestas. Algunas se usan varias veces.",
+        "fr": "Salut Inès ! Je prépare une grande soupe pour ce soir, mais il me manque plusieurs choses. Peux-tu acheter un kilo [[de]] carottes, une bouteille [[d']]huile et [[du]] pain ? Malik est végétarien, alors ne prends pas [[de]] viande. Moi, je ne bois que [[de l']]eau, mais les autres aimeraient sûrement un peu [[de]] cidre. Et si tu vois un pot blanc sur la table, n'y touche pas : ce n'est pas [[de la]] crème, c'est de la colle ! La plupart [[des]] voisins viennent, et je n'ai pas assez [[de]] chaises : apporte les tiennes. Si tu n'as plus [[d']]argent, je te rembourserai tout de suite. Dernière chose : entre sans faire [[de]] bruit, le bébé dort. Merci !",
+        "es": "¡Hola, Inès! Estoy preparando una sopa grande para esta noche, pero me faltan varias cosas. ¿Puedes comprar un kilo de zanahorias, una botella de aceite y pan? Malik es vegetariano, así que no compres carne. Yo solo bebo agua, pero a los demás seguramente les gustaría un poco de sidra. Y si ves un bote blanco en la mesa, no lo toques: no es crema, ¡es pegamento! Viene la mayoría de los vecinos y no tengo suficientes sillas: trae las tuyas. Si ya no te queda dinero, te lo devolveré enseguida. Una última cosa: entra sin hacer ruido, el bebé está durmiendo. ¡Gracias!",
+        "por_que": [
+          "Un peso.",
+          "Un envase que mide, con elisión.",
+          "Pan, sin decir cuánto: partitivo.",
+          "Negación: cantidad cero.",
+          "*Ne… que* = «solo»: el partitivo se queda.",
+          "*Un peu de*: cantidad.",
+          "Con *être* se identifica la cosa.",
+          "*La plupart* lleva *des*.",
+          "*Assez de*: cantidad. *Pas* no cambia nada aquí.",
+          "Negación con *plus*, con elisión.",
+          "*Sans* + infinitivo: negación."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "nightlight",
+        "titulo": "Exercice 4 : Le visiteur de minuit",
+        "consigna": "Complétez avec : **bruit, du bruit, de bruit, du café, de café, de l'argent, d'argent, des amis, d'amis, du tout**.",
+        "consigna_es": "Completa el relato con las palabras propuestas. Cada una se usa una sola vez.",
+        "fr": "Il est minuit et Rosa va fermer son petit restaurant. Elle ouvre la caisse : il n'y a presque plus [[d'argent]], à peine vingt euros. Soudain, elle entend [[du bruit]] dans la cuisine. A-t-elle peur ? Pas [[du tout]] ! Elle enlève ses chaussures et traverse la salle sans faire [[de bruit]]. Devant le frigo, un vieil homme en pyjama mange une part de tarte. « Excusez-moi, dit-il, j'habite au-dessus. Depuis la mort de ma femme, je dors mal, et je n'ai guère [[d'amis]] à qui parler. La porte était ouverte… Vous n'auriez pas [[du café]], s'il vous plaît ? » Rosa sourit : « La machine est vide, je n'ai plus [[de café]]. Mais je peux vous faire une tisane. » Ils parlent jusqu'à deux heures du matin, puis l'homme remonte chez lui sans [[bruit]], comme un chat. Le lendemain, Rosa trouve une enveloppe sous la porte. Ce n'est pas une facture : c'est [[de l'argent]], avec trois mots, « Pour la tarte ». Depuis, le vieil homme dîne là tous les jeudis. « Ici, dit-il, il n'y a pas de clients. Il n'y a que [[des amis]]. »",
+        "es": "Es medianoche y Rosa va a cerrar su pequeño restaurante. Abre la caja: ya casi no queda dinero, apenas veinte euros. De pronto oye ruido en la cocina. ¿Tiene miedo? ¡En absoluto! Se quita los zapatos y cruza la sala sin hacer ruido. Delante del frigorífico, un anciano en pijama se come un trozo de tarta. «Disculpe –dice–, vivo arriba. Desde que murió mi mujer duermo mal, y apenas tengo amigos con quienes hablar. La puerta estaba abierta… ¿No tendría café, por favor?» Rosa sonríe: «La máquina está vacía, ya no me queda café. Pero puedo prepararle una infusión». Hablan hasta las dos de la madrugada; luego el hombre sube a su casa sin ruido, como un gato. Al día siguiente, Rosa encuentra un sobre debajo de la puerta. No es una factura: es dinero, con tres palabras, «Por la tarta». Desde entonces, el anciano cena allí todos los jueves. «Aquí –dice– no hay clientes. Solo hay amigos».",
+        "por_que": [
+          "Negación con *plus*: casi cero.",
+          "Ruido real, sin decir cuánto: partitivo.",
+          "Expresión fija: *pas du tout*.",
+          "*Sans* + infinitivo: *de*.",
+          "*Guère* es una negación: *de*, con elisión.",
+          "Petición amable: el partitivo se queda.",
+          "Negación real: cantidad cero.",
+          "*Sans* + nombre: nada delante.",
+          "Con *c'est* se identifica lo que hay en el sobre.",
+          "*Ne… que* = «solo»: *des* se queda."
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "draw",
+        "titulo": "Exercice 5 : Ce que je mange, ce que je ne mange pas",
+        "fr": "Décrivez vos habitudes alimentaires : ce que vous achetez et en quelle quantité, ce que vous ne mangez pas ou plus, et ce que vous prenez seulement à certains moments (ne… que). Employez aussi sans et ni… ni.",
+        "es": "Describa sus hábitos alimentarios: lo que compra y en qué cantidad, lo que no come o ya no come, y lo que toma solo en ciertos momentos (ne… que). Use también sans y ni… ni.",
+        "ayuda": "Rédigez ici votre texte (un kilo de, beaucoup de, pas de, plus de, ne… que, sans, ni… ni)...",
+        "modelo_fr": "Le samedi, j'achète deux kilos **de** fruits, une douzaine **d'**œufs et beaucoup **de** légumes. Je ne mange plus **de** viande depuis un an, mais je prends **du** poisson une fois par semaine. À midi, je ne bois que **de l'**eau. Le soir, un bol **de** soupe et un morceau **de** pain me suffisent. Je ne mets **ni** beurre **ni** crème dans mes plats, et je bois mon café **sans** sucre. Est-ce que je suis au régime ? Pas **du tout** ! Le dimanche, je mange **du** gâteau, sans faire **d'**excès. La plupart **des** gens mangent trop vite ; moi, je prends mon temps.",
+        "modelo_es": "Los sábados compro dos kilos de fruta, una docena de huevos y muchas verduras. Ya no como carne desde hace un año, pero tomo pescado una vez por semana. A mediodía solo bebo agua. Por la noche me bastan un tazón de sopa y un trozo de pan. No pongo ni mantequilla ni crema en mis platos, y bebo el café sin azúcar. ¿Estoy a dieta? ¡Para nada! Los domingos como tarta, sin cometer excesos. La mayoría de la gente come demasiado rápido; yo me tomo mi tiempo."
+      }
+    ]
+  }
+}
