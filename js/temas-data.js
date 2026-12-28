@@ -340,11 +340,11 @@ const COURS_DATA = {
           id: "c-rec-3",
           num: "✦",
           title: "Récréation n° 3 & Sondage-test n° 3",
-          subtitle: "Validation des connaissances sur le nom",
+          subtitle: "Exercices de consolidation et auto-évaluation",
           page: "80/82",
-          status: "review",
-          url: "Clases/rec-03-le-nom.html",
-          tags: ["test", "nom"]
+          status: "ready",
+          url: "Clases/c-le-nom/recreation-et-test-3/recreation-et-test-3.html",
+          tags: ["test", "nom", "bilan", "expressions", "articles", "genre", "synonymes", "étymologie", "cherchez la femme", "ordinateur"]
         }
       ]
     },

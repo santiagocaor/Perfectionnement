@@ -15,4 +15,4 @@ Leçons interactives sur les articles, nominalisations, quantification et adject
 | **26** | **HAUSSE de la température, BAISSE des prix** | [`26-hausse-de-la-temperature-baisse-des-prix.html`](26-hausse-de-la-temperature-baisse-des-prix/26-hausse-de-la-temperature-baisse-des-prix.html) | — | ✅ Prêt |
 | **27** | **LES YEUX NOIRS, DES YEUX MAGNIFIQUES** | [`27-les-yeux-noirs-des-yeux-magnifiques.html`](27-les-yeux-noirs-des-yeux-magnifiques/27-les-yeux-noirs-des-yeux-magnifiques.html) | — | ✅ Prêt |
 | **28** | **Un PETIT commerçant, un commerçant PETIT** | [`28-un-petit-commercant-un-commercant-petit.html`](28-un-petit-commercant-un-commercant-petit/28-un-petit-commercant-un-commercant-petit.html) | — | ✅ Prêt |
-| **✦** | Récréation n° 3 & Sondage-test n° 3 | *À venir* | — | ⏳ Planifié |
+| **✦** | **Récréation n° 3 & Sondage-test n° 3** | [`recreation-et-test-3.html`](recreation-et-test-3/recreation-et-test-3.html) | — | ✅ Prêt |
