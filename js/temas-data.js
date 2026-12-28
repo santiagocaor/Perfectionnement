@@ -142,9 +142,9 @@ const COURS_DATA = {
           title: "À midi, LE matin, DU lundi AU jeudi",
           subtitle: "L'heure, le moment, l'intervalle",
           page: "34",
-          status: "planned",
-          url: "Clases/b02-heure-moment-intervalle.html",
-          tags: ["temps", "heure", "matin", "intervalle"]
+          status: "ready",
+          url: "Clases/b-le-moment/11-a-midi-le-matin-du-lundi-au-jeudi/11-a-midi-le-matin-du-lundi-au-jeudi.html",
+          tags: ["temps", "heure", "matin", "intervalle", "midi", "minuit", "matinée", "soir", "soirée", "après-midi", "avance", "retard", "en ce moment", "même temps", "de à", "du au", "à partir de", "jusqu'à", "jours de la semaine"]
         },
         {
           id: "b-03",
