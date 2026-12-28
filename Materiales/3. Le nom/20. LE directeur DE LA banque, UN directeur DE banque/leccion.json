@@ -1,0 +1,1369 @@
+{
+  "id": "c-03",
+  "subtitulo_es": "Con artículo o sin artículo después de *de*: alguien concreto (*le directeur de la banque*) o un tipo (*un directeur de banque*)",
+  "minutos": 45,
+  "tags": [
+    "complément du nom",
+    "de",
+    "du",
+    "de la",
+    "de l'",
+    "des",
+    "article défini",
+    "article contracté",
+    "nom composé",
+    "appartenance",
+    "catégorie",
+    "valeur générique",
+    "valeur particulière",
+    "sortie de secours",
+    "robe de mariée"
+  ],
+  "tachados": [],
+  "intro": [
+    "El español también distingue «el perro del pastor» y «un perro de pastor». Esa intuición te ayuda, pero no basta. El primer tropiezo es la forma: el español solo contrae «del», mientras que el francés tiene *du* y también *des*.",
+    "El segundo es más traicionero: en muchas expresiones, las dos lenguas no coinciden. Decimos «a principios de verano» o «el ministro de Justicia», sin artículo, pero en francés es *au début de l'été* y *le ministre de la Justice*. Traducir palabra por palabra lleva al error."
+  ],
+  "regla": {
+    "titulo": "Las 3 preguntas que resuelven la duda",
+    "puntos": [
+      "**¿Son dos cosas o una sola idea?** Dos cosas distintas, y la segunda es concreta: *de* + artículo (*le chien du berger*). Una sola idea, casi un nombre compuesto: *de* sin artículo (*un chien de berger*).",
+      "**¿A qué pregunta responde?** «¿De quién?, ¿de cuál?»: con artículo. «¿De qué tipo?»: sin artículo.",
+      "**¿Hablo de cualquiera, en general?** Puedes decir *un chien de berger*, *le chien de berger* o *le chien d'un berger*: los tres sirven para generalizar."
+    ]
+  },
+  "contraste_raiz": {
+    "texto": "A veces las dos lenguas coinciden, y a veces no:",
+    "pares": [
+      {
+        "es": "El perro del pastor duerme.",
+        "fr": "Le chien **du** berger dort."
+      },
+      {
+        "es": "Es un perro de pastor.",
+        "fr": "C'est un chien **de** berger."
+      },
+      {
+        "es": "Los juguetes de los niños",
+        "fr": "Les jouets **des** enfants"
+      },
+      {
+        "es": "A principios de verano",
+        "fr": "Au début **de l'**été"
+      },
+      {
+        "es": "El ministro de Justicia",
+        "fr": "Le ministre **de la** Justice"
+      }
+    ]
+  },
+  "tabla": [
+    {
+      "caso": "Pertenencia, femenino",
+      "estructura": "de la",
+      "color": 1,
+      "criterio": "El segundo nombre es concreto: su dueña, su lugar",
+      "fr": "Voici le bureau **de la** directrice.",
+      "es": "Este es el despacho de la directora."
+    },
+    {
+      "caso": "Pertenencia, masculino",
+      "estructura": "du",
+      "color": 1,
+      "criterio": "*De + le* se contraen siempre",
+      "fr": "Le vélo **du** facteur est jaune.",
+      "es": "La bicicleta del cartero es amarilla."
+    },
+    {
+      "caso": "Pertenencia, plural",
+      "estructura": "des",
+      "color": 1,
+      "criterio": "*De + les* se contraen siempre",
+      "fr": "Les valises **des** touristes sont perdues.",
+      "es": "Las maletas de los turistas se han perdido."
+    },
+    {
+      "caso": "Pertenencia, delante de vocal",
+      "estructura": "de l'",
+      "color": 1,
+      "criterio": "Con vocal o *h* muda, masculino o femenino",
+      "fr": "Le gardien **de l'**immeuble est malade.",
+      "es": "El portero del edificio está enfermo."
+    },
+    {
+      "caso": "Función, oficio",
+      "estructura": "un … de",
+      "color": 2,
+      "criterio": "El segundo nombre dice de qué tipo es el primero",
+      "fr": "J'ai parlé à un chef **de** gare.",
+      "es": "Hablé con un jefe de estación."
+    },
+    {
+      "caso": "Tipo, delante de vocal",
+      "estructura": "un … d'",
+      "color": 2,
+      "criterio": "*De* pasa a *d'*",
+      "fr": "Elle est professeure **d'**anglais.",
+      "es": "Es profesora de inglés."
+    },
+    {
+      "caso": "Tipo, en plural",
+      "estructura": "des … de",
+      "color": 2,
+      "criterio": "Tampoco hay artículo delante del segundo nombre",
+      "fr": "J'ai acheté des gants **de** boxe.",
+      "es": "Compré unos guantes de boxeo."
+    },
+    {
+      "caso": "Materia",
+      "estructura": "une … de",
+      "color": 2,
+      "criterio": "De qué está hecho",
+      "fr": "Il porte une écharpe **de** laine.",
+      "es": "Lleva una bufanda de lana."
+    },
+    {
+      "caso": "Contenido",
+      "estructura": "une … de",
+      "color": 2,
+      "criterio": "Qué hay dentro",
+      "fr": "Je prends une tasse **de** thé.",
+      "es": "Tomo una taza de té."
+    },
+    {
+      "caso": "Un tipo, pero un objeto conocido",
+      "estructura": "le … de",
+      "color": 2,
+      "criterio": "El primer artículo identifica el objeto. El segundo nombre sigue indicando el tipo",
+      "fr": "Où est la carte **de** visite du plombier ?",
+      "es": "¿Dónde está la tarjeta de visita del fontanero?"
+    },
+    {
+      "caso": "En general, con *un, une*",
+      "estructura": "un … de",
+      "color": 2,
+      "criterio": "*Un* = todos los de ese tipo",
+      "fr": "Un chauffeur **de** bus se lève tôt.",
+      "es": "Un conductor de autobús se levanta temprano."
+    },
+    {
+      "caso": "En general, con *le, la*",
+      "estructura": "le … de",
+      "color": 2,
+      "criterio": "*Le* = todos los de ese tipo",
+      "fr": "Le chien **de** berger a besoin d'espace.",
+      "es": "El perro pastor necesita espacio."
+    },
+    {
+      "caso": "En general, con dos nombres",
+      "estructura": "le … d'un",
+      "color": 2,
+      "criterio": "Primer nombre con *le, la*; segundo con *un, une*",
+      "fr": "Le maire **d'une** grande ville dort peu.",
+      "es": "El alcalde de una gran ciudad duerme poco."
+    }
+  ],
+  "modulos": [
+    {
+      "titulo": "¿De quién? vs. ¿De qué tipo?",
+      "grupos": [
+        {
+          "idea": "**Con artículo**: dos personas o cosas concretas.",
+          "ejemplos": [
+            {
+              "fr": "Le gardien **du** musée nous a ouvert la porte.",
+              "es": "El guardia del museo nos abrió la puerta.",
+              "nota": "Un museo preciso, y su guardia."
+            },
+            {
+              "fr": "J'ai retrouvé le sac **de la** cliente.",
+              "es": "He encontrado el bolso de la clienta.",
+              "nota": "Es *son sac*: puedes decir «su»."
+            }
+          ]
+        },
+        {
+          "idea": "**Sin artículo**: una sola idea.",
+          "ejemplos": [
+            {
+              "fr": "Il a trouvé un poste de gardien **de** musée.",
+              "es": "Consiguió un puesto de guardia de museo.",
+              "nota": "Un oficio. Ningún museo en particular."
+            },
+            {
+              "fr": "J'ai acheté un sac **de** sport.",
+              "es": "Compré una bolsa de deporte.",
+              "nota": "El segundo nombre funciona como un adjetivo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Pertenece vs. Describe",
+      "grupos": [
+        {
+          "idea": "**Pertenece**: el segundo nombre existe por sí mismo.",
+          "ejemplos": [
+            {
+              "fr": "La chambre **des** jumelles est en désordre.",
+              "es": "El cuarto de las gemelas está desordenado.",
+              "nota": "Es *leur chambre*."
+            }
+          ]
+        },
+        {
+          "idea": "**Describe**: el segundo nombre solo da una característica.",
+          "ejemplos": [
+            {
+              "fr": "Nous avons réservé une chambre **d'**hôtel.",
+              "es": "Reservamos una habitación de hotel.",
+              "nota": "No se habla de ningún hotel concreto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "El tipo de objeto vs. Su dueño",
+      "grupos": [
+        {
+          "idea": "Primero va el **tipo**, sin artículo.",
+          "ejemplos": [
+            {
+              "fr": "Le permis **de** conduire de Léa a expiré.",
+              "es": "El permiso de conducir de Léa ha caducado.",
+              "nota": "*De* también puede ir seguido de un verbo."
+            }
+          ]
+        },
+        {
+          "idea": "Después va el **dueño**, con artículo si es un nombre común.",
+          "ejemplos": [
+            {
+              "fr": "La carte **d'**identité **du** témoin a disparu.",
+              "es": "El documento de identidad del testigo ha desaparecido.",
+              "nota": "*Carte d'identité*: el tipo. *Du témoin*: el dueño."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Un ejemplo vs. Toda la categoría",
+      "grupos": [
+        {
+          "idea": "**Un caso concreto**: *le … de la*, *le … du*.",
+          "ejemplos": [
+            {
+              "fr": "Le capitaine **du** bateau est norvégien.",
+              "es": "El capitán del barco es noruego.",
+              "nota": "Ese barco, ese capitán."
+            }
+          ]
+        },
+        {
+          "idea": "**Toda la categoría**: *un … de*, *le … de* o *le … d'un*.",
+          "ejemplos": [
+            {
+              "fr": "Un capitaine **de** bateau connaît la météo.",
+              "es": "Un capitán de barco entiende de meteorología.",
+              "nota": "Todos los capitanes."
+            },
+            {
+              "fr": "Le capitaine **d'un** bateau est responsable des passagers.",
+              "es": "El capitán de un barco es responsable de los pasajeros.",
+              "nota": "También todos: cualquier barco, su capitán."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "El único vs. Uno de varios",
+      "grupos": [
+        {
+          "idea": "*Le* + nombre + *de la*: el único, o el que ya conocemos.",
+          "ejemplos": [
+            {
+              "fr": "**La** directrice de l'école m'a appelé.",
+              "es": "La directora de la escuela me llamó.",
+              "nota": "Solo hay una."
+            }
+          ]
+        },
+        {
+          "idea": "*Un* + nombre + *de la*: uno entre varios. El lugar sigue siendo concreto.",
+          "ejemplos": [
+            {
+              "fr": "**Une** élève de l'école m'a appelé.",
+              "es": "Una alumna de la escuela me llamó.",
+              "nota": "Lo que decide es el segundo nombre: esa escuela."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Francés con artículo vs. Español sin artículo",
+      "grupos": [
+        {
+          "idea": "**Momentos**: *le début, la fin, l'arrivée* de algo concreto.",
+          "ejemplos": [
+            {
+              "fr": "Nous déménageons à la fin **de l'**année.",
+              "es": "Nos mudamos a fin de año.",
+              "nota": "También existe *en fin d'année*, sin artículo."
+            }
+          ]
+        },
+        {
+          "idea": "**Instituciones y mundo laboral**.",
+          "ejemplos": [
+            {
+              "fr": "Le marché **du** travail évolue vite.",
+              "es": "El mercado de trabajo cambia rápido.",
+              "nota": "Pero *un permis de travail*: es un tipo de permiso."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pares": [
+    {
+      "titulo": "Su perro vs. Una raza",
+      "a": {
+        "fr": "C'est le chien **du** berger.",
+        "es": "Es el perro del pastor.",
+        "nota": "tiene dueño"
+      },
+      "b": {
+        "fr": "C'est un chien **de** berger.",
+        "es": "Es un perro pastor.",
+        "nota": "quizá viva en un piso"
+      }
+    },
+    {
+      "titulo": "La novia vs. El vestido",
+      "a": {
+        "fr": "La robe **de la** mariée est verte.",
+        "es": "El vestido de la novia es verde.",
+        "nota": "el que lleva ella, sea como sea"
+      },
+      "b": {
+        "fr": "La robe **de** mariée est en vitrine.",
+        "es": "El vestido de novia está en el escaparate.",
+        "nota": "un tipo de vestido, sin novia"
+      }
+    },
+    {
+      "titulo": "Una familia vs. Un apellido",
+      "a": {
+        "fr": "Le nom **de la** famille est sur la porte.",
+        "es": "El nombre de la familia está en la puerta.",
+        "nota": "una familia concreta"
+      },
+      "b": {
+        "fr": "Quel est votre nom **de** famille ?",
+        "es": "¿Cuál es su apellido?",
+        "nota": "una sola idea: *nom de famille*"
+      }
+    },
+    {
+      "titulo": "El día vs. Un tipo de día",
+      "a": {
+        "fr": "Il pleuvait le jour **du** marché.",
+        "es": "Llovía el día del mercado.",
+        "nota": "un día preciso"
+      },
+      "b": {
+        "fr": "Je me lève tôt les jours **de** marché.",
+        "es": "Los días de mercado me levanto temprano.",
+        "nota": "un tipo de día que se repite"
+      }
+    }
+  ],
+  "extra": [
+    {
+      "fr": "Le service **des** ressources humaines est fermé.",
+      "es": "El departamento de recursos humanos está cerrado.",
+      "nota": "en el trabajo: aquí, *des* en francés"
+    },
+    {
+      "fr": "Je vous envoie le compte rendu **de la** réunion.",
+      "es": "Le envío el acta de la reunión.",
+      "nota": "correo: una reunión concreta"
+    },
+    {
+      "fr": "Avez-vous une pièce **d'**identité ?",
+      "es": "¿Tiene un documento de identidad?",
+      "nota": "en un mostrador"
+    },
+    {
+      "fr": "Quel est le plat **du** jour ?",
+      "es": "¿Cuál es el plato del día?",
+      "nota": "en el restaurante"
+    }
+  ],
+  "alertas": [
+    {
+      "titulo": "Olvidar *du*",
+      "mal": [
+        "C'est la voiture de le voisin."
+      ],
+      "bien": "C'est la voiture du voisin.",
+      "es": "Es el coche del vecino.",
+      "por_que": "*De + le* = *du*, siempre."
+    },
+    {
+      "titulo": "Olvidar *des*",
+      "mal": [
+        "Ce sont les cahiers de les élèves."
+      ],
+      "bien": "Ce sont les cahiers des élèves.",
+      "es": "Son los cuadernos de los alumnos.",
+      "por_que": "El español no contrae «de los». El francés sí: *de + les* = *des*."
+    },
+    {
+      "titulo": "Contraer delante de vocal",
+      "mal": [
+        "Voici la clé du appartement."
+      ],
+      "bien": "Voici la clé de l'appartement.",
+      "es": "Esta es la llave del apartamento.",
+      "por_que": "Delante de vocal, *le* es *l'*, y no se contrae: *de l'*."
+    },
+    {
+      "titulo": "Poner artículo cuando es un tipo",
+      "mal": [
+        "Où est la sortie du secours ?"
+      ],
+      "bien": "Où est la sortie de secours ?",
+      "es": "¿Dónde está la salida de emergencia?",
+      "por_que": "*Sortie de secours* es una sola idea. *La* identifica la salida; *secours* sigue sin artículo."
+    },
+    {
+      "titulo": "Quitar el artículo como en «a principios de verano»",
+      "mal": [
+        "Il arrive au début d'été."
+      ],
+      "bien": "Il arrive au début de l'été.",
+      "es": "Llega a principios de verano.",
+      "por_que": "Con *le début*, el verano es un periodo concreto: *de l'été*."
+    },
+    {
+      "titulo": "Quitar el artículo en los ministerios",
+      "mal": [
+        "Le ministre de Justice a parlé."
+      ],
+      "bien": "Le ministre de la Justice a parlé.",
+      "es": "El ministro de Justicia ha hablado.",
+      "por_que": "En francés, el nombre del ministerio lleva artículo: *de la Santé, de l'Intérieur*."
+    },
+    {
+      "titulo": "Decir «sentido de humor»",
+      "mal": [
+        "Elle a le sens d'humour."
+      ],
+      "bien": "Elle a le sens de l'humour.",
+      "es": "Tiene sentido del humor.",
+      "por_que": "Aquí el español ayuda: «del humor», *de l'humour*."
+    },
+    {
+      "titulo": "Traducir todos los «de» por *de*",
+      "mal": [
+        "J'ai oublié ma brosse de dents."
+      ],
+      "bien": "J'ai oublié ma brosse à dents.",
+      "es": "Olvidé el cepillo de dientes.",
+      "por_que": "Cuando el segundo nombre dice para qué sirve el objeto, el francés suele usar *à*: *une tasse à café*. No es una regla absoluta: *une robe de soirée*."
+    }
+  ],
+  "fonetica": {
+    "titulo": "Alerta fonética: *de*, *du*, *d'*, *de l'*",
+    "intro": "Una sola vocal decide si hablas de un tipo o de alguien concreto.",
+    "items": [
+      {
+        "texto": "Un chien de berger",
+        "ipa": "[œ̃ ʃjɛ̃ də bɛʁʒe]",
+        "es": "un perro pastor",
+        "nota": "*De*: vocal breve y relajada. Al hablar deprisa casi desaparece."
+      },
+      {
+        "texto": "Le chien du berger",
+        "ipa": "[lə ʃjɛ̃ dy bɛʁʒe]",
+        "es": "el perro del pastor",
+        "nota": "*Du*: di «i» con los labios en posición de «u»."
+      },
+      {
+        "texto": "L'heure d'été",
+        "ipa": "[lœʁ dete]",
+        "es": "la hora de verano",
+        "nota": "*D'* se pega a la palabra siguiente."
+      },
+      {
+        "texto": "Le début de l'été",
+        "ipa": "[lə deby də lete]",
+        "es": "el principio del verano",
+        "nota": "Se oye la *l* del artículo."
+      },
+      {
+        "texto": "Les jouets des enfants",
+        "ipa": "[le ʒwɛ de‿zɑ̃fɑ̃]",
+        "es": "los juguetes de los niños",
+        "nota": "Enlace con [z] después de *des*."
+      }
+    ]
+  },
+  "formulas": [
+    {
+      "emoji": "🇫🇷",
+      "titulo": "Con artículo en francés, sin él en español",
+      "items": [
+        {
+          "fr": "au début de l'hiver",
+          "es": "a principios de invierno",
+          "nota": "igual con *l'été, l'automne*"
+        },
+        {
+          "fr": "le ministère de l'Éducation",
+          "es": "el Ministerio de Educación",
+          "nota": "también *de la Culture*"
+        },
+        {
+          "fr": "le marché du travail",
+          "es": "el mercado de trabajo",
+          "nota": "economía"
+        },
+        {
+          "fr": "un accident du travail",
+          "es": "un accidente de trabajo",
+          "nota": "aunque el primer nombre lleve *un*"
+        },
+        {
+          "fr": "le chef du personnel",
+          "es": "el jefe de personal",
+          "nota": "empresa"
+        }
+      ]
+    },
+    {
+      "emoji": "🧩",
+      "titulo": "Una sola idea: sin artículo",
+      "items": [
+        {
+          "fr": "une salle de bains",
+          "es": "un cuarto de baño",
+          "nota": "también *salle de bain*"
+        },
+        {
+          "fr": "une lune de miel",
+          "es": "una luna de miel",
+          "nota": "igual que en español"
+        },
+        {
+          "fr": "un jour de congé",
+          "es": "un día libre",
+          "nota": "trabajo"
+        },
+        {
+          "fr": "un coup de soleil",
+          "es": "una quemadura de sol",
+          "nota": "literalmente, «un golpe de sol»"
+        },
+        {
+          "fr": "l'heure de pointe",
+          "es": "la hora punta, la hora pico",
+          "nota": "transporte"
+        },
+        {
+          "fr": "un coup de fil",
+          "es": "una llamada",
+          "nota": "familiar"
+        }
+      ]
+    },
+    {
+      "emoji": "💛",
+      "titulo": "Cualidades: aprende el conjunto",
+      "items": [
+        {
+          "fr": "le sens de l'humour",
+          "es": "el sentido del humor",
+          "nota": "con artículo"
+        },
+        {
+          "fr": "le goût du risque",
+          "es": "el gusto por el riesgo",
+          "nota": "con artículo"
+        },
+        {
+          "fr": "le respect des autres",
+          "es": "el respeto a los demás",
+          "nota": "«a» en español, *de* en francés"
+        },
+        {
+          "fr": "l'esprit d'équipe",
+          "es": "el espíritu de equipo",
+          "nota": "sin artículo"
+        },
+        {
+          "fr": "la force de caractère",
+          "es": "la fuerza de carácter",
+          "nota": "sin artículo"
+        }
+      ]
+    },
+    {
+      "emoji": "☕",
+      "titulo": "*À* para el uso, *de* para el contenido",
+      "items": [
+        {
+          "fr": "une tasse à café",
+          "es": "una taza de café, vacía",
+          "nota": "taza para café"
+        },
+        {
+          "fr": "une tasse de café",
+          "es": "una taza de café, llena",
+          "nota": "café dentro de la taza"
+        },
+        {
+          "fr": "une cuillère à soupe",
+          "es": "una cuchara sopera",
+          "nota": "el utensilio"
+        },
+        {
+          "fr": "un verre à vin",
+          "es": "una copa de vino, vacía",
+          "nota": "copa para vino"
+        }
+      ]
+    }
+  ],
+  "libro": {
+    "pagina": "59",
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "menu_book",
+        "titulo": "Exercice 1 : Lisez, observez",
+        "consigna": "Lee el texto *Une robe de mariée* en el libro. Luego, sin mirarlo, recupera las palabras en negrita.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "la robe [[de]] mariée",
+            "es": "el vestido de novia",
+            "por_que": "Un tipo de vestido."
+          },
+          {
+            "n": "b",
+            "fr": "une robe [[de]] satin",
+            "es": "un vestido de satén",
+            "por_que": "La materia: sin artículo."
+          },
+          {
+            "n": "c",
+            "fr": "un nœud [[de]] velours",
+            "es": "un lazo de terciopelo",
+            "por_que": "La materia: sin artículo."
+          },
+          {
+            "n": "d",
+            "fr": "les photos [[de l']]album",
+            "es": "las fotos del álbum",
+            "por_que": "Un álbum concreto. Delante de vocal, *de l'*."
+          },
+          {
+            "n": "e",
+            "fr": "un album [[de]] famille",
+            "es": "un álbum familiar",
+            "por_que": "Un tipo de álbum. El español usa aquí un adjetivo."
+          },
+          {
+            "n": "f",
+            "fr": "la robe [[de la]] mariée restait éclatante",
+            "es": "el vestido de la novia seguía resplandeciente",
+            "por_que": "Ahora se habla de la novia de las fotos: es su vestido."
+          },
+          {
+            "n": "g",
+            "fr": "un habit [[de]] neige",
+            "es": "un traje de nieve",
+            "por_que": "Una imagen: la materia del traje, sin artículo."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "beach_access",
+        "titulo": "Exercice 2 : C'est la fin des vacances",
+        "consigna": "¿Con o sin artículo? Completa las pistas. El título (*la fin des vacances*) está resuelto en el libro.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "attendre [[la]] rentrée",
+            "es": "esperar la vuelta a clase",
+            "por_que": "Un acontecimiento conocido por todos."
+          },
+          {
+            "n": "b",
+            "fr": "la rentrée [[des]] classes",
+            "es": "la vuelta a clase",
+            "por_que": "*De + les*. Es la expresión fija: *la rentrée des classes*."
+          },
+          {
+            "n": "c",
+            "fr": "profiter [[des]] dernières journées",
+            "es": "aprovechar los últimos días",
+            "por_que": "*Profiter de + les*. La contracción no cambia delante de un adjetivo."
+          },
+          {
+            "n": "d",
+            "fr": "des journées [[de]] chaleur",
+            "es": "días de calor",
+            "por_que": "Un tipo de día: sin artículo."
+          },
+          {
+            "n": "e",
+            "fr": "cueillir [[des]] bouquets",
+            "es": "recoger ramos",
+            "por_que": "Más de uno, sin identificar."
+          },
+          {
+            "n": "f",
+            "fr": "des bouquets [[de]] feuilles",
+            "es": "ramos de hojas",
+            "por_que": "De qué están hechos: sin artículo."
+          },
+          {
+            "n": "g",
+            "fr": "faire [[des|les]] confitures",
+            "es": "hacer mermeladas",
+            "por_que": "Más de una, sin identificar. *Faire les confitures*, como tarea de cada año, también se dice."
+          },
+          {
+            "n": "h",
+            "fr": "des confitures [[d']]abricots",
+            "es": "mermeladas de albaricoque",
+            "por_que": "Un tipo de mermelada. *D'* delante de vocal."
+          },
+          {
+            "n": "i",
+            "fr": "ranger [[les|des]] vêtements",
+            "es": "guardar la ropa",
+            "por_que": "Toda la ropa de esa estación: *les*. *Des* también es posible, si solo guardas una parte."
+          },
+          {
+            "n": "j",
+            "fr": "les vêtements [[d']]été",
+            "es": "la ropa de verano",
+            "por_que": "Un tipo de ropa: *d'*."
+          },
+          {
+            "n": "k",
+            "fr": "sortir [[les|des]] vêtements",
+            "es": "sacar la ropa",
+            "por_que": "Como antes: *les* si es toda, *des* si es una parte."
+          },
+          {
+            "n": "l",
+            "fr": "les vêtements [[d']]hiver",
+            "es": "la ropa de invierno",
+            "por_que": "Un tipo de ropa. La *h* de *hiver* es muda."
+          },
+          {
+            "n": "m",
+            "fr": "perdre [[le]] bronzage",
+            "es": "perder el bronceado",
+            "por_que": "Un bronceado concreto: el de las vacaciones."
+          },
+          {
+            "n": "n",
+            "fr": "le bronzage [[de l']]été",
+            "es": "el bronceado del verano",
+            "por_que": "El verano que acaba de pasar: un periodo concreto."
+          },
+          {
+            "n": "o",
+            "fr": "se préparer à [[la]] reprise",
+            "es": "prepararse para la vuelta",
+            "por_que": "Un acontecimiento conocido."
+          },
+          {
+            "n": "p",
+            "fr": "la reprise [[du]] travail",
+            "es": "la vuelta al trabajo",
+            "por_que": "*De + le* = *du*. El español dice «al»; el francés, *du*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "sunny",
+        "titulo": "Exercice 3 : D'été ou de l'été ?",
+        "consigna": "Completa con *d'été* o *de l'été*. Los dos primeros (*les amours d'été, la chaleur de l'été*) están resueltos en el libro.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "détester l'heure [[d'été]]",
+            "es": "odiar la hora de verano",
+            "por_que": "Un tipo de hora, opuesta a *l'heure d'hiver*."
+          },
+          {
+            "n": "b",
+            "fr": "être au début [[de l'été]]",
+            "es": "estar a principios de verano",
+            "por_que": "*Le début* de un periodo concreto. El español suele quitar el artículo; el francés, no."
+          },
+          {
+            "n": "c",
+            "fr": "pendant les mois [[d'été]]",
+            "es": "durante los meses de verano",
+            "por_que": "Un tipo de mes. *Les mois de l'été* se oye, pero la expresión habitual va sin artículo."
+          },
+          {
+            "n": "d",
+            "fr": "attendre l'arrivée [[de l'été]]",
+            "es": "esperar la llegada del verano",
+            "por_que": "Es el verano el que llega: algo concreto."
+          },
+          {
+            "n": "e",
+            "fr": "les fruits [[de l'été|d'été]]",
+            "es": "las frutas del verano, las frutas de verano",
+            "por_que": "Las dos son correctas: las frutas que trae el verano, o un tipo de fruta."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "local_bar",
+        "titulo": "Exercice 4 : Un patron de bar",
+        "consigna": "Completa con *du, de la, de l', des, de* o *d'*. La consigna del libro no menciona *des*, pero el texto lo necesita dos veces.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "le patron [[du]] bar",
+            "es": "el dueño del bar",
+            "por_que": "El bar de abajo: concreto."
+          },
+          {
+            "n": "b",
+            "fr": "beaucoup de patrons [[de]] bar",
+            "es": "muchos dueños de bar",
+            "por_que": "Una categoría, casi un oficio."
+          },
+          {
+            "n": "c",
+            "fr": "les jours [[de]] chaleur",
+            "es": "los días de calor",
+            "por_que": "Un tipo de día."
+          },
+          {
+            "n": "d",
+            "fr": "les jours [[de]] pluie",
+            "es": "los días de lluvia",
+            "por_que": "Un tipo de día."
+          },
+          {
+            "n": "e",
+            "fr": "le jour [[des]] élections",
+            "es": "el día de las elecciones",
+            "por_que": "Singular, *le jour*: un día preciso. *De + les* = *des*."
+          },
+          {
+            "n": "f",
+            "fr": "les problèmes [[de]] circulation",
+            "es": "los problemas de tráfico",
+            "por_que": "Un tipo de problema."
+          },
+          {
+            "n": "g",
+            "fr": "les questions [[de]] société",
+            "es": "los temas de sociedad",
+            "por_que": "Un tipo de tema."
+          },
+          {
+            "n": "h",
+            "fr": "le monde [[du]] sport",
+            "es": "el mundo del deporte",
+            "por_que": "El deporte en su conjunto: *de + le*."
+          },
+          {
+            "n": "i",
+            "fr": "la qualité [[de la|de]] vie",
+            "es": "la calidad de vida",
+            "por_que": "Las dos existen. *Qualité de vie*, sin artículo, es muy frecuente hoy."
+          },
+          {
+            "n": "j",
+            "fr": "les sujets [[de]] conversation",
+            "es": "los temas de conversación",
+            "por_que": "Un tipo de tema."
+          },
+          {
+            "n": "k",
+            "fr": "les secrétaires [[du]] bureau d'en face",
+            "es": "las secretarias de la oficina de enfrente",
+            "por_que": "*D'en face* identifica la oficina."
+          },
+          {
+            "n": "l",
+            "fr": "une bouteille [[de]] vin",
+            "es": "una botella de vino",
+            "por_que": "El contenido: sin artículo."
+          },
+          {
+            "n": "m",
+            "fr": "le menu [[du]] jour",
+            "es": "el menú del día",
+            "por_que": "El de ese día. Expresión fija."
+          },
+          {
+            "n": "n",
+            "fr": "l'heure [[du]] déjeuner",
+            "es": "la hora del almuerzo",
+            "por_que": "El momento de una comida concreta."
+          },
+          {
+            "n": "o",
+            "fr": "des histoires [[d']]amour",
+            "es": "historias de amor",
+            "por_que": "Un tipo de historia."
+          },
+          {
+            "n": "p",
+            "fr": "à l'heure [[de l']]apéritif",
+            "es": "a la hora del aperitivo",
+            "por_que": "Como *l'heure du déjeuner*, pero delante de vocal."
+          },
+          {
+            "n": "q",
+            "fr": "un compte rendu [[des]] dernières nouvelles",
+            "es": "un informe de las últimas noticias",
+            "por_que": "*De + les*. La contracción no cambia delante de un adjetivo."
+          },
+          {
+            "n": "r",
+            "fr": "les nouvelles [[du]] petit groupe",
+            "es": "las noticias del grupito",
+            "por_que": "El grupo de secretarias: ya conocido."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "key",
+        "titulo": "Exercice 5 : Du, de la, de l', des, de + articles",
+        "consigna": "Completa con *du, de la, de l', des, de, d'* o con un artículo definido o indefinido. Mira la frase entera en el libro: el contexto decide.",
+        "items": [
+          {
+            "n": "1a",
+            "fr": "aimer [[le]] goût…",
+            "es": "gustarle el sabor…",
+            "por_que": "Verbo de gusto, y un sabor preciso: *le*."
+          },
+          {
+            "n": "1b",
+            "fr": "le goût [[du]] citron",
+            "es": "el sabor del limón",
+            "por_que": "El limón en general: *de + le*."
+          },
+          {
+            "n": "1c",
+            "fr": "le goût [[de l']]anis",
+            "es": "el sabor del anís",
+            "por_que": "Lo mismo, delante de vocal."
+          },
+          {
+            "n": "2a",
+            "fr": "trouver [[une]] vieille lampe",
+            "es": "encontrar una lámpara vieja",
+            "por_que": "Primera mención."
+          },
+          {
+            "n": "2b",
+            "fr": "une lampe [[de]] bureau",
+            "es": "una lámpara de escritorio",
+            "por_que": "Un tipo de lámpara."
+          },
+          {
+            "n": "3a",
+            "fr": "trouver [[des]] clés",
+            "es": "encontrar unas llaves",
+            "por_que": "No se sabe de quién son: primera mención."
+          },
+          {
+            "n": "3b",
+            "fr": "des clés [[de]] voiture",
+            "es": "unas llaves de coche",
+            "por_que": "Un tipo de llave: no se sabe de qué coche."
+          },
+          {
+            "n": "3c",
+            "fr": "dans [[le|un]] garage",
+            "es": "en el garaje",
+            "por_que": "El de casa: *le*. *Un* es posible, si es un garaje cualquiera."
+          },
+          {
+            "n": "4a",
+            "fr": "oublier [[les]] clés",
+            "es": "olvidar las llaves",
+            "por_que": "Llaves conocidas: las nuestras."
+          },
+          {
+            "n": "4b",
+            "fr": "les clés [[de la]] voiture",
+            "es": "las llaves del coche",
+            "por_que": "Nuestro coche: concreto. Compara con la frase 3."
+          },
+          {
+            "n": "4c",
+            "fr": "sur [[la]] porte",
+            "es": "en la puerta",
+            "por_que": "Una puerta precisa."
+          },
+          {
+            "n": "4d",
+            "fr": "la porte [[du]] garage",
+            "es": "la puerta del garaje",
+            "por_que": "Nuestro garaje. *Une porte de garage* sería un tipo de puerta."
+          },
+          {
+            "n": "5a",
+            "fr": "[[le]] chauffeur… était un fou dangereux",
+            "es": "el conductor… era un loco peligroso",
+            "por_que": "Un conductor preciso, el de esta mañana."
+          },
+          {
+            "n": "5b",
+            "fr": "le chauffeur [[du]] taxi dans lequel je suis monté",
+            "es": "el conductor del taxi al que subí",
+            "por_que": "La frase con *lequel* identifica el taxi."
+          },
+          {
+            "n": "6a",
+            "fr": "dans [[un]] chauffeur…",
+            "es": "en un conductor…",
+            "por_que": "Cualquiera de ellos, en general."
+          },
+          {
+            "n": "6b",
+            "fr": "un chauffeur [[de]] taxi",
+            "es": "un taxista",
+            "por_que": "Un oficio."
+          },
+          {
+            "n": "6c",
+            "fr": "un champion [[de]] course",
+            "es": "un campeón de carreras",
+            "por_que": "Un tipo de campeón."
+          },
+          {
+            "n": "7a",
+            "fr": "avoir [[une]] sortie…",
+            "es": "tener una salida…",
+            "por_que": "Cualquiera, no identificada."
+          },
+          {
+            "n": "7b",
+            "fr": "une sortie [[de]] secours",
+            "es": "una salida de emergencia",
+            "por_que": "Un tipo de salida."
+          },
+          {
+            "n": "8a",
+            "fr": "où est [[la]] sortie… ?",
+            "es": "¿dónde está la salida…?",
+            "por_que": "La de este edificio: conocida."
+          },
+          {
+            "n": "8b",
+            "fr": "la sortie [[de]] secours",
+            "es": "la salida de emergencia",
+            "por_que": "Cambia el primer artículo, no el segundo nombre: sigue siendo un tipo."
+          },
+          {
+            "n": "8c",
+            "fr": "à l'arrière [[du]] bâtiment",
+            "es": "en la parte trasera del edificio",
+            "por_que": "El edificio del que se habla."
+          },
+          {
+            "n": "9",
+            "fr": "rien de plus charmant que [[le sourire d'un enfant|un sourire d'enfant]]",
+            "es": "nada más encantador que la sonrisa de un niño",
+            "por_que": "Valor general: *le* + nombre + *d'un*. *Un sourire d'enfant* también es correcto: un tipo de sonrisa. Escribe los cuatro elementos: artículo, *sourire*, enlace y *enfant*."
+          },
+          {
+            "n": "10a",
+            "fr": "le sens [[de l']]humour",
+            "es": "el sentido del humor",
+            "por_que": "El humor en general. *H* muda: *de l'*."
+          },
+          {
+            "n": "10b",
+            "fr": "le goût [[de la]] vie",
+            "es": "el gusto por la vida",
+            "por_que": "La vida en general."
+          },
+          {
+            "n": "10c",
+            "fr": "l'esprit [[de]] famille",
+            "es": "el espíritu de familia",
+            "por_que": "Un tipo de espíritu, como *l'esprit d'équipe*."
+          },
+          {
+            "n": "10d",
+            "fr": "l'absence [[de]] mesquinerie",
+            "es": "la ausencia de mezquindad",
+            "por_que": "*L'absence de* + cualidad: sin artículo."
+          },
+          {
+            "n": "10e",
+            "fr": "la force [[de]] caractère",
+            "es": "la fuerza de carácter",
+            "por_que": "Una sola idea."
+          },
+          {
+            "n": "10f",
+            "fr": "l'amour [[des]] enfants",
+            "es": "el amor a los niños",
+            "por_que": "*De + les*: los niños en general."
+          },
+          {
+            "n": "10g",
+            "fr": "l'absence [[d']]ambition",
+            "es": "la ausencia de ambición",
+            "por_que": "Como *l'absence de mesquinerie*, delante de vocal."
+          },
+          {
+            "n": "10h",
+            "fr": "le respect [[des]] autres",
+            "es": "el respeto a los demás",
+            "por_que": "*De + les autres*: «los demás»."
+          }
+        ]
+      }
+    ]
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "checklist",
+        "titulo": "Exercice 1 : Discrimination binaire simple",
+        "consigna": "Choisissez l'option correcte entre les deux propositions.",
+        "consigna_es": "Elige la opción correcta entre las dos propuestas.",
+        "items": [
+          {
+            "fr": "Je te présente le mari [[de la]] directrice.",
+            "es": "Te presento al marido de la directora.",
+            "por_que": "Una directora concreta.",
+            "opciones": "de / de la"
+          },
+          {
+            "fr": "Mon frère est professeur [[de]] musique.",
+            "es": "Mi hermano es profesor de música.",
+            "por_que": "Un oficio: un tipo de profesor.",
+            "opciones": "de la / de"
+          },
+          {
+            "fr": "Ne bloquez pas la sortie [[de]] secours !",
+            "es": "¡No bloqueen la salida de emergencia!",
+            "por_que": "Una sola idea, aunque la salida sea conocida.",
+            "opciones": "du / de"
+          },
+          {
+            "fr": "Le bureau [[du]] patron est au troisième étage.",
+            "es": "El despacho del jefe está en el tercer piso.",
+            "por_que": "*De + le* = *du*.",
+            "opciones": "de le / du"
+          },
+          {
+            "fr": "Les jouets [[des]] enfants traînent partout.",
+            "es": "Los juguetes de los niños están tirados por todas partes.",
+            "por_que": "*De + les* = *des*.",
+            "opciones": "des / de les"
+          },
+          {
+            "fr": "Nous partons au début [[de l']]été.",
+            "es": "Nos vamos a principios de verano.",
+            "por_que": "*Le début* de un periodo concreto: con artículo.",
+            "opciones": "d' / de l'"
+          },
+          {
+            "fr": "Où sont mes lunettes [[de]] soleil ?",
+            "es": "¿Dónde están mis gafas de sol?",
+            "por_que": "Un tipo de gafas.",
+            "opciones": "du / de"
+          },
+          {
+            "fr": "Notre voisin a le sens [[de l']]humour.",
+            "es": "Nuestro vecino tiene sentido del humor.",
+            "por_que": "Con artículo, como «del humor».",
+            "opciones": "d' / de l'"
+          },
+          {
+            "fr": "Il faut une grande force [[de]] caractère.",
+            "es": "Hace falta una gran fuerza de carácter.",
+            "por_que": "Una sola idea: sin artículo.",
+            "opciones": "de / du"
+          },
+          {
+            "fr": "Le ministre [[de la]] Santé a démissionné.",
+            "es": "El ministro de Sanidad ha dimitido.",
+            "por_que": "Los ministerios llevan artículo en francés.",
+            "opciones": "de / de la"
+          },
+          {
+            "fr": "Je cherche un cadeau [[d']]anniversaire pour Léo.",
+            "es": "Busco un regalo de cumpleaños para Léo.",
+            "por_que": "Un tipo de regalo.",
+            "opciones": "de l' / d'"
+          },
+          {
+            "fr": "Le rôle [[d'un]] arbitre est de rester juste.",
+            "es": "El papel de un árbitro es ser siempre justo.",
+            "por_que": "Valor general: *le* + nombre + *d'un*.",
+            "opciones": "d' / d'un"
+          },
+          {
+            "fr": "Je voudrais une tasse [[de]] thé, s'il vous plaît.",
+            "es": "Quisiera una taza de té, por favor.",
+            "por_que": "El contenido: sin artículo.",
+            "opciones": "du / de"
+          },
+          {
+            "fr": "Il a eu un accident [[du]] travail.",
+            "es": "Tuvo un accidente de trabajo.",
+            "por_que": "Expresión fija, con artículo en francés.",
+            "opciones": "de / du"
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "visibility",
+        "titulo": "Exercice 2 : Le mot qui relie",
+        "consigna": "Complétez avec : **du, de la, de l', des, de, d'**.",
+        "consigna_es": "Completa con las palabras propuestas. Algunas se usan varias veces.",
+        "items": [
+          {
+            "fr": "Où sont les clés [[de la]] maison ? Je ne peux pas rentrer !",
+            "es": "¿Dónde están las llaves de casa? ¡No puedo entrar!",
+            "por_que": "Nuestra casa: concreta."
+          },
+          {
+            "fr": "Pour le camping, prends une lampe [[de]] poche.",
+            "es": "Para el camping, lleva una linterna.",
+            "por_que": "Un tipo de lámpara. En español es una sola palabra."
+          },
+          {
+            "fr": "Le chien [[du]] voisin aboie toute la nuit.",
+            "es": "El perro del vecino ladra toda la noche.",
+            "por_que": "Un vecino concreto: *de + le*."
+          },
+          {
+            "fr": "J'ai perdu ma carte [[d']]identité.",
+            "es": "He perdido mi documento de identidad.",
+            "por_que": "Un tipo de documento, delante de vocal."
+          },
+          {
+            "fr": "Les noms [[des]] gagnants seront publiés demain.",
+            "es": "Los nombres de los ganadores se publicarán mañana.",
+            "por_que": "*De + les* = *des*."
+          },
+          {
+            "fr": "Le toit [[de l']]église a été réparé l'an dernier.",
+            "es": "El tejado de la iglesia se reparó el año pasado.",
+            "por_que": "Una iglesia concreta, delante de vocal."
+          },
+          {
+            "fr": "Un chauffeur [[de]] bus travaille souvent le dimanche.",
+            "es": "Un conductor de autobús suele trabajar los domingos.",
+            "por_que": "Un oficio, en general."
+          },
+          {
+            "fr": "Le plat [[du]] jour, c'est du poisson ?",
+            "es": "¿El plato del día es pescado?",
+            "por_que": "El de hoy. Expresión fija."
+          },
+          {
+            "fr": "Les jours [[de]] pluie, nous jouons aux cartes.",
+            "es": "Los días de lluvia jugamos a las cartas.",
+            "por_que": "Un tipo de día."
+          },
+          {
+            "fr": "Elle a l'esprit [[d']]équipe : tout le monde veut travailler avec elle.",
+            "es": "Tiene espíritu de equipo: todos quieren trabajar con ella.",
+            "por_que": "Una sola idea, delante de vocal."
+          },
+          {
+            "fr": "Le respect [[des]] autres s'apprend très tôt.",
+            "es": "El respeto a los demás se aprende muy pronto.",
+            "por_que": "*De + les autres*."
+          },
+          {
+            "fr": "J'adore me réveiller avec le bruit [[de la]] mer.",
+            "es": "Me encanta despertarme con el ruido del mar.",
+            "por_que": "El mar que se oye. *Mer* es femenino."
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "home",
+        "titulo": "Exercice 3 : Bienvenue chez nous",
+        "consigna": "Complétez le message avec : **du, de la, de l', des, de, d'**. Certains mots servent plusieurs fois.",
+        "consigna_es": "Completa el mensaje con las palabras propuestas. Algunas se usan varias veces.",
+        "fr": "Bonjour Claire, voici quelques informations pour ton séjour chez nous. Les clés sont chez la gardienne [[de l']]immeuble, au rez-de-chaussée. Le code [[de la]] porte principale est au dos de cette feuille. Dans la cuisine, tu trouveras une bouteille [[de]] vin et un pot de confiture [[d']]abricots : c'est pour toi ! Si tu dois travailler, il y a une lampe [[de]] bureau dans la chambre [[des]] jumelles. Attention au chat [[du]] voisin : il entre par la fenêtre. Les jours [[de]] marché, la rue est bruyante dès six heures. À la fin [[du]] séjour, laisse simplement les clés sur la table. Bonnes vacances !",
+        "es": "Hola, Claire: aquí tienes algunas informaciones para tu estancia en nuestra casa. Las llaves están en casa de la portera del edificio, en la planta baja. El código de la puerta principal está al dorso de esta hoja. En la cocina encontrarás una botella de vino y un tarro de mermelada de albaricoque: ¡son para ti! Si tienes que trabajar, hay una lámpara de escritorio en el cuarto de las gemelas. Cuidado con el gato del vecino: entra por la ventana. Los días de mercado, la calle es ruidosa desde las seis. Al final de la estancia, deja simplemente las llaves en la mesa. ¡Felices vacaciones!",
+        "por_que": [
+          "Un edificio concreto, delante de vocal.",
+          "Una puerta concreta: *principale* la identifica.",
+          "El contenido: sin artículo.",
+          "Un tipo de mermelada, delante de vocal.",
+          "Un tipo de lámpara.",
+          "El cuarto de unas niñas conocidas: *de + les*.",
+          "Un vecino concreto: *de + le*.",
+          "Un tipo de día que se repite.",
+          "*À la fin de* + un periodo concreto: *de + le*."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "museum",
+        "titulo": "Exercice 4 : Une nuit au musée",
+        "consigna": "Complétez avec : **de chambre, de famille, de la chambre, de la nuit, de l'enfant, de musée, de nuit, d'enfant, d'un enfant, du musée**.",
+        "consigna_es": "Completa el relato con las expresiones propuestas. Cada una se usa una sola vez.",
+        "fr": "Hugo est gardien [[de musée]] dans un ancien palais. Il fait partie de l'équipe [[de nuit]] depuis vingt ans et connaît chaque couloir par cœur. Un soir d'hiver, au beau milieu [[de la nuit]], il entend un rire [[d'enfant]]. Il court vers l'entrée [[du musée]] : la porte est fermée, mais une fenêtre est restée ouverte. Il découvre enfin un petit garçon près [[de la chambre]] du roi, en pantoufles et en robe [[de chambre]]. « J'habite en face, explique le garçon. Je voulais voir le roi : il est aussi dans notre album [[de famille]] ! » Hugo appelle aussitôt les parents [[de l'enfant]], qui dormaient et n'avaient rien remarqué. Puis il sourit : rien n'est plus sérieux que l'imagination [[d'un enfant]].",
+        "es": "Hugo es guardia de museo en un antiguo palacio. Forma parte del equipo de noche desde hace veinte años y se sabe de memoria cada pasillo. Una noche de invierno, en plena madrugada, oye una risa infantil. Corre hacia la entrada del museo: la puerta está cerrada, pero una ventana se ha quedado abierta. Por fin descubre a un niño pequeño cerca de la habitación del rey, en pantuflas y en bata. «Vivo enfrente», explica el niño. «Quería ver al rey: ¡también está en nuestro álbum familiar!». Hugo llama enseguida a los padres del niño, que dormían y no se habían dado cuenta de nada. Luego sonríe: nada es más serio que la imaginación de un niño.",
+        "por_que": [
+          "Un oficio: un tipo de guardia.",
+          "Un tipo de equipo, opuesto a *l'équipe de jour*.",
+          "*Au milieu de* + esa noche concreta.",
+          "Un tipo de risa: todavía no se sabe quién ríe.",
+          "El museo ya conocido: *de + le*.",
+          "*Du roi* identifica la habitación.",
+          "*Une robe de chambre*, una bata: una sola idea.",
+          "Un tipo de álbum.",
+          "El niño que Hugo acaba de encontrar.",
+          "Cualquier niño, en general: *la* + nombre + *d'un*. *De l'enfant* ya se necesita en la frase anterior."
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "draw",
+        "titulo": "Exercice 5 : Mon lieu de travail ou d'études",
+        "fr": "Présentez votre lieu de travail ou d'études : les personnes (le directeur de la…, un professeur de…), les objets (une lampe de…, les clés du…) et les moments (l'heure du…, au début de…). Terminez par les qualités que vous appréciez chez vos collègues.",
+        "es": "Presente su lugar de trabajo o de estudios: las personas (*le directeur de la…, un professeur de…*), los objetos (*une lampe de…, les clés du…*) y los momentos (*l'heure du…, au début de…*). Termine con las cualidades que aprecia en sus compañeros.",
+        "ayuda": "Rédigez ici votre texte (du, de la, de l', des, de, d')...",
+        "modelo_fr": "Je travaille dans une école **de** langues, au centre-ville. La directrice **de l'**école est une ancienne professeure **d'**allemand. Dans la salle **des** professeurs, il y a une machine à café et une vieille lampe **de** bureau. Le gardien **de l'**immeuble garde les clés **des** salles de classe. À l'heure **du** déjeuner, nous échangeons des histoires **de** famille et des idées **d'**exercices. Au début **de l'**année, tout le monde est un peu nerveux, mais mes collègues ont le sens **de l'**humour et l'esprit **d'**équipe. Un bon professeur **de** langues a surtout besoin de patience !",
+        "modelo_es": "Trabajo en una escuela de idiomas, en el centro de la ciudad. La directora de la escuela es una antigua profesora de alemán. En la sala de profesores hay una máquina de café y una vieja lámpara de escritorio. El portero del edificio guarda las llaves de las aulas. A la hora del almuerzo compartimos historias de familia e ideas de ejercicios. A principios de año todos están un poco nerviosos, pero mis compañeros tienen sentido del humor y espíritu de equipo. ¡Un buen profesor de idiomas necesita sobre todo paciencia!"
+      }
+    ]
+  }
+}

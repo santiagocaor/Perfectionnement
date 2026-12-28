@@ -249,12 +249,12 @@ const COURS_DATA = {
         {
           id: "c-03",
           num: "20",
-          title: "LE directeur DE LA banque / UN directeur DE banque",
+          title: "LE directeur DE LA banque, UN directeur DE banque",
           subtitle: "Le complément du nom",
           page: "58",
-          status: "planned",
-          url: "Clases/c03-complement-du-nom.html",
-          tags: ["nom", "complément", "de la", "de"]
+          status: "ready",
+          url: "Clases/c-le-nom/20-le-directeur-de-la-banque-un-directeur-de-banque/20-le-directeur-de-la-banque-un-directeur-de-banque.html",
+          tags: ["nom", "complément", "de la", "de", "complément du nom", "du", "de l'", "des", "article défini", "article contracté", "nom composé", "appartenance", "catégorie", "valeur générique", "valeur particulière", "sortie de secours", "robe de mariée"]
         },
         {
           id: "c-04",
