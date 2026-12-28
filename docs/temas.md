@@ -62,7 +62,7 @@
 
 23\. **Un kilo DE sucre, 200 g DE sucre, PAS DE sucre** - La quantification
 
-24\. **Faire DU judo, avoir LA grippe, être fou DE joie...** - Articles : difficultés
+24\. **Faire DU judo, avoir LA grippe, être fou DE joie** - Articles : difficultés
 
 25\. **LE ciel, LE soleil, LA mer** - Le genre du nom
 

@@ -289,12 +289,12 @@ const COURS_DATA = {
         {
           id: "c-07",
           num: "24",
-          title: "Faire DU judo, avoir LA grippe, être fou DE joie...",
+          title: "Faire DU judo, avoir LA grippe, être fou DE joie",
           subtitle: "Articles : difficultés et locutions",
           page: "66",
-          status: "planned",
-          url: "Clases/c07-articles-difficultes.html",
-          tags: ["articles", "locutions", "expressions"]
+          status: "ready",
+          url: "Clases/c-le-nom/24-faire-du-judo-avoir-la-grippe-etre-fou-de-joie/24-faire-du-judo-avoir-la-grippe-etre-fou-de-joie.html",
+          tags: ["articles", "locutions", "expressions", "partitif", "faire du", "jouer de", "jouer à", "avoir", "maladies", "sport", "musique", "avoir le temps", "avoir besoin de", "avoir envie de", "manquer de", "fou de joie"]
         },
         {
           id: "c-08",
