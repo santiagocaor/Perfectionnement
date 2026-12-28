@@ -10,6 +10,6 @@ Leçons interactives sur la durée, la simultanéité, la fréquence et la chron
 | **13** | **AN / ANNÉE, JOUR / JOURNÉE** | [`13-an-annee-jour-journee.html`](13-an-annee-jour-journee/13-an-annee-jour-journee.html) | — | ✅ Prêt |
 | **14** | **Ce JOUR-LÀ, la VEILLE, le LENDEMAIN** | [`14-ce-jour-la-la-veille-le-lendemain.html`](14-ce-jour-la-la-veille-le-lendemain/14-ce-jour-la-la-veille-le-lendemain.html) | — | ✅ Prêt |
 | **15** | **PENDANT, EN, DANS, POUR** | [`15-pendant-en-dans-pour.html`](15-pendant-en-dans-pour/15-pendant-en-dans-pour.html) | — | ✅ Prêt |
-| **16** | IL Y A, DEPUIS, ÇA FAIT que | *À venir* | — | ⏳ Planifié |
+| **16** | **IL Y A, DEPUIS, ÇA FAIT que** | [`16-il-y-a-depuis-ca-fait-que.html`](16-il-y-a-depuis-ca-fait-que/16-il-y-a-depuis-ca-fait-que.html) | — | ✅ Prêt |
 | **17** | DÈS, DEPUIS, AUSSITÔT, À PEINE | *À venir* | — | ⏳ Planifié |
 | **✦** | Récréation n° 2 & Sondage-test n° 2 | *À venir* | — | ⏳ Planifié |

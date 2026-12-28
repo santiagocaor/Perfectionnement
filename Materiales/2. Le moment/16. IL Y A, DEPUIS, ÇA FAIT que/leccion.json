@@ -1,0 +1,1148 @@
+{
+  "id": "b-07",
+  "subtitulo_es": "Decir cuánto hace de algo: *il y a* (el hecho), *depuis* (la situación que sigue) y *ça fait… que* (la duración al principio)",
+  "minutos": 50,
+  "tags": [
+    "origine",
+    "durée",
+    "il y a",
+    "depuis",
+    "ça fait que",
+    "il y a que",
+    "voilà que",
+    "depuis combien de temps",
+    "passé composé",
+    "passé durable",
+    "il y avait",
+    "ça faisait",
+    "récit au passé"
+  ],
+  "tachados": [
+    {
+      "libro": "ça fait longtemps depuis que je t'ai vu",
+      "patrones": [
+        "longtemps depuis que",
+        "depuis que je t'ai vu"
+      ]
+    },
+    {
+      "libro": "ça fait longtemps que j'ai dansé",
+      "patrones": [
+        "longtemps que j'ai dansé"
+      ]
+    }
+  ],
+  "intro": [
+    "«Llegué **hace** dos años». «Vivo aquí **desde hace** dos años». «**Llevo** dos años viviendo aquí». En francés, el primer caso es *il y a*, y los otros dos son lo mismo: *depuis*. No existe un verbo como «llevar», ni una combinación como «desde hace».",
+    "La pregunta clave es sencilla: ¿el hecho terminó o la situación sigue hoy? *Il y a* marca un punto en el pasado. *Depuis* marca el comienzo de algo que todavía dura; por eso pide casi siempre el **presente**."
+  ],
+  "regla": {
+    "titulo": "Las 4 preguntas que resuelven la duda",
+    "puntos": [
+      "**¿Es un hecho del pasado?** *Il y a* + verbo en pasado: *je suis arrivé il y a deux ans*.",
+      "**¿La situación sigue hoy?** *Depuis* + presente: *j'habite ici depuis deux ans*.",
+      "**¿Quieres empezar por la duración?** *Ça fait, il y a, voilà… que*: *ça fait deux ans que j'habite ici*.",
+      "**¿Cuentas algo que no ha ocurrido?** *Passé composé* negativo: *je ne l'ai pas vu depuis un an*."
+    ]
+  },
+  "contraste_raiz": {
+    "texto": "Cuatro fórmulas del español y su equivalente en francés:",
+    "pares": [
+      {
+        "es": "Me mudé **hace** seis años.",
+        "fr": "J'ai déménagé **il y a** six ans."
+      },
+      {
+        "es": "Trabajo aquí **desde hace** seis años.",
+        "fr": "Je travaille ici **depuis** six ans."
+      },
+      {
+        "es": "**Llevo** seis años trabajando aquí.",
+        "fr": "Je travaille ici **depuis** six ans."
+      },
+      {
+        "es": "**Hace** seis años **que** trabajo aquí.",
+        "fr": "**Ça fait** six ans **que** je travaille ici."
+      }
+    ]
+  },
+  "tabla": [
+    {
+      "caso": "Un hecho del pasado",
+      "estructura": "il y a",
+      "color": 1,
+      "criterio": "Siempre con un verbo en pasado",
+      "fr": "Elle a passé son bac **il y a** trois ans.",
+      "es": "Hizo el examen final de bachillerato hace tres años."
+    },
+    {
+      "caso": "Una situación que sigue",
+      "estructura": "présent + depuis",
+      "color": 2,
+      "criterio": "El verbo va en presente, aunque empezara en el pasado",
+      "fr": "Elle étudie le droit **depuis** trois ans.",
+      "es": "Estudia Derecho desde hace tres años.",
+      "audio": "depuis"
+    },
+    {
+      "caso": "Desde una fecha",
+      "estructura": "depuis 2010",
+      "color": 2,
+      "criterio": "*Depuis* acepta una duración o un punto de partida",
+      "fr": "Le magasin est ouvert **depuis** le 3 mai.",
+      "es": "La tienda está abierta desde el 3 de mayo."
+    },
+    {
+      "caso": "Algo que no ha ocurrido",
+      "estructura": "ne… pas… depuis",
+      "color": 2,
+      "criterio": "*Passé composé* negativo",
+      "fr": "Je n'ai pas pris l'avion **depuis** un an.",
+      "es": "No tomo un avión desde hace un año.",
+      "audio": "je n'ai pas pris l'avion depuis un an"
+    },
+    {
+      "caso": "Un cambio cuyo resultado dura",
+      "estructura": "passé composé + depuis",
+      "color": 2,
+      "criterio": "Verbos de comienzo o final, cambio, evolución y desplazamiento: *arrêter, grossir, s'améliorer, partir*",
+      "fr": "Il a cessé de pleuvoir **depuis** une heure.",
+      "es": "Ha dejado de llover hace una hora.",
+      "audio": "il a arrêté depuis une heure"
+    },
+    {
+      "caso": "El hecho y el estado",
+      "estructura": "se marier, être marié",
+      "color": 1,
+      "criterio": "*Se marier* es el hecho: *il y a*. *Être marié* es el estado: *depuis*",
+      "fr": "Ils sont mariés **depuis** cinq ans.",
+      "es": "Están casados desde hace cinco años.",
+      "audio": "se marier, être marié"
+    },
+    {
+      "caso": "La duración al principio",
+      "estructura": "ça fait… que",
+      "color": 1,
+      "criterio": "Vale con hechos y con situaciones. La más usada al hablar",
+      "fr": "**Ça fait** une heure **que** je t'attends !",
+      "es": "¡Llevo una hora esperándote!",
+      "audio": "ça fait une heure que"
+    },
+    {
+      "caso": "Lo mismo, más neutro",
+      "estructura": "il y a… que",
+      "color": 1,
+      "criterio": "No confundas con *il y a* solo: aquí hay *que*",
+      "fr": "**Il y a** dix ans **que** nous sommes voisins.",
+      "es": "Hace diez años que somos vecinos.",
+      "audio": "il y a dix ans que"
+    },
+    {
+      "caso": "Lo mismo, más cuidado",
+      "estructura": "voilà… que",
+      "color": 1,
+      "criterio": "Frecuente por escrito",
+      "fr": "**Voilà** un mois **que** la rue est fermée.",
+      "es": "Hace un mes que la calle está cerrada.",
+      "audio": "voilà un mois que"
+    },
+    {
+      "caso": "En un relato en pasado",
+      "estructura": "depuis + imparfait",
+      "color": 2,
+      "criterio": "El presente pasa a imperfecto",
+      "fr": "Il pleuvait **depuis** une heure quand le match a commencé.",
+      "es": "Llovía desde hacía una hora cuando empezó el partido.",
+      "audio": "il pleuvait depuis une heure"
+    },
+    {
+      "caso": "La duración, en un relato",
+      "estructura": "il y avait… que",
+      "color": 2,
+      "criterio": "También *ça faisait… que*",
+      "fr": "**Il y avait** un an **que** je ne l'avais pas vue.",
+      "es": "Hacía un año que no la veía.",
+      "audio": "il y avait un an que, ça faisait un an que"
+    },
+    {
+      "caso": "Preguntar por la situación",
+      "estructura": "depuis combien de temps ?",
+      "color": 2,
+      "criterio": "También *depuis quand ?*",
+      "fr": "Vous jouez du piano **depuis combien de temps** ?",
+      "es": "¿Cuánto tiempo lleva tocando el piano?"
+    },
+    {
+      "caso": "Preguntar por el hecho",
+      "estructura": "il y a combien de temps ?",
+      "color": 1,
+      "criterio": "Con el verbo en pasado",
+      "fr": "Vous avez commencé **il y a combien de temps** ?",
+      "es": "¿Cuánto hace que empezó?"
+    }
+  ],
+  "modulos": [
+    {
+      "titulo": "*Il y a* vs. *Depuis*",
+      "grupos": [
+        {
+          "idea": "__Il y a__: el momento en que ocurrió.",
+          "ejemplos": [
+            {
+              "fr": "J'ai rencontré Hugo **il y a** un an.",
+              "es": "Conocí a Hugo hace un año.",
+              "nota": "Un día concreto."
+            }
+          ]
+        },
+        {
+          "idea": "__Depuis__: el tiempo que dura.",
+          "ejemplos": [
+            {
+              "fr": "Je connais Hugo **depuis** un an.",
+              "es": "Conozco a Hugo desde hace un año.",
+              "nota": "Y seguimos siendo amigos."
+            },
+            {
+              "fr": "Je suis au bureau **depuis** huit heures.",
+              "es": "Estoy en la oficina desde las ocho.",
+              "nota": "O «desde hace ocho horas»: el contexto lo aclara."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Présent* vs. *Passé composé* con *depuis*",
+      "grupos": [
+        {
+          "idea": "**Presente**: la acción continúa.",
+          "ejemplos": [
+            {
+              "fr": "Il neige **depuis** ce matin.",
+              "es": "Nieva desde esta mañana.",
+              "nota": "Sigue nevando."
+            }
+          ]
+        },
+        {
+          "idea": "__Passé composé__ negativo: la ausencia continúa.",
+          "ejemplos": [
+            {
+              "fr": "Il n'a pas neigé **depuis** dix ans.",
+              "es": "No ha nevado desde hace diez años.",
+              "nota": "Sigue sin nevar."
+            }
+          ]
+        },
+        {
+          "idea": "__Passé composé__ de cambio: el resultado continúa.",
+          "ejemplos": [
+            {
+              "fr": "Les prix ont baissé **depuis** janvier.",
+              "es": "Los precios han bajado desde enero.",
+              "nota": "Siguen bajos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Il y a* o *depuis*, a elegir",
+      "grupos": [
+        {
+          "idea": "__Il y a__: pienso en el hecho.",
+          "ejemplos": [
+            {
+              "fr": "Le train est parti **il y a** cinq minutes.",
+              "es": "El tren salió hace cinco minutos.",
+              "nota": "El momento de la salida."
+            }
+          ]
+        },
+        {
+          "idea": "__Depuis__: pienso en la situación actual.",
+          "ejemplos": [
+            {
+              "fr": "Le train est parti **depuis** cinq minutes.",
+              "es": "El tren ya se ha ido, hace cinco minutos.",
+              "nota": "Ya no está. Solo con verbos de cambio."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*S'associer* vs. *Être associé*",
+      "grupos": [
+        {
+          "idea": "__Se__ + verbo: el hecho.",
+          "ejemplos": [
+            {
+              "fr": "Ils se sont associés **il y a** un an.",
+              "es": "Se asociaron hace un año.",
+              "nota": "El día de la firma."
+            }
+          ]
+        },
+        {
+          "idea": "__Être__ + participio: el estado.",
+          "ejemplos": [
+            {
+              "fr": "Ils sont associés **depuis** un an.",
+              "es": "Son socios desde hace un año.",
+              "nota": "Hoy lo siguen siendo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*Depuis* vs. *Ça fait… que*",
+      "grupos": [
+        {
+          "idea": "__Depuis__: la duración va al final.",
+          "ejemplos": [
+            {
+              "fr": "Elle nous attend **depuis** une heure.",
+              "es": "Nos espera desde hace una hora.",
+              "nota": "Orden normal."
+            }
+          ]
+        },
+        {
+          "idea": "__Ça fait… que__: la duración va al principio.",
+          "ejemplos": [
+            {
+              "fr": "**Ça fait** une heure **qu'**elle nous attend !",
+              "es": "¡Hace una hora que nos espera!",
+              "nota": "Insiste en el tiempo; a menudo, con queja."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Ahora vs. En un relato",
+      "grupos": [
+        {
+          "idea": "**Ahora**: presente.",
+          "ejemplos": [
+            {
+              "fr": "Il dort **depuis** midi.",
+              "es": "Duerme desde mediodía.",
+              "nota": "Hablo mientras duerme."
+            },
+            {
+              "fr": "**Ça fait** des mois **que** je ne l'ai pas vu.",
+              "es": "Hace meses que no lo veo.",
+              "nota": "*Passé composé*."
+            }
+          ]
+        },
+        {
+          "idea": "**En un relato**: todo retrocede un paso.",
+          "ejemplos": [
+            {
+              "fr": "Il dormait **depuis** midi quand j'ai téléphoné.",
+              "es": "Dormía desde mediodía cuando llamé.",
+              "nota": "Imperfecto."
+            },
+            {
+              "fr": "**Ça faisait** des mois **que** je ne l'avais pas vu.",
+              "es": "Hacía meses que no lo veía.",
+              "nota": "Pluscuamperfecto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pares": [
+    {
+      "titulo": "Hecho vs. Situación",
+      "a": {
+        "fr": "J'ai acheté ce vélo **il y a** un mois.",
+        "es": "Compré esta bici hace un mes.",
+        "nota": "el día de la compra"
+      },
+      "b": {
+        "fr": "J'ai ce vélo **depuis** un mes.",
+        "es": "Tengo esta bici desde hace un mes.",
+        "nota": "sigue siendo mía"
+      }
+    },
+    {
+      "titulo": "Hecho vs. Estado",
+      "a": {
+        "fr": "Elle s'est installée ici **il y a** un an.",
+        "es": "Se instaló aquí hace un año.",
+        "nota": "con *se*"
+      },
+      "b": {
+        "fr": "Elle est installée ici **depuis** un an.",
+        "es": "Está instalada aquí desde hace un año.",
+        "nota": "con *être*"
+      }
+    },
+    {
+      "titulo": "Terminado vs. Actual",
+      "a": {
+        "fr": "J'ai travaillé à Lille **pendant** deux ans.",
+        "es": "Trabajé en Lille durante dos años.",
+        "nota": "ya no"
+      },
+      "b": {
+        "fr": "Je travaille à Lille **depuis** deux ans.",
+        "es": "Trabajo en Lille desde hace dos años.",
+        "nota": "todavía"
+      }
+    },
+    {
+      "titulo": "Pasado vs. Futuro",
+      "a": {
+        "fr": "Il est parti **il y a** une heure.",
+        "es": "Se fue hace una hora.",
+        "nota": "hacia atrás"
+      },
+      "b": {
+        "fr": "Il part **dans** une heure.",
+        "es": "Se va dentro de una hora.",
+        "nota": "hacia adelante"
+      }
+    }
+  ],
+  "extra": [
+    {
+      "fr": "**Depuis combien de temps** cherchez-vous un emploi ?",
+      "es": "¿Cuánto tiempo lleva buscando empleo?",
+      "nota": "entrevista de trabajo"
+    },
+    {
+      "fr": "J'ai mal au dos **depuis** trois jours, docteur.",
+      "es": "Me duele la espalda desde hace tres días, doctor.",
+      "nota": "consulta médica"
+    },
+    {
+      "fr": "Notre entreprise existe **depuis** 1920.",
+      "es": "Nuestra empresa existe desde 1920.",
+      "nota": "presentación"
+    },
+    {
+      "fr": "**Ça fait** une demi-heure **que** nous avons commandé !",
+      "es": "¡Hace media hora que hemos pedido!",
+      "nota": "en un restaurante"
+    }
+  ],
+  "alertas": [
+    {
+      "titulo": "Traducir «desde hace» palabra por palabra",
+      "mal": [
+        "J'habite ici depuis il y a deux ans.",
+        "J'habite ici depuis ça fait deux ans."
+      ],
+      "bien": "J'habite ici depuis deux ans.",
+      "es": "Vivo aquí desde hace dos años.",
+      "por_que": "*Depuis* ya contiene «desde» y «hace»."
+    },
+    {
+      "titulo": "Traducir «llevo dos años…»",
+      "mal": [
+        "Je porte deux ans vivant ici."
+      ],
+      "bien": "Je vis ici depuis deux ans.",
+      "es": "Llevo dos años viviendo aquí.",
+      "por_que": "*Porter* es llevar un objeto o ropa. También puedes decir *ça fait deux ans que je vis ici*."
+    },
+    {
+      "titulo": "Decir *depuis que* después de *ça fait*",
+      "mal": [
+        "Ça fait longtemps depuis que je t'ai vu."
+      ],
+      "bien": "Ça fait longtemps que je ne t'ai pas vu.",
+      "es": "Hace mucho que no te veo.",
+      "por_que": "*Ça fait… que*, sin *depuis*. Y el verbo, en negativo: dices lo que **no** ha ocurrido."
+    },
+    {
+      "titulo": "Olvidar la negación",
+      "mal": [
+        "Ça fait longtemps que j'ai dansé."
+      ],
+      "bien": "Ça fait longtemps que je n'ai pas dansé.",
+      "es": "Hace mucho que no bailo.",
+      "por_que": "Con acciones que se repiten, el francés cuenta el tiempo **sin** hacerlas."
+    },
+    {
+      "titulo": "Usar el presente negativo como en español",
+      "mal": [
+        "Je ne te vois pas depuis un an."
+      ],
+      "bien": "Je ne t'ai pas vu depuis un an.",
+      "es": "No te veo desde hace un año.",
+      "por_que": "Para algo que no ha ocurrido, *passé composé*. El presente es posible con *ne… plus*, si es una costumbre perdida: *je ne fume plus depuis un an*."
+    },
+    {
+      "titulo": "Usar el pasado para algo que continúa",
+      "mal": [
+        "J'ai habité ici depuis dix ans."
+      ],
+      "bien": "J'habite ici depuis dix ans.",
+      "es": "Vivo aquí desde hace diez años.",
+      "por_que": "Si la situación sigue, presente. Si terminó, *pendant*: *j'ai habité ici pendant dix ans*."
+    },
+    {
+      "titulo": "Empezar con *fait* sin *ça*",
+      "mal": [
+        "Fait deux ans que je suis ici."
+      ],
+      "bien": "Ça fait deux ans que je suis ici.",
+      "es": "Hace dos años que estoy aquí.",
+      "por_que": "El francés necesita un sujeto: *ça fait*, o *cela fait* por escrito."
+    }
+  ],
+  "fonetica": {
+    "titulo": "Alerta fonética: *il y a* y *depuis*",
+    "intro": "Al hablar rápido, estas palabras se reducen mucho. Aprende a reconocerlas.",
+    "items": [
+      {
+        "texto": "Il y a",
+        "ipa": "[ilja]",
+        "es": "hace, hay",
+        "nota": "Dos sílabas. Al hablar rápido se oye [ja]."
+      },
+      {
+        "texto": "Il y avait",
+        "ipa": "[iljavɛ]",
+        "es": "hacía, había",
+        "nota": "Al hablar rápido se oye [javɛ]."
+      },
+      {
+        "texto": "Depuis",
+        "ipa": "[dəpɥi]",
+        "es": "desde, desde hace",
+        "nota": "*-uis* es una sola sílaba: [ɥi]. La *s* no suena."
+      },
+      {
+        "texto": "Depuis une heure",
+        "ipa": "[dəpɥi‿zyn œʁ]",
+        "es": "desde hace una hora",
+        "nota": "El enlace [z] es propio del habla cuidada."
+      },
+      {
+        "texto": "Ça fait deux ans",
+        "ipa": "[sa fɛ dø‿zɑ̃]",
+        "es": "hace dos años",
+        "nota": "La *t* de *fait* no suena."
+      },
+      {
+        "texto": "Depuis huit jours",
+        "ipa": "[dəpɥi ɥi ʒuʁ]",
+        "es": "desde hace ocho días",
+        "nota": "La *t* de *huit* no suena delante de consonante."
+      }
+    ]
+  },
+  "formulas": [
+    {
+      "emoji": "🕰️",
+      "titulo": "«Hace siglos»",
+      "items": [
+        {
+          "fr": "ça fait une éternité",
+          "es": "hace una eternidad",
+          "nota": "corriente"
+        },
+        {
+          "fr": "il y a belle lurette",
+          "es": "hace siglos",
+          "nota": "familiar, un poco anticuado"
+        },
+        {
+          "fr": "ça fait un bail",
+          "es": "hace un montón de tiempo",
+          "nota": "familiar"
+        }
+      ]
+    },
+    {
+      "emoji": "🌱",
+      "titulo": "Con *depuis*",
+      "items": [
+        {
+          "fr": "depuis toujours",
+          "es": "desde siempre",
+          "nota": "*je le connais depuis toujours*"
+        },
+        {
+          "fr": "depuis peu",
+          "es": "desde hace poco",
+          "nota": "neutro"
+        },
+        {
+          "fr": "depuis lors",
+          "es": "desde entonces",
+          "nota": "formal; al hablar, *depuis* solo"
+        }
+      ]
+    },
+    {
+      "emoji": "⏮️",
+      "titulo": "Con *il y a*",
+      "items": [
+        {
+          "fr": "il y a peu",
+          "es": "hace poco",
+          "nota": "neutro"
+        },
+        {
+          "fr": "il y a quelque temps",
+          "es": "hace algún tiempo",
+          "nota": "*quelque* sin *-s*"
+        },
+        {
+          "fr": "il n'y a pas longtemps",
+          "es": "no hace mucho",
+          "nota": "muy frecuente"
+        }
+      ]
+    },
+    {
+      "emoji": "❓",
+      "titulo": "Preguntas",
+      "items": [
+        {
+          "fr": "depuis quand ?",
+          "es": "¿desde cuándo?",
+          "nota": "fecha o duración"
+        },
+        {
+          "fr": "ça fait longtemps ?",
+          "es": "¿hace mucho?",
+          "nota": "conversación"
+        },
+        {
+          "fr": "depuis le temps !",
+          "es": "¡después de tanto tiempo!, ¡ya era hora!",
+          "nota": "exclamación"
+        }
+      ]
+    }
+  ],
+  "libro": {
+    "pagina": "45",
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "quiz",
+        "titulo": "Exercice 1 : Depuis, il y a (ou les deux)",
+        "consigna": "Haz las preguntas con *depuis* o *il y a*. En los números 3 y 10 valen los dos. El número 1 (*vous travaillez depuis combien de temps ?*) está resuelto en el libro.",
+        "items": [
+          {
+            "n": "2",
+            "fr": "être marié : vous êtes marié [[depuis]] combien de temps ?",
+            "es": "¿cuánto lleva casado o casada?",
+            "por_que": "*Être marié* es un estado: *depuis*."
+          },
+          {
+            "n": "3",
+            "fr": "quitter son pays : vous avez quitté votre pays [[il y a|depuis]] combien de temps ?",
+            "es": "¿cuánto hace que dejó su país?",
+            "por_que": "Un hecho: *il y a*, como en el solucionario. *Depuis* también es posible: el resultado dura."
+          },
+          {
+            "n": "4",
+            "fr": "conduire : vous conduisez [[depuis]] combien de temps ?",
+            "es": "¿cuánto lleva conduciendo?",
+            "por_que": "La situación sigue y el verbo va en presente."
+          },
+          {
+            "n": "5",
+            "fr": "changer de voiture : vous avez changé de voiture [[il y a]] combien de temps ?",
+            "es": "¿cuánto hace que cambió de coche?",
+            "por_que": "Un hecho puntual: *il y a*."
+          },
+          {
+            "n": "6",
+            "fr": "habiter ici : vous habitez ici [[depuis]] combien de temps ?",
+            "es": "¿cuánto lleva viviendo aquí?",
+            "por_que": "La situación sigue: *depuis*."
+          },
+          {
+            "n": "7",
+            "fr": "se marier : vous vous êtes marié [[il y a]] combien de temps ?",
+            "es": "¿cuánto hace que se casó?",
+            "por_que": "*Se marier* es el hecho: *il y a*."
+          },
+          {
+            "n": "8",
+            "fr": "suivre des cours : vous suivez des cours [[depuis]] combien de temps ?",
+            "es": "¿cuánto lleva tomando clases?",
+            "por_que": "La situación sigue: *depuis*."
+          },
+          {
+            "n": "9",
+            "fr": "passer le permis : vous avez passé le permis [[il y a]] combien de temps ?",
+            "es": "¿cuánto hace que se sacó el carné de conducir?",
+            "por_que": "Un hecho puntual: *il y a*."
+          },
+          {
+            "n": "10",
+            "fr": "arrêter de fumer : vous avez arrêté [[il y a|depuis]] combien de temps ?",
+            "es": "¿cuánto hace que dejó de fumar?",
+            "por_que": "El hecho (*il y a*) o la situación actual (*depuis*): los dos."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "group",
+        "titulo": "Exercice 2 : Complétez avec le verbe",
+        "consigna": "Elige: el hecho, con *se* (*se sont fâchés*), o el estado, con *être* (*sont fâchés*). La primera frase del número 1 está resuelta en el libro.",
+        "items": [
+          {
+            "n": "1",
+            "fr": "fâcher : mes frères [[se sont fâchés]] il y a deux ans",
+            "es": "mis hermanos se enfadaron hace dos años",
+            "por_que": "*Il y a*: el hecho, con *se*."
+          },
+          {
+            "n": "2a",
+            "fr": "associer : le boucher et le traiteur [[sont associés]] depuis un an",
+            "es": "el carnicero y el charcutero son socios desde hace un año",
+            "por_que": "*Depuis*: el estado, con *être*."
+          },
+          {
+            "n": "2b",
+            "fr": "des médecins [[se sont associés]] il y a dix ans",
+            "es": "unos médicos se asociaron hace diez años",
+            "por_que": "*Il y a*: el hecho."
+          },
+          {
+            "n": "3a",
+            "fr": "marier : mes voisins [[se sont mariés]] il y a six mois",
+            "es": "mis vecinos se casaron hace seis meses",
+            "por_que": "*Il y a*: el hecho."
+          },
+          {
+            "n": "3b",
+            "fr": "Paul et Julie [[sont mariés]] depuis six ans",
+            "es": "Paul y Julie están casados desde hace seis años",
+            "por_que": "*Depuis*: el estado."
+          },
+          {
+            "n": "4a",
+            "fr": "installer : trois boutiques [[se sont installées]] il y a 6 mois",
+            "es": "tres tiendas se instalaron hace seis meses",
+            "por_que": "*Il y a*: el hecho. *Boutiques* es femenino plural: *-ées*."
+          },
+          {
+            "n": "4b",
+            "fr": "les stands [[sont installés]] depuis deux jours",
+            "es": "los puestos están instalados desde hace dos días",
+            "por_que": "*Depuis*: el estado. *Stands* es masculino plural: *-és*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "swap_horiz",
+        "titulo": "Exercice 3 : Depuis, ça fait que",
+        "consigna": "Encuentra el verbo y transforma la frase con *ça fait… que*. El número 1 (*il pleut*) está resuelto en el libro.",
+        "items": [
+          {
+            "n": "2a",
+            "fr": "réveiller son frère : il [[dort]] depuis plus de 12 heures",
+            "es": "despertar al hermano: duerme desde hace más de doce horas",
+            "por_que": "La situación sigue: presente."
+          },
+          {
+            "n": "2b",
+            "fr": "ça fait plus de 12 heures [[qu'il dort]]",
+            "es": "hace más de doce horas que duerme",
+            "por_que": "*Que* + *il* = *qu'il*."
+          },
+          {
+            "n": "3a",
+            "fr": "mange : tu [[n'as rien mangé|n'as pas mangé]] depuis 48 heures",
+            "es": "come: no has comido nada desde hace 48 horas",
+            "por_que": "Algo que no ha ocurrido: *passé composé* negativo."
+          },
+          {
+            "n": "3b",
+            "fr": "ça fait 48 heures [[que tu n'as rien mangé|que tu n'as pas mangé]]",
+            "es": "hace 48 horas que no comes nada",
+            "por_que": "El verbo no cambia."
+          },
+          {
+            "n": "4a",
+            "fr": "Joseph : je [[ne l'ai pas vu|ne l'ai plus vu|ne l'ai pas revu]] depuis plus de 10 ans",
+            "es": "Joseph: no lo veo desde hace más de diez años",
+            "por_que": "Algo que no ha ocurrido: *passé composé* negativo."
+          },
+          {
+            "n": "4b",
+            "fr": "ça fait plus de 10 ans [[que je ne l'ai pas vu|que je ne l'ai plus vu|que je ne l'ai pas revu]]",
+            "es": "hace más de diez años que no lo veo",
+            "por_que": "El verbo no cambia."
+          },
+          {
+            "n": "5a",
+            "fr": "la grève : le facteur [[n'est pas passé|n'est plus passé|ne passe pas|ne passe plus]] depuis 3 jours",
+            "es": "la huelga: el cartero no pasa desde hace tres días",
+            "por_que": "*Passer* se conjuga aquí con *être*. También *ne passe plus*: una costumbre interrumpida."
+          },
+          {
+            "n": "5b",
+            "fr": "ça fait 3 jours [[qu'il n'est pas passé|qu'il n'est plus passé|qu'il ne passe pas|qu'il ne passe plus|que le facteur n'est pas passé|que le facteur ne passe plus]]",
+            "es": "hace tres días que no pasa",
+            "por_que": "*Que* + *il* = *qu'il*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "healing",
+        "titulo": "Exercice 4 : Faites des phrases",
+        "consigna": "Sigue el modelo del libro: un accidente, cómo ocurrió y lo que no has vuelto a hacer. Completa con el gerundio (*en mangeant*) y con el pronombre (*en* o *y*).",
+        "items": [
+          {
+            "n": "2a",
+            "fr": "se casser la jambe [[en faisant]] du ski",
+            "es": "romperse la pierna esquiando",
+            "por_que": "*En* + *-ant*: cómo ocurrió."
+          },
+          {
+            "n": "2b",
+            "fr": "et, depuis, je n'[[en]] ai plus jamais fait",
+            "es": "y desde entonces no he vuelto a esquiar",
+            "por_que": "*Faire **du** ski*: el pronombre es *en*."
+          },
+          {
+            "n": "3a",
+            "fr": "perdre 500 euros [[en jouant]] au casino",
+            "es": "perder 500 euros jugando en el casino",
+            "por_que": "*En* + *-ant*."
+          },
+          {
+            "n": "3b",
+            "fr": "et, depuis, je n'[[y]] ai plus jamais joué",
+            "es": "y desde entonces no he vuelto a jugar",
+            "por_que": "*Jouer **au** casino*: el pronombre es *y*."
+          },
+          {
+            "n": "4a",
+            "fr": "s'étouffer [[en mangeant]] des cacahuètes",
+            "es": "atragantarse comiendo cacahuetes",
+            "por_que": "*Manger* conserva la *e*: *mangeant*."
+          },
+          {
+            "n": "4b",
+            "fr": "et, depuis, je n'[[en]] ai plus jamais mangé",
+            "es": "y desde entonces no he vuelto a comer",
+            "por_que": "*Manger **des** cacahuètes*: el pronombre es *en*."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "checklist",
+        "titulo": "Exercice 5 : Il y a, depuis + verbes",
+        "consigna": "Completa con un verbo de la lista del libro y con *il y a* o *depuis*. Si los dos son posibles, la página acepta cualquiera. El número 1 está resuelto.",
+        "items": [
+          {
+            "n": "2a",
+            "fr": "l'enfant qui [[a disparu]]",
+            "es": "el niño que desapareció",
+            "por_que": "*Disparaître*, *passé composé* con *avoir*."
+          },
+          {
+            "n": "2b",
+            "fr": "disparaître [[il y a|depuis]] plus de dix jours",
+            "es": "hace más de diez días",
+            "por_que": "El hecho o la situación actual: los dos."
+          },
+          {
+            "n": "3a",
+            "fr": "mon voisin [[a gagné]] 10 000 euros",
+            "es": "mi vecino ganó 10 000 euros",
+            "por_que": "Un hecho puntual."
+          },
+          {
+            "n": "3b",
+            "fr": "gagner au Loto [[il y a]] quelques jours",
+            "es": "hace unos días",
+            "por_que": "Un hecho puntual: solo *il y a*."
+          },
+          {
+            "n": "4a",
+            "fr": "l'avion [[a atterri]] sur la piste 21",
+            "es": "el avión aterrizó en la pista 21",
+            "por_que": "*Atterrir* se conjuga con *avoir*."
+          },
+          {
+            "n": "4b",
+            "fr": "atterrir [[il y a|depuis]] dix minutes",
+            "es": "hace diez minutos",
+            "por_que": "El hecho o la situación actual: los dos."
+          },
+          {
+            "n": "5a",
+            "fr": "M. Rameau [[s'est installé|est installé]] dans le quartier",
+            "es": "el señor Rameau se instaló en el barrio",
+            "por_que": "El hecho: *s'est installé*. *Est installé* sería el estado y pediría *depuis*."
+          },
+          {
+            "n": "5b",
+            "fr": "s'installer, l'événement : [[il y a]] trois ans",
+            "es": "instalarse, el hecho: hace tres años",
+            "por_que": "Con *s'est installé*, *il y a*."
+          },
+          {
+            "n": "6a",
+            "fr": "la température [[a baissé]] d'au moins dix degrés",
+            "es": "la temperatura ha bajado al menos diez grados",
+            "por_que": "Un cambio cuyo resultado dura."
+          },
+          {
+            "n": "6b",
+            "fr": "il fait froid [[depuis]] un mois",
+            "es": "hace frío desde hace un mes",
+            "por_que": "El frío continúa: *depuis*, como en el solucionario."
+          },
+          {
+            "n": "7a",
+            "fr": "Anne ne [[dort]] plus",
+            "es": "Anne ya no duerme",
+            "por_que": "La situación sigue: presente."
+          },
+          {
+            "n": "7b",
+            "fr": "ne plus dormir [[depuis]] trois jours",
+            "es": "no dormir desde hace tres días",
+            "por_que": "La situación sigue: *depuis*."
+          },
+          {
+            "n": "7c",
+            "fr": "elle [[a perdu]] son beau sourire",
+            "es": "ha perdido su bonita sonrisa",
+            "por_que": "Un cambio con resultado actual."
+          },
+          {
+            "n": "8a",
+            "fr": "Marc [[a arrêté]] de fumer",
+            "es": "Marc dejó de fumar",
+            "por_que": "Un final: *arrêter*."
+          },
+          {
+            "n": "8b",
+            "fr": "arrêter de fumer [[il y a|depuis]] trois mois",
+            "es": "hace tres meses",
+            "por_que": "El hecho o la situación actual: los dos."
+          },
+          {
+            "n": "9a",
+            "fr": "[[Depuis]] quelques jours, le malade va mieux",
+            "es": "desde hace unos días, el enfermo está mejor",
+            "por_que": "La mejoría continúa: *depuis*."
+          },
+          {
+            "n": "9b",
+            "fr": "son état [[s'est stabilisé|se stabilise]]",
+            "es": "su estado se ha estabilizado",
+            "por_que": "Una evolución cuyo resultado dura."
+          }
+        ]
+      }
+    ]
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "checklist",
+        "titulo": "Exercice 1 : Discrimination binaire simple",
+        "consigna": "Choisissez l'option correcte entre les deux propositions.",
+        "consigna_es": "Elige la opción correcta entre las dos propuestas.",
+        "items": [
+          {
+            "fr": "J'apprends le violon [[depuis]] trois ans.",
+            "es": "Aprendo violín desde hace tres años.",
+            "por_que": "Presente: la situación sigue.",
+            "opciones": "il y a / depuis"
+          },
+          {
+            "fr": "Ils ont acheté cette maison [[il y a]] dix ans.",
+            "es": "Compraron esta casa hace diez años.",
+            "por_que": "Un hecho del pasado.",
+            "opciones": "depuis / il y a"
+          },
+          {
+            "fr": "Elle [[travaille]] ici depuis 2015 et elle adore son métier.",
+            "es": "Trabaja aquí desde 2015 y le encanta su trabajo.",
+            "por_que": "La situación sigue: presente.",
+            "opciones": "a travaillé / travaille"
+          },
+          {
+            "fr": "Je [[ne t'ai pas vu]] depuis un siècle !",
+            "es": "¡Hace un siglo que no te veo!",
+            "por_que": "Algo que no ha ocurrido: *passé composé* negativo.",
+            "opciones": "ne te vois pas / ne t'ai pas vu"
+          },
+          {
+            "fr": "[[Ça fait]] une heure que nous attendons.",
+            "es": "Hace una hora que esperamos.",
+            "por_que": "Duración al principio y *que*.",
+            "opciones": "Depuis / Ça fait"
+          },
+          {
+            "fr": "Voilà deux mois [[que]] je cherche un appartement.",
+            "es": "Hace dos meses que busco piso.",
+            "por_que": "*Voilà… que*, sin *depuis*.",
+            "opciones": "depuis que / que"
+          },
+          {
+            "fr": "Elle [[est mariée]] depuis vingt ans.",
+            "es": "Está casada desde hace veinte años.",
+            "por_que": "El estado, con *être*.",
+            "opciones": "s'est mariée / est mariée"
+          },
+          {
+            "fr": "Quand je l'ai rencontré, il [[vivait]] à Lyon depuis un an.",
+            "es": "Cuando lo conocí, vivía en Lyon desde hacía un año.",
+            "por_que": "Relato en pasado: imperfecto.",
+            "opciones": "vit / vivait"
+          },
+          {
+            "fr": "[[Il y avait]] des mois que je n'avais pas autant ri.",
+            "es": "Hacía meses que no me reía tanto.",
+            "por_que": "Relato en pasado: *il y avait… que*.",
+            "opciones": "Il y a / Il y avait"
+          },
+          {
+            "fr": "Ça fait longtemps que je [[n'ai pas dansé]].",
+            "es": "Hace mucho que no bailo.",
+            "por_que": "Se cuenta el tiempo sin bailar: negación.",
+            "opciones": "ai dansé / n'ai pas dansé"
+          },
+          {
+            "fr": "L'usine [[a fermé]] depuis six mois et le bâtiment est toujours vide.",
+            "es": "La fábrica cerró hace seis meses y el edificio sigue vacío.",
+            "por_que": "*Fermer* indica un final cuyo resultado dura.",
+            "opciones": "ferme / a fermé"
+          },
+          {
+            "fr": "J'habite à Bordeaux [[depuis]] six ans.",
+            "es": "Vivo en Burdeos desde hace seis años.",
+            "por_que": "*Depuis* ya significa «desde hace».",
+            "opciones": "depuis il y a / depuis"
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "sync_alt",
+        "titulo": "Exercice 2 : Dites-le autrement",
+        "consigna": "Complétez la deuxième phrase. Après « = », elle a le même sens ; après « → », elle passe au passé.",
+        "consigna_es": "Completa la segunda frase. Después de «=», dice lo mismo; después de «→», pasa al pasado.",
+        "items": [
+          {
+            "fr": "J'habite ici depuis six ans. = Ça [[fait]] six ans que j'habite ici.",
+            "es": "Vivo aquí desde hace seis años. = Hace seis años que vivo aquí.",
+            "por_que": "*Ça fait… que*."
+          },
+          {
+            "fr": "Ça fait une heure que le bébé dort. = Le bébé dort [[depuis]] une heure.",
+            "es": "Hace una hora que el bebé duerme. = El bebé duerme desde hace una hora.",
+            "por_que": "Duración al final: *depuis*."
+          },
+          {
+            "fr": "Ils se sont mariés il y a un an. = Ils [[sont mariés]] depuis un an.",
+            "es": "Se casaron hace un año. = Están casados desde hace un año.",
+            "por_que": "Con *depuis*, el estado: *être marié*."
+          },
+          {
+            "fr": "Je ne l'ai pas appelé depuis un mois. = [[Ça fait|Il y a|Voilà|Cela fait]] un mois que je ne l'ai pas appelé.",
+            "es": "No lo llamo desde hace un mes. = Hace un mes que no lo llamo.",
+            "por_que": "*Ça fait, il y a* o *voilà*, los tres con *que*."
+          },
+          {
+            "fr": "Elle est arrivée il y a une heure. = Elle est là [[depuis]] une heure.",
+            "es": "Llegó hace una hora. = Está aquí desde hace una hora.",
+            "por_que": "*Être là* es una situación: *depuis*."
+          },
+          {
+            "fr": "Il pleut depuis trois jours. = Il y a trois jours [[qu'il pleut]].",
+            "es": "Llueve desde hace tres días. = Hace tres días que llueve.",
+            "por_que": "*Il y a… que*, con *qu'* delante de *il*."
+          },
+          {
+            "fr": "J'ai commencé le piano il y a dix ans. = Je [[joue|fais]] du piano depuis dix ans.",
+            "es": "Empecé piano hace diez años. = Toco el piano desde hace diez años.",
+            "por_que": "La actividad sigue: presente."
+          },
+          {
+            "fr": "Il neige depuis une heure. → Ce matin-là, il [[neigeait]] depuis une heure.",
+            "es": "Nieva desde hace una hora. → Aquella mañana nevaba desde hacía una hora.",
+            "por_que": "El presente pasa a imperfecto."
+          },
+          {
+            "fr": "Ça fait un an que je ne l'ai pas vue. → Ce jour-là, ça [[faisait]] un an que je ne l'avais pas vue.",
+            "es": "Hace un año que no la veo. → Aquel día hacía un año que no la veía.",
+            "por_que": "*Ça fait* pasa a *ça faisait*."
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "restaurant",
+        "titulo": "Exercice 3 : Le restaurant de Samira",
+        "consigna": "Complétez avec : **depuis, il y a, que**. Chaque mot sert plusieurs fois.",
+        "consigna_es": "Completa el texto con las palabras propuestas. Cada una se usa varias veces.",
+        "fr": "[[Il y a]] vingt ans, Samira est arrivée en France avec deux valises et une recette de sa grand-mère. [[Depuis]], elle n'a jamais cessé de cuisiner. Elle a acheté un vieux café [[il y a]] douze ans, grâce à un petit prêt. Voilà donc douze ans [[que]] les clients font la queue sur le trottoir. Sa fille Lina travaille avec elle [[depuis]] le mois de mars. « Ça fait des années [[que]] je rêve de ce moment ! », dit Samira. [[Il y a]] une semaine, un homme discret a mangé seul, près de la fenêtre. C'était un critique célèbre ! Voici son article : « Il y avait longtemps [[que]] je n'avais pas si bien mangé. » Le téléphone sonne sans arrêt [[depuis]] cette publication.",
+        "es": "Hace veinte años, Samira llegó a Francia con dos maletas y una receta de su abuela. Desde entonces nunca ha dejado de cocinar. Compró un viejo café hace doce años, gracias a un pequeño préstamo. Así que hace doce años que los clientes hacen cola en la acera. Su hija Lina trabaja con ella desde el mes de marzo. «¡Hace años que sueño con este momento!», dice Samira. Hace una semana, un hombre discreto comió solo, cerca de la ventana. ¡Era un crítico famoso! Este es su artículo: «Hacía mucho tiempo que no comía tan bien». El teléfono suena sin parar desde esa publicación.",
+        "por_que": [
+          "Un momento del pasado, al principio de la frase: *il y a*.",
+          "«Desde entonces»: *depuis*, solo.",
+          "Un hecho puntual: *acheter… il y a*.",
+          "*Voilà… que*.",
+          "Presente y punto de partida: *depuis*.",
+          "*Ça fait… que*.",
+          "Un momento del pasado: *il y a*.",
+          "*Il y avait… que*, en pasado.",
+          "Presente y punto de partida: *depuis*."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "train",
+        "titulo": "Exercice 4 : Le chat de la gare",
+        "consigna": "Complétez avec : **avait disparu, ça fait, depuis, dormait, il y a, il y avait, n'a pas repris, que, s'est passée, vit**.",
+        "consigna_es": "Completa el relato con las expresiones propuestas. Cada una se usa una sola vez.",
+        "fr": "Dans la petite gare de Saint-Luc, un chat gris [[vit]] sous le banc du quai numéro 2 depuis cinq ans. [[Il y a]] cinq ans, donc, le chef de gare l'a trouvé un matin d'hiver : il [[dormait]] là depuis plusieurs heures, couvert de neige. Il l'a appelé Express. [[Depuis]], les voyageurs lui apportent à manger. « [[Ça fait]] trois ans que je lui donne mon jambon ! », raconte une étudiante. Mais, un lundi, le banc était vide. Le vendredi, Express [[avait disparu]] depuis quatre jours, et [[il y avait]] longtemps que la gare n'avait pas été aussi triste. Enfin, le samedi, le train de Marseille est arrivé, et le chat en est descendu tranquillement, comme un voyageur. Cette histoire [[s'est passée]] il y a un an. Express [[n'a pas repris]] le train depuis, mais le chef de gare se méfie : voilà une heure [[que]] le chat regarde les horaires.",
+        "es": "En la pequeña estación de Saint-Luc, un gato gris vive bajo el banco del andén número 2 desde hace cinco años. Hace cinco años, pues, el jefe de estación lo encontró una mañana de invierno: dormía allí desde hacía varias horas, cubierto de nieve. Lo llamó Express. Desde entonces, los viajeros le llevan comida. «¡Hace tres años que le doy mi jamón!», cuenta una estudiante. Pero un lunes el banco estaba vacío. El viernes, Express llevaba cuatro días desaparecido, y hacía mucho que la estación no estaba tan triste. Por fin, el sábado, llegó el tren de Marsella, y el gato bajó de él tranquilamente, como un viajero. Esta historia ocurrió hace un año. Express no ha vuelto a tomar el tren desde entonces, pero el jefe de estación desconfía: hace una hora que el gato mira los horarios.",
+        "por_que": [
+          "Una situación que sigue: presente.",
+          "Un momento del pasado, al principio de la frase.",
+          "Relato en pasado con *depuis*: imperfecto.",
+          "«Desde entonces»: *depuis*, solo.",
+          "Duración al principio, con un verbo en presente: *ça fait… que*.",
+          "Un cambio, dentro de un relato: pluscuamperfecto.",
+          "Duración al principio, en un relato: *il y avait… que*.",
+          "Un hecho del pasado, con *il y a*.",
+          "Algo que no ha ocurrido: *passé composé* negativo.",
+          "*Voilà… que*."
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "draw",
+        "titulo": "Exercice 5 : Où en êtes-vous ?",
+        "fr": "Parlez de vous : ce que vous faites depuis longtemps, ce que vous avez commencé ou arrêté il y a quelques années, ce que vous n'avez pas fait depuis une éternité.",
+        "es": "Hable de usted: lo que hace desde hace mucho, lo que empezó o dejó hace unos años, lo que no ha hecho desde hace una eternidad.",
+        "ayuda": "Rédigez ici votre texte (depuis, il y a, ça fait… que, voilà… que)...",
+        "modelo_fr": "J'ai commencé le français **il y a** six ans et je l'étudie encore : je prends deux cours par semaine **depuis** septembre. **Ça fait** quinze ans **que** je travaille dans la même entreprise, mais j'ai changé de service **il y a** un mois. J'ai arrêté le café **depuis** l'été dernier, et je dors enfin ! En revanche, je ne suis pas allé au cinéma **depuis** une éternité. **Voilà** des mois **que** mes amis me proposent une soirée. La semaine dernière, l'un d'eux m'a appelé : **ça faisait** un an **que** nous ne nous étions pas parlé !",
+        "modelo_es": "Empecé francés hace seis años y todavía lo estudio: tomo dos clases por semana desde septiembre. Hace quince años que trabajo en la misma empresa, pero cambié de departamento hace un mes. Dejé el café el verano pasado, ¡y por fin duermo! En cambio, no he ido al cine desde hace una eternidad. Hace meses que mis amigos me proponen salir una noche. La semana pasada, uno de ellos me llamó: ¡hacía un año que no hablábamos!"
+      }
+    ]
+  }
+}
