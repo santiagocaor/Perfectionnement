@@ -272,9 +272,9 @@ const COURS_DATA = {
           title: "DU soleil, DE LA musique, DES vacances",
           subtitle: "L'article partitif",
           page: "62",
-          status: "planned",
-          url: "Clases/c05-article-partitif.html",
-          tags: ["partitif", "du", "de la", "des"]
+          status: "ready",
+          url: "Clases/c-le-nom/22-du-soleil-de-la-musique-des-vacances/22-du-soleil-de-la-musique-des-vacances.html",
+          tags: ["partitif", "du", "de la", "des", "article partitif", "article défini", "article indéfini", "de l'", "un", "le", "quantité indéfinie", "matière", "sentiments", "qualités", "météo", "musique", "couleurs", "retirer de l'argent"]
         },
         {
           id: "c-06",
