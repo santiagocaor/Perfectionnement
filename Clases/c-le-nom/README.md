@@ -7,7 +7,7 @@ Leçons interactives sur les articles, nominalisations, quantification et adject
 | **18** | **UNE femme, LA femme** | [`18-une-femme-la-femme.html`](18-une-femme-la-femme/18-une-femme-la-femme.html) | — | ✅ Prêt |
 | **19** | **LES enfants, DES enfants, DE beaux enfants** | [`19-les-enfants-des-enfants-de-beaux-enfants.html`](19-les-enfants-des-enfants-de-beaux-enfants/19-les-enfants-des-enfants-de-beaux-enfants.html) | — | ✅ Prêt |
 | **20** | **LE directeur DE LA banque, UN directeur DE banque** | [`20-le-directeur-de-la-banque-un-directeur-de-banque.html`](20-le-directeur-de-la-banque-un-directeur-de-banque/20-le-directeur-de-la-banque-un-directeur-de-banque.html) | — | ✅ Prêt |
-| **21** | Le nord DE LA France, l'histoire DE France | *À venir* | — | ⏳ Planifié |
+| **21** | **Le nord DE LA France, l'histoire DE France** | [`21-le-nord-de-la-france-l-histoire-de-france.html`](21-le-nord-de-la-france-l-histoire-de-france/21-le-nord-de-la-france-l-histoire-de-france.html) | — | ✅ Prêt |
 | **22** | DU soleil, DE LA musique, DES vacances | *À venir* | — | ⏳ Planifié |
 | **23** | Un kilo DE sucre, 200 g de sucre, PAS DE sucre... | *À venir* | — | ⏳ Planifié |
 | **24** | Faire DU judo, avoir LA grippe, être fou DE joie... | *À venir* | — | ⏳ Planifié |

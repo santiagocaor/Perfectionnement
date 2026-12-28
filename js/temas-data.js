@@ -262,9 +262,9 @@ const COURS_DATA = {
           title: "Le nord DE LA France, l'histoire DE France",
           subtitle: "Le complément du nom : difficultés",
           page: "60",
-          status: "planned",
-          url: "Clases/c04-complement-nom-difficultes.html",
-          tags: ["nom", "difficultés", "géographie"]
+          status: "ready",
+          url: "Clases/c-le-nom/21-le-nord-de-la-france-l-histoire-de-france/21-le-nord-de-la-france-l-histoire-de-france.html",
+          tags: ["nom", "difficultés", "géographie", "complément du nom", "de", "du", "de la", "des", "noms de pays", "article défini", "provenance", "ministère", "institution", "la plupart", "la majorité", "bien des", "pourcentage", "fraction", "quantité", "manque", "accord du verbe", "hôtel de ville"]
         },
         {
           id: "c-05",

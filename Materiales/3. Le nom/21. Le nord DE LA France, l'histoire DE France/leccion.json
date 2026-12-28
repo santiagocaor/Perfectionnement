@@ -1,0 +1,1432 @@
+{
+  "id": "c-04",
+  "subtitulo_es": "Países, instituciones y cantidades: cuándo poner artículo después de *de* (*le nord de la France*) y cuándo no (*l'histoire de France*)",
+  "minutos": 50,
+  "tags": [
+    "complément du nom",
+    "de",
+    "du",
+    "de la",
+    "des",
+    "noms de pays",
+    "article défini",
+    "provenance",
+    "ministère",
+    "institution",
+    "la plupart",
+    "la majorité",
+    "bien des",
+    "pourcentage",
+    "fraction",
+    "quantité",
+    "manque",
+    "accord du verbe",
+    "hôtel de ville"
+  ],
+  "tachados": [
+    {
+      "libro": "Le nord d'Angleterre",
+      "patrones": [
+        "nord d'Angleterre",
+        "sud d'Angleterre",
+        "nord d'Espagne",
+        "sud d'Espagne",
+        "nord d'Italie",
+        "sud d'Italie"
+      ]
+    },
+    {
+      "libro": "Le sud de France",
+      "patrones": [
+        "sud de France",
+        "nord de France"
+      ]
+    },
+    {
+      "libro": "La majorité est blonde / sont blonds",
+      "patrones": [
+        "la majorité est",
+        "la majorité sont"
+      ]
+    }
+  ],
+  "intro": [
+    "En español, casi todos los países van sin artículo: «el norte de Francia», «la historia de Francia», «el café de Colombia». Todo se dice igual, con «de». El francés, en cambio, separa: *le nord de la France*, pero *l'histoire de France* y *le café de Colombie*. Traducir palabra por palabra lleva a decir ~~le nord de France~~.",
+    "Con las cantidades, el problema es otro: el verbo. «La mayoría trabaja» o «la mayoría trabajan» son posibles en español. En francés, cada expresión tiene su preferencia: *la plupart* pide plural y *la majorité*, normalmente, singular."
+  ],
+  "regla": {
+    "titulo": "Las 4 preguntas que resuelven la duda",
+    "puntos": [
+      "**¿Hablo del país en sí mismo?** Su geografía, su economía, su capital, su norte: *de* + artículo (*la capitale de la Suède*).",
+      "**¿El país es solo una etiqueta?** Origen de un producto, título o representación oficial: si el país es femenino, *de* sin artículo (*le roi d'Espagne*). Si es masculino, el artículo se queda: *le roi du Danemark*.",
+      "**¿Es un ministerio, una institución o un evento?** Con artículo: *le ministère de l'Intérieur*. Dos excepciones: *l'hôtel de ville* y *le palais de justice*.",
+      "**¿Es una cantidad?** Una medida, una falta o un exceso, sin artículo: *le taux de natalité, le manque de temps*. Una parte de un grupo, con artículo: *la plupart des gens, la moitié de la ville*."
+    ]
+  },
+  "contraste_raiz": {
+    "texto": "El español usa casi siempre «de» a secas. El francés elige:",
+    "pares": [
+      {
+        "es": "El sur de Italia",
+        "fr": "Le sud **de l'**Italie"
+      },
+      {
+        "es": "La reina de España",
+        "fr": "La reine **d'**Espagne"
+      },
+      {
+        "es": "La embajada de México",
+        "fr": "L'ambassade **du** Mexique"
+      },
+      {
+        "es": "La mayoría de los vecinos trabaja.",
+        "fr": "La plupart **des** voisins **travaillent**."
+      },
+      {
+        "es": "El 60 % de los clientes ha pagado.",
+        "fr": "60 % **des** clients **ont** payé."
+      }
+    ]
+  },
+  "tabla": [
+    {
+      "caso": "País femenino: lo que le pertenece",
+      "estructura": "de la",
+      "color": 1,
+      "criterio": "Geografía, economía, capital, símbolos",
+      "fr": "Berne est la capitale **de la** Suisse.",
+      "es": "Berna es la capital de Suiza."
+    },
+    {
+      "caso": "País masculino: lo que le pertenece",
+      "estructura": "du",
+      "color": 1,
+      "criterio": "*De + le* se contraen",
+      "fr": "L'économie **du** Canada progresse.",
+      "es": "La economía de Canadá crece."
+    },
+    {
+      "caso": "País que empieza por vocal",
+      "estructura": "de l'",
+      "color": 1,
+      "criterio": "Masculino o femenino, si hablas del país en sí mismo",
+      "fr": "Les plages **de l'**Italie attirent du monde.",
+      "es": "Las playas de Italia atraen a mucha gente."
+    },
+    {
+      "caso": "Puntos cardinales",
+      "estructura": "le nord de la",
+      "color": 1,
+      "criterio": "Siempre con artículo: es una parte del país",
+      "fr": "Ils vivent dans le nord **de la** Suède.",
+      "es": "Viven en el norte de Suecia."
+    },
+    {
+      "caso": "Procedencia, país masculino",
+      "estructura": "du",
+      "color": 1,
+      "criterio": "El artículo se queda",
+      "fr": "J'achète du riz **du** Vietnam.",
+      "es": "Compro arroz de Vietnam."
+    },
+    {
+      "caso": "Procedencia, país femenino",
+      "estructura": "de",
+      "color": 2,
+      "criterio": "El artículo desaparece",
+      "fr": "J'achète du thé **de** Chine.",
+      "es": "Compro té de China."
+    },
+    {
+      "caso": "Títulos, país masculino",
+      "estructura": "du",
+      "color": 1,
+      "criterio": "El artículo se queda",
+      "fr": "La princesse **du** Danemark visite Paris.",
+      "es": "La princesa de Dinamarca visita París."
+    },
+    {
+      "caso": "Títulos, país femenino",
+      "estructura": "de, d'",
+      "color": 2,
+      "criterio": "El artículo desaparece",
+      "fr": "Le roi **d'**Espagne est arrivé hier.",
+      "es": "El rey de España llegó ayer."
+    },
+    {
+      "caso": "Representación, país masculino",
+      "estructura": "du",
+      "color": 1,
+      "criterio": "Equipos, embajadas, consulados",
+      "fr": "L'ambassade **du** Pérou est fermée.",
+      "es": "La embajada de Perú está cerrada."
+    },
+    {
+      "caso": "Representación, país femenino",
+      "estructura": "de, d'",
+      "color": 2,
+      "criterio": "El artículo desaparece",
+      "fr": "L'équipe **d'**Argentine a gagné.",
+      "es": "La selección de Argentina ganó."
+    },
+    {
+      "caso": "Historia del propio país",
+      "estructura": "l'histoire de",
+      "color": 2,
+      "criterio": "Se ve como un todo. Para otro país, con artículo: *l'histoire de la Grèce*",
+      "fr": "Mon fils apprend l'histoire **de** France.",
+      "es": "Mi hijo estudia la historia de Francia."
+    },
+    {
+      "caso": "Ministerios",
+      "estructura": "le ministère de la",
+      "color": 1,
+      "criterio": "Siempre con artículo",
+      "fr": "Elle travaille au ministère **de la** Culture.",
+      "es": "Trabaja en el Ministerio de Cultura."
+    },
+    {
+      "caso": "Instituciones",
+      "estructura": "le musée de l'",
+      "color": 1,
+      "criterio": "Museos temáticos, palacios, casas",
+      "fr": "Nous avons visité le musée **de l'**Automobile.",
+      "es": "Visitamos el Museo del Automóvil.",
+      "audio": "le musée de l'Automobile"
+    },
+    {
+      "caso": "Eventos",
+      "estructura": "le Salon du",
+      "color": 1,
+      "criterio": "Ferias, fiestas, jornadas",
+      "fr": "Le Salon **du** livre ouvre demain.",
+      "es": "La Feria del Libro abre mañana."
+    },
+    {
+      "caso": "Dos excepciones",
+      "estructura": "l'hôtel de ville, le palais de justice",
+      "color": 2,
+      "criterio": "Nombres fijos de edificios, sin artículo",
+      "fr": "Le procès a lieu au palais **de** justice.",
+      "es": "El juicio se celebra en el palacio de justicia."
+    },
+    {
+      "caso": "Cantidad o medida",
+      "estructura": "le taux de",
+      "color": 2,
+      "criterio": "*Taux, pourcentage, indice, nombre*",
+      "fr": "Le taux **de** natalité baisse.",
+      "es": "La tasa de natalidad baja."
+    },
+    {
+      "caso": "Falta, pérdida, exceso",
+      "estructura": "le manque de",
+      "color": 2,
+      "criterio": "*Manque, perte, excès, absence*",
+      "fr": "Le manque **de** temps me stresse.",
+      "es": "La falta de tiempo me estresa."
+    },
+    {
+      "caso": "Parte de un grupo",
+      "estructura": "la plupart des, la majorité des",
+      "color": 1,
+      "criterio": "El grupo es concreto: con artículo",
+      "fr": "La majorité **des** magasins ferme à midi.",
+      "es": "La mayoría de las tiendas cierra a mediodía."
+    },
+    {
+      "caso": "*Bien* = muchos",
+      "estructura": "bien des",
+      "color": 1,
+      "criterio": "Sentido de *beaucoup de*, más formal",
+      "fr": "Bien **des** voyageurs s'arrêtent ici.",
+      "es": "Muchos viajeros paran aquí."
+    },
+    {
+      "caso": "Porcentajes",
+      "estructura": "20 % de la, 20 % des",
+      "color": 1,
+      "criterio": "En francés no hay artículo delante del número",
+      "fr": "30 % **des** places sont réservées.",
+      "es": "El 30 % de las plazas está reservado.",
+      "audio": "vingt pour cent de la, vingt pour cent des"
+    },
+    {
+      "caso": "Fracciones",
+      "estructura": "la moitié de la, un tiers des",
+      "color": 1,
+      "criterio": "*La moitié, un tiers, un quart*",
+      "fr": "J'ai lu la moitié **du** livre.",
+      "es": "He leído la mitad del libro."
+    },
+    {
+      "caso": "Verbo con *la plupart*",
+      "estructura": "la plupart + plural",
+      "color": 1,
+      "criterio": "Siempre plural",
+      "fr": "La plupart des voisins **ont** un chien.",
+      "es": "La mayoría de los vecinos tiene perro.",
+      "audio": "la plupart ont"
+    },
+    {
+      "caso": "Verbo con *la majorité*",
+      "estructura": "la majorité + singular",
+      "color": 1,
+      "criterio": "Singular, salvo con *être*",
+      "fr": "La majorité des voisins **a** un chien.",
+      "es": "La mayoría de los vecinos tiene perro.",
+      "audio": "la majorité a"
+    },
+    {
+      "caso": "*La majorité* con *être*",
+      "estructura": "la majorité des … sont",
+      "color": 1,
+      "criterio": "Plural, porque el adjetivo describe a las personas",
+      "fr": "La majorité des voisins **sont** retraités.",
+      "es": "La mayoría de los vecinos está jubilada.",
+      "audio": "la majorité des voisins sont"
+    },
+    {
+      "caso": "Verbo con un porcentaje",
+      "estructura": "% + singular o plural",
+      "color": 1,
+      "criterio": "Decide el nombre que sigue",
+      "fr": "70 % de la ville **a** voté ; 70 % des habitants **ont** voté.",
+      "es": "El 70 % de la ciudad ha votado; el 70 % de los habitantes ha votado.",
+      "audio": "soixante-dix pour cent"
+    }
+  ],
+  "modulos": [
+    {
+      "titulo": "El país en sí mismo vs. El país como etiqueta",
+      "grupos": [
+        {
+          "idea": "**Con artículo**: hablas de un territorio, de su vida o de sus símbolos.",
+          "ejemplos": [
+            {
+              "fr": "Le climat **de l'**Espagne change.",
+              "es": "El clima de España está cambiando.",
+              "nota": "Algo propio del país."
+            },
+            {
+              "fr": "L'est **de la** Pologne est très boisé.",
+              "es": "El este de Polonia tiene muchos bosques.",
+              "nota": "Una parte del país."
+            }
+          ]
+        },
+        {
+          "idea": "**Sin artículo**, si el país es femenino: el país solo indica el origen o el cargo.",
+          "ejemplos": [
+            {
+              "fr": "J'ai rapporté des oranges **d'**Espagne.",
+              "es": "Traje naranjas de España.",
+              "nota": "Responde a «¿de dónde son?»."
+            },
+            {
+              "fr": "Le consul **de** Pologne a signé le document.",
+              "es": "El cónsul de Polonia firmó el documento.",
+              "nota": "Un cargo oficial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "País femenino vs. País masculino",
+      "grupos": [
+        {
+          "idea": "**Femenino**: en origen, títulos y representación, el artículo desaparece.",
+          "ejemplos": [
+            {
+              "fr": "Elle a joué pour l'équipe **de** Belgique.",
+              "es": "Jugó en la selección de Bélgica.",
+              "nota": "*La Belgique*: femenino."
+            }
+          ]
+        },
+        {
+          "idea": "**Masculino**: el artículo se queda. *De + le* = *du*. Solo desaparece delante de vocal: *l'ambassade d'Iran*.",
+          "ejemplos": [
+            {
+              "fr": "Elle a joué pour l'équipe **du** Portugal.",
+              "es": "Jugó en la selección de Portugal.",
+              "nota": "*Le Portugal*: masculino. En español no se nota."
+            },
+            {
+              "fr": "Le président **des** États-Unis a téléphoné.",
+              "es": "El presidente de Estados Unidos llamó por teléfono.",
+              "nota": "Nombre plural: *de + les* = *des*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "La historia propia vs. La historia de otros",
+      "grupos": [
+        {
+          "idea": "**L'histoire de France**: para un francés es un todo, casi una asignatura.",
+          "ejemplos": [
+            {
+              "fr": "Il est professeur d'histoire **de** France.",
+              "es": "Es profesor de historia de Francia.",
+              "nota": "Expresión fija."
+            }
+          ]
+        },
+        {
+          "idea": "**L'histoire de l'Italie**: el país visto desde fuera.",
+          "ejemplos": [
+            {
+              "fr": "Je lis un livre sur l'histoire **de la** Colombie.",
+              "es": "Leo un libro sobre la historia de Colombia.",
+              "nota": "La regla general: con artículo. *L'histoire de la France* también existe, pero *l'histoire de France* es la expresión consagrada."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Institución vs. Nombre fijo de edificio",
+      "grupos": [
+        {
+          "idea": "**Con artículo**: el segundo nombre es el tema del que se ocupan.",
+          "ejemplos": [
+            {
+              "fr": "Le ministère **des** Finances a répondu.",
+              "es": "El Ministerio de Hacienda respondió.",
+              "nota": "*De + les* = *des*."
+            },
+            {
+              "fr": "La Fête **de la** musique a lieu le 21 juin.",
+              "es": "La Fiesta de la Música se celebra el 21 de junio.",
+              "nota": "Un evento."
+            }
+          ]
+        },
+        {
+          "idea": "**Sin artículo**: *hôtel de ville* y *palais de justice*.",
+          "ejemplos": [
+            {
+              "fr": "Ils se sont mariés à l'hôtel **de** ville.",
+              "es": "Se casaron en el ayuntamiento.",
+              "nota": "Es *la mairie* de una ciudad grande, no un hotel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Una medida vs. La característica de algo concreto",
+      "grupos": [
+        {
+          "idea": "**Sin artículo**: cuentas o mides, o dices que algo falta o sobra.",
+          "ejemplos": [
+            {
+              "fr": "Le nombre **de** visiteurs augmente.",
+              "es": "El número de visitantes aumenta.",
+              "nota": "Igual que en español."
+            },
+            {
+              "fr": "Une perte **de** mémoire m'inquiéterait.",
+              "es": "Una pérdida de memoria me preocuparía.",
+              "nota": "Una pérdida."
+            }
+          ]
+        },
+        {
+          "idea": "**Con artículo**: hablas de una cualidad o del valor de algo concreto.",
+          "ejemplos": [
+            {
+              "fr": "La qualité **de l'**eau est contrôlée.",
+              "es": "La calidad del agua se controla.",
+              "nota": "El agua que sale del grifo."
+            },
+            {
+              "fr": "Le montant **des** travaux est élevé.",
+              "es": "El importe de las obras es elevado.",
+              "nota": "Unas obras concretas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "*La plupart* vs. *La majorité*",
+      "grupos": [
+        {
+          "idea": "**La plupart**: verbo en plural, siempre.",
+          "ejemplos": [
+            {
+              "fr": "La plupart des employés **viennent** à vélo.",
+              "es": "La mayoría de los empleados viene en bicicleta.",
+              "nota": "También sin complemento: *la plupart viennent à vélo*."
+            }
+          ]
+        },
+        {
+          "idea": "**La majorité**: verbo en singular, pero en plural con *être*.",
+          "ejemplos": [
+            {
+              "fr": "La majorité des employés **vient** à vélo.",
+              "es": "La mayoría de los empleados viene en bicicleta.",
+              "nota": "El plural *viennent* también se admite."
+            },
+            {
+              "fr": "La majorité des employés **sont** satisfaits.",
+              "es": "La mayoría de los empleados está satisfecha.",
+              "nota": "Con *être*, conserva *des employés*."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pares": [
+    {
+      "titulo": "El ayuntamiento vs. El hotel",
+      "a": {
+        "fr": "L'hôtel **de** ville est fermé le dimanche.",
+        "es": "El ayuntamiento cierra los domingos.",
+        "nota": "la sede del alcalde"
+      },
+      "b": {
+        "fr": "L'hôtel **de la** ville est fermé le dimanche.",
+        "es": "El hotel de la ciudad cierra los domingos.",
+        "nota": "el único hotel que hay para dormir"
+      }
+    },
+    {
+      "titulo": "Un producto femenino vs. Uno masculino",
+      "a": {
+        "fr": "Je préfère le cacao **de** Côte d'Ivoire.",
+        "es": "Prefiero el cacao de Costa de Marfil.",
+        "nota": "*la Côte d'Ivoire*: sin artículo"
+      },
+      "b": {
+        "fr": "Je préfère le cacao **du** Ghana.",
+        "es": "Prefiero el cacao de Ghana.",
+        "nota": "*le Ghana*: el artículo se queda"
+      }
+    },
+    {
+      "titulo": "Un origen vs. Un territorio",
+      "a": {
+        "fr": "Les vins **d'**Italie sont variés.",
+        "es": "Los vinos de Italia son variados.",
+        "nota": "de dónde vienen los vinos"
+      },
+      "b": {
+        "fr": "Les régions **de l'**Italie sont variées.",
+        "es": "Las regiones de Italia son variadas.",
+        "nota": "partes del país"
+      }
+    },
+    {
+      "titulo": "Muchos con *bien* vs. Muchos con *beaucoup*",
+      "a": {
+        "fr": "Bien **des** gens le savent.",
+        "es": "Mucha gente lo sabe.",
+        "nota": "*bien* pide artículo; más formal"
+      },
+      "b": {
+        "fr": "Beaucoup **de** gens le savent.",
+        "es": "Mucha gente lo sabe.",
+        "nota": "*beaucoup* va sin artículo"
+      }
+    },
+    {
+      "titulo": "Porcentaje de un singular vs. De un plural",
+      "a": {
+        "fr": "40 % de la classe **a** réussi.",
+        "es": "El 40 % de la clase ha aprobado.",
+        "nota": "*la classe a*"
+      },
+      "b": {
+        "fr": "40 % des élèves **ont** réussi.",
+        "es": "El 40 % de los alumnos ha aprobado.",
+        "nota": "*les élèves ont*"
+      }
+    }
+  ],
+  "extra": [
+    {
+      "fr": "Le taux **de** satisfaction atteint 90 %.",
+      "es": "El índice de satisfacción alcanza el 90 %.",
+      "nota": "en el trabajo: un informe"
+    },
+    {
+      "fr": "J'ai rendez-vous au consulat **d'**Espagne.",
+      "es": "Tengo cita en el consulado de España.",
+      "nota": "trámites"
+    },
+    {
+      "fr": "La plupart **du** temps, je déjeune au bureau.",
+      "es": "La mayor parte del tiempo almuerzo en la oficina.",
+      "nota": "uno de los pocos singulares después de *la plupart*"
+    },
+    {
+      "fr": "Il a reçu une amende pour excès **de** vitesse.",
+      "es": "Le pusieron una multa por exceso de velocidad.",
+      "nota": "en la carretera"
+    }
+  ],
+  "alertas": [
+    {
+      "titulo": "Quitar el artículo con los puntos cardinales",
+      "mal": [
+        "Il habite dans le nord d'Angleterre."
+      ],
+      "bien": "Il habite dans le nord de l'Angleterre.",
+      "es": "Vive en el norte de Inglaterra.",
+      "por_que": "El norte es una parte del país: siempre con artículo."
+    },
+    {
+      "titulo": "Traducir «el sur de Francia» palabra por palabra",
+      "mal": [
+        "Nous visitons le sud de France."
+      ],
+      "bien": "Nous visitons le sud de la France.",
+      "es": "Visitamos el sur de Francia.",
+      "por_que": "El español no pone artículo; el francés, sí. *De France* sirve para el origen o la representación."
+    },
+    {
+      "titulo": "Usar *la majorité* sola con *être*",
+      "mal": [
+        "La majorité est blonde.",
+        "La majorité sont blonds."
+      ],
+      "bien": "La majorité des enfants sont blonds.",
+      "es": "La mayoría de los niños son rubios.",
+      "por_que": "Con *être*, el libro pide decir de quién se habla. En otros casos puedes suprimirlo: *la majorité préfère la mer*. En la lengua corriente se oyen excepciones."
+    },
+    {
+      "titulo": "Olvidar que el país es masculino",
+      "mal": [
+        "J'achète des mangues de Mexique."
+      ],
+      "bien": "J'achète des mangues du Mexique.",
+      "es": "Compro mangos de México.",
+      "por_que": "*Le Mexique* es masculino: *de + le* = *du*. Delante de consonante, un país masculino nunca pierde el artículo."
+    },
+    {
+      "titulo": "Quitar el artículo en los ministerios",
+      "mal": [
+        "Il travaille au ministère d'Intérieur."
+      ],
+      "bien": "Il travaille au ministère de l'Intérieur.",
+      "es": "Trabaja en el Ministerio del Interior.",
+      "por_que": "Los ministerios llevan artículo siempre, también donde el español no lo pone: *de la Culture*."
+    },
+    {
+      "titulo": "Decir «el 80 %» con artículo",
+      "mal": [
+        "Le 80 % des clients sont contents."
+      ],
+      "bien": "80 % des clients sont contents.",
+      "es": "El 80 % de los clientes está contento.",
+      "por_que": "En francés, el porcentaje empieza directamente por el número."
+    },
+    {
+      "titulo": "Olvidar el artículo después de *la plupart*",
+      "mal": [
+        "La plupart de gens dorment."
+      ],
+      "bien": "La plupart des gens dorment.",
+      "es": "La mayoría de la gente duerme.",
+      "por_que": "*La plupart* + *des* + nombre plural."
+    },
+    {
+      "titulo": "Poner el verbo en singular con *la plupart*",
+      "mal": [
+        "La plupart des touristes prend le métro."
+      ],
+      "bien": "La plupart des touristes prennent le métro.",
+      "es": "La mayoría de los turistas toma el metro.",
+      "por_que": "*La plupart* pide plural, aunque en español digas «toma»."
+    },
+    {
+      "titulo": "Poner artículo después de *manque, perte, excès*",
+      "mal": [
+        "Il souffre du manque du sommeil."
+      ],
+      "bien": "Il souffre du manque de sommeil.",
+      "es": "Sufre de falta de sueño.",
+      "por_que": "Una falta, una pérdida o un exceso: *de* sin artículo, como en español."
+    }
+  ],
+  "fonetica": {
+    "titulo": "Alerta fonética: consonantes mudas y enlaces",
+    "intro": "Muchas palabras de cantidad terminan en consonantes que no se pronuncian.",
+    "items": [
+      {
+        "texto": "La plupart des gens",
+        "ipa": "[la plypaʁ de ʒɑ̃]",
+        "es": "la mayoría de la gente",
+        "nota": "La *t* de *plupart* es muda."
+      },
+      {
+        "texto": "Vingt pour cent",
+        "ipa": "[vɛ̃ puʁ sɑ̃]",
+        "es": "veinte por ciento",
+        "nota": "Se escribe con *t* final, pero aquí no suena ninguna."
+      },
+      {
+        "texto": "Un excès de vitesse",
+        "ipa": "[œ̃‿nɛksɛ də vitɛs]",
+        "es": "un exceso de velocidad",
+        "nota": "Enlace con [n] después de *un*. La *s* final es muda."
+      },
+      {
+        "texto": "Bien des étudiants",
+        "ipa": "[bjɛ̃ de‿zetydjɑ̃]",
+        "es": "muchos estudiantes",
+        "nota": "Enlace con [z] después de *des*."
+      },
+      {
+        "texto": "Le sud de la France",
+        "ipa": "[lə syd də la fʁɑ̃s]",
+        "es": "el sur de Francia",
+        "nota": "La *d* de *sud* sí se pronuncia; la de *nord*, no: [nɔʁ]."
+      }
+    ]
+  },
+  "formulas": [
+    {
+      "emoji": "🌍",
+      "titulo": "Países sin artículo: origen, títulos, representación",
+      "items": [
+        {
+          "fr": "l'ambassade d'Allemagne",
+          "es": "la embajada de Alemania",
+          "nota": "*l'Allemagne*: femenino"
+        },
+        {
+          "fr": "le Tour de France",
+          "es": "el Tour de Francia",
+          "nota": "carrera ciclista"
+        },
+        {
+          "fr": "la Banque de France",
+          "es": "el Banco de Francia",
+          "nota": "institución nacional: sin artículo"
+        },
+        {
+          "fr": "l'ambassade d'Iran",
+          "es": "la embajada de Irán",
+          "nota": "masculino, pero empieza por vocal: también pierde el artículo"
+        },
+        {
+          "fr": "le fromage de Hollande",
+          "es": "el queso de Holanda",
+          "nota": "procedencia"
+        }
+      ]
+    },
+    {
+      "emoji": "🏛️",
+      "titulo": "Instituciones y eventos: con artículo",
+      "items": [
+        {
+          "fr": "le ministère des Affaires étrangères",
+          "es": "el Ministerio de Asuntos Exteriores",
+          "nota": "*de + les*"
+        },
+        {
+          "fr": "le musée de l'Homme",
+          "es": "el Museo del Hombre",
+          "nota": "museo de París"
+        },
+        {
+          "fr": "la Maison de la presse",
+          "es": "la tienda de prensa",
+          "nota": "quiosco y librería"
+        },
+        {
+          "fr": "le Salon de l'agriculture",
+          "es": "la Feria de la Agricultura",
+          "nota": "evento anual en París"
+        },
+        {
+          "fr": "la Journée des femmes",
+          "es": "el Día de la Mujer",
+          "nota": "plural en francés"
+        }
+      ]
+    },
+    {
+      "emoji": "📊",
+      "titulo": "Cifras y medidas: sin artículo",
+      "items": [
+        {
+          "fr": "le taux d'intérêt",
+          "es": "el tipo o la tasa de interés",
+          "nota": "banco"
+        },
+        {
+          "fr": "le seuil de pauvreté",
+          "es": "el umbral de pobreza",
+          "nota": "estadística"
+        },
+        {
+          "fr": "le nombre d'habitants",
+          "es": "el número de habitantes",
+          "nota": "*d'* delante de *h* muda"
+        },
+        {
+          "fr": "l'indice de confiance",
+          "es": "el índice de confianza",
+          "nota": "economía"
+        }
+      ]
+    },
+    {
+      "emoji": "⚖️",
+      "titulo": "Demasiado o demasiado poco: sin artículo",
+      "items": [
+        {
+          "fr": "une perte de temps",
+          "es": "una pérdida de tiempo",
+          "nota": "muy frecuente"
+        },
+        {
+          "fr": "un excès de confiance",
+          "es": "un exceso de confianza",
+          "nota": "carácter"
+        },
+        {
+          "fr": "un manque de place",
+          "es": "una falta de espacio",
+          "nota": "*place* = espacio libre"
+        },
+        {
+          "fr": "l'absence de preuves",
+          "es": "la falta de pruebas",
+          "nota": "justicia"
+        }
+      ]
+    }
+  ],
+  "libro": {
+    "pagina": "61",
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "menu_book",
+        "titulo": "Exercice 1 : Lisez, observez",
+        "consigna": "Lee en el libro el texto sobre el escudo de París. Luego, sin mirarlo, recupera las palabras en negrita.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "le blason [[de la]] ville",
+            "es": "el escudo de la ciudad",
+            "por_que": "Una ciudad concreta: París."
+          },
+          {
+            "n": "b",
+            "fr": "le symbole [[de la]] corporation",
+            "es": "el símbolo del gremio",
+            "por_que": "Un gremio concreto."
+          },
+          {
+            "n": "c",
+            "fr": "la corporation [[des]] marchands",
+            "es": "el gremio de los comerciantes",
+            "por_que": "*De + les* = *des*."
+          },
+          {
+            "n": "d",
+            "fr": "les marchands [[d']]eau",
+            "es": "los comerciantes del agua",
+            "por_que": "Un oficio, delante de vocal: sin artículo."
+          },
+          {
+            "n": "e",
+            "fr": "la façade [[de l']]Hôtel…",
+            "es": "la fachada del ayuntamiento",
+            "por_que": "Un edificio concreto. La *h* de *hôtel* es muda."
+          },
+          {
+            "n": "f",
+            "fr": "l'Hôtel [[de]] Ville",
+            "es": "el ayuntamiento",
+            "por_que": "Nombre fijo, sin artículo."
+          },
+          {
+            "n": "g",
+            "fr": "les agents [[de]] police",
+            "es": "los agentes de policía",
+            "por_que": "Un oficio: sin artículo."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "quiz",
+        "titulo": "Exercice 2 : Répondez",
+        "consigna": "Lee las preguntas en el libro y completa cada respuesta. Escribe todas las palabras que faltan.",
+        "items": [
+          {
+            "n": "1",
+            "fr": "l'hôtel [[de ville]]",
+            "es": "la sede del ayuntamiento, en una gran ciudad",
+            "por_que": "Excepción: sin artículo. *La mairie* también es correcto, pero no practica la regla."
+          },
+          {
+            "n": "2",
+            "fr": "la corporation [[des marchands d'eau]]",
+            "es": "el gremio representado en el escudo",
+            "por_que": "*Des*: el gremio de esas personas. *D'eau*: su especialidad."
+          },
+          {
+            "n": "3",
+            "fr": "un agent [[de police]]",
+            "es": "la persona que mantiene el orden en la ciudad",
+            "por_que": "Un oficio. El solucionario también da *un gendarme*."
+          },
+          {
+            "n": "4",
+            "fr": "le ministre [[de l'Intérieur]]",
+            "es": "el ministro encargado del orden en el país",
+            "por_que": "Los ministerios llevan artículo. El libro pregunta por la persona, *le ministre*; el solucionario responde con el ministerio."
+          },
+          {
+            "n": "5",
+            "fr": "le palais [[de justice]]",
+            "es": "el edificio donde están los tribunales",
+            "por_que": "Excepción: sin artículo."
+          },
+          {
+            "n": "6",
+            "fr": "le ministère [[des Affaires étrangères]]",
+            "es": "el ministerio de la política exterior",
+            "por_que": "*De + les* = *des*. En español, sin artículo: «de Asuntos Exteriores»."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "favorite",
+        "titulo": "Exercice 3 : De l' ou d' ?",
+        "consigna": "Completa con *de l'* o *d'*. El primero (*le miracle de l'amour*) está resuelto en el libro.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "la force [[de l']]amour",
+            "es": "la fuerza del amor",
+            "por_que": "Una cualidad del amor en sí mismo."
+          },
+          {
+            "n": "b",
+            "fr": "l'excès [[d']]amour",
+            "es": "el exceso de amor",
+            "por_que": "Un exceso: sin artículo."
+          },
+          {
+            "n": "c",
+            "fr": "la puissance [[de l']]amour",
+            "es": "el poder del amor",
+            "por_que": "Una cualidad del amor en sí mismo."
+          },
+          {
+            "n": "d",
+            "fr": "la recherche [[de l']]amour",
+            "es": "la búsqueda del amor",
+            "por_que": "Se busca el amor: algo concreto."
+          },
+          {
+            "n": "e",
+            "fr": "le manque [[d']]amour",
+            "es": "la falta de amor",
+            "por_que": "Una falta: sin artículo."
+          },
+          {
+            "n": "f",
+            "fr": "les chagrins [[d']]amour",
+            "es": "las penas de amor",
+            "por_que": "Un tipo de pena: lo viste en la lección 20."
+          },
+          {
+            "n": "g",
+            "fr": "l'absence [[d']]amour",
+            "es": "la ausencia de amor",
+            "por_que": "Una falta: sin artículo."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "public",
+        "titulo": "Exercice 4 : De la ou de ?",
+        "consigna": "Completa con *de la* o *de*. El primero (*la géographie de la France*) está resuelto en el libro.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "l'histoire [[de]] France",
+            "es": "la historia de Francia",
+            "por_que": "La expresión consagrada: el país como un todo. *L'histoire de la France* también se oye, pero aquí se practica la excepción."
+          },
+          {
+            "n": "b",
+            "fr": "le drapeau [[de la]] France",
+            "es": "la bandera de Francia",
+            "por_que": "Un símbolo que pertenece al país."
+          },
+          {
+            "n": "c",
+            "fr": "l'image [[de la]] France",
+            "es": "la imagen de Francia",
+            "por_que": "El país en sí mismo."
+          },
+          {
+            "n": "d",
+            "fr": "le nord [[de la]] France",
+            "es": "el norte de Francia",
+            "por_que": "Una parte del país: el tachado del libro."
+          },
+          {
+            "n": "e",
+            "fr": "le relief [[de la]] France",
+            "es": "el relieve de Francia",
+            "por_que": "Geografía del país."
+          },
+          {
+            "n": "f",
+            "fr": "l'ambassade [[de]] France",
+            "es": "la embajada de Francia",
+            "por_que": "Representación, país femenino: sin artículo."
+          },
+          {
+            "n": "g",
+            "fr": "les vins [[de]] France",
+            "es": "los vinos de Francia",
+            "por_que": "Procedencia, país femenino: sin artículo."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "forum",
+        "titulo": "Exercice 5 : La plupart, la majorité",
+        "consigna": "Lee las preguntas en el libro y completa las respuestas: primero la palabra que une, después el verbo. La frase 1 está resuelta en el libro.",
+        "items": [
+          {
+            "n": "2a",
+            "fr": "la plupart [[des]] jeunes enfants…",
+            "es": "la mayoría de los niños pequeños…",
+            "por_que": "*La plupart* + *des*. No cambia delante de un adjetivo."
+          },
+          {
+            "n": "2b",
+            "fr": "la plupart… [[font]] la sieste (faire)",
+            "es": "la mayoría… duerme la siesta",
+            "por_que": "*La plupart*: plural."
+          },
+          {
+            "n": "3a",
+            "fr": "la majorité [[des]] vacanciers…",
+            "es": "la mayoría de los veraneantes…",
+            "por_que": "*La majorité* + *des*."
+          },
+          {
+            "n": "3b",
+            "fr": "la majorité… [[part|partent]] en août (partir)",
+            "es": "la mayoría… se va en agosto",
+            "por_que": "La regla del libro: singular. El solucionario admite también el plural."
+          },
+          {
+            "n": "4a",
+            "fr": "la plupart [[des]] Asiatiques…",
+            "es": "la mayoría de los asiáticos…",
+            "por_que": "*La plupart* + *des*."
+          },
+          {
+            "n": "4b",
+            "fr": "la plupart… [[ont]] les yeux noirs (avoir)",
+            "es": "la mayoría… tiene los ojos negros",
+            "por_que": "*La plupart*: plural."
+          },
+          {
+            "n": "5a",
+            "fr": "la majorité [[des]] Nordiques…",
+            "es": "la mayoría de los nórdicos…",
+            "por_que": "Con *être* no se puede quitar el complemento."
+          },
+          {
+            "n": "5b",
+            "fr": "la majorité des Nordiques [[sont]] blonds (être)",
+            "es": "la mayoría de los nórdicos es rubia",
+            "por_que": "*La majorité* con *être*: plural."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "percent",
+        "titulo": "Exercice 6 : Complétez en conjuguant les verbes",
+        "consigna": "Completa las pistas y conjuga en presente los verbos entre paréntesis. La frase 1 está resuelta en el libro.",
+        "items": [
+          {
+            "n": "2a",
+            "fr": "bien [[des]] personnes âgées",
+            "es": "muchas personas mayores",
+            "por_que": "*Bien* en el sentido de *beaucoup*: con artículo."
+          },
+          {
+            "n": "2b",
+            "fr": "bien des personnes âgées [[souffrent]] (souffrir)",
+            "es": "muchas personas mayores sufren",
+            "por_que": "El sujeto real es *des personnes*: plural."
+          },
+          {
+            "n": "2c",
+            "fr": "un manque [[de]] sommeil",
+            "es": "una falta de sueño",
+            "por_que": "Una falta: sin artículo."
+          },
+          {
+            "n": "3a",
+            "fr": "un fort pourcentage [[d']]hommes",
+            "es": "un alto porcentaje de hombres",
+            "por_que": "*Pourcentage* es una palabra de medida: sin artículo. No es lo mismo que *20 % des hommes*."
+          },
+          {
+            "n": "3b",
+            "fr": "un fort pourcentage d'hommes [[se rend|se rendent]] au Salon (se rendre)",
+            "es": "un alto porcentaje de hombres acude al salón",
+            "por_que": "El solucionario da el singular, por *un pourcentage*. El plural, por *hommes*, también se admite."
+          },
+          {
+            "n": "3c",
+            "fr": "au Salon [[de l']]auto",
+            "es": "en el salón del automóvil",
+            "por_que": "Un evento: con artículo."
+          },
+          {
+            "n": "4a",
+            "fr": "la majorité [[des]] gens",
+            "es": "la mayoría de la gente",
+            "por_que": "*La majorité* + *des*."
+          },
+          {
+            "n": "4b",
+            "fr": "la majorité des gens [[craint|craignent]]… (craindre)",
+            "es": "la mayoría de la gente teme…",
+            "por_que": "La regla del libro: singular. El solucionario admite también el plural."
+          },
+          {
+            "n": "4c",
+            "fr": "une augmentation [[du|des]] prix",
+            "es": "un aumento del precio, de los precios",
+            "por_que": "*Prix* no cambia en plural: las dos formas valen. El solucionario da *du*."
+          },
+          {
+            "n": "4d",
+            "fr": "le prix [[des]] loyers",
+            "es": "el precio de los alquileres",
+            "por_que": "El precio de algo concreto: *de + les*."
+          },
+          {
+            "n": "5a",
+            "fr": "un grand nombre [[d']]automobilistes",
+            "es": "un gran número de automovilistas",
+            "por_que": "*Nombre* es cantidad: sin artículo."
+          },
+          {
+            "n": "5b",
+            "fr": "un grand nombre d'automobilistes [[perdent|perd]]… (perdre)",
+            "es": "un gran número de automovilistas pierde…",
+            "por_que": "El solucionario admite los dos. El plural es lo más habitual."
+          },
+          {
+            "n": "5c",
+            "fr": "un excès [[de]] vitesse",
+            "es": "un exceso de velocidad",
+            "por_que": "Un exceso: sin artículo."
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "location_city",
+        "titulo": "Exercice 7 : Le site de la ville de Nice",
+        "consigna": "Completa con *du, de l', des, de* o *d'*.",
+        "items": [
+          {
+            "n": "a",
+            "fr": "la qualité [[de l']]air",
+            "es": "la calidad del aire",
+            "por_que": "Una característica de algo concreto: el aire de la ciudad."
+          },
+          {
+            "n": "b",
+            "fr": "la température [[de l']]eau",
+            "es": "la temperatura del agua",
+            "por_que": "El agua del mar en Niza: concreta."
+          },
+          {
+            "n": "c",
+            "fr": "le taux [[de]] pollution",
+            "es": "la tasa de contaminación",
+            "por_que": "Una medida: sin artículo."
+          },
+          {
+            "n": "d",
+            "fr": "les programmes [[de]] cinéma",
+            "es": "los programas de cine",
+            "por_que": "Un tipo de programa. *Du cinéma* hablaría de una sala en particular; aquí son las de toda la ciudad."
+          },
+          {
+            "n": "e",
+            "fr": "les projets [[d']]aménagement",
+            "es": "los proyectos de urbanismo",
+            "por_que": "Un tipo de proyecto, delante de vocal."
+          },
+          {
+            "n": "f",
+            "fr": "l'emplacement [[des]] pharmacies",
+            "es": "la ubicación de las farmacias",
+            "por_que": "Las farmacias de la ciudad: concretas."
+          },
+          {
+            "n": "g",
+            "fr": "le nombre [[de]] places en crèche",
+            "es": "el número de plazas en guarderías",
+            "por_que": "Una cantidad: sin artículo."
+          },
+          {
+            "n": "h",
+            "fr": "le montant [[des]] impôts locaux",
+            "es": "el importe de los impuestos locales",
+            "por_que": "El valor de algo concreto: *de + les*."
+          },
+          {
+            "n": "i",
+            "fr": "l'évolution [[des]] travaux en cours",
+            "es": "el avance de las obras en curso",
+            "por_que": "*En cours* identifica las obras: *de + les*."
+          }
+        ]
+      }
+    ]
+  },
+  "graduados": {
+    "ejercicios": [
+      {
+        "tipo": "frases",
+        "icono": "checklist",
+        "titulo": "Exercice 1 : Discrimination binaire simple",
+        "consigna": "Choisissez l'option correcte entre les deux propositions.",
+        "consigna_es": "Elige la opción correcta entre las dos propuestas.",
+        "items": [
+          {
+            "fr": "Lille se trouve dans le nord [[de la]] France.",
+            "es": "Lille está en el norte de Francia.",
+            "por_que": "Punto cardinal: una parte del país, con artículo.",
+            "opciones": "de / de la"
+          },
+          {
+            "fr": "Le roi [[d']]Espagne a reçu les athlètes.",
+            "es": "El rey de España recibió a los atletas.",
+            "por_que": "Un título, con país femenino.",
+            "opciones": "d' / de l'"
+          },
+          {
+            "fr": "Ce café vient d'une ferme : c'est du café [[du]] Mexique.",
+            "es": "Este café viene de una finca: es café de México.",
+            "por_que": "Procedencia, pero *le Mexique* es masculino.",
+            "opciones": "de / du"
+          },
+          {
+            "fr": "Lisbonne est la capitale [[du]] Portugal.",
+            "es": "Lisboa es la capital de Portugal.",
+            "por_que": "*Le Portugal* es masculino: *de + le*.",
+            "opciones": "de / du"
+          },
+          {
+            "fr": "Mon passeport est resté à l'ambassade [[de]] Suisse.",
+            "es": "Mi pasaporte se quedó en la embajada de Suiza.",
+            "por_que": "Representación, país femenino.",
+            "opciones": "de la / de"
+          },
+          {
+            "fr": "Le ministère [[de l']]Éducation a publié les résultats.",
+            "es": "El Ministerio de Educación publicó los resultados.",
+            "por_que": "Ministerio: siempre con artículo.",
+            "opciones": "d' / de l'"
+          },
+          {
+            "fr": "Le maire nous attend à l'hôtel [[de]] ville.",
+            "es": "El alcalde nos espera en el ayuntamiento.",
+            "por_que": "Nombre fijo de edificio.",
+            "opciones": "de la / de"
+          },
+          {
+            "fr": "Il a perdu son permis pour excès [[de]] vitesse.",
+            "es": "Perdió el carné por exceso de velocidad.",
+            "por_que": "Un exceso: sin artículo.",
+            "opciones": "de la / de"
+          },
+          {
+            "fr": "La plupart [[des]] magasins ouvrent à dix heures.",
+            "es": "La mayoría de las tiendas abre a las diez.",
+            "por_que": "*La plupart* + *des*.",
+            "opciones": "de / des"
+          },
+          {
+            "fr": "La plupart de mes amis [[habitent]] en banlieue.",
+            "es": "La mayoría de mis amigos vive en las afueras.",
+            "por_que": "*La plupart*: verbo en plural. *Mes* ocupa el lugar del artículo.",
+            "opciones": "habite / habitent"
+          },
+          {
+            "fr": "La majorité des invités [[sont]] déjà partis.",
+            "es": "La mayoría de los invitados ya se ha ido.",
+            "por_que": "*La majorité* con *être*: plural.",
+            "opciones": "est / sont"
+          },
+          {
+            "fr": "90 % de la population [[a]] un téléphone.",
+            "es": "El 90 % de la población tiene teléfono.",
+            "por_que": "Decide el complemento: *la population* es singular.",
+            "opciones": "a / ont"
+          },
+          {
+            "fr": "Bien [[des]] parents se posent cette question.",
+            "es": "Muchos padres se hacen esta pregunta.",
+            "por_que": "*Bien* pide artículo; *beaucoup*, no.",
+            "opciones": "de / des"
+          },
+          {
+            "fr": "Le nombre [[de]] participants est limité à vingt.",
+            "es": "El número de participantes está limitado a veinte.",
+            "por_que": "Una cantidad: sin artículo.",
+            "opciones": "des / de"
+          }
+        ]
+      },
+      {
+        "tipo": "frases",
+        "icono": "visibility",
+        "titulo": "Exercice 2 : Le mot qui relie",
+        "consigna": "Complétez avec : **du, de la, de l', des, de, d'**.",
+        "consigna_es": "Completa con las palabras propuestas. Algunas se usan varias veces.",
+        "items": [
+          {
+            "fr": "Rome est la capitale [[de l']]Italie.",
+            "es": "Roma es la capital de Italia.",
+            "por_que": "Lo que pertenece al país, delante de vocal."
+          },
+          {
+            "fr": "La reine [[du]] Danemark a abdiqué en 2024.",
+            "es": "La reina de Dinamarca abdicó en 2024.",
+            "por_que": "Un título, pero *le Danemark* es masculino."
+          },
+          {
+            "fr": "Pour ce plat, il faut du riz [[de]] Thaïlande.",
+            "es": "Para este plato hace falta arroz de Tailandia.",
+            "por_que": "Procedencia, país femenino que empieza por consonante."
+          },
+          {
+            "fr": "L'équipe [[d']]Allemagne joue ce soir contre le Japon.",
+            "es": "La selección de Alemania juega esta noche contra Japón.",
+            "por_que": "Representación, país femenino, delante de vocal."
+          },
+          {
+            "fr": "L'avocate a plaidé trois heures au palais [[de]] justice.",
+            "es": "La abogada defendió su caso durante tres horas en el palacio de justicia.",
+            "por_que": "Nombre fijo: sin artículo."
+          },
+          {
+            "fr": "Le Salon [[du]] chocolat attire les gourmands.",
+            "es": "El Salón del Chocolate atrae a los golosos.",
+            "por_que": "Un evento: con artículo. *Le chocolat* es masculino."
+          },
+          {
+            "fr": "La Fête [[de la]] musique dure toute la nuit.",
+            "es": "La Fiesta de la Música dura toda la noche.",
+            "por_que": "Un evento: con artículo."
+          },
+          {
+            "fr": "À cause du manque [[d']]eau, les fontaines sont fermées.",
+            "es": "Por la falta de agua, las fuentes están cerradas.",
+            "por_que": "Una falta, delante de vocal."
+          },
+          {
+            "fr": "Le taux [[de]] réussite dépasse 85 % cette année.",
+            "es": "La tasa de aprobados supera el 85 % este año.",
+            "por_que": "Una medida: sin artículo."
+          },
+          {
+            "fr": "Un tiers [[des]] sièges sont cassés.",
+            "es": "Un tercio de los asientos está roto.",
+            "por_que": "Una fracción de un grupo concreto."
+          },
+          {
+            "fr": "J'ai dormi pendant la moitié [[du]] film.",
+            "es": "Dormí durante la mitad de la película.",
+            "por_que": "Una fracción: *de + le*."
+          },
+          {
+            "fr": "Le climat [[des]] États-Unis varie beaucoup d'une côte à l'autre.",
+            "es": "El clima de Estados Unidos varía mucho de una costa a otra.",
+            "por_que": "Nombre de país plural: *de + les*."
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "directions_bus",
+        "titulo": "Exercice 3 : Un week-end en autocar",
+        "consigna": "Complétez le message avec : **du, de la, de l', des, de, d'**. Certains mots servent plusieurs fois.",
+        "consigna_es": "Completa el mensaje con las palabras propuestas. Algunas se usan varias veces.",
+        "fr": "Bonjour à tous, voici le programme de notre voyage. Rendez-vous samedi à huit heures devant l'hôtel [[de]] ville, sous la grande horloge. Nous traverserons d'abord le nord [[de la]] France, puis nous passerons la journée à Bruxelles, la capitale [[de la]] Belgique. Dimanche matin, nous visiterons le musée [[de l']]Automobile. L'après-midi, nous irons au Salon [[du]] chocolat : vous pourrez y goûter du cacao [[du]] Pérou et du thé [[de]] Chine. Le soir, le consul [[d']]Espagne nous offrira un verre. Pensez à dormir dans le car : le manque [[de]] sommeil gâche les voyages ! La plupart [[des]] participants ont déjà payé ; les autres ont jusqu'à vendredi. À samedi !",
+        "es": "Hola a todos: este es el programa de nuestro viaje. Nos vemos el sábado a las ocho delante del ayuntamiento, bajo el gran reloj. Primero cruzaremos el norte de Francia y luego pasaremos el día en Bruselas, la capital de Bélgica. El domingo por la mañana visitaremos el Museo del Automóvil. Por la tarde iremos al Salón del Chocolate: allí podrán probar cacao de Perú y té de China. Por la noche, el cónsul de España nos invitará a una copa. Procuren dormir en el autocar: ¡la falta de sueño estropea los viajes! La mayoría de los participantes ya ha pagado; los demás tienen hasta el viernes. ¡Hasta el sábado!",
+        "por_que": [
+          "El ayuntamiento: nombre fijo, sin artículo.",
+          "Punto cardinal: con artículo.",
+          "La capital pertenece al país: con artículo.",
+          "Una institución, delante de vocal.",
+          "Un evento: *de + le*.",
+          "Procedencia, pero *le Pérou* es masculino.",
+          "Procedencia, país femenino: sin artículo.",
+          "Un título, país femenino, delante de vocal.",
+          "Una falta: sin artículo.",
+          "*La plupart* + *des*."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "icono": "newspaper",
+        "titulo": "Exercice 4 : La petite ville qui résiste",
+        "consigna": "Complétez avec : **a, ont, sont, vit, de chômage, de France, de l'Intérieur, de la population, des habitants, du pays**.",
+        "consigna_es": "Completa el artículo con las palabras propuestas. Cada una se usa una sola vez.",
+        "fr": "Notre journal a interrogé les habitants de Montclair, une petite ville industrielle dans le sud [[du pays]]. Cette fois, 60 % de la ville [[a]] répondu à nos questions. Depuis la fermeture de l'usine, le taux [[de chômage]] a doublé, et un tiers [[de la population]] [[vit]] avec moins de mille euros par mois. Pourtant, la plupart [[des habitants]] refusent de partir. « La majorité des gens [[sont]] très attachés à leur quartier », explique la boulangère. L'an dernier, 70 % des commerçants [[ont]] même rénové leur boutique. Hier, le ministre [[de l'Intérieur]] est venu saluer leur courage. Les enfants lui ont offert un maillot de l'équipe [[de France]], signé par toute l'école.",
+        "es": "Nuestro periódico entrevistó a los habitantes de Montclair, una pequeña ciudad industrial en el sur del país. Esta vez, el 60 % de la ciudad ha respondido a nuestras preguntas. Desde el cierre de la fábrica, la tasa de desempleo se ha duplicado, y un tercio de la población vive con menos de mil euros al mes. Sin embargo, la mayoría de los habitantes se niega a marcharse. «La mayoría de la gente está muy apegada a su barrio», explica la panadera. El año pasado, el 70 % de los comerciantes incluso renovó su tienda. Ayer, el ministro del Interior vino a elogiar su valentía. Los niños le regalaron una camiseta de la selección de Francia, firmada por toda la escuela.",
+        "por_que": [
+          "Punto cardinal: con artículo. *De France* sería el error tachado en el libro.",
+          "Un porcentaje de *la ville*: singular.",
+          "Una medida: sin artículo.",
+          "Una fracción. *Des habitants* hace falta más abajo, porque *la plupart* pide un plural.",
+          "*Un tiers de la population*: singular.",
+          "*La plupart* + *des* + plural.",
+          "*La majorité* con *être*: plural.",
+          "Un porcentaje de *commerçants*: plural.",
+          "Un ministerio: con artículo.",
+          "Representación, país femenino: sin artículo."
+        ]
+      },
+      {
+        "tipo": "redaccion",
+        "icono": "draw",
+        "titulo": "Exercice 5 : Présentez votre pays",
+        "fr": "Présentez votre pays à des amis francophones : sa géographie (le nord de…, la capitale de…), ses produits (le café de…), une institution (le musée de…, le ministère de…) et les habitudes des habitants (la plupart, la majorité, 50 %…).",
+        "es": "Presente su país a unos amigos francófonos: su geografía (*le nord de…, la capitale de…*), sus productos (*le café de…*), una institución (*le musée de…, le ministère de…*) y las costumbres de sus habitantes (*la plupart, la majorité, 50 %…*).",
+        "ayuda": "Rédigez ici votre texte (du, de la, de l', des, de, d')...",
+        "modelo_fr": "Je viens de Bogota, la capitale **de la** Colombie. Le nord **du** pays est chaud et touristique, mais dans ma ville, il pleut souvent. Vous connaissez sûrement le café **de** Colombie : la plupart **des** familles en **boivent** dès le matin. À Bogota, je vous conseille de visiter le musée **de l'**Or. La majorité **des** touristes **sont** surpris par sa richesse ! Bien **des** habitants se plaignent **du** manque **de** transports, et une bonne partie **de la** ville se déplace à vélo le dimanche. Le soir d'un grand match, tout le monde porte le maillot de l'équipe **de** Colombie. J'aime l'énergie **de la** Colombie, même si je rêve parfois du sud **de l'**Espagne.",
+        "modelo_es": "Soy de Bogotá, la capital de Colombia. El norte del país es cálido y turístico, pero en mi ciudad llueve a menudo. Seguro que conocen el café de Colombia: la mayoría de las familias lo toma desde la mañana. En Bogotá les aconsejo visitar el Museo del Oro. ¡La mayoría de los turistas se sorprende de su riqueza! Muchos habitantes se quejan de la falta de transporte, y buena parte de la ciudad se mueve en bicicleta los domingos. La noche de un gran partido, todo el mundo lleva la camiseta de la selección de Colombia. Me gusta la energía de Colombia, aunque a veces sueño con el sur de España."
+      }
+    ]
+  }
+}
