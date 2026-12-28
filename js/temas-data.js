@@ -309,12 +309,12 @@ const COURS_DATA = {
         {
           id: "c-09",
           num: "26",
-          title: "HAUSSE de la température, BAISSE des prix...",
+          title: "HAUSSE de la température, BAISSE des prix",
           subtitle: "Nominalisations de verbes et adjectifs",
           page: "70",
-          status: "planned",
-          url: "Clases/c09-nominalisations.html",
-          tags: ["nominalisation", "style", "presse"]
+          status: "ready",
+          url: "Clases/c-le-nom/26-hausse-de-la-temperature-baisse-des-prix/26-hausse-de-la-temperature-baisse-des-prix.html",
+          tags: ["nominalisation", "style", "presse", "nom", "verbe", "adjectif", "suffixes", "-tion", "-ment", "-age", "-ure", "-té", "-esse", "titres de journaux", "hausse", "baisse", "faire du", "faire un"]
         },
         {
           id: "c-10",
